@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "launcher": "7.0.39",
+  "oldArchiveRejected": true,
+  "existingInstallUpdated": true,
+  "freshInstallPassed": true,
+  "userSettingsAndSavesPreserved": true,
+  "otherGameUnchanged": true,
+  "repeatInstallDidNotDownload": true,
+  "sha256": "9e0539a5318adca2b85412585521a542462d36cf910d297ba9057bd8b53cc093",
+  "bytes": 349983726
+}

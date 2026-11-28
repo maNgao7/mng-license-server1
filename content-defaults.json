@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": 2026112802,
-  "publishedAt": "2026-11-28T14:30:00.000Z",
+  "revision": 2026112901,
+  "publishedAt": "2026-11-28T22:23:58.951Z",
   "games": [
     {
       "id": "ring",
       "title": "Ring",
       "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
-      "version": "0.1.2",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.2/Ring-Windows-x64.zip",
-      "sha256": "bbdcf8b0e66e0e28a631b7a3946de6ef3ae89d44be2605f8139960728002e879",
-      "bytes": 349981070,
+      "version": "0.1.3",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.3/Ring-Windows-x64.zip",
+      "sha256": "9e0539a5318adca2b85412585521a542462d36cf910d297ba9057bd8b53cc093",
+      "bytes": 349983726,
       "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
       "resources": [
         {
