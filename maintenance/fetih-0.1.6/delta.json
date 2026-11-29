@@ -1,0 +1,182 @@
+{
+  "baseVersion": "0.1.5",
+  "version": "0.1.6",
+  "files": [
+    {
+      "file": "mod/AtlasVisuals.gd",
+      "target": "project/mod/AtlasVisuals.gd",
+      "sha256": "d80e36ac951788c939aed36d035f6ac470cdbe863b2a3c892b1a688597c781a2"
+    },
+    {
+      "file": "mod/AtlasVisuals.gd.uid",
+      "target": "project/mod/AtlasVisuals.gd.uid",
+      "sha256": "1305b812bf37942062ebbd56f94a31c970ee08795d50fb70fd86fbc57bee8ada"
+    },
+    {
+      "file": "mod/BattleFront.gd",
+      "target": "project/mod/BattleFront.gd",
+      "sha256": "0008460e3433fcb5d146869e19781763df586ddb58793977edae2c163548f20c"
+    },
+    {
+      "file": "mod/BattleSwords.gd",
+      "target": "project/mod/BattleSwords.gd",
+      "sha256": "532a61bd16e0229ca6fc343c2ac855d06e81bf9734c0c93020a1cf838b2e86ce"
+    },
+    {
+      "file": "mod/BattleSwords.gd.uid",
+      "target": "project/mod/BattleSwords.gd.uid",
+      "sha256": "4493d261335a781f829da974b147966c24b8bfb7cefe52d655c427a18d208a2e"
+    },
+    {
+      "file": "mod/LiveWar.gd",
+      "target": "project/mod/LiveWar.gd",
+      "sha256": "a74d91c4ada4da144f4b58cd041ce2f033b9c77185c7649766d3da2b5c78a1e1"
+    },
+    {
+      "file": "mod/MapHud.gd",
+      "target": "project/mod/MapHud.gd",
+      "sha256": "c92a26aaea7460d0db2daa15ac477a43b4da95a52c9bf1d0e92ca224058f2729"
+    },
+    {
+      "file": "mod/MilitaryLayer.gd",
+      "target": "project/mod/MilitaryLayer.gd",
+      "sha256": "91bd1a719c18964d9f8877de8b8a4d7e5949a8bb3e3e17b3ac3b295c5237c416"
+    },
+    {
+      "file": "mod/PerspectiveMap.gd",
+      "target": "project/mod/PerspectiveMap.gd",
+      "sha256": "15d8b4b9e53568f8c757d7c3d96c52db67a34c84fcd89df4aa03f13d4db6bfea"
+    },
+    {
+      "file": "mod/TerritorySurface.gd",
+      "target": "project/mod/TerritorySurface.gd",
+      "sha256": "af7276a44392d9dcb4ba6470bcfcd42b70cb27310204511b3615b25cef1baece"
+    },
+    {
+      "file": "mod/TerritorySurface.gdshader",
+      "target": "project/mod/TerritorySurface.gdshader",
+      "sha256": "39b80d30e2d2cd7d4d9aeefa95bd3f0f2df720e5551db92a4463ad2778ef9e5f"
+    },
+    {
+      "file": "mod/TurkiyeWarships.gd",
+      "target": "project/mod/TurkiyeWarships.gd",
+      "sha256": "c7688f71dced110f81666a9baa5c4631f5811208d0c5a2509b2369d30bf1b87f"
+    },
+    {
+      "file": "mod/WarRules.gd",
+      "target": "project/mod/WarRules.gd",
+      "sha256": "1211c919a61eac42f029273a32787a65ebf07c7572e8c6e854fac0a81458f32b"
+    },
+    {
+      "file": "mod/WorldMap.gd",
+      "target": "project/mod/WorldMap.gd",
+      "sha256": "bb5f2d527a2c47c3d29d873f748ca0339f5edeb32635edc5d3731b2cc9b0d539"
+    },
+    {
+      "file": "mod/WorldOceanTraffic.gd",
+      "target": "project/mod/WorldOceanTraffic.gd",
+      "sha256": "5e6ab303271c8d27c09018c70fef497745feaedcb6aa731aaf54c800d7934f33"
+    },
+    {
+      "file": "mod/WorldOceanTraffic.gd.uid",
+      "target": "project/mod/WorldOceanTraffic.gd.uid",
+      "sha256": "7242618a63269da28ffa10cb2d51df660ca0657449a9e439e4db549783fa6c51"
+    },
+    {
+      "file": "assets/maps/turkiye.json",
+      "target": "project/assets/maps/turkiye.json",
+      "sha256": "2d3075a3b53cb5f18bffcf3becbaad10ce517eab107b55541c40488acab1bc43"
+    },
+    {
+      "file": "assets/maps/world.json",
+      "target": "project/assets/maps/world.json",
+      "sha256": "61d2b6a2e5c8533e0b04a7be4e1bf2400ccec9ee0eb2524630e1a2deb5a35369"
+    },
+    {
+      "file": "qa/check-air-show.gd",
+      "target": "project/qa/check-air-show.gd",
+      "sha256": "28bc14bb1145fbaa84e2fbc4eefae7dcc710a3884da84947c4e344f1c8a54352"
+    },
+    {
+      "file": "qa/check-atlas-visuals.gd",
+      "target": "project/qa/check-atlas-visuals.gd",
+      "sha256": "9d6bc9f84ebae051db0c4679b8c1018bcfcd74bdfc3acf4be8c7303f189c08e0"
+    },
+    {
+      "file": "qa/check-map-update.gd",
+      "target": "project/qa/check-map-update.gd",
+      "sha256": "9e90eb1eeb31868b5140bc74b9585bfb8c745618360542e2d0827be90519f25c"
+    },
+    {
+      "file": "qa/check-missile-salvo-visuals.gd",
+      "target": "project/qa/check-missile-salvo-visuals.gd",
+      "sha256": "0ea8f38484611422c13bdd6edc4e70bac3f93bdd7b9c53f510dcdb2b1127718e"
+    },
+    {
+      "file": "qa/check-packaged-startup.gd",
+      "target": "project/qa/check-packaged-startup.gd",
+      "sha256": "6b40f4ac65bdcc848e81414a7cbd12654dda14725c3e8c25a0383220610e4d32"
+    },
+    {
+      "file": "qa/check-preview-live.gd",
+      "target": "project/qa/check-preview-live.gd",
+      "sha256": "1292ccda8427f74e9842833bd4a14b1c13481601c1ee16b31c58e4fd17db005e"
+    },
+    {
+      "file": "qa/check-round-update.gd",
+      "target": "project/qa/check-round-update.gd",
+      "sha256": "c56dac0f9ce75d105ca20710d4bd0d4ea900ecaaa14a5890a30fb6795af18d7c"
+    },
+    {
+      "file": "qa/rules/check-concurrent-conquest.gd",
+      "target": "project/qa/rules/check-concurrent-conquest.gd",
+      "sha256": "575e5a7b01e2b8b17fb72e0813afe9e4313b5f08d01c6bf98429106e8582d8df"
+    },
+    {
+      "file": "qa/static-preflight/last-result.json",
+      "target": "project/qa/static-preflight/last-result.json",
+      "sha256": "e19f20fa50c5ba99784a982459be7157cb4b7b1f0966d766a8ac674e70211359"
+    },
+    {
+      "file": "qa/static-preflight/syntax-cache-v1.json",
+      "target": "project/qa/static-preflight/syntax-cache-v1.json",
+      "sha256": "cc805d1f03efd25aae4cac8d8d4171a333694e0c710ace64dd2507d7bf1c5ccb"
+    },
+    {
+      "file": "tests/release-gate.ps1",
+      "target": "tests/release-gate.ps1",
+      "sha256": "d750c3ddd25ccbc1192c0583c0ac45f6f91e17e44e8c2f97ad8ce187a3c06394"
+    },
+    {
+      "file": "tools/check-install.cjs",
+      "target": "tools/check-install.cjs",
+      "sha256": "df482191c0ed9f57483c8f719a39268323811e41998478a18f9f8d67bc6d073d"
+    },
+    {
+      "file": "tools/turkiye-split-strokes.json",
+      "target": "tools/turkiye-split-strokes.json",
+      "sha256": "b6edde32ce4158dff72b0bfde445f39538e1a80ea350a603b9f6a31067cb695d"
+    },
+    {
+      "file": "tools/update-atlases.gd",
+      "target": "tools/update-atlases.gd",
+      "sha256": "4e7509787fc234021d45b6d32a07f3183632dc04db58c3255f0b193e9e274e17"
+    },
+    {
+      "file": "project.godot",
+      "target": "project/project.godot",
+      "sha256": "595ac0bdf2bc535e92d0296d1ae0791165e251a137cba027f5297c73272dcb89"
+    },
+    {
+      "file": "package.py",
+      "target": "package.py",
+      "sha256": "9ed95655b3bb8a1a154cdabc2c40efd3accccb405343c58a953961b05ce6cbd0"
+    },
+    {
+      "file": "README.txt",
+      "target": "payload/README.txt",
+      "sha256": "abc8b01df1f3e47f63a669f9606e622b4c04f0c774f6eff04b10ba62435fa83b"
+    }
+  ],
+  "remove": []
+}

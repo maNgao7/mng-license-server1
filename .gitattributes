@@ -1,3 +1,7 @@
 # Generated Three.js shader strings retain upstream whitespace.
 maintenance/ring-0.1.1/source/spectator/ringside.bundle.js -whitespace
 maintenance/ring-0.1.2/source/spectator/ringside.bundle.js -whitespace
+# Release source snapshots are checked against byte-level package/delta hashes.
+# Retain their original line endings and inherited terminal blank lines.
+maintenance/fetih-0.1.6/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/profile-duel-0.5.9/** -text whitespace=cr-at-eol,-blank-at-eof

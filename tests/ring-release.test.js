@@ -72,6 +72,7 @@ test('Ring 0.1.4 metadata identifies the supplied video and Steam demo without a
 });
 
 test('the Ring catalog adds exactly one game and preserves all 19 previous game records, media and launcher', () => {
+    const current = read('content-bootstrap-pre-fetih-0.1.6.json');
     assert.equal(previous.revision, 2026112502);
     assert.equal(previous.games.length, 19);
     assert.equal(current.revision, 2026112902);
@@ -91,7 +92,7 @@ test('the Ring catalog adds exactly one game and preserves all 19 previous game 
             : game)
     });
     assert.equal(new Set(current.games.map(game => game.id)).size, 20);
-    assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
+    assert.deepEqual(read('web/content-catalog-7.0.0.json'), read('content-defaults.json'));
     const publicIds = website.games.map(game => game.id);
     assert.equal(new Set(publicIds).size, publicIds.length);
     assert.deepEqual([...publicIds].sort(), current.games.filter(game => game.id !== 'profile-contest').map(game => game.id).sort());

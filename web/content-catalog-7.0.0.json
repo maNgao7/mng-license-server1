@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026112902,
-  "publishedAt": "2026-11-29T14:06:26.973Z",
+  "revision": 2026112904,
+  "publishedAt": "2026-11-29T15:36:48.124720Z",
   "games": [
     {
       "id": "ring",
@@ -27,10 +27,10 @@
       "id": "fetih",
       "title": "Fetih",
       "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
-      "version": "0.1.5",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.5/Fetih-Windows-x64.zip",
-      "sha256": "fafea22857e06fef45a17839af28e96d3b47d0b666869beac9dcb9a53b45808c",
-      "bytes": 178128539,
+      "version": "0.1.6",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.6/Fetih-Windows-x64.zip",
+      "sha256": "443dcf3309b118e4d0fa53c8d362ad27ebdccf466171e8023c939c550ff8a175",
+      "bytes": 178152718,
       "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
       "resources": [
         {
@@ -74,10 +74,10 @@
       "id": "profile-duel",
       "title": "Teke Tek Profil",
       "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
-      "version": "0.5.8",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.8/profile-duel.zip",
-      "sha256": "5a6ac741231f8c28af1189ed89f786ed8a48a9eea3015e47537a43b085451d28",
-      "bytes": 122397,
+      "version": "0.5.9",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.9/profile-duel.zip",
+      "sha256": "ee47318793e3eeb3b77417610edd218df0726580bd7fcdef17946ae46ea5cfb0",
+      "bytes": 124825,
       "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
       "resources": []
     },
