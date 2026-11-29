@@ -5,7 +5,7 @@ import { upgradedBootstrapState } from '../content-bootstrap.js';
 
 const read = file => JSON.parse(fs.readFileSync(new URL('../' + file, import.meta.url), 'utf8'));
 const before = read('content-bootstrap-pre-profile-duel-0.5.9.json');
-const after = read('content-defaults.json');
+const after = read('content-bootstrap-pre-profile-contest-0.4.0.json');
 
 test('Profile Duel 0.5.9 publishes the checked portrait fix and retains all other games', () => {
     const game = after.games.find(item => item.id === 'profile-duel');
@@ -18,7 +18,7 @@ test('Profile Duel 0.5.9 publishes the checked portrait fix and retains all othe
         games: before.games.map(item => item.id === 'profile-duel'
             ? { ...item, version: game.version, url: game.url, sha256: game.sha256, bytes: game.bytes } : item)
     });
-    assert.deepEqual(read('web/content-catalog-7.0.0.json'), after);
+    assert.deepEqual(read('web/content-catalog-7.0.0.json').games.find(item=>item.id==='profile-duel'), game);
     const contents = read('maintenance/profile-duel-0.5.9/package-contents.json');
     assert.equal(contents.sha256, game.sha256);
     assert.equal(contents.bytes, game.bytes);

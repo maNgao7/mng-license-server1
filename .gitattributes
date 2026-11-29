@@ -5,3 +5,5 @@ maintenance/ring-0.1.2/source/spectator/ringside.bundle.js -whitespace
 # Retain their original line endings and inherited terminal blank lines.
 maintenance/fetih-0.1.6/** -text whitespace=cr-at-eol,-blank-at-eof
 maintenance/profile-duel-0.5.9/** -text whitespace=cr-at-eol,-blank-at-eof
+
+maintenance/profile-contest-0.4.0/** -text whitespace=cr-at-eol,-blank-at-eof

@@ -168,7 +168,7 @@ for (const [filename, revision, arenaVersion] of [
     const f = await fixture(t, {}, { initialCatalog: previous });
     const published = await f.public();
     assert.deepEqual(published, current);
-    const changed = new Set(['ring', 'fetih', 'yaratik-arena', 'minecraft-snake-arena', 'orbit', 'vs', 'puanlama', 'duck-hunt', 'pony-life', 'frog-river', 'turkish-forza-05', 'profile-duel', 'rezervuar-01', 'hapisten-kac', ...withdrawn]);
+    const changed = new Set(['ring', 'fetih', 'yaratik-arena', 'minecraft-snake-arena', 'orbit', 'vs', 'puanlama', 'duck-hunt', 'pony-life', 'frog-river', 'turkish-forza-05', 'profile-duel', 'profile-contest', 'rezervuar-01', 'hapisten-kac', ...withdrawn]);
     assert.deepEqual(published.games.filter(game => !changed.has(game.id)), previous.games.filter(game => !changed.has(game.id)));
     assert.deepEqual(published.media, previous.media);
     assert.deepEqual(published.launcher, previous.launcher);
@@ -259,12 +259,12 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['hapisten-kac'].url, 'https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip');
     assert.equal(byId.orbit.version, '7.0.4');
     assert.match(byId.orbit.files.find(file => file.path === 'launcher-live-client.cjs').sha256, /^[a-f0-9]{64}$/);
-    assert.equal(byId['profile-contest'].version, '0.3.0');
-    assert.equal(byId['profile-contest'].bytes, 47218844);
-    assert.equal(byId['profile-contest'].sha256, 'bfea65a15399612a8cfea4a74bc6e0718b757e220544451aa4ab583d02dca7ab');
+    assert.equal(byId['profile-contest'].version, '0.4.0');
+    assert.equal(byId['profile-contest'].bytes, 47219809);
+    assert.equal(byId['profile-contest'].sha256, 'a036cc8ea6d1bc9fde21bb7bbc41bc57226c168a9dc6f2c5edd27a4e18ed90ac');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026112904);
+    assert.equal(response.data.revision, 2026112905);
     assert.equal(byId.fetih.version, '0.1.6');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.6\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');

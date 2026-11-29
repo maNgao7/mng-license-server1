@@ -1,0 +1,37 @@
+.contestants.winner-mode{display:block;max-width:none!important;min-height:430px}
+.winner-scene{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;padding:15px 18px 24px;min-height:430px;color:#fff;text-align:center;animation:winner-reveal .5s ease-out}
+.winner-heading{display:flex;align-items:center;justify-content:center;gap:13px;color:#ffe194;font-size:42px;line-height:1.2;font-weight:800;text-shadow:0 2px 2px #000,0 0 20px #b58c3044}
+.winner-heading>svg{width:32px;height:32px;stroke-width:1.6}
+.winner-portraits{display:grid;grid-template-columns:repeat(var(--winner-count),minmax(0,1fr));gap:32px;width:min(100%,calc(var(--winner-count)*370px));align-items:start;justify-content:center}
+.winner-profile{min-width:0;display:flex;flex-direction:column;align-items:center;gap:19px}
+.winner-portrait{position:relative;width:min(100%,320px);aspect-ratio:1;padding:7px;border:2px solid #ffe9ad;border-radius:50%;background:linear-gradient(140deg,#fff1bd,#a47d2c 44%,#ffe4a0 70%,#785615);box-shadow:0 0 0 5px #161e24,0 0 0 6px #d6b25880,0 12px 28px #0005}
+.winner-portrait>img,.winner-placeholder{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:50%;background:#152024;filter:none;image-rendering:auto}
+.winner-placeholder{display:grid;place-items:center;color:#d3be88}.winner-placeholder>svg{width:70px;height:70px;stroke-width:1}
+.winner-crown{position:absolute;top:-18px;left:50%;transform:translateX(-50%);display:grid;place-items:center;width:53px;height:43px;color:#ffe19a;background:#141e23;border:1px solid #c8a957;border-radius:6px;box-shadow:0 0 12px #f3ca4e44}
+.winner-crown>svg{width:30px;height:30px;fill:#e9c15822}
+.winner-result{display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 12px;align-items:center;max-width:100%;padding:10px 16px;background:#121a1ff5;border:1px solid #c5ae6f88;border-radius:6px;min-width:150px;box-shadow:0 5px 15px #0003}
+.winner-number{grid-row:1/3;display:grid;place-items:center;width:31px;height:34px;background:var(--slot-color);color:#102027;border-radius:3px;font-size:20px;font-weight:800}
+.winner-score{font-size:32px;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:0;color:#fff}
+.winner-result>span:last-child{grid-column:2;font-size:9px;color:#d3c79f;font-weight:700}
+.winner-visible .stage-footer,.result-visible .result-banner{display:none}
+.result-visible .contestants{padding-top:0}
+.broadcast.showing-winner .broadcast-top{display:none}
+.broadcast.showing-winner .stage{padding-top:35px}
+.broadcast .winner-scene{padding:20px 14px 30px}
+.no-winner{gap:14px}.no-winner>svg{width:42px;height:42px;color:#d5bd87}.no-winner h2{font-size:28px}.no-winner p{font-size:14px;color:#c7d0d4}
+.photo-profile{position:absolute;right:15px;bottom:15px;z-index:4;width:32px;height:32px;border:1px solid #d5e3e880;background:#142025ed;color:#eff7f9;opacity:0}
+.photo-profile>svg{width:16px;height:16px}.portrait-mount:hover .photo-profile,.portrait-mount:focus-within .photo-profile{opacity:1}
+.winner-portrait .photo-profile{opacity:1;right:17px;bottom:17px}
+.photo-dialog,.timer-dialog{width:min(460px,calc(100% - 28px))}.photo-content{padding:22px 24px;display:flex;flex-direction:column;align-items:center;gap:13px}
+.photo-preview{width:136px;aspect-ratio:1;background:#e8efef;border-radius:6px;overflow:hidden;display:grid;place-items:center}.photo-preview img{width:100%;height:100%;object-fit:cover}.photo-preview>svg{width:44px;height:44px;color:#839995}
+.photo-meta{font-size:12px;color:#3d635b;font-variant-numeric:tabular-nums}.photo-meta.low{color:#a06525}
+.photo-source{font-size:11px;color:#82918f}.photo-content .button{width:100%}.photo-error{font-size:12px;line-height:1.5;color:#b33850;min-height:18px;text-align:center}
+.upload-file-label{cursor:pointer}.photo-content input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.timer-dialog .duration-inputs{justify-content:center;padding:27px 20px}.timer-dialog .duration-inputs input{height:44px;width:88px;font-size:22px;font-variant-numeric:tabular-nums}
+.timer-note{font-size:12px;color:#7b898d;padding:0 24px 20px;text-align:center;line-height:1.5}
+.clock-settings{width:30px;height:30px;border:0;background:transparent;color:#657f84}.clock-settings svg{width:18px;height:18px}
+.audio-settings{display:flex;align-items:center;gap:10px}.audio-settings input[type=range]{width:120px;accent-color:#157e70}.audio-settings input[type=checkbox]{width:18px;height:18px;accent-color:#157e70}
+@keyframes winner-reveal{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:800px){.winner-heading{font-size:34px}.winner-portraits{gap:22px}.winner-scene{padding-left:8px;padding-right:8px}.round-commands{flex-wrap:wrap}}
+@media(max-width:540px){.winner-heading{font-size:28px;gap:8px}.winner-heading>svg{width:25px;height:25px}.winner-scene{gap:29px;min-height:390px;padding:6px 3px 20px}.winner-portrait{width:min(100%,240px)}.winner-portraits{gap:12px}.winner-portraits:has(> :nth-child(3)){grid-template-columns:repeat(2,minmax(0,1fr))}.winner-result{padding:8px;min-width:0;grid-template-columns:23px minmax(0,1fr);gap:2px 6px}.winner-score{font-size:24px}.winner-number{width:23px;height:29px;font-size:16px}.winner-crown{width:38px;height:32px;top:-15px}.winner-crown>svg{width:23px;height:23px}.photo-profile{opacity:1;width:27px;height:27px;right:6px;bottom:6px}.photo-content{padding:18px}.round-commands .button{font-size:12px;padding:0 9px}.clock-area{gap:5px}}
+@media(prefers-reduced-motion:reduce){.winner-scene{animation:none}}
