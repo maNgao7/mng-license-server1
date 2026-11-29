@@ -1,0 +1,99 @@
+{
+  "syntheticOnly": true,
+  "version": "0.1.4",
+  "startedAt": "2026-11-29T13:48:44.846Z",
+  "rounds": [
+    {
+      "round": 1,
+      "approachMs": 9387.600999999999,
+      "livingSamples": 207,
+      "facing": [
+        {
+          "max": 57.190699664251774,
+          "backSamples": 0
+        },
+        {
+          "max": 56.74441292277576,
+          "backSamples": 0
+        }
+      ],
+      "motion": {
+        "samples": 206,
+        "exchangeSamples": 73,
+        "fastest": 8.090378038327245,
+        "longestLean": 0.04799999878741801,
+        "maxShoeOverHip": -1.8231272769855016,
+        "maxShoeLift": 0.2566183814607683,
+        "longestHighStep": 0,
+        "lean95": 21.292371542405334,
+        "maxLean": 42.86881216293439
+      },
+      "health": [
+        0,
+        0.3
+      ]
+    },
+    {
+      "round": 2,
+      "approachMs": 8486.2464,
+      "livingSamples": 191,
+      "facing": [
+        {
+          "max": 54.78314471850239,
+          "backSamples": 0
+        },
+        {
+          "max": 65.4977196236776,
+          "backSamples": 0
+        }
+      ],
+      "motion": {
+        "samples": 190,
+        "exchangeSamples": 68,
+        "fastest": 9.535283443438322,
+        "longestLean": 0.06399999838322401,
+        "maxShoeOverHip": -1.918685905759413,
+        "maxShoeLift": 0.2207976112781025,
+        "longestHighStep": 0,
+        "lean95": 32.77957314818442,
+        "maxLean": 40.999494261727705
+      },
+      "health": [
+        0.3,
+        0
+      ]
+    },
+    {
+      "round": 3,
+      "approachMs": 11019.977700000003,
+      "livingSamples": 213,
+      "facing": [
+        {
+          "max": 60.62500990754489,
+          "backSamples": 0
+        },
+        {
+          "max": 54.466210103697065,
+          "backSamples": 0
+        }
+      ],
+      "motion": {
+        "samples": 212,
+        "exchangeSamples": 58,
+        "fastest": 9.098097796906048,
+        "longestLean": 0,
+        "maxShoeOverHip": -2.01812267905716,
+        "maxShoeLift": 0.21572536379841534,
+        "longestHighStep": 0,
+        "lean95": 24.78307067129605,
+        "maxLean": 31.69097470538793
+      },
+      "health": [
+        0,
+        0.3
+      ]
+    }
+  ],
+  "passed": true,
+  "finishedAt": "2026-11-29T13:49:47.048Z"
+}

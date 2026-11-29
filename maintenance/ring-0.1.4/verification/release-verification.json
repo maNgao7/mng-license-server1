@@ -1,0 +1,33 @@
+{
+  "version": "0.1.4",
+  "automaticTests": 346,
+  "nativeControlledBouts": 3,
+  "nativeLivingPairSamples": 611,
+  "fullGameReleaseGate": {
+    "passed": true,
+    "nativeRounds": 2,
+    "cameraChecks": 69,
+    "inputChecks": 49
+  },
+  "serverReleaseGate": {
+    "passed": true,
+    "skipped": 6
+  },
+  "live": {
+    "username": "tenhaa.34",
+    "connected": true,
+    "locallySeated": 0,
+    "chatPackets": 18,
+    "likePackets": 43,
+    "giftPackets": 14,
+    "selectedGiftPackets": 1,
+    "giftHits": 3,
+    "likeHits": 4,
+    "nativePortraits": 2,
+    "httpsWidgetPortraits": 2,
+    "giftImagesLoaded": true,
+    "nativePolicyVerified": true
+  },
+  "launcherInstaller": "7.0.39",
+  "renderDeployed": false
+}

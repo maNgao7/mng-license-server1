@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "useLoadup": false,
+  "extraTurn": 0,
+  "hips": {
+    "min_spine_rotation": 0.15,
+    "spine_rotation": 0.2,
+    "hips_rotation": 0.25
+  }
+}

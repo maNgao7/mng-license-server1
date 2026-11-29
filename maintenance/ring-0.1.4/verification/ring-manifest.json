@@ -1,0 +1,9 @@
+{
+  "game": "ring",
+  "version": "0.1.4",
+  "file": "Ring-Windows-x64.zip",
+  "bytes": 349983242,
+  "sha256": "1e550c65b125ff9a2b14d896ce3c391c560d761f4e76ed29fd4de06ed6dd77ad",
+  "requiresSteamApp": "4793540",
+  "tutorial": "https://www.youtube.com/watch?v=Il6t2jrBy1c"
+}

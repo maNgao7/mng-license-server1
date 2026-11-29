@@ -1,0 +1,17 @@
+{
+  "username": "tenhaa.34",
+  "appVersion": "0.1.4",
+  "connected": true,
+  "locallySeated": 0,
+  "chatPackets": 39,
+  "giftPackets": 3,
+  "likePackets": 80,
+  "followPackets": 1,
+  "realLikeHits": 16,
+  "matchingLiveGiftPackets": 0,
+  "widgetDisplayedPortraits": 2,
+  "widgetGiftImagesLoaded": true,
+  "passed": false,
+  "error": "No selected real gift was observed in this window",
+  "scope": "Second visual/like check: portraits and gift icons render correctly after compositor paint. No selected gift in this interval. Successful selected-gift proof is the separate earlier unchanged-runtime observation."
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "launcher": "7.0.39",
+  "oldArchiveRejected": true,
+  "existingInstallUpdated": true,
+  "freshInstallPassed": true,
+  "userSettingsAndSavesPreserved": true,
+  "otherGameUnchanged": true,
+  "repeatInstallDidNotDownload": true,
+  "installedPath": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\work\\ring-hotfix-014\\qa\\launcher-install-1795959994734\\fresh-library\\.game-library\\ring\\versions\\8097df50-36d9-4f81-8359-5f236733cec3",
+  "sha256": "1e550c65b125ff9a2b14d896ce3c391c560d761f4e76ed29fd4de06ed6dd77ad",
+  "bytes": 349983242
+}

@@ -240,8 +240,8 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(response.data.launcher, undefined);
     const byId = Object.fromEntries(response.data.games.map(item => [item.id, item]));
     assert.equal(response.data.games.length, 20);
-    assert.equal(byId.ring.version, '0.1.3');
-    assert.equal(byId.ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.3/Ring-Windows-x64.zip');
+    assert.equal(byId.ring.version, '0.1.4');
+    assert.equal(byId.ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.4/Ring-Windows-x64.zip');
     assert.equal(byId['yaratik-arena'].version, '0.1.32');
     assert.match(byId['yaratik-arena'].url, /\/yaratik-arena-0\.1\.32\/yaratik-arena\.zip$/);
     assert.equal(byId['yaratik-arena'].bytes, 155446368);
@@ -264,7 +264,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, 'bfea65a15399612a8cfea4a74bc6e0718b757e220544451aa4ab583d02dca7ab');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026112901);
+    assert.equal(response.data.revision, 2026112902);
     assert.equal(byId.fetih.version, '0.1.5');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.5\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
