@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": 2026112905,
-  "publishedAt": "2026-11-29T16:27:05.969553Z",
+  "revision": 2026120101,
+  "publishedAt": "2026-12-01T16:17:36.488896Z",
   "games": [
     {
       "id": "ring",
       "title": "Ring",
       "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
-      "version": "0.1.4",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.4/Ring-Windows-x64.zip",
-      "sha256": "1e550c65b125ff9a2b14d896ce3c391c560d761f4e76ed29fd4de06ed6dd77ad",
-      "bytes": 349983242,
+      "version": "0.1.5",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip",
+      "sha256": "bf880cb33dc02df804a64efced518e2e2233a8c3f98ae43b0ca78873e4b50866",
+      "bytes": 349983341,
       "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
       "resources": [
         {
@@ -74,10 +74,10 @@
       "id": "profile-duel",
       "title": "Teke Tek Profil",
       "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
-      "version": "0.5.9",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.9/profile-duel.zip",
-      "sha256": "ee47318793e3eeb3b77417610edd218df0726580bd7fcdef17946ae46ea5cfb0",
-      "bytes": 124825,
+      "version": "0.5.10",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.10/profile-duel.zip",
+      "sha256": "cf8515a15f8faba387076d53fde56a22abd79c3b95ebe5d596c7db456e4cb4ba",
+      "bytes": 124546,
       "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
       "resources": []
     },
@@ -106,11 +106,11 @@
     {
       "id": "profile-contest",
       "title": "Profil Yarışması",
-      "description": "Dört sabit çerçevede profil yarışması. Sohbette 1–4 desteklenecek profili seçer; hediyeler coin değeri kadar, beğeniler ayarlanabilir oranda FPS verir. Süre bitince kazananın galibiyeti kalıcı Top listesine eklenir. Ana yarışma ve Top listesi için ayrı widget bağlantıları bulunur.",
-      "version": "0.4.0",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.0/profile-contest-0.4.0.zip",
-      "sha256": "a036cc8ea6d1bc9fde21bb7bbc41bc57226c168a9dc6f2c5edd27a4e18ed90ac",
-      "bytes": 47219809,
+      "description": "Seçilen iki, üç veya dört profille yarışma. Sohbette 1–4 desteklenecek profili seçer; hediyeler coin değeri kadar, beğeniler ayarlanabilir oranda FPS verir. Süre bitince galibiyet kalıcı Top listesine eklenir. Yarışma ve Top için ayrı widget bağlantıları bulunur.",
+      "version": "0.4.1",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.1/profile-contest-0.4.1.zip",
+      "sha256": "2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892",
+      "bytes": 47226661,
       "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
       "resources": []
     },
@@ -167,87 +167,23 @@
       "id": "vs",
       "title": "TikTok VS Profil",
       "description": "İki TikTok profilini karşı karşıya getir. İzleyicilerin katkılarıyla değişen canlı skor üzerinden yayındaki rekabeti takip et.",
-      "version": "7.0.3",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-7.0.3.zip",
-      "sha256": "6f0f6555ea6d1f453c9d3b03d41bbc361ef37615d696d38206b058db9cab89ad",
-      "bytes": 345709035,
+      "version": "7.0.4",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.40/tiktok-vs-7.0.4.zip",
+      "sha256": "1f4f66c5ebaa238ed9d3f49a40d183f42f1dc4dfc33f3352492e83809f6a32f4",
+      "bytes": 368655683,
       "requirements": "",
-      "resources": [],
-      "files": [
-        {
-          "path": "launcher-live-client.cjs",
-          "sha256": "0af5a723419cd7ef30e8918755425a693f36c0654228d975dd07a79c2e41d046",
-          "bytes": 6435,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-launcher-live-client.cjs"
-        },
-        {
-          "path": "launcher-live.mjs",
-          "sha256": "ac05ce410b0c1d967505d2c851e4d9b547c455c241ec6e1ddb96c5fd9708735c",
-          "bytes": 377,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-launcher-live.mjs"
-        },
-        {
-          "path": "package.json",
-          "sha256": "c239428c6a3bbf77aa3464d27ef098b01bd46ed50fc7fc02bf3f3a699dabdd49",
-          "bytes": 519,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-package.json"
-        },
-        {
-          "path": "public/script.js",
-          "sha256": "fa5956e1b306977c50962a1e6b22a0986bca6f12079922173b67bb33db399eec",
-          "bytes": 83188,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-public-script.js"
-        },
-        {
-          "path": "server.js",
-          "sha256": "dc686c2c8fa0c5b52600fa1ea4484bed4ff6e419f3dc4ed144d24017fa529983",
-          "bytes": 126709,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-server.js"
-        }
-      ]
+      "resources": []
     },
     {
       "id": "puanlama",
       "title": "Profil Puanlama",
       "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
-      "version": "7.0.3",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-7.0.3.zip",
-      "sha256": "6f0f6555ea6d1f453c9d3b03d41bbc361ef37615d696d38206b058db9cab89ad",
-      "bytes": 345709035,
+      "version": "7.0.4",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.40/tiktok-vs-7.0.4.zip",
+      "sha256": "1f4f66c5ebaa238ed9d3f49a40d183f42f1dc4dfc33f3352492e83809f6a32f4",
+      "bytes": 368655683,
       "requirements": "",
-      "resources": [],
-      "files": [
-        {
-          "path": "launcher-live-client.cjs",
-          "sha256": "0af5a723419cd7ef30e8918755425a693f36c0654228d975dd07a79c2e41d046",
-          "bytes": 6435,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-launcher-live-client.cjs"
-        },
-        {
-          "path": "launcher-live.mjs",
-          "sha256": "ac05ce410b0c1d967505d2c851e4d9b547c455c241ec6e1ddb96c5fd9708735c",
-          "bytes": 377,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-launcher-live.mjs"
-        },
-        {
-          "path": "package.json",
-          "sha256": "c239428c6a3bbf77aa3464d27ef098b01bd46ed50fc7fc02bf3f3a699dabdd49",
-          "bytes": 519,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-package.json"
-        },
-        {
-          "path": "public/script.js",
-          "sha256": "fa5956e1b306977c50962a1e6b22a0986bca6f12079922173b67bb33db399eec",
-          "bytes": 83188,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-public-script.js"
-        },
-        {
-          "path": "server.js",
-          "sha256": "dc686c2c8fa0c5b52600fa1ea4484bed4ff6e419f3dc4ed144d24017fa529983",
-          "bytes": 126709,
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-server.js"
-        }
-      ]
+      "resources": []
     },
     {
       "id": "orbit",

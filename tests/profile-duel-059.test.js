@@ -18,7 +18,7 @@ test('Profile Duel 0.5.9 publishes the checked portrait fix and retains all othe
         games: before.games.map(item => item.id === 'profile-duel'
             ? { ...item, version: game.version, url: game.url, sha256: game.sha256, bytes: game.bytes } : item)
     });
-    assert.deepEqual(read('web/content-catalog-7.0.0.json').games.find(item=>item.id==='profile-duel'), game);
+    assert.deepEqual(read('content-bootstrap-pre-widgets-7.0.40.json').games.find(item=>item.id==='profile-duel'), game);
     const contents = read('maintenance/profile-duel-0.5.9/package-contents.json');
     assert.equal(contents.sha256, game.sha256);
     assert.equal(contents.bytes, game.bytes);

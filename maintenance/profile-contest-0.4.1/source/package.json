@@ -1,0 +1,9 @@
+{
+  "name": "tikmng-profile-contest-preview",
+  "version": "0.4.1",
+  "private": true,
+  "dependencies": {
+    "image-size": "2.0.4",
+    "parse5": "8.0.1"
+  }
+}

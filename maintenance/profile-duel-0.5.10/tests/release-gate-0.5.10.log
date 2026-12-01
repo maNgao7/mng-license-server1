@@ -1,0 +1,57 @@
+
+> tikmng-profile-duel-preview@0.5.10 test
+> node --test tests/*.test.mjs
+
+✔ compact broadcast fits short canvases and reveals the right winner before returning them to their side (14899.084ms)
+✔ compact empty, paused and leading states keep the clock central and effects on the leading bar only (1380.3679ms)
+✔ the relay-shaped result uses the selected portrait, reveals once, and cancels on a new snapshot (337.6813ms)
+✔ duration conversion preserves legacy seconds, decimal minutes and existing bounds (0.9304ms)
+✔ fast-check preserves actual whole seconds through minute conversion (4.8938ms)
+▶ both control pages convert units before starting real server timers
+  ✔ preview (2165.523ms)
+  ✔ launcher (1414.0315ms)
+✔ both control pages convert units before starting real server timers (3941.0113ms)
+✔ normal picker and Start render centered portrait/FPS rows with serialized identities and replay-safe scoring (12619.2743ms)
+✔ relay portraits recover from transient errors, stop after four retries, and cancel retries on identity change (1702.5277ms)
+✔ catalog images, Turkish search, pagination and exact saved settings work through the real endpoints (1802.6377ms)
+✔ receipt polling reports ignored gifts without replacing unsaved choices or closing the catalog (3878.888ms)
+✔ catalog failures retry, empty search stays useful, and failed saves preserve both draft and applied test gift (969.3707ms)
+✔ a fresh control window can connect accounts and copy only the ready HTTPS broadcast URL (3570.1356ms)
+✔ shared participants are selectable on either side without changing the feed owner (102.2501ms)
+✔ administrator synthetic test route consumes the gift body once (43.9247ms)
+✔ switching a test account leaves both sides empty and carries the current gift settings (107.1572ms)
+✔ a pending publisher hides the placeholder and accepts events only for the explicitly connected account (229.1809ms)
+✔ photo picker selects and removes each side; broadcast stays clean and compact in tall layouts (2978.4563ms)
+✔ picker keeps native portraits and stable rows, and retries missing photos in chat and likes (3727.0261ms)
+✔ full-window player picker stays usable on either side, across resizing and long lists (2973.3796ms)
+✔ identity-only round setup retains observed portraits while the shared cache is pending (1.7716ms)
+✔ selected portraits survive a missing cache and an evicted participant row; ready cache still wins (8.2823ms)
+✔ normal start HTTP request preserves portraits, channel ownership and gift replay receipts (96.99ms)
+✔ identity-only selected-owner refresh retains known portrait and nickname until a ready cache replaces it (0.4813ms)
+✔ local preview serves the overlay and scores repeated synthetic event IDs once (129.1431ms)
+✔ a selected portrait upgrades from shared cache without another gift (3.1398ms)
+✔ normalized zero coin metadata uses the selected catalog unit exactly once (1.202ms)
+✔ tie completion permits direct profile removal and fresh selection (0.2691ms)
+✔ owner stays left, opponent stays right, and only configured gifts score their coin total (2.1919ms)
+✔ completed combo event scores once and repeated event IDs never score again (0.2873ms)
+✔ configured points use completed gift quantity per side and unset points use the original coin score (0.4598ms)
+✔ shared-event adapter consumes one shared feed and always presents channel owner first (0.9734ms)
+✔ launcher mount uses its supplied shared feed once and releases only its subscription (0.6816ms)
+✔ a new round starts at zero, preserves side ownership, and retains event dedupe (0.2349ms)
+✔ distinct completed gifts in one combo can each score, while an event replay cannot (0.9111ms)
+✔ event idempotency is retained for the full round and there is no hidden win target (148.9633ms)
+✔ one hundred coin value gives one hundred points; unrelated gifts do not score (0.3105ms)
+✔ TikTok gift matches its exact configured name or ID; other paid gifts never affect either side (0.4255ms)
+✔ winner remains for the next duel and the losing profile leaves when the timer ends (0.3171ms)
+✔ right-side winner stays right and a new left player can be selected from the result (0.2874ms)
+✔ a draw keeps both players on their sides through the next round reset (0.3875ms)
+✔ replayed gift sequences score each completed gift only once on its own side (173.5609ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 43
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16963.5666
+Profile Duel release gate passed.

@@ -1,0 +1,6 @@
+artifacts/
+source/node_modules/
+source/qa/
+source/dist/assets/
+source/dist/vendor/
+*.zip

@@ -1,0 +1,112 @@
+{
+  "version": "7.0.40",
+  "passed": true,
+  "assets": [
+    {
+      "name": "TikMnG-Setup-7.0.40.exe",
+      "bytes": 301446403,
+      "sha256": "23ea6fa96fa60e7bdbb60c98889f1c3980e2cfd25b5399e67d7ca79c696a09c1",
+      "sha512": "5g6rzkr1oYR+19M4l5RRI7rH10HTAxMlgRTfDwV7GelBzy66e8oZwqyWi5Y3xzHBTz0G34OSo2pahUBkFM8Tgg=="
+    },
+    {
+      "name": "TikMnG-Setup-7.0.40.exe.blockmap",
+      "bytes": 312532,
+      "sha256": "6b090dca165f1fe135aa3224b338c460600d16cedf27facd87cadd077bca6086",
+      "sha512": "5b0ullZbxltM0p4YtcWUy4kmjD6r1oMppn4Xe/uP/aTFR39P+hgjQaoiEBLD1HfNGn/wVsLlOZN754Q51FBBqA=="
+    },
+    {
+      "name": "TikMnG-7.0.40-Portable.exe",
+      "bytes": 301267819,
+      "sha256": "2c7c86de9ad2fe28359e1ac4ea5eb59a1378b0aca062352a798ced8929aeff84",
+      "sha512": "ErHcOH2OsDcpDVXH0qlga0qcDOqP40m9LjGe2swXkHskymHbQlyUPxdzn9G2OBnD1Jaqdyy+cQ94PSM3lHOIRA=="
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 779,
+      "sha256": "e84881ff6ccd4d70d54b3765cdd37bbee925ea8159d78ebd7723684696e78082",
+      "sha512": "xsjcRRhrbp3iL25tlGs3p5gxFav97b6eP8T+9b2Mpnct9nwknapTFQLDUhxLJR2m9IefwlIDNTRTbr86aUiXhw=="
+    },
+    {
+      "name": "Ring-Windows-x64.zip",
+      "bytes": 349983341,
+      "sha256": "bf880cb33dc02df804a64efced518e2e2233a8c3f98ae43b0ca78873e4b50866",
+      "sha512": "eZguWyPfnWqRDoQrQjlMOosIIe7i/1MOdlpv5eFfY1Amb6DaHbx6vtBq6KGDn59VE87PSxGVm87ygr8iQfpVPA=="
+    },
+    {
+      "name": "profile-duel.zip",
+      "bytes": 124546,
+      "sha256": "cf8515a15f8faba387076d53fde56a22abd79c3b95ebe5d596c7db456e4cb4ba",
+      "sha512": "ueoqdCG8H5UEN5lwaq9A+KX08YOF+w0qgiGs/yOUIjNEw957qUM/zb+f3bA/mQt5HdvKCMhJX5Xvt6J/5hXTtQ=="
+    },
+    {
+      "name": "profile-contest-0.4.1.zip",
+      "bytes": 47226661,
+      "sha256": "2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892",
+      "sha512": "9E+yApcO7krYY2jgmM7gIfF/SD7+Jlb93ZjL/XhUej9L0QgjxE3yx3mmGQNKcYfFjSwVQbRg43rvmIVYYPkvCg=="
+    },
+    {
+      "name": "tiktok-vs-7.0.4.zip",
+      "bytes": 368655683,
+      "sha256": "1f4f66c5ebaa238ed9d3f49a40d183f42f1dc4dfc33f3352492e83809f6a32f4",
+      "sha512": "UTpad+aDPIlfVfnZo8S1izwo5OdQX6todiHCxJooCKD3gOCgAEHaXw4C3olTMDoHMD/XiJam6f4HUJB0S7ZaBA=="
+    }
+  ],
+  "packagedSourceFilesMatched": [
+    "main.js",
+    "preload.js",
+    "lib/published-games.json",
+    "lib/catalog-defaults.json",
+    "lib/widget-portraits.cjs",
+    "lib/profile-duel-overlay.cjs",
+    "lib/profile-contest-launch.cjs",
+    "lib/game-widget-host.cjs",
+    "lib/game-widget-specs.cjs",
+    "lib/game-widget-target.cjs",
+    "lib/native-game-widget.cjs",
+    "renderer/widgets/native-game-transport.js",
+    "renderer/widgets/native/vs.html",
+    "renderer/widgets/native/vs-winners.html",
+    "renderer/widgets/native/puanlama.html",
+    "renderer/widgets/native/puanlama-leaderboard.html"
+  ],
+  "packagedUpdater": "6.8.10",
+  "launcherGate": {
+    "passed": 508,
+    "failed": 0,
+    "skipped": 0
+  },
+  "serverGate": {
+    "exitCode": 0,
+    "preexistingSkips": 6
+  },
+  "nativeWidgetCases": {
+    "passed": 7,
+    "failed": 0
+  },
+  "profileGameNativeChecks": {
+    "passed": 12,
+    "failed": 0
+  },
+  "duelRegressions": 43,
+  "contestFullGate": {
+    "exitCode": 0,
+    "nativeIncluded": true,
+    "capacity": [
+      2,
+      3,
+      4
+    ]
+  },
+  "ringGate": {
+    "exitCode": 0,
+    "regressions": 350,
+    "nativeSmokeIncluded": true,
+    "realLiveGiftVerified": false,
+    "explicitUserWaiver": true
+  },
+  "limits": [
+    "No successful genuine LIVE gift-to-punch evidence for this release",
+    "No Render deployment or production HTTPS/OBS verification",
+    "Two isolated Ring test profiles retained after automatic approval rejection; excluded from ZIP/Git"
+  ]
+}

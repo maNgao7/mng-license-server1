@@ -27,6 +27,7 @@ for (const name of ["top-gift", "top-likes", "leaderboard", "gift-feed", "activi
 }
 const GIFT = /^\/widget\/gift-assets\/[A-Za-z0-9_-][A-Za-z0-9_.-]{0,199}\.(?:png|webp|gif|jpe?g)$/i;
 const IMMUTABLE_GIFT = /^\/widget\/gift-assets\/viral-[A-Za-z0-9_-]+-[a-f0-9]{64}\.webp$/;
+const GAME_VIDEO = /^\/widget\/game-assets\/[a-f0-9]{64}\.mp4$/;
 const IMMUTABLE_CACHE = "private, max-age=31536000, immutable";
 const CINEMATIC = new Set([
     "three.module.js", "three.core.js", "FontLoader.js", "TextGeometry.js", "RoomEnvironment.js",
@@ -401,7 +402,7 @@ export function registerOverlayRelay(app, { secret, authorize, publicOrigin, rev
         if (raw.length > 4096 || /[\x00-\x20\x7f\\#]/.test(raw)) return reply(res, 400, "Invalid overlay path");
         const [pathname] = raw.split("?");
         const match = pathname.match(/^\/overlays\/([A-Za-z0-9_-]{43})(\/.*)$/);
-        if (!match || (!MEDIA.test(match[2]) && !NAMED_WIDGET_DOCUMENT.test(match[2]) && !WIDGET.has(match[2]) && !cinematicPath(match[2]) && (!GIFT.test(match[2]) || match[2].includes("..")))) return reply(res, 404, "Unknown overlay route");
+        if (!match || (!MEDIA.test(match[2]) && !NAMED_WIDGET_DOCUMENT.test(match[2]) && !WIDGET.has(match[2]) && !cinematicPath(match[2]) && !GAME_VIDEO.test(match[2]) && (!GIFT.test(match[2]) || match[2].includes("..")))) return reply(res, 404, "Unknown overlay route");
         const bridge = publishers.get(match[1]);
         if (closed || !bridge || bridge.ws.readyState !== WebSocket.OPEN || bridge.claims.expiresAt <= Date.now()) return publisherOffline(req, res, match[2]);
         const query = new URLSearchParams(raw.includes("?") ? raw.slice(raw.indexOf("?") + 1) : "");

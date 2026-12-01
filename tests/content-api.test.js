@@ -189,8 +189,8 @@ test('server advertises the Ring launcher release and the stable website downloa
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '7.0.38');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.38/TikMnG-Setup-7.0.38.exe');
+    assert.equal(response.data.latestVersion, '7.0.40');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.40/TikMnG-Setup-7.0.40.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -240,8 +240,8 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(response.data.launcher, undefined);
     const byId = Object.fromEntries(response.data.games.map(item => [item.id, item]));
     assert.equal(response.data.games.length, 20);
-    assert.equal(byId.ring.version, '0.1.4');
-    assert.equal(byId.ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.4/Ring-Windows-x64.zip');
+    assert.equal(byId.ring.version, '0.1.5');
+    assert.equal(byId.ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip');
     assert.equal(byId['yaratik-arena'].version, '0.1.32');
     assert.match(byId['yaratik-arena'].url, /\/yaratik-arena-0\.1\.32\/yaratik-arena\.zip$/);
     assert.equal(byId['yaratik-arena'].bytes, 155446368);
@@ -251,20 +251,20 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['rezervuar-01'].sha256, '9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b');
     assert.match(byId['rezervuar-01'].url, /\/uslu-yaratik-0\.2\.10\/uslu-yaratik\.zip$/);
     assert.equal(byId['turkish-forza-05'].version, '0.5.6');
-    assert.equal(byId['profile-duel'].version, '0.5.9');
+    assert.equal(byId['profile-duel'].version, '0.5.10');
     assert.equal(byId['hapisten-kac'].version, '0.2.1');
     assert.match(byId['hapisten-kac'].requirements, /Punch Your Way Out Demo.*5466880/);
     for (const id of withdrawn) assert.equal(byId[id], undefined);
-    assert.match(byId['profile-duel'].url, /\/profile-duel-0\.5\.9\/profile-duel\.zip$/);
+    assert.match(byId['profile-duel'].url, /\/profile-duel-0\.5\.10\/profile-duel\.zip$/);
     assert.equal(byId['hapisten-kac'].url, 'https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip');
     assert.equal(byId.orbit.version, '7.0.4');
     assert.match(byId.orbit.files.find(file => file.path === 'launcher-live-client.cjs').sha256, /^[a-f0-9]{64}$/);
-    assert.equal(byId['profile-contest'].version, '0.4.0');
-    assert.equal(byId['profile-contest'].bytes, 47219809);
-    assert.equal(byId['profile-contest'].sha256, 'a036cc8ea6d1bc9fde21bb7bbc41bc57226c168a9dc6f2c5edd27a4e18ed90ac');
+    assert.equal(byId['profile-contest'].version, '0.4.1');
+    assert.equal(byId['profile-contest'].bytes, 47226661);
+    assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026112905);
+    assert.equal(response.data.revision, 2026120101);
     assert.equal(byId.fetih.version, '0.1.6');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.6\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
@@ -294,6 +294,11 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     }
     for (const id of ['vs','puanlama','orbit','duck-hunt','pony-life','battle-royale','snow-war','minecraft-snake-arena']) {
         const game = byId[id];
+        if(['vs','puanlama'].includes(id)){
+            assert.equal(game.version,'7.0.4');assert.match(game.url,/\/v7\.0\.40\/tiktok-vs-7\.0\.4\.zip$/);
+            assert.equal(game.sha256,'1f4f66c5ebaa238ed9d3f49a40d183f42f1dc4dfc33f3352492e83809f6a32f4');assert.equal(game.bytes,368655683);
+            assert.equal(game.files,undefined);continue;
+        }
         const minecraftUpdate=['snow-war','battle-royale'].includes(id);
         assert.equal(game.version, id === 'minecraft-snake-arena' ? '0.16.1' : id === 'orbit' ? '7.0.4' : minecraftUpdate ? '7.0.4' : '7.0.3');
         assert.match(game.url, id === 'minecraft-snake-arena' ? /\/game-snake-0\.16\.1\/[^/]+\.zip$/ : minecraftUpdate ? /\/minecraft-install-20261027\/[^/]+\.zip$/ : /\/v7\.0\.26\/[^/]+\.zip$/);

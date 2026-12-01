@@ -1,0 +1,10 @@
+node_modules/
+verification/
+tests/artifacts/
+*.log
+renderer/assets/
+renderer/gift-assets/
+renderer/fonts/
+renderer/widgets/cinematic/
+renderer/widgets/royal-assets/
+lib/vendor/

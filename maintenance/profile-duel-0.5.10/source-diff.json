@@ -1,0 +1,125 @@
+{
+  "base": "../profile-duel-0.5.9",
+  "changes": [
+    {
+      "path": "launcher-widget.json",
+      "kind": "modified-from-0.5.9",
+      "sha256": "4818eb0ce6e4afb2661110d35f4e3ebaf75e49a7a198a5ee51e6398710baeb14"
+    },
+    {
+      "path": "package-contents.json",
+      "kind": "modified-from-0.5.9",
+      "sha256": "f998af1c42e82de3c49012e2c5c74c803acf439101fe91667accbab490e2a64b"
+    },
+    {
+      "path": "package-lock.json",
+      "kind": "modified-from-0.5.9",
+      "sha256": "d205a8576b3fdcbf7a8c16dda185d71547bbd0fbbfbea9f12380c13c99c29884"
+    },
+    {
+      "path": "package.json",
+      "kind": "modified-from-0.5.9",
+      "sha256": "c851936161b188f15503873cf01cbe445d10d435316456349c4a9c04eacc1b36"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified-from-0.5.9",
+      "sha256": "fe2e620650524d2daf70a0cd1b460e408550c8152724cbd155e3eb65ae31a706"
+    },
+    {
+      "path": "RELEASE-NOTES.md",
+      "kind": "modified-from-0.5.9",
+      "sha256": "f5ce1f3cafda5bf7ad1d7160aec60b994c1d8d4218f0d500f24c85818c33d4ea"
+    },
+    {
+      "path": "src/launcher-adapter.mjs",
+      "kind": "modified-from-0.5.9",
+      "sha256": "fb0cc44b994996963ae7304eaff0134aa3a72034a36af673aca2947285d40fad"
+    },
+    {
+      "path": "TECHNICAL-NOTES-0.5.10.md",
+      "kind": "added",
+      "sha256": "75a303afbb53b0e6f355e1601205978093427a37259a77c820945fcdb59ae997"
+    },
+    {
+      "path": "TEST-REPORT-0.5.10.md",
+      "kind": "added",
+      "sha256": "a2df25cf60074ce28496ed422715667027b4ab4eebdc7c90d0cce80b1ffbe5d8"
+    },
+    {
+      "path": "tests/broadcast-view.test.mjs",
+      "kind": "added",
+      "sha256": "0bf27e03cbd2f075dba5fa3af6255cac505e4304f0bb61b5bc401cea6e68b0b5"
+    },
+    {
+      "path": "tests/duration-controls.test.mjs",
+      "kind": "added",
+      "sha256": "a9bef0f91f45a3957e9bff1ea7bbb7e13365b9f6deeab74311d7b9f8d433eb0d"
+    },
+    {
+      "path": "tests/fps-layout.test.mjs",
+      "kind": "added",
+      "sha256": "510049f3faf5d97f487772abfd13f8410d67ac76a839ddaf1156f480aad9e7fe"
+    },
+    {
+      "path": "tests/gift-picker.test.mjs",
+      "kind": "added",
+      "sha256": "fea597b09c4f2df6677da0f78b0d6600e575c50f1d6d9f6c89214cbc45d3a08a"
+    },
+    {
+      "path": "tests/participant-selection.test.mjs",
+      "kind": "added",
+      "sha256": "45d09398a469c38ff4e3d9a24bc2fcad0d5c8dfac3184dbd26ccf3a958175e6c"
+    },
+    {
+      "path": "tests/photo-picker.test.mjs",
+      "kind": "added",
+      "sha256": "e7a22ec95e62e3e8485fc5e5f38a557ce2db9b77bb0d6d47ec1e735c91afa878"
+    },
+    {
+      "path": "tests/portrait-start.test.mjs",
+      "kind": "modified-from-0.5.9",
+      "sha256": "0e34eb96c7dc5cd8eb2343c0371f8178d572e93fc3ec2bf5a9c8e957d5f08b5d"
+    },
+    {
+      "path": "tests/preview-server.test.mjs",
+      "kind": "added",
+      "sha256": "b644777dcac2b467698127c56996fbc0f2192c57f2192e2d65720d3c333a86b3"
+    },
+    {
+      "path": "tests/release-gate-0.5.10.log",
+      "kind": "added",
+      "sha256": "60ad24d381a58d2757a5800ac39724ce4471f54831075a4053a2afa4ef0ca903"
+    },
+    {
+      "path": "tests/repair-receipts.test.mjs",
+      "kind": "added",
+      "sha256": "86e4eaa64a38f667217c59525343f8dc100d3f0a82e529c78188a23dd7c15ebc"
+    },
+    {
+      "path": "tests/scoring-order.test.mjs",
+      "kind": "added",
+      "sha256": "9f70c51a688a17d089c4a8ec36c4c9d6e62a360d68a3ecf3f37b27665174e5a6"
+    },
+    {
+      "path": "tests/scoring-replay.test.mjs",
+      "kind": "added",
+      "sha256": "cd54606f2f1653cf019e248fa0fd77f6fa7df1ca7c4a716f323c0c51428d492f"
+    },
+    {
+      "path": "web/styles.css",
+      "kind": "modified-from-0.5.9",
+      "sha256": "01094399906f28e1016bb034b9f3dcaa9de1e7ee228af4b19d1e477f4f0b718b"
+    },
+    {
+      "path": "web/widget-view.mjs",
+      "kind": "modified-from-0.5.9",
+      "sha256": "c8f3f5dc96918da0186b9dbd321e3c7a36d22cd0d577e2f31e6546151f9e4af6"
+    },
+    {
+      "path": "web/widget.html",
+      "kind": "modified-from-0.5.9",
+      "sha256": "2d52c2c868090fd0dd6178ae4ddac0dc57f02c438844e53e3958a8340986c9ea"
+    }
+  ]
+}

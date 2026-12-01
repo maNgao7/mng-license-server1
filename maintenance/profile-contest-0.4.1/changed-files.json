@@ -1,0 +1,134 @@
+[
+  {
+    "path": "dist/core.mjs",
+    "status": "modified",
+    "previousSha256": "67a1dc618111be0bb6bfada618fcce95edb7b96258e36c8da2be5c0628b3d3a8",
+    "sha256": "4f795c92f86f3eb5e3863b29568aeed8ba4de72b9377eeb5d9a7003ffc618b3a"
+  },
+  {
+    "path": "dist/frames.css",
+    "status": "modified",
+    "previousSha256": "e47b8c90e4332e8eeef288e65058946139ea63585e55a341280fbebf95fac367",
+    "sha256": "bc8eddc391a9bee88aae50a214ff3b321c470c05a70abc6a775a6cc80067faef"
+  },
+  {
+    "path": "dist/media.mjs",
+    "status": "modified",
+    "previousSha256": "e620d2b44b3ec4a892b8701149c7fddb9d97918334cb34ccb67a3b64ceb2204f",
+    "sha256": "6f45e6c0141671189cfde5488181cbd08870a16f63572e91fdfe76228a83bfc6"
+  },
+  {
+    "path": "dist/portrait-view.mjs",
+    "status": "added",
+    "previousSha256": null,
+    "sha256": "90e4bcf3c65c4c2c80db630164c26c03485f38c8bc4ef23f180658a732b36cd6"
+  },
+  {
+    "path": "dist/top-view.mjs",
+    "status": "modified",
+    "previousSha256": "1add579b173c8df78cad2ef149fec5eeb90167350049e4d0ed68d3d49484b6df",
+    "sha256": "8603827423cd3998b81c09215f541c584fc4793383481c6185528c85f28d97fe"
+  },
+  {
+    "path": "dist/view.mjs",
+    "status": "modified",
+    "previousSha256": "3d637e568882ac98c9356194493696d05fc3fcc0b65b26b55076e052baf19531",
+    "sha256": "6c414c86cfba602b9a46262caad48f1ef4b47853057d621f6381a61467529a9e"
+  },
+  {
+    "path": "dist/widget-bundle.js",
+    "status": "modified",
+    "previousSha256": "5ad132cbdc1a50808b2a0b0bd30e2bb4415a8e7d4acded5f088ebd87f3bc73cf",
+    "sha256": "0d064bc82c09e7d92ccb3381c26a485591fee58ab928780d944cfbca5427a64e"
+  },
+  {
+    "path": "dist/widget.css",
+    "status": "modified",
+    "previousSha256": "82ffcd61db88d22cabbf9b65df25cd55a811c06289f0983376cda2dad1b414eb",
+    "sha256": "3b881fbd4c24a5182cfb4a3d792df6378d4a0f94a5859677a9cd9babfc1004ee"
+  },
+  {
+    "path": "dist/widget.html",
+    "status": "modified",
+    "previousSha256": "7e97f0d685cbf98e1da2ee9a53206e7ed52262a31397236d2eaddc47fddc7684",
+    "sha256": "2eefb675b8bccd5b9c78c6bdb5fdb2b568dca9760276bff0df4a109a3006ea57"
+  },
+  {
+    "path": "dist/widget.mjs",
+    "status": "modified",
+    "previousSha256": "ec62420949b0e3b265b5d539d0abbf408fa0ac26f6acaa69d31234083377c875",
+    "sha256": "0553f58d56acdc01db42e96b3c51fdb720417dfc9c51a87bb61198e98b83f183"
+  },
+  {
+    "path": "host.cjs",
+    "status": "modified",
+    "previousSha256": "dbb039132c767dce17158af7b3c870825d316dd8b14a306fc9d89df42242a2b3",
+    "sha256": "943ac44b83b6b6e5220ffe2cbfc9bb536781099d2b9c894a78497aa312853388"
+  },
+  {
+    "path": "lib/portrait-cache.mjs",
+    "status": "modified",
+    "previousSha256": "117e54920f7bc632fd728c49473500213593d8b45af689138fdabc8efbe04d63",
+    "sha256": "6aae9e97c1b0d1f4a99e81a88b2d6b7887984cce1109df90f73ae5e6117510eb"
+  },
+  {
+    "path": "lib/room.mjs",
+    "status": "modified",
+    "previousSha256": "2f53606fd4308a93002f1bbe32053cd35070eda127c75b6ccf49efbdfd20bee3",
+    "sha256": "55cf0ec1fbb9c61fc96faa1869e0cbbc2f930d4765c0a731224128c8700f96f3"
+  },
+  {
+    "path": "package-lock.json",
+    "status": "modified",
+    "previousSha256": "8b6c074c5394c484f5d842ef9666e3c6f605eb7f38efbe288eed9115cefb95bb",
+    "sha256": "32188e1eac6cfc6cd1ac80d33bee482f4fd98148a95389f344398b7d39c73d00"
+  },
+  {
+    "path": "package.json",
+    "status": "modified",
+    "previousSha256": "57a036f7752f6367497e0b5dfb84e4a55212718c39ce8475376a7064bdb04796",
+    "sha256": "a6318131dacf1d107e25d1ab38888b1f5e8f3c7241274bb77fcff82cb762e8e9"
+  },
+  {
+    "path": "serve.cjs",
+    "status": "modified",
+    "previousSha256": "9ce8749baa9d58dc100d70ae49a153c6768ef3fae728001987e0579834e6f5e6",
+    "sha256": "ca92f1ac9678077ddf95c7812218f76a2911bfcc7f1ceab769d5ea425b352fa6"
+  },
+  {
+    "path": "tests/core.test.mjs",
+    "status": "modified",
+    "previousSha256": "72c2f08a6f828fd9165f7c6b68a534f287e03118d4984cb3790da490b83624ab",
+    "sha256": "0bdf37c0b741b41d0c9dad5dab0fefcd419f396d06ecb7ef91427962571638a7"
+  },
+  {
+    "path": "tests/native-update-driver.cjs",
+    "status": "modified",
+    "previousSha256": "a0162fe199dd6bb1ed7c93f0243f95d59605edec0c81c581642ea4325a51bd20",
+    "sha256": "d6ae0471cb4608b77f458ed0caaaae8f97005a56a983b68051012d15ca8e880d"
+  },
+  {
+    "path": "tests/portrait-browser.cjs",
+    "status": "added",
+    "previousSha256": null,
+    "sha256": "a11bdeb884e7ce2a15bd84de63c2dd17f2a20e16b88a9e2fdf01ce6289b26b8c"
+  },
+  {
+    "path": "tests/portrait-pipeline.test.mjs",
+    "status": "added",
+    "previousSha256": null,
+    "sha256": "680057d418ea36e3d379b5871566936e0492c092bf42348ccb546c22b4b705b0"
+  },
+  {
+    "path": "tests/release-gate.ps1",
+    "status": "modified",
+    "previousSha256": "fac0e92fd64f24a3f7b5f4d9d6ad41eb7e6aec81fd5da594e18aa6d9c1f68a33",
+    "sha256": "35ba0d876cf9d06d00923191c7350164dc6e1986020af030c7c47b20e2b2faf3"
+  },
+  {
+    "path": "tests/update-browser.cjs",
+    "status": "modified",
+    "previousSha256": "14f505ae1eea10cc46412d4ca4598acad97956799cf34a7737ef12f00ea26f89",
+    "sha256": "39a69bbe2b528c9258ae5d22f3a0d10f94dc25a3c57e912767c34327effa6866"
+  }
+]

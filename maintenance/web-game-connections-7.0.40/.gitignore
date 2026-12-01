@@ -1,0 +1,11 @@
+release/
+verification/
+tiktok-vs/node_modules/
+tiktok-vs/public/assets/
+tiktok-vs/tests/artifacts/
+tiktok-vs/*.log
+tiktok-vs/tests/*.log
+tiktok-vs/.avatar-cache/
+tiktok-vs/.puanlama-viewers.json
+tiktok-vs/.gift-*.json
+*.zip

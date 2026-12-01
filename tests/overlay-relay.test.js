@@ -116,6 +116,20 @@ function respond(publisher, request, body = "ok", headers = {}, status = 200) {
     publisher.send({ type: "end", id: request.id });
 }
 
+test('native game background route preserves ranges and remains publisher-scoped', async t => {
+    const f=await fixture(t),session=await f.session(),publisher=await f.connect(session.ticket);
+    const route='/widget/game-assets/'+'a'.repeat(64)+'.mp4';
+    const pending=f.read(session.path+route,{headers:{Range:'bytes=2-5'}});
+    const request=await publisher.next('request');
+    assert.equal(new URL(request.path,f.base).pathname,route);
+    assert.equal(request.headers.range,'bytes=2-5');
+    respond(publisher,request,Buffer.from([2,3,4,5]),{'content-type':'video/mp4','content-range':'bytes 2-5/10','accept-ranges':'bytes'},206);
+    const result=await pending;assert.equal(result.status,206);assert.deepEqual(result.body,Buffer.from([2,3,4,5]));
+    assert.equal(result.headers['content-range'],'bytes 2-5/10');
+    for(const bad of ['x.mp4','a'.repeat(64)+'.exe','../server.js'])assert.equal((await f.read(session.path+'/widget/game-assets/'+bad)).status,404);
+    const other=await f.session({channel:'other'});assert.equal((await f.read(other.path+route)).status,503);
+});
+
 test('signed cinematic paths forward exact modules and artwork but reject unknown or unsafe files', async t => {
     const f = await fixture(t), session = await f.session(), publisher = await f.connect(session.ticket);
     const revision = 'a'.repeat(64);

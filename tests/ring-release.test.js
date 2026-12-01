@@ -54,13 +54,13 @@ async function fixture(t, initialState) {
     };
 }
 
-test('Ring 0.1.4 metadata identifies the supplied video and Steam demo without a gift image', () => {
+test('Ring 0.1.5 metadata identifies the supplied video and Steam demo without a gift image', () => {
     const ring = current.games.find(game => game.id === 'ring');
     const publicRing = website.games.find(game => game.id === 'ring');
-    assert.equal(read('package.json').version, '7.0.38');
+    assert.equal(read('package.json').version, '7.0.40');
     assert.equal(ring.title, 'Ring');
-    assert.equal(ring.version, '0.1.4');
-    assert.equal(ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.4/Ring-Windows-x64.zip');
+    assert.equal(ring.version, '0.1.5');
+    assert.equal(ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip');
     assert.deepEqual(ring.resources.map(resource => resource.url), [videoUrl, steamUrl]);
     assert.equal(publicRing.tutorialUrl, videoUrl);
     assert.equal(publicRing.steamUrl, steamUrl);

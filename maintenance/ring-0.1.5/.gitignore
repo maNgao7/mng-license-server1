@@ -1,0 +1,14 @@
+source/runtime/
+source/assets/
+source/qa/*.png
+source/qa/*.json
+source/qa/*.log
+verification/
+verification/native-game/
+verification/*-round-*.json
+verification/game-profile*/
+verification/normal-entry-motion.json
+verification/resumed-normal-entry-motion.json
+verification/baseline-source/
+verification/live-current/live-profile*/
+package/

@@ -7,3 +7,13 @@ maintenance/fetih-0.1.6/** -text whitespace=cr-at-eol,-blank-at-eof
 maintenance/profile-duel-0.5.9/** -text whitespace=cr-at-eol,-blank-at-eof
 
 maintenance/profile-contest-0.4.0/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/launcher-7.0.40/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/profile-duel-0.5.10/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/profile-contest-0.4.1/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/ring-0.1.5/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/web-game-connections-7.0.40/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/ring-0.1.5/source/spectator/ringside.bundle.js -whitespace
+maintenance/launcher-7.0.40/renderer/widgets/champion-motion.js -whitespace
+maintenance/profile-contest-0.4.1/SOURCE-CHANGES.patch -whitespace
+server.js whitespace=cr-at-eol
+web/index.html whitespace=cr-at-eol
