@@ -966,10 +966,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "7.0.40";
+const EN_GUNCEL_SURUM = "7.0.41";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.40/TikMnG-Setup-7.0.40.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.40/TikMnG-7.0.40-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.41/TikMnG-Setup-7.0.41.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.41/TikMnG-7.0.41-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -984,6 +984,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v7.0.41: Eksik sunucu adresi dosyasının lisans girişini engellemesi düzeltildi. Launcher, dosya bulunmasa da doğru HTTPS lisans ve widget sunucusuna bağlanır. Kurulu oyunlar, lisans ve ayarlar korunur.",
     "v7.0.37: TikTok bağlantısında doğrudan HTTPS, IPv4/IPv6 geçişi, zaman aşımı ve yeniden deneme yönetimi iyileştirildi. Yayın Hesabı ekranına kişisel bilgi içermeyen Bağlantı raporunu kopyala düğmesi eklendi. Mevcut oyunlar ve ayarlar korunur.",
     "v7.0.36: FETİH sayfasındaki İzleyici dilekleri düğmesi kurulum örneğini açar. FETİH 0.1.5’te hediye takviyelerini Ekle düğmesiyle, toplu saldırıları ayrı ayrı onaylayabilirsiniz. Videolu yayın rehberi oyunun üst menüsündedir.",
     "v7.0.35: Fetih 0.1.4 ile sohbetten ücretsiz katılım ve yenilenen yayın rehberi.",

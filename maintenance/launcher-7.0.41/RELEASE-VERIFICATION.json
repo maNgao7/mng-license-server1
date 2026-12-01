@@ -1,0 +1,59 @@
+{
+  "version": "7.0.41",
+  "scope": "Launcher license-server configuration hotfix; game packages unchanged",
+  "launcherTests": {
+    "passed": 518,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "serverTests": {
+    "passed": 474,
+    "failed": 0,
+    "skipped": 6,
+    "exitCode": 0
+  },
+  "packagedAsar": {
+    "passed": true,
+    "requiredFiles": [
+      "main.js",
+      "preload.js",
+      "lib/license-server.cjs",
+      "license-server.txt"
+    ]
+  },
+  "nativeFreshOpen": {
+    "packagedVersion": "7.0.41",
+    "realLicenseServerResponse": true,
+    "deliberatelyInvalidCodeRejected": true,
+    "isolatedProfile": true
+  },
+  "installedRecovery": {
+    "version": "7.0.40",
+    "existingLicenseAcceptedAfterUrlRepair": true,
+    "tiktokConnected": "sauderler"
+  },
+  "liveGiftDeliveryTested": false,
+  "renderDeployed": false,
+  "files": [
+    {
+      "name": "TikMnG-Setup-7.0.41.exe",
+      "bytes": 301446411,
+      "sha256": "36d1637277c3dc8db433284d42265967a31dfbb73e3a4688b5097cc535676fc5"
+    },
+    {
+      "name": "TikMnG-Setup-7.0.41.exe.blockmap",
+      "bytes": 312663,
+      "sha256": "d2da937e110a149befce469533bd8b5790af23192d3ce21e639abc348f8ec98c"
+    },
+    {
+      "name": "TikMnG-7.0.41-Portable.exe",
+      "bytes": 301267848,
+      "sha256": "99906daf0d75ea62bf7e418ce9b79c03d48422c5be2cb9c981776d21dcc8ff37"
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 572,
+      "sha256": "0e8fab59665fb16793a20d6f60ed376a49aff9939a23b528ca2d481a164233ef"
+    }
+  ]
+}

@@ -189,8 +189,8 @@ test('server advertises the Ring launcher release and the stable website downloa
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '7.0.40');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.40/TikMnG-Setup-7.0.40.exe');
+    assert.equal(response.data.latestVersion, '7.0.41');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.41/TikMnG-Setup-7.0.41.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 

@@ -57,7 +57,7 @@ async function fixture(t, initialState) {
 test('Ring 0.1.5 metadata identifies the supplied video and Steam demo without a gift image', () => {
     const ring = current.games.find(game => game.id === 'ring');
     const publicRing = website.games.find(game => game.id === 'ring');
-    assert.equal(read('package.json').version, '7.0.40');
+    assert.equal(read('package.json').version, '7.0.41');
     assert.equal(ring.title, 'Ring');
     assert.equal(ring.version, '0.1.5');
     assert.equal(ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip');
