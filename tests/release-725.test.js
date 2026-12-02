@@ -63,7 +63,7 @@ test('website JSON, embedded catalog, static cards, counts and supplied Hapisten
     const html = read('web/index.html');
     assert.deepEqual(JSON.parse(html.match(/<script id="publicGameCatalog" type="application\/json">([\s\S]*?)<\/script>/)[1]), catalog);
     assert.deepEqual([...html.matchAll(/<article class="catalog-card" data-game="([^"]+)"/g)].map(match => match[1]), catalog.games.map(game => game.id));
-    assert.equal(catalog.games.length, 19);
+    assert.equal(catalog.games.length, 21);
     assert.ok(html.includes(`${catalog.games.length} oyun. Her yayına başka bir heyecan.`));
     for (const game of [...catalog.games, ...fallback.games]) assert.equal(withdrawn.has(game.id), false);
     for (const [id, lastCatalog] of [

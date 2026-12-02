@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "authoringTool": "4.5.16 LTS",
+  "originalGeometry": true,
+  "externalModels": [],
+  "textures": 0,
+  "godotRun": false,
+  "godotImport": false,
+  "assets": {
+    "elder_neighbor.glb": {
+      "bytes": 1685140,
+      "sha256": "5646cda980a0ef3c82b8b94fdc3ce3880449c3efd7e6134ed57e5802e6a6faa9",
+      "triangles": 71538,
+      "meshes": 23,
+      "materials": 3,
+      "nodes": 44,
+      "requiredPivots": [
+        "Blink_L",
+        "Blink_R",
+        "Cane",
+        "Foot_L",
+        "Foot_R",
+        "Forearm_L",
+        "Forearm_R",
+        "Hand_L",
+        "Hand_R",
+        "Head",
+        "Pelvis",
+        "Shin_L",
+        "Shin_R",
+        "Spine",
+        "Thigh_L",
+        "Thigh_R",
+        "Toe_L",
+        "Toe_R",
+        "UpperArm_L",
+        "UpperArm_R"
+      ],
+      "pivotHierarchyVerified": true
+    },
+    "waiting_spouse.glb": {
+      "bytes": 1426804,
+      "sha256": "42360c3174177c36f4289e2bc8efa047e20b2cd90d91eeb76f202658a4d8e799",
+      "triangles": 59860,
+      "meshes": 14,
+      "materials": 3,
+      "nodes": 26,
+      "requiredPivots": [
+        "Blink_L",
+        "Blink_R",
+        "Forearm_L",
+        "Forearm_R",
+        "Hand_L",
+        "Hand_R",
+        "Head",
+        "Pelvis",
+        "Spine",
+        "UpperArm_L",
+        "UpperArm_R"
+      ],
+      "pivotHierarchyVerified": true
+    }
+  }
+}

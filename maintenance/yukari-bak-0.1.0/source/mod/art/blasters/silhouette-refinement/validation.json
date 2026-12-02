@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "active_model_count": 10,
+  "generator": "tools/model-blasters.py --refine-current",
+  "generator_sha256": "0cc4f7af7b39c91195318c629fd46487d3bdf1277335ed44a1335c76f58e22d5",
+  "tool": "Blender 4.5.16 LTS",
+  "third_party_assets": [],
+  "authorship": "Original project-authored meshes; no external model or dependency added",
+  "licensing": "Existing original art retained; Blender GPL tooling does not add third-party model content",
+  "changes": "Continuous slimmer grip skins; fewer rounded cups; tapered vented rocket breeches; compact M249 belt box; common satin palette",
+  "contract": "Original GLB node arrays, scenes, mesh references and all transforms preserved exactly",
+  "runtime_changes": false,
+  "native_preview": false,
+  "gpu_profile": false,
+  "live_test": false,
+  "validation": "CPU geometry/GLB contract and budgets only; main owns in-game/video capture and release gate",
+  "models": [
+    {
+      "tier": 0,
+      "name": "Hava tabancası",
+      "file": "blaster-0.glb",
+      "sha256": "31d7bdcd1e10a4d08148841d047b9f6c7c48169cd529a33094e8f6d369f84101",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 29328,
+        "drawn_triangles": 29328,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 16
+      },
+      "after": {
+        "unique_triangles": 21440,
+        "drawn_triangles": 21440,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 14
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.03622499853372574,
+            -0.0077599999494850636
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft",
+          "joint_local_godot": [
+            -0.06093699857592583,
+            -0.21897199749946594,
+            0.09000000357627869
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 1,
+      "name": "Seri atar",
+      "file": "blaster-1.glb",
+      "sha256": "39c492b42658fdc17cfbfca03288ee2af767419ea1eb83f074718fcaa3e58142",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 34488,
+        "drawn_triangles": 34488,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 14
+      },
+      "after": {
+        "unique_triangles": 23184,
+        "drawn_triangles": 23184,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 13
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.0440250001847744,
+            0.03903999924659729
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft",
+          "joint_local_godot": [
+            0.0277319997549057,
+            -0.07072500139474869,
+            -0.5012450218200684
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 2,
+      "name": "M249",
+      "file": "blaster-2.glb",
+      "sha256": "c6524f3b30919df99f844db9761ae06e5a7569110d12cd40d80d9a462c673420",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 44692,
+        "drawn_triangles": 44692,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 14
+      },
+      "after": {
+        "unique_triangles": 32548,
+        "drawn_triangles": 32548,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 13
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.0440250001847744,
+            0.03123999945819378
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft",
+          "joint_local_godot": [
+            0.06702200323343277,
+            0.0006890000076964498,
+            -0.5583999752998352
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 3,
+      "name": "Çifte pompalı",
+      "file": "blaster-3.glb",
+      "sha256": "4b078594a7bc7050a770cf776623484ad1a08ccff055ef65a75686dadb50d800",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 36660,
+        "drawn_triangles": 36660,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 13
+      },
+      "after": {
+        "unique_triangles": 24980,
+        "drawn_triangles": 24980,
+        "mesh_instances": 4,
+        "unique_meshes": 4,
+        "material_draws": 13
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.0440250001847744,
+            0.03123999945819378
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft",
+          "joint_local_godot": [
+            0.06167199835181236,
+            -0.06447199732065201,
+            -0.5557140111923218
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 4,
+      "name": "İkili Çifte Pompalı",
+      "file": "blaster-dual-shotgun.glb",
+      "sha256": "6007284dee044de713112c9f65554cb06f6f894da68240a629f7841d3419c68b",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 45206,
+        "drawn_triangles": 45540,
+        "mesh_instances": 6,
+        "unique_meshes": 4,
+        "material_draws": 17
+      },
+      "after": {
+        "unique_triangles": 37996,
+        "drawn_triangles": 38228,
+        "mesh_instances": 6,
+        "unique_meshes": 4,
+        "material_draws": 15
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight_0",
+          "joint_local_godot": [
+            0.07421600073575974,
+            -0.21028800308704376,
+            0.14261600375175476
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_0",
+          "joint_local_godot": [
+            0.014999999664723873,
+            -0.28999999165534973,
+            -0.6000000238418579
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_1",
+          "joint_local_godot": [
+            0.07421600073575974,
+            -0.21028800308704376,
+            0.14261600375175476
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_1",
+          "joint_local_godot": [
+            0.014999999664723873,
+            -0.28999999165534973,
+            -0.6000000238418579
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 5,
+      "name": "Minigun",
+      "file": "blaster-4.glb",
+      "sha256": "dc21fb0beed5e5312174193e5dc922c0500581558b7551b138ee75712859e3c0",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 45420,
+        "drawn_triangles": 45420,
+        "mesh_instances": 5,
+        "unique_meshes": 5,
+        "material_draws": 17
+      },
+      "after": {
+        "unique_triangles": 33956,
+        "drawn_triangles": 33956,
+        "mesh_instances": 5,
+        "unique_meshes": 5,
+        "material_draws": 15
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.07522500306367874,
+            0.07023999840021133
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft",
+          "joint_local_godot": [
+            0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 6,
+      "name": "Çift Minigun",
+      "file": "blaster-5.glb",
+      "sha256": "dbb042c905536526d2162b6e6c149d5d295ce72ecd085ff005a8844096329747",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 36940,
+        "drawn_triangles": 50186,
+        "mesh_instances": 7,
+        "unique_meshes": 4,
+        "material_draws": 22
+      },
+      "after": {
+        "unique_triangles": 35192,
+        "drawn_triangles": 48528,
+        "mesh_instances": 7,
+        "unique_meshes": 4,
+        "material_draws": 20
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight_0",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_0",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_1",
+          "joint_local_godot": [
+            0.057888999581336975,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_1",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 7,
+      "name": "Savaş Makinesi",
+      "file": "blaster-6.glb",
+      "sha256": "6ff216732f0d41ad0f664a5be5a47e2f03eadca401b7dbd6a8d875fc50185d8f",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 81422,
+        "drawn_triangles": 147652,
+        "mesh_instances": 19,
+        "unique_meshes": 4,
+        "material_draws": 47
+      },
+      "after": {
+        "unique_triangles": 71310,
+        "drawn_triangles": 137670,
+        "mesh_instances": 19,
+        "unique_meshes": 4,
+        "material_draws": 41
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight_0",
+          "joint_local_godot": [
+            0.057888999581336975,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_0",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_1",
+          "joint_local_godot": [
+            0.057888999581336975,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_1",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_2",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_2",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_3",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_3",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_4",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_4",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_5",
+          "joint_local_godot": [
+            0.05788800120353699,
+            -0.07522500306367874,
+            -0.06926699727773666
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_5",
+          "joint_local_godot": [
+            -0.038290999829769135,
+            0.35784199833869934,
+            -0.28808099031448364
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 8,
+      "name": "Roketatar",
+      "file": "blaster-7.glb",
+      "sha256": "f50eba33eeb4a448eb23d3e6e10dd9cf65ae53e4523740de33c162a19c9bac24",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 16516,
+        "drawn_triangles": 16516,
+        "mesh_instances": 3,
+        "unique_meshes": 3,
+        "material_draws": 12
+      },
+      "after": {
+        "unique_triangles": 15035,
+        "drawn_triangles": 15035,
+        "mesh_instances": 3,
+        "unique_meshes": 3,
+        "material_draws": 11
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight_0",
+          "joint_local_godot": [
+            0.07999999821186066,
+            -0.25,
+            0.06499999761581421
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_0",
+          "joint_local_godot": [
+            -0.04858899861574173,
+            -0.18043600022792816,
+            -0.7023079991340637
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    },
+    {
+      "tier": 9,
+      "name": "Çift Roketatar",
+      "file": "blaster-8.glb",
+      "sha256": "d7bf8bf5fab6e1f1003de928feea8f597b51ae7782991e2f11ad7791e114fc0b",
+      "exact_original_nodes_and_instances": true,
+      "before": {
+        "unique_triangles": 32646,
+        "drawn_triangles": 33032,
+        "mesh_instances": 5,
+        "unique_meshes": 3,
+        "material_draws": 15
+      },
+      "after": {
+        "unique_triangles": 29718,
+        "drawn_triangles": 30070,
+        "mesh_instances": 5,
+        "unique_meshes": 3,
+        "material_draws": 13
+      },
+      "muzzle_and_motion_contract_unchanged": true,
+      "finite_positions_unit_normals_no_degenerate_triangles": true,
+      "grips": [
+        {
+          "pivot": "TentacleTipRight_0",
+          "joint_local_godot": [
+            0.07999999821186066,
+            -0.25,
+            0.06499999761581421
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_0",
+          "joint_local_godot": [
+            -0.04858899861574173,
+            -0.18043600022792816,
+            -0.7023079991340637
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipRight_1",
+          "joint_local_godot": [
+            0.07999999821186066,
+            -0.25,
+            0.06499999761581421
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        },
+        {
+          "pivot": "TentacleTipLeft_1",
+          "joint_local_godot": [
+            -0.04858899861574173,
+            -0.18043600022792816,
+            -0.7023079991340637
+          ],
+          "continuous_root": true,
+          "radius_scale": 0.78
+        }
+      ]
+    }
+  ]
+}

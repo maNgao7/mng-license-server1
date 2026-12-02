@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "version": "8.0.0",
+  "sameProductionDependencies": true,
+  "checkedFiles": [
+    "lib/account-selection.cjs",
+    "lib/catalog-defaults.json",
+    "lib/game-resources.json",
+    "lib/live-failure.cjs",
+    "lib/live-report.cjs",
+    "lib/live-session.cjs",
+    "lib/published-games.json",
+    "lib/tiktok-connection.cjs",
+    "lib/two-new-games.cjs",
+    "renderer/workspace.js",
+    "renderer/assets/game-covers/lazer-kopru.webp",
+    "renderer/assets/game-covers/yukari-bak.webp",
+    "renderer/assets/gift-guides/yukari-bak.png",
+    "main.js",
+    "license-server.txt",
+    "preload.js"
+  ],
+  "archiveSha256": "69d2daf5371a69db786d646c57f1a33f829d54ccdbc78d18c0e253771584fd30",
+  "gameAssetsIncluded": true,
+  "embeddedHttpsLicenseServer": true
+}

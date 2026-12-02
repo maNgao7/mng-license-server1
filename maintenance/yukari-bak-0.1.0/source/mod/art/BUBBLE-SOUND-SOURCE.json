@@ -1,0 +1,22 @@
+{
+  "asset": "mod/art/audio/bubble-add.wav",
+  "source": "Original procedural sound",
+  "generator": "tools/make-bubble-add.py",
+  "sampleRateHz": 44100,
+  "channels": 1,
+  "durationSeconds": 0.08501133786848072,
+  "samplePeakDbfs": -9.0,
+  "clippedSamples": 0,
+  "sha256": "24ea06640cfeaee64cef89c61b564813b496caaddca280d66504b153cfcd8724",
+  "popAsset": {
+    "asset": "mod/art/audio/bubble-pop.wav",
+    "source": "Original procedural soft bubble pop",
+    "generator": "tools/make-bubble-add.py",
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "durationSeconds": 0.07501133786848073,
+    "samplePeakDbfs": -7.5,
+    "clippedSamples": 0,
+    "sha256": "334718039bc86cac37bbe3856e168f9e7300dfc9bdbb382cbf60b6fd935b1146"
+  }
+}

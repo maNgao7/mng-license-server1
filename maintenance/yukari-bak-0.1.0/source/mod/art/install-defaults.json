@@ -1,0 +1,81 @@
+{
+  "preferences": {
+    "effect_volume": 54.0,
+    "helper_duration": 30,
+    "quality": "high",
+    "shot_volume": 67.0,
+    "win_target": 10,
+    "window_maximized": false,
+    "window_mode": "window"
+  },
+  "rules": [
+    {
+      "action": "add_balloons",
+      "amount": 10000,
+      "giftId": "5655"
+    },
+    {
+      "action": "add_balloons",
+      "amount": 50000,
+      "giftId": "5658"
+    },
+    {
+      "action": "pop_balloons",
+      "amount": 10000,
+      "giftId": "5269"
+    },
+    {
+      "action": "pop_balloons",
+      "amount": 50000,
+      "giftId": "17473"
+    },
+    {
+      "action": "add_balloons",
+      "amount": 250000,
+      "giftId": "6427"
+    },
+    {
+      "action": "pop_balloons",
+      "amount": 250000,
+      "giftId": "6104"
+    },
+    {
+      "action": "upgrade_weapon",
+      "amount": 1,
+      "giftId": "5282"
+    },
+    {
+      "action": "downgrade_weapon",
+      "amount": 1,
+      "giftId": "8913"
+    },
+    {
+      "action": "restart_round",
+      "amount": 1,
+      "giftId": "6820"
+    },
+    {
+      "action": "grant_win",
+      "amount": 1,
+      "giftId": "7168"
+    },
+    {
+      "action": "summon_helper",
+      "amount": 1,
+      "giftId": "7934"
+    }
+  ],
+  "interactions": {
+    "follow": {
+      "action": "add_balloons",
+      "amount": 1000,
+      "enabled": true
+    },
+    "like": {
+      "action": "add_balloons",
+      "amount": 1000,
+      "enabled": true,
+      "threshold": 100
+    }
+  }
+}

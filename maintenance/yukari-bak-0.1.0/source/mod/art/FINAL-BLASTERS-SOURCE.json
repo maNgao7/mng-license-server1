@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "tool": "Blender 4.5.16 LTS",
+  "generator": "tools/model-final-blasters.py",
+  "generator_sha256": "32015e78f9309cd8fc5e6727dcd54c80673e051ce77e0d296f488c882077f9be",
+  "source_generator": "tools/model-blasters.py",
+  "source_mesh": "mod/art/blasters/blaster-4.glb",
+  "source_reuse": "Original six-barrel minigun, original orange tentacle grip skins/cups, ivory/brass/walnut enamel palette.",
+  "new_authorship": "Original dual-outrigger and six-gun open-center cockpit chassis, mechanical saddles, bearings, cooling gills, instrument pods.",
+  "third_party_downloads": [],
+  "protected_inputs": {
+    "tools/model-blasters.py": "3b66b1b453daf976002c8748e4a91388c3fdaae6d74231039b8717646eedbf3a",
+    "mod/art/blasters/blaster-0.glb": "5621c0bc1fa6dda7bee40f588339923b69d0f42b22649cc66d9d507293b94011",
+    "mod/art/blasters/blaster-1.glb": "520976d91d3a25968552c794c4b018237e1092fe05a79768cf9c06c982103db0",
+    "mod/art/blasters/blaster-2.glb": "c22ddce065020f9aca509eea2d5ed4e0620cdda74a42ff1fdb68d3ac06326568",
+    "mod/art/blasters/blaster-3.glb": "273bb15d212b0a42701fa8c0aad08eb6452a35ddd045f21093d70418c942d3cf",
+    "mod/art/blasters/blaster-4.glb": "769bee7597d1621f179a51520f4db7b5db345559bb7e17361401308f82005ba6"
+  },
+  "camera": {
+    "container": [
+      0.7200000286102295,
+      -0.6399999856948853,
+      -1.7999999523162842
+    ],
+    "vertical_fov": 60,
+    "asset_center_x": -0.72
+  },
+  "motion_contract": "Only EMPTY MinigunRotor* and TentacleTip* nodes carry prefixes; mesh children use Geometry_* names. Rotor local -Z; tips local Z +/-10 degrees.",
+  "muzzle_contract": "MuzzleSocket_i is nested under rotor_i at the indexed real bore lip. Identity local axes, -Z launch. Root-local bind coordinates are in validation.json. Runtime glue owns emission and motion.",
+  "native_game_tested": false,
+  "release_gate_run": false,
+  "scope": "Asset authoring only; LIVE, packaging and public publishing are separate integration work.",
+  "models": [
+    {
+      "index": 5,
+      "title": "Çift Minigun",
+      "file": "blaster-5.glb",
+      "sha256": "33aa445a4860d80f1ea5dfb12ac44916444d7b0a98ae2569003d840faddaf0f3",
+      "bytes": 1272132,
+      "unique_triangles": 52980,
+      "instanced_triangles": 98400,
+      "unique_meshes": 6,
+      "mesh_instances": 11,
+      "material_draw_upper_bound": 38,
+      "shared_mesh_references": 5,
+      "budget": {
+        "unique_triangles": 65000,
+        "instanced_triangles": 300000,
+        "unique_meshes": 7,
+        "mesh_instances": 32,
+        "material_draws": 112,
+        "textures": 0
+      },
+      "rotors": 2,
+      "free_tips": 4,
+      "sockets": [
+        {
+          "name": "MuzzleSocket_0",
+          "parent": "MinigunRotor_0",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            -2.2,
+            0.17868,
+            -1.06536
+          ],
+          "camera_local_godot": [
+            -1.48,
+            -0.46132,
+            -2.86536
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "MuzzleSocket_1",
+          "parent": "MinigunRotor_1",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            0.76,
+            0.17868,
+            -1.06536
+          ],
+          "camera_local_godot": [
+            1.48,
+            -0.46132,
+            -2.86536
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "bore_motion_ray_tests": 10,
+      "fixed_grips_unchanged_during_motion": true,
+      "clear_reticle": {
+        "rect_uv": [
+          0.4,
+          0.36,
+          0.6,
+          0.64
+        ],
+        "ray_tests": 2187,
+        "aspects": [
+          "16:9",
+          "16:10",
+          "4:3"
+        ],
+        "translation_sway": [
+          0.12,
+          0.12,
+          0.16
+        ]
+      },
+      "lod": {
+        "policy": "Fixed-distance first-person mesh; same policy as original generator.",
+        "shared_geometry": true,
+        "world_distance_lod_exported": false,
+        "note": "Godot import/profiling belongs to main worker; no FPS claim."
+      },
+      "blender_reimport": true,
+      "game_engine_tested": false,
+      "passed": true
+    },
+    {
+      "index": 6,
+      "title": "Savaş Makinesi",
+      "file": "blaster-6.glb",
+      "sha256": "d476f576cdede31ed551c1b538523f8ce4fa192ab57b54b6b5dff27bd7014f5a",
+      "bytes": 1490296,
+      "unique_triangles": 62044,
+      "instanced_triangles": 289144,
+      "unique_meshes": 6,
+      "mesh_instances": 31,
+      "material_draw_upper_bound": 107,
+      "shared_mesh_references": 25,
+      "budget": {
+        "unique_triangles": 65000,
+        "instanced_triangles": 300000,
+        "unique_meshes": 7,
+        "mesh_instances": 32,
+        "material_draws": 112,
+        "textures": 0
+      },
+      "rotors": 6,
+      "free_tips": 12,
+      "sockets": [
+        {
+          "name": "MuzzleSocket_0",
+          "parent": "MinigunRotor_0",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            -2.0,
+            0.170944,
+            -0.956288
+          ],
+          "camera_local_godot": [
+            -1.28,
+            -0.469056,
+            -2.756288
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "MuzzleSocket_1",
+          "parent": "MinigunRotor_1",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            -2.32,
+            1.010944,
+            -1.236288
+          ],
+          "camera_local_godot": [
+            -1.6,
+            0.370944,
+            -3.036288
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "MuzzleSocket_2",
+          "parent": "MinigunRotor_2",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            0.56,
+            0.170944,
+            -0.956288
+          ],
+          "camera_local_godot": [
+            1.28,
+            -0.469056,
+            -2.756288
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "MuzzleSocket_3",
+          "parent": "MinigunRotor_3",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            0.88,
+            1.010944,
+            -1.236288
+          ],
+          "camera_local_godot": [
+            1.6,
+            0.370944,
+            -3.036288
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "MuzzleSocket_4",
+          "parent": "MinigunRotor_4",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            -1.92,
+            1.980944,
+            -1.456288
+          ],
+          "camera_local_godot": [
+            -1.2,
+            1.340944,
+            -3.256288
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        },
+        {
+          "name": "MuzzleSocket_5",
+          "parent": "MinigunRotor_5",
+          "parent_local_godot": [
+            0.0,
+            0.1989,
+            -0.7878
+          ],
+          "asset_root_local_godot": [
+            0.48,
+            1.980944,
+            -1.456288
+          ],
+          "camera_local_godot": [
+            1.2,
+            1.340944,
+            -3.256288
+          ],
+          "forward_local": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ],
+      "bore_motion_ray_tests": 30,
+      "fixed_grips_unchanged_during_motion": true,
+      "clear_reticle": {
+        "rect_uv": [
+          0.4,
+          0.36,
+          0.6,
+          0.64
+        ],
+        "ray_tests": 2187,
+        "aspects": [
+          "16:9",
+          "16:10",
+          "4:3"
+        ],
+        "translation_sway": [
+          0.12,
+          0.12,
+          0.16
+        ]
+      },
+      "lod": {
+        "policy": "Fixed-distance first-person mesh; same policy as original generator.",
+        "shared_geometry": true,
+        "world_distance_lod_exported": false,
+        "note": "Godot import/profiling belongs to main worker; no FPS claim."
+      },
+      "blender_reimport": true,
+      "game_engine_tested": false,
+      "passed": true
+    }
+  ]
+}

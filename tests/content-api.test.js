@@ -168,10 +168,10 @@ for (const [filename, revision, arenaVersion] of [
     const f = await fixture(t, {}, { initialCatalog: previous });
     const published = await f.public();
     assert.deepEqual(published, current);
-    const changed = new Set(['ring', 'fetih', 'yaratik-arena', 'minecraft-snake-arena', 'orbit', 'vs', 'puanlama', 'duck-hunt', 'pony-life', 'frog-river', 'turkish-forza-05', 'profile-duel', 'profile-contest', 'rezervuar-01', 'hapisten-kac', ...withdrawn]);
+    const changed = new Set(['ring', 'fetih', 'yaratik-arena', 'minecraft-snake-arena', 'orbit', 'vs', 'puanlama', 'duck-hunt', 'pony-life', 'frog-river', 'turkish-forza-05', 'profile-duel', 'profile-contest', 'rezervuar-01', 'hapisten-kac', 'yukari-bak', 'lazer-kopru', ...withdrawn]);
     assert.deepEqual(published.games.filter(game => !changed.has(game.id)), previous.games.filter(game => !changed.has(game.id)));
     assert.deepEqual(published.media, previous.media);
-    assert.deepEqual(published.launcher, previous.launcher);
+    assert.deepEqual(published.launcher, current.launcher);
     assert.deepEqual(await f.get(), { draft: current, published: current });
     const backup = path.join(f.dir, 'content-state.backup.json');
     const retained = fs.readFileSync(backup, 'utf8');
@@ -189,8 +189,8 @@ test('server advertises the Ring launcher release and the stable website downloa
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '7.0.41');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.41/TikMnG-Setup-7.0.41.exe');
+    assert.equal(response.data.latestVersion, '8.0.0');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.0/TikMnG-Setup-8.0.0.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -237,9 +237,9 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(response.status, 200); assert.equal(response.data.schemaVersion, 1);
     assert.equal(response.headers.get("cache-control"), "no-store");
     assert.match(response.headers.get("etag"), /^"[a-f0-9]{64}"$/);
-    assert.equal(response.data.launcher, undefined);
+    assert.deepEqual(response.data.launcher, JSON.parse(fs.readFileSync(path.join(root, 'content-defaults.json'), 'utf8')).launcher);
     const byId = Object.fromEntries(response.data.games.map(item => [item.id, item]));
-    assert.equal(response.data.games.length, 20);
+    assert.equal(response.data.games.length, 22);
     assert.equal(byId.ring.version, '0.1.5');
     assert.equal(byId.ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip');
     assert.equal(byId['yaratik-arena'].version, '0.1.32');
@@ -264,7 +264,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120101);
+    assert.equal(response.data.revision, 2026120201);
     assert.equal(byId.fetih.version, '0.1.6');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.6\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
@@ -435,12 +435,13 @@ test("controlled fields, bounded lists, duplicate IDs, plain text, integrity and
 
 test("per-file patches and optional launcher metadata round-trip without changing release endpoints", async t => {
     const f = await fixture(t);
+    const initialPublished = await f.public();
     const draft = draftGame();
     draft.games[0].files = [{ path: "public/game.js", url: "https://93.184.216.34/game.js", sha256: "a".repeat(64), bytes: 123 }];
     // Explicitly supplied metadata is independent from the existing release/version APIs.
     draft.launcher = { version: "6.5.16", downloadUrl: "https://93.184.216.34/TikMnG-Setup-6.5.16.exe", sha256: "b".repeat(64), bytes: 987, changelog: "Existing release" };
     const result = await f.save(draft); assert.equal(result.status, 200);
-    assert.equal((await f.public()).launcher, undefined);
+    assert.deepEqual((await f.public()).launcher, initialPublished.launcher);
     const published = await f.publish(result.data.draft.revision); assert.equal(published.status, 200);
     assert.deepEqual((await f.public()).launcher, draft.launcher);
     assert.deepEqual((await f.public()).games[0].files, draft.games[0].files);

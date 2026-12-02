@@ -1,0 +1,5 @@
+# Keep the verified package source bytes intact, including line endings.
+* -text whitespace=cr-at-eol,-blank-at-eof
+# Unchanged upstream starter-kit files and font license.
+objects/** -whitespace
+fonts/license.txt -whitespace

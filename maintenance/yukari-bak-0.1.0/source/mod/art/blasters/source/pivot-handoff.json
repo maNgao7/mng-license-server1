@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "scope": "viewmodel assets only; runtime animation and Godot release gate owned by main worker",
+  "generator_sha256": "3b66b1b453daf976002c8748e4a91388c3fdaae6d74231039b8717646eedbf3a",
+  "active_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "pivot_contract": {
+    "lookup": "model.get_node_or_null(name), or model.find_child(name, true, false)",
+    "TentacleTipLeft": "Node3D, support distal end only; child TentacleTipLeftDraw; identity bind rotation; local +Z +/-10 degrees",
+    "TentacleTipRight": "Node3D, trigger distal end only; child TentacleTipRightDraw; identity bind rotation; local +Z +/-10 degrees",
+    "MinigunRotor": "tier 4 only; Node3D; child MinigunRotorDraw; six open barrels, recessed breeches, lips, brass bands and tie rods only; local -Z continuous rotation (rotation.z); fixed structural body and tentacles excluded",
+    "bind_pose": "Mesh coordinates relative to each translated pivot; add animation to bind rotation, do not zero pivot positions",
+    "muzzle": "MuzzleSocket is a fixed sibling; original .78 scale, shift (0,.12,-.08), container (.72,-.64,-1.8) and all five muzzles preserved"
+  },
+  "verified": {
+    "export_float32_degenerate_triangles": 0,
+    "fixed_body_and_grip_matrices_during_tip_plus_minus_10": true,
+    "rotor_30_degrees_exercised": true,
+    "blender_render_reviewed": [
+      "previews/viewmodel-2.png",
+      "previews/viewmodel-4.png",
+      "previews/detail-4.png",
+      "previews/motion-detail-2.png",
+      "previews/motion-detail-4.png"
+    ],
+    "godot_import_run_release_gate": false,
+    "source_archives_preserved": true
+  },
+  "models": [
+    {
+      "tier": 0,
+      "file": "blaster-0.glb",
+      "sha256": "5621c0bc1fa6dda7bee40f588339923b69d0f42b22649cc66d9d507293b94011",
+      "triangles": 29328,
+      "mesh_nodes": 4,
+      "material_surfaces": 16,
+      "degenerate_triangles": 0,
+      "weapon_screen_area_change_percent": 0.0,
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            -0.06093749776482582,
+            -0.21897241473197937,
+            0.09000039100646973
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.036224640905857086,
+            -0.007759518921375275
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      }
+    },
+    {
+      "tier": 1,
+      "file": "blaster-1.glb",
+      "sha256": "520976d91d3a25968552c794c4b018237e1092fe05a79768cf9c06c982103db0",
+      "triangles": 34488,
+      "mesh_nodes": 4,
+      "material_surfaces": 14,
+      "degenerate_triangles": 0,
+      "weapon_screen_area_change_percent": 0.0,
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.027732068672776222,
+            -0.07072477787733078,
+            -0.5012454390525818
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.044024623930454254,
+            0.03904047608375549
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      }
+    },
+    {
+      "tier": 2,
+      "file": "blaster-2.glb",
+      "sha256": "c22ddce065020f9aca509eea2d5ed4e0620cdda74a42ff1fdb68d3ac06326568",
+      "triangles": 44692,
+      "mesh_nodes": 4,
+      "material_surfaces": 14,
+      "degenerate_triangles": 0,
+      "weapon_screen_area_change_percent": 6.38,
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.06702221930027008,
+            0.000688895583152771,
+            -0.5583999752998352
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.044024623930454254,
+            0.03124047815799713
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      }
+    },
+    {
+      "tier": 3,
+      "file": "blaster-3.glb",
+      "sha256": "273bb15d212b0a42701fa8c0aad08eb6452a35ddd045f21093d70418c942d3cf",
+      "triangles": 36660,
+      "mesh_nodes": 4,
+      "material_surfaces": 13,
+      "degenerate_triangles": 0,
+      "weapon_screen_area_change_percent": 0.0,
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.061672430485486984,
+            -0.06447160989046097,
+            -0.5557144284248352
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.044024623930454254,
+            0.03124047815799713
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      }
+    },
+    {
+      "tier": 4,
+      "file": "blaster-4.glb",
+      "sha256": "769bee7597d1621f179a51520f4db7b5db345559bb7e17361401308f82005ba6",
+      "triangles": 45420,
+      "mesh_nodes": 5,
+      "material_surfaces": 17,
+      "degenerate_triangles": 0,
+      "weapon_screen_area_change_percent": 5.85,
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.03829091042280197,
+            0.357841819524765,
+            -0.28808069229125977
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.07522464543581009,
+            0.07024048268795013
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "MinigunRotor": {
+          "path": "MinigunRotor/MinigunRotorDraw",
+          "pivot_position_godot": [
+            0,
+            -0.06719999760389328,
+            -0.22040000557899475
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            -1
+          ],
+          "amplitude_degrees": null
+        }
+      }
+    }
+  ]
+}

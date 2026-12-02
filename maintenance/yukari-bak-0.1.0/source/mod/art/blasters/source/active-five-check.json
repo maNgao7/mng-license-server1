@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "active_model_count": 5,
+  "active_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "unchanged_active_geometry": true,
+  "pole_degenerate_repair_preserved": true,
+  "godot_import_run_package_live": false,
+  "models": [
+    {
+      "tier": 0,
+      "sha256": "776082ffb0039d948a40288e27576b4069b3a4af1c90fdfa57cbd531cfdcccbf",
+      "active_geometry_unchanged": true,
+      "triangles": 28724,
+      "degenerate_triangles": 0,
+      "muzzle_godot": [
+        0,
+        0.14730000495910645,
+        -0.7663999795913696
+      ]
+    },
+    {
+      "tier": 1,
+      "sha256": "04e31931c904b0acc16edc57a865be77911b5b9ec22945b0d3aa5b3f29927733",
+      "active_geometry_unchanged": true,
+      "triangles": 33884,
+      "degenerate_triangles": 0,
+      "muzzle_godot": [
+        0,
+        0.13950000703334808,
+        -0.883400022983551
+      ]
+    },
+    {
+      "tier": 2,
+      "sha256": "69bc66cd871e937acc82153b4ac4b2e4b643282f5ccee7571d99aa6b200624c8",
+      "active_geometry_unchanged": true,
+      "triangles": 44088,
+      "degenerate_triangles": 0,
+      "muzzle_godot": [
+        0,
+        0.12780000269412994,
+        -0.8755999803543091
+      ]
+    },
+    {
+      "tier": 3,
+      "sha256": "caa343b34b2429c0b1b491ae19a4eed9c5baf3362eb70ccf832b5abf2c1daf1d",
+      "active_geometry_unchanged": true,
+      "triangles": 36056,
+      "degenerate_triangles": 0,
+      "muzzle_godot": [
+        0.16769999265670776,
+        0.15119999647140503,
+        -0.9926000237464905
+      ]
+    },
+    {
+      "tier": 4,
+      "sha256": "9e858fec0cf826d302982e577cda27ce98a531a318b91558f4abdd3961504596",
+      "active_geometry_unchanged": true,
+      "triangles": 44780,
+      "degenerate_triangles": 0,
+      "muzzle_godot": [
+        0,
+        0.13169999420642853,
+        -1.0082000494003296
+      ]
+    }
+  ]
+}

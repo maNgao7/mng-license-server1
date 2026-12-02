@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "realLiveTested": false,
+  "checks": [],
+  "games": [
+    {
+      "id": "yukari-bak",
+      "passed": true,
+      "ready": true,
+      "singleNativeProcess": true,
+      "liveAttempts": 0,
+      "normalClose": true,
+      "cleanOwnedShutdown": true,
+      "steps": [
+        "engine",
+        "ready"
+      ]
+    },
+    {
+      "id": "lazer-kopru",
+      "passed": true,
+      "ready": true,
+      "singleNativeProcess": true,
+      "liveAttempts": 0,
+      "normalClose": false,
+      "cleanOwnedShutdown": true,
+      "steps": [
+        "engine",
+        "ready"
+      ]
+    }
+  ],
+  "recordsUnchanged": true
+}

@@ -1,0 +1,4 @@
+.godot/
+qa/
+__pycache__/
+*.log

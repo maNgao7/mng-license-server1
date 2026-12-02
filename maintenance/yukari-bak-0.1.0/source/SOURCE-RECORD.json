@@ -1,0 +1,92 @@
+{
+  "url": "https://github.com/KenneyNL/Starter-Kit-FPS",
+  "commit": "185fd2326d74a5cf858cffc616f87cf9696f9cc0",
+  "engine": "Godot 4.7.2",
+  "codeLicense": "MIT",
+  "assetLicense": "CC0",
+  "reused": [
+    "FPS CharacterBody3D movement/look/gravity",
+    "weapon presentation container and cooldown timer",
+    "CC0 switching, landing and footstep audio"
+  ],
+  "new": [
+    "neighborhood",
+    "flying house",
+    "balloon cloud and hit tests",
+    "visible pellet pool",
+    "original elderly couple models and garden-to-door story animations",
+    "ten-second interrupted/resumable homecoming and persistent wins",
+    "gift action bridge",
+    "Turkish HUD and panel",
+    "bounded independent balloon springs/contact solver and precomputed contact graph",
+    "window-filling viewport and subtle screen-edge wind",
+    "ten authored octopus-held blasters, including dual double-barrel shotguns and single/dual rocket launchers",
+    "500,000 visible GPU balloons and one million organic packed positions",
+    "maximum-height million-balloon opening and bounded incremental runtime growth",
+    "pooled spiral rockets with exact 5,000/7,500 logical damage per projectile and local visual damage",
+    "time-budgeted penetrating pellets, timed helpers, persistent alias-aware gift bindings and WIN confetti"
+  ],
+  "stage": "private-desktop-preview",
+  "soundSources": [
+    "mod/art/BALLOON-BURST-SOURCE.json",
+    "mod/art/WEAPON-SOUND-SOURCES.json",
+    "mod/art/BUBBLE-SOUND-SOURCE.json"
+  ],
+  "originalModelAuthoring": "tools/model-blasters.py and tools/model-elder.py, Blender 4.5 LTS; original BB launchers and elderly couple models",
+  "catalog": "905 gift thumbnails reused from the existing TikMnG gift catalog; these are separate from Kenney CC0 assets",
+  "font": "Windows system fonts; original font retained but not imported due engine importer crash",
+  "currentPreview": {
+    "date": "2026-12-02",
+    "weapons": 10,
+    "logicalInitialAndMaximum": 1000000,
+    "visibleBalloonCapacity": 500000,
+    "initialHeightMetres": 180,
+    "denseLayout": "DENSE-BALLOONS-SOURCE.json",
+    "rocketDamagePerProjectile": [
+      5000,
+      7500
+    ],
+    "shotgunAuthoring": "mod/art/blasters/shotgun-authoring/HANDOFF.json",
+    "helperSecondsDefault": 30,
+    "giftCatalogCards": 870,
+    "preservedGiftIds": 905,
+    "realLiveAccountTested": "benyigit61",
+    "realGiftObserved": true,
+    "publishing": "private desktop preview only",
+    "lateRoundFix": {
+      "contactMotionLimit": 256,
+      "detailedBalloonLimit": 512,
+      "shotgunCooldownsSeconds": [
+        0.42,
+        0.32
+      ],
+      "warMachineCooldownSeconds": 0.065,
+      "piercingContactBudgetPerTick": 64,
+      "tailContactsFractionPerTick": 0.025,
+      "returnRequiresZeroBalloons": true
+    },
+    "bulkDamage": "reserved first; logical and visible removals commit together in bounded batches",
+    "progressionTargets": [
+      20,
+      400,
+      1600,
+      4000,
+      8000,
+      14000,
+      24000,
+      40000,
+      60000
+    ],
+    "weaponModelsCached": true,
+    "giftNotificationChimeMilliseconds": 150,
+    "voidRecoveryPreservesRound": true,
+    "smallRemainderCompactLimit": 512,
+    "bulkDamageCancelledOnFullClear": true,
+    "notificationAudioCleanShutdown": true,
+    "regrowthOrigin": "most recent real destruction; bounded cached center-out and bottom-up refill",
+    "recentHoleLimit": 2048,
+    "projectilePresentation": "verified flight interpolation and fixed short trails; empty-air travel independent of dense contact budget",
+    "weaponArtRefinement": "mod/art/blasters/silhouette-refinement/validation.json",
+    "currentLocalDeliveryEvidence": "outputs/balloon-house-regrowth-flow-20261202/delivery-verification.json"
+  }
+}

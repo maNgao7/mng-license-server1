@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "designRevision": "user-selected-mixkit-2356-2364-v1",
+  "generator": "tools/adapt-selected-mixkit-audio.py",
+  "generatorSha256": "313e49c694632d4ba123f419a53fb3e1b7a31e8b405996141e59845a9a3b0558",
+  "license": "Mixkit Sound Effects Free License",
+  "licenseUrl": "https://mixkit.co/license/modal/sfxFree/",
+  "licenseNotice": "mod/art/licenses/MIXKIT-SELECTED-SFX.txt",
+  "sourceLocation": "private local outputs/yukari-bak-secilen-sesler-20261130/source; not packaged",
+  "rawSourceRedistribution": false,
+  "sources": [
+    {
+      "file": "mixkit-dry-pop-up-notification-alert-2356.wav",
+      "sha256": "aa1085ba2eb7fb36c59dc75cb8b515e95fa53e87318895774f5655f813ba342e",
+      "role": "weapon-launch"
+    },
+    {
+      "file": "mixkit-hard-pop-click-2364.wav",
+      "sha256": "9b80f4c8f013f5afd0a7becb75a6fa9659a80eb46d1bea06456b6625c86ba700",
+      "role": "balloon-pop"
+    }
+  ],
+  "assets": [
+    {
+      "file": "mod/art/audio/shot-light.wav",
+      "sha256": "7de3964f9cd6295cac03bb2fc5501dc7a5425b8550608ab643a9d6e028056209",
+      "durationMs": 75.488,
+      "peakDbfs": -11.501,
+      "rmsDbfs": -25.439,
+      "dc": 1.758267192662962e-05,
+      "onset10PercentMs": 0.454,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/shot-serial.wav",
+      "sha256": "67cb708602b276e96f18717e19d10ab66cb59c3ceab22c79969f5e27be56bce0",
+      "durationMs": 66.825,
+      "peakDbfs": -12.0,
+      "rmsDbfs": -26.007,
+      "dc": 1.981001932579742e-05,
+      "onset10PercentMs": 0.408,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/shot-carbine.wav",
+      "sha256": "9528abc94e416142f84a623345ef851efe06954fad6ead892b007d139066887f",
+      "durationMs": 80.317,
+      "peakDbfs": -11.0,
+      "rmsDbfs": -25.03,
+      "dc": 1.691304513251694e-05,
+      "onset10PercentMs": 0.476,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/shot-heavy.wav",
+      "sha256": "c9cbcf901117ba7f5df9b2d8302332ccba95aa0dcd888f3ddb6a76441ca3b62b",
+      "durationMs": 92.063,
+      "peakDbfs": -10.8,
+      "rmsDbfs": -23.472,
+      "dc": 1.6859834417333743e-05,
+      "onset10PercentMs": 0.522,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/shot-rapid.wav",
+      "sha256": "b63b625cab5f3bcdad8a1b04383550eee3b5358546387c58b44a1d33b5b398ca",
+      "durationMs": 43.401,
+      "peakDbfs": -12.501,
+      "rmsDbfs": -25.773,
+      "dc": 2.555887028964211e-05,
+      "onset10PercentMs": 0.272,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/shot-orb.wav",
+      "sha256": "240c1b665f4636c39e3766f84538824107a3a1500538214a14f5ac6d246d17ce",
+      "durationMs": 360.0,
+      "peakDbfs": -11.501,
+      "rmsDbfs": -31.588,
+      "dc": -2.3643626287320485e-07,
+      "onset10PercentMs": 0.454,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/balloon-burst.wav",
+      "sha256": "97dd8ac604b9ef361ed53dd42fff8a299dc38d3ff4ad1b81a4bad867521af4cc",
+      "durationMs": 107.279,
+      "peakDbfs": -10.5,
+      "rmsDbfs": -25.827,
+      "dc": 4.167058860441767e-06,
+      "onset10PercentMs": 0.499,
+      "clippedSamples": 0
+    },
+    {
+      "file": "mod/art/audio/rocket-explosion.wav",
+      "sha256": "305f8d0a67b966522f8b9bf7f6ea78d0386ce8b35cf57bd575ad593374e3bde5",
+      "durationMs": 119.206,
+      "peakDbfs": -13.0,
+      "rmsDbfs": -29.085,
+      "dc": 3.500494504351341e-06,
+      "onset10PercentMs": 0.612,
+      "clippedSamples": 0
+    }
+  ],
+  "importEncoding": "PCM16, mono, 44100 Hz; no lossy compression",
+  "processing": "Single first 2356 pulse for six weapon variants; subtle filtered air only on missile launch. Supplied 2364 hard-pop transient retained without its long silent tail.",
+  "subjectiveListeningVerified": false
+}

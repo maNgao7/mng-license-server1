@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "updatedAtUtc": "2026-11-27T20:57:52.398433+00:00",
+  "pathBase": "apps/balloon-house",
+  "asset": {
+    "path": "mod/art/audio/balloon-burst.wav",
+    "source": "carlsablowedwards-76801",
+    "sourceStartSeconds": 1.3780045351473922,
+    "sourceEndSeconds": 1.5780045351473924,
+    "intent": "Single real balloon snap with natural burst decay",
+    "ffmpegFilter": "aresample=44100,atrim=start_sample=60770:end_sample=69590,asetpts=PTS-STARTPTS,highpass=f=55:p=2,afade=t=in:st=0:d=0.0003,afade=t=out:st=0.185000:d=0.015,areverse,afade=t=in:st=0:d=0.0003,areverse,volume=-1.681169000dB",
+    "sha256": "0f3847e05140528ba9c0bda9461ae904a078d033fe83976d8530499b297d0c88",
+    "bytes": 17718,
+    "validation": {
+      "codec": "pcm_s16le",
+      "sampleRateHz": 44100,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "frames": 8820,
+      "durationSeconds": 0.2,
+      "samplePeakDbfs": -4.499847,
+      "peak8xEstimateDbfs": -3.847288,
+      "rmsDbfs": -17.741915,
+      "dcOffset": 7.65e-07,
+      "fullScaleClippedSamples": 0,
+      "firstSample": 0,
+      "lastSample": 0,
+      "tail10msRmsDbfs": -54.862613,
+      "ffmpegDecodeExitCode": 0
+    }
+  },
+  "source": {
+    "title": "balloon_pop_01.flac",
+    "author": "carlSablowEdwards",
+    "page": "https://freesound.org/people/carlSablowEdwards/sounds/76801/",
+    "downloadUrl": "https://cdn.freesound.org/previews/76/76801_210407-hq.mp3",
+    "file": "rubber-76801.mp3",
+    "pageFile": "rubber-76801.html",
+    "description": "Creator-uploaded single balloon pop in the balloon_handling pack. Source description: one pop; tags balloon, bang, explode, pin, pop.",
+    "license": "CC0-1.0",
+    "selection": "Real recorded balloon burst, keeping the abrupt snap and its short natural decay. Different recording from the earlier Gniffelbaf and Breviceps versions.",
+    "limitation": "Uploader does not specify latex/rubber composition or microphone. Public HQ MP3 preview used; original lossless FLAC requires login and was not downloaded. Do not describe the preview as lossless.",
+    "sha256": "0599d5223e5820ed06363b01e7ffa4e5b097f9ea52043ba53246eaba66ae7d1a",
+    "bytes": 77962,
+    "archivedSource": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/rubber-76801.mp3",
+    "licenseEvidenceFile": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/rubber-76801.html",
+    "licenseEvidenceSha256": "aad2d8239be88539ceedd3f6f4f919c95bd180522eee8f25173c337a8069541c",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "originalDownloaded": false,
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "sample_rate": "44100",
+          "channels": 1,
+          "side_data_list": [
+            {}
+          ]
+        }
+      ],
+      "format": {
+        "duration": "3.503515"
+      }
+    }
+  },
+  "notice": "mod/art/licenses/BALLOON-BURST-CC0.txt",
+  "scope": {
+    "audioRole": "game_sfx",
+    "ambienceMixedIn": false,
+    "narrationMixedIn": false,
+    "brandVoiceOrPronunciationChanged": false,
+    "subtitles": "Not applicable: standalone non-verbal effects; no dialogue or subtitle changes.",
+    "godotLaunched": false,
+    "codeChanged": false,
+    "godotImportSidecarsChanged": false,
+    "runtimeMixTested": false,
+    "subjectiveListeningVerified": false,
+    "newBalloonAssetWiredByThisTask": false,
+    "limitation": "File-level validation only. No Godot launch, playback/auditory acceptance or runtime overlap test. Existing balloon-pop.wav, balloon-pop-alt.wav and bubble assets left untouched. Another worker must wire the new balloon-burst.wav in game code."
+  },
+  "validationReport": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/validation.json",
+  "whisperDiagnostic": {
+    "checkedAtUtc": "2026-11-27T20:58:38.454689+00:00",
+    "tool": "whisper.cpp b5454 / multilingual base Q5_1",
+    "languageRequested": "tr",
+    "assets": [
+      {
+        "file": "shot-light.wav",
+        "exitCode": 0,
+        "rawText": [],
+        "report": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/shot-light-whisper.json"
+      },
+      {
+        "file": "shot-heavy.wav",
+        "exitCode": 0,
+        "rawText": [
+          " [...müzik çalıyor...]"
+        ],
+        "report": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/shot-heavy-whisper.json"
+      },
+      {
+        "file": "shot-orb.wav",
+        "exitCode": 0,
+        "rawText": [
+          " [...müzik çalıyor...]"
+        ],
+        "report": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/shot-orb-whisper.json"
+      },
+      {
+        "file": "balloon-burst.wav",
+        "exitCode": 0,
+        "rawText": [
+          " [...müzik çalıyor...]"
+        ],
+        "report": "outputs/balloon-house-preview-20261127/audio-source/recorded-refresh/balloon-burst-whisper.json"
+      }
+    ],
+    "interpretation": "Diagnostic only: short non-speech SFX can produce hallucinated words/music cues or empty output. This is not proof of speech absence or subtitle alignment. No dialogue/subtitle content exists by design."
+  },
+  "rapidRetriggerDiagnostic": {
+    "method": "Offline floating-point addition of 20 identical single-shot retriggers, no limiter or normalization; diagnostic only, not engine playback. Rates are stress examples, not measured game rates.",
+    "cases": [
+      {
+        "file": "shot-light.wav",
+        "retriggerHz": 20,
+        "shotCount": 20,
+        "samplePeakDbfs": -7.134514,
+        "samplesAtOrAboveFullScale": 0
+      },
+      {
+        "file": "shot-heavy.wav",
+        "retriggerHz": 12,
+        "shotCount": 20,
+        "samplePeakDbfs": -6.806304,
+        "samplesAtOrAboveFullScale": 0
+      },
+      {
+        "file": "shot-orb.wav",
+        "retriggerHz": 8,
+        "shotCount": 20,
+        "samplePeakDbfs": -6.96738,
+        "samplesAtOrAboveFullScale": 0
+      }
+    ]
+  }
+}

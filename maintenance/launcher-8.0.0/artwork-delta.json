@@ -1,0 +1,20 @@
+{
+  "base": "launcher-7.0.40/assets-baseline.json",
+  "assets": [
+    {
+      "path": "renderer/assets/game-covers/lazer-kopru.webp",
+      "bytes": 247174,
+      "sha256": "18d5ada9b202555d030fdb32175bfdb8aeadf4875bc820e6db6e294ae783ebe9"
+    },
+    {
+      "path": "renderer/assets/game-covers/yukari-bak.webp",
+      "bytes": 260046,
+      "sha256": "b16bab8368c0449f1d786c4323dc5e2af73eb1998024b0859c60dbafc74363a1"
+    },
+    {
+      "path": "renderer/assets/gift-guides/yukari-bak.png",
+      "bytes": 2052440,
+      "sha256": "081e8f0cd41cbf237684fd7807b1504090e8f8c1710ac4517b53040abe1da2f8"
+    }
+  ]
+}

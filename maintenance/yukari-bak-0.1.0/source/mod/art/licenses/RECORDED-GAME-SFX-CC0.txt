@@ -1,0 +1,43 @@
+Balloon House recorded sound effects
+
+shot-light.wav, shot-heavy.wav, shot-orb.wav (soft pneumatic redesign, 2026-11-28)
+Airsoft Shooting a can (gun pov) - NT5 Split mono, by Sadiquecat, Freesound #842996.
+https://freesound.org/people/Sadiquecat/sounds/842996/
+License: Creative Commons CC0 1.0 Universal, linked on the creator's sound page.
+Real electric airsoft MP5 recording, Tascam FR-AV2 / Rode NT5 microphones.
+Three different transients from the right overhead microphone channel retained
+as a quiet trigger/air layer, approximately -28 dBFS peak in the final designs.
+Adapted from the public HQ MP3 preview; the original WAV was not downloaded.
+Recording band-limited to 180-1800 Hz, notched at 720 and 1500 Hz, given a soft
+2.5 ms attack and gated to 30 / 36 / 42 ms to suppress motor/can/room character.
+Dominant new layers are seeded filtered-noise air and a short damped, fixed-
+frequency low thump (185 / 145 / 115 Hz). These are designed layered effects,
+not unaltered recordings of a pneumatic launcher. All layers have a 1600 Hz
+low-pass ceiling. Final files: 90 / 120 / 170 ms, 16 ms tail fades, zero endpoints,
+mono 44.1 kHz PCM16, approximately -9 dBFS peak. No pitch sweep, reverb, delay,
+firearm-bang layer or queued multi-shot burst. Source includes a can target and
+room sound; filtering/gating does not constitute isolated-stem separation.
+The previous Joseph SARDIN / generated-noise shot files have been replaced.
+The new procedural layers are original to this redesign, released as CC0.
+Rebuild and inline measurement checks: tools/generate-balloon-pneumatic-shots.py
+Offline 55 ms retrigger mixing passed; subjective listening and engine integration
+remain for the user. No Godot launch was performed for this redesign.
+Processing, source/file hashes, license evidence and limits:
+mod/art/WEAPON-SOUND-SOURCES.json
+
+balloon-burst.wav (new independent asset)
+balloon_pop_01.flac by carlSablowEdwards, Freesound #76801, CC0 1.0.
+https://freesound.org/people/carlSablowEdwards/sounds/76801/
+See BALLOON-BURST-CC0.txt and mod/art/BALLOON-BURST-SOURCE.json.
+
+balloon-pop-alt.wav
+Balloon Pop / Christmas cracker / Confetti Cannon (458398) by Breviceps, Freesound.
+https://freesound.org/people/Breviceps/sounds/458398/
+Recorded on a Zoom H2n. Adapted from Freesound's public HQ MP3 preview with a
+mono fold-down, high-pass filter, tail trim, fades and gain adjustment.
+
+All recordings credited here carry Creative Commons CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+Attribution is optional; these credits preserve provenance.
+No Yaratik Arena audio was copied: no separate reuse license for its embedded
+Steam demo audio was found in the inspected package/provenance records.

@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120101,
-  "publishedAt": "2026-12-01T16:17:36.488896Z",
+  "revision": 2026120201,
+  "publishedAt": "2026-12-02T16:54:40.893399Z",
   "games": [
+    {
+      "id": "yukari-bak",
+      "title": "Yukarı Bak",
+      "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+      "version": "0.1.0",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yukari-bak-0.1.0/yukari-bak-0.1.0-win-x64.zip",
+      "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b",
+      "bytes": 138470196,
+      "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+      "resources": []
+    },
+    {
+      "id": "lazer-kopru",
+      "title": "Lazer Köprü",
+      "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+      "version": "0.1.0",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.0/lazer-kopru-0.1.0-win-x64.zip",
+      "sha256": "f808c51ae4047a66991a4327d9f1497e97081a99c49200b4cab5dd95e7bf7fb8",
+      "bytes": 111725849,
+      "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
+      "resources": []
+    },
     {
       "id": "ring",
       "title": "Ring",
@@ -2685,5 +2707,12 @@
       "sha256": "ff5df505b281f88366a7883624deefaf9fbec8be6347c59bf6b9fedd6bcd9a90",
       "bytes": 6953364
     }
-  ]
+  ],
+  "launcher": {
+    "version": "8.0.0",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.0/TikMnG-Setup-8.0.0.exe",
+    "changelog": "Yukarı Bak ve Lazer Köprü oyunları eklendi. Web ve TikMnG oyunları ayrıldı. Yukarı Bak hazır hediye görseli, kayıtlı standart eylemler ve düzenlenebilir WIN hedefi/toplamı içerir.",
+    "bytes": 303797036,
+    "sha256": "51c5f09ffa5d256e82551060a7e7e8a5fe94e3b6d795d369ba470cf736e3a428"
+  }
 }

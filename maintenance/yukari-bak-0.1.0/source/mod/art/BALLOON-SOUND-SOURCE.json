@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "asset": "mod/art/balloon-pop.wav",
+  "purpose": "Recorded balloon burst for local Balloon House game SFX",
+  "updatedAtUtc": "2026-11-27T18:05:11.116746+00:00",
+  "sourceType": "real_recording_from_lossless_redistribution",
+  "sourceUrl": "https://opengameart.org/content/balloon-sounds",
+  "downloadUrl": "https://opengameart.org/sites/default/files/balloon_pop.flac",
+  "sourceFile": "balloon_pop.flac",
+  "sourceSha256": "4f15708bd01e1e20a92055381c1fc66d179f222d90f6963aee016ae1062f7f29",
+  "sourceBytes": 22390,
+  "sourceArchive": "outputs/balloon-house-preview-20261127/audio-source/balloon_pop.flac",
+  "sourceDownloadHttpStatus": 200,
+  "sourceAudio": {
+    "codec": "flac",
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "bitsPerSample": 16,
+    "frames": 24126,
+    "durationSeconds": 0.5470748299319728,
+    "samplePeakDbfs": -6.000478
+  },
+  "originalRecording": {
+    "title": "Balloon-Burst-05.wav",
+    "author": "Gniffelbaf",
+    "url": "https://freesound.org/people/Gniffelbaf/sounds/82119/",
+    "publishedDate": "2009-10-22",
+    "recordingDeviceReportedByUploader": "Zoom H4",
+    "description": "Uploader describes a balloon popping recorded with a Zoom H4.",
+    "balloonMaterial": "Not specified by uploader; do not claim independently verified latex material.",
+    "downloaded": false,
+    "sha256": null,
+    "downloadLimit": "The upstream original download requires sign-in. No sign-in was attempted. The hashed source is the openly downloadable OpenGameArt FLAC edit, not the un-downloaded original WAV."
+  },
+  "redistribution": {
+    "title": "Balloon Sounds",
+    "author": "AntumDeluge",
+    "publishedDate": "2021-11-17",
+    "url": "https://opengameart.org/content/balloon-sounds",
+    "canonicalUrl": "https://opengameart.org/node/132360",
+    "upstreamRelationship": "The redistribution explicitly links Balloon pop to Gniffelbaf Freesound #82119. This relationship is documented by the uploader; binary identity to the upstream WAV was not independently checked.",
+    "upstreamEditsReported": "Trim and normalize maximum amplitude to -6 dB."
+  },
+  "license": {
+    "spdxId": "CC0-1.0",
+    "name": "Creative Commons Zero 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "legalCodeUrl": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "primarySourcePagesChecked": [
+      "https://freesound.org/people/Gniffelbaf/sounds/82119/",
+      "https://opengameart.org/content/balloon-sounds"
+    ],
+    "verification": "Both the original creator page and the redistribution page link to CC0. Their saved HTML snapshots and hashes are listed in evidence.",
+    "attributionRequired": false,
+    "courtesyAttribution": "Balloon-Burst-05.wav by Gniffelbaf (Freesound #82119), edited by AntumDeluge as balloon_pop.flac (OpenGameArt, Balloon Sounds). CC0 1.0. Additional trim, high-pass, fades and level adjustment for Balloon House.",
+    "projectNotice": "mod/art/licenses/BALLOON-POP-CC0.txt",
+    "limits": "CC0 waives copyright and related rights to the extent legally possible; it supplies no warranty and conveys no author endorsement. License verification records the primary pages, not an independent authorship investigation."
+  },
+  "evidence": [
+    {
+      "url": "https://opengameart.org/content/balloon-sounds",
+      "archivedFile": "outputs/balloon-house-preview-20261127/audio-source/opengameart-balloon-sounds.html",
+      "sha256": "b467266069330bc4e6a871fda439deaf13e59242344efb48ccf5d039354a08dc",
+      "retrievedAtUtc": "2026-11-27T18:01:13.075495+00:00",
+      "httpStatus": 200
+    },
+    {
+      "url": "https://freesound.org/people/Gniffelbaf/sounds/82119/",
+      "archivedFile": "outputs/balloon-house-preview-20261127/audio-source/freesound-82119.html",
+      "sha256": "a345d0fab0d742b2350a6ce3b10fd902af035d3e594e7ba6984a3b6b27c7952a",
+      "retrievedAtUtc": "2026-11-27T18:01:13.740046+00:00",
+      "httpStatus": 200
+    },
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "archivedFile": "outputs/balloon-house-preview-20261127/audio-source/cc0-deed.html",
+      "sha256": "b7b54600914107f3eb5601b61168a827e21fda05a369eee41b85fb95346df318",
+      "retrievedAtUtc": "2026-11-27T18:01:14.129126+00:00",
+      "httpStatus": 200
+    }
+  ],
+  "processing": {
+    "tool": "FFmpeg 9.0.1-full_build-www.gyan.dev",
+    "filter": "highpass=f=65:p=2,atrim=start_sample=130:end_sample=19534,asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.0005,afade=t=out:st=0.410:d=0.030",
+    "linearGainDb": 1.5362773274321961,
+    "samplePeakTargetDbfs": -3.5,
+    "trimSourceStartSampleInclusive": 130,
+    "trimSourceEndSampleExclusive": 19534,
+    "trimSourceStartSeconds": 0.0029478458049886623,
+    "trimSourceEndSeconds": 0.44294784580498864,
+    "fadeInSeconds": 0.0005,
+    "fadeOutStartSeconds": 0.41,
+    "fadeOutDurationSeconds": 0.03,
+    "highpassHz": 65,
+    "highpassPoles": 2,
+    "notes": "Keep the recorded attack and natural decaying tail. Remove approximately 3 ms of pre-attack noise and the quiet end. Gentle high-pass removes rumble; endpoint fades prevent cut clicks. No generated layers, pitch/time changes, limiter or compression.",
+    "replacedProceduralSha256": "4aff5d4641c066e6b8ebfb094902fe1701490aa13a6acfd9961de808e92138e9",
+    "previousAssetBackup": "outputs/balloon-house-preview-20261127/audio-source/balloon-pop-procedural-before.wav"
+  },
+  "outputSha256": "d5441024185ef28a3ba3f78dcd52cfbd94c92dd318ad1b161c6129ecbf8560fa",
+  "outputBytes": 38886,
+  "validation": {
+    "durationSeconds": 0.44,
+    "frames": 19404,
+    "codec": "pcm_s16le",
+    "sampleRateHz": 44100,
+    "channels": 1,
+    "bitsPerSample": 16,
+    "samplePeakDbfs": -3.49972,
+    "oversampledPeakDbfs8xEstimate": -3.491738,
+    "rmsDbfs": -16.355076,
+    "dcOffset": 1.013e-05,
+    "fullScaleClippedSamples": 0,
+    "samplesAtOrAboveMinus0Point1Dbfs": 0,
+    "finiteDecodedSamples": true,
+    "firstSample": 0,
+    "lastSample": 0,
+    "last30msRmsDbfs": -49.893278,
+    "fft": {
+      "method": "65536-point Hann-windowed real FFT on decoded PCM; power-based bands",
+      "centroidHz": 708.512,
+      "spectralFlatness": 0.001974383,
+      "bandEnergyPercent": {
+        "0-65Hz": 0.333917,
+        "65-200Hz": 2.002586,
+        "200-1000Hz": 84.91164,
+        "1000-4000Hz": 11.757393,
+        "4000-10000Hz": 0.905736,
+        "10000-22050Hz": 0.088726
+      }
+    },
+    "ffmpegDecodeExitCode": 0,
+    "ffmpegDecodeErrors": "",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "pcm_s16le",
+          "sample_rate": "44100",
+          "channels": 1,
+          "bits_per_sample": 16,
+          "duration": "0.440000"
+        }
+      ],
+      "format": {
+        "duration": "0.440000",
+        "size": "38886"
+      }
+    }
+  },
+  "speechAndChannels": {
+    "audioRole": "game_sfx",
+    "narrationPresentByDesign": false,
+    "ambienceMixedIn": false,
+    "narrationMixedIn": false,
+    "gameBusRoutingChanged": false,
+    "brandVoiceOrPronunciationChange": false,
+    "subtitles": "Not applicable to this standalone non-verbal SFX; no subtitle file created or changed.",
+    "whisperDiagnostic": {
+      "tool": "whisper.cpp b5454 / multilingual base Q5_1",
+      "languageRequested": "tr",
+      "exitCode": 0,
+      "rawText": [
+        "[MÜZİK ÇALIYOR]"
+      ],
+      "result": "inconclusive_non_speech_hallucination",
+      "interpretation": "The model emitted a bracketed music cue with a padded 30-second segment for a 0.44-second effect. This is not a verified transcript, music identification, subtitle alignment or proof of speech absence.",
+      "report": "outputs/balloon-house-preview-20261127/audio-source/whisper-nonspeech-check.json"
+    }
+  },
+  "scope": {
+    "prototypeOnly": true,
+    "externallyPublished": false,
+    "godotStartedByThisTask": false,
+    "gameRuntimeListeningTested": false,
+    "settingsChanged": false,
+    "codeOrUiChanged": false,
+    "godotImportSidecarModifiedByThisTask": false,
+    "limitation": "File-level decoding, PCM format, peaks and FFT were checked. Godot import, in-game mixing, overlap loudness and subjective listening were not tested during the other agent UI session."
+  }
+}

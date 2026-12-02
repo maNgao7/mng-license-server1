@@ -1,0 +1,14 @@
+Mixkit Sound Effects Free License
+https://mixkit.co/license/modal/sfxFree/
+Checked 30 November 2026.
+
+User-selected sources:
+- Dry pop up notification alert, Mixkit item 2356.
+- Hard pop click, Mixkit item 2364.
+
+These adapted audio assets are incorporated into the Yukarı Bak game end product.
+They are not CC0. Do not redistribute the original clips as standalone stock,
+in a tool/template, or with source files. Keep original supplied recordings in
+private local source storage. Refer to the linked full license and terms.
+
+Game derivatives and input hashes are recorded in SELECTED-AUDIO-SOURCES.json.

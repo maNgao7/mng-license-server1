@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "author": "TikMnG original procedural contact layout",
+  "visibleCapacity": 20000,
+  "layoutCapacity": 40000,
+  "logicalCapacity": 1000000,
+  "packingSeed": 746193,
+  "layoutFloatFormat": "little-endian float32 x,y,z,radius",
+  "contactFormat": "little-endian int32 slot pairs",
+  "generation": [
+    "python tools/make-bunch-layout.py --count 40000",
+    "python tools/make-balloon-contacts.py"
+  ],
+  "toolsAreBuildTimeOnly": true,
+  "files": [
+    {
+      "path": "tools/make-bunch-layout.py",
+      "bytes": 2490,
+      "sha256": "f6613f640c04ffaa895e14ee3310f9fcd4359ccf7f152063a7eb74a72c866004"
+    },
+    {
+      "path": "tools/make-balloon-contacts.py",
+      "bytes": 774,
+      "sha256": "5aae7ca56fd2e6a8334b22cae130a5b3e058ba438ce9beef698c4fae98a95e8b"
+    },
+    {
+      "path": "mod/art/bunch-layout.bin",
+      "bytes": 640000,
+      "sha256": "fcbd22677ef771b5932990a5200316a6b57924cada55dd3f2e60457d1e6f9e59"
+    },
+    {
+      "path": "mod/art/bunch-contacts.bin",
+      "bytes": 857048,
+      "sha256": "35debfeb7f46b1b07db8a51fc6e7090c2c6d20c21a040810b7c7152670e9e219"
+    }
+  ]
+}

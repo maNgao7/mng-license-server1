@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "Godot_import_or_run": false,
+  "assets": [
+    {
+      "file": "mod\\art\\blasters\\blaster-0.glb",
+      "passed": true,
+      "sha256": "5621c0bc1fa6dda7bee40f588339923b69d0f42b22649cc66d9d507293b94011",
+      "triangles": 29328,
+      "materials": 12,
+      "surfaces": 16,
+      "rig_pivots_unchanged": 3,
+      "finite_unit_normals": 15999,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    },
+    {
+      "file": "mod\\art\\blasters\\blaster-1.glb",
+      "passed": true,
+      "sha256": "520976d91d3a25968552c794c4b018237e1092fe05a79768cf9c06c982103db0",
+      "triangles": 34488,
+      "materials": 11,
+      "surfaces": 14,
+      "rig_pivots_unchanged": 3,
+      "finite_unit_normals": 18653,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    },
+    {
+      "file": "mod\\art\\blasters\\blaster-2.glb",
+      "passed": true,
+      "sha256": "c22ddce065020f9aca509eea2d5ed4e0620cdda74a42ff1fdb68d3ac06326568",
+      "triangles": 44692,
+      "materials": 11,
+      "surfaces": 14,
+      "rig_pivots_unchanged": 3,
+      "finite_unit_normals": 24444,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    },
+    {
+      "file": "mod\\art\\blasters\\blaster-3.glb",
+      "passed": true,
+      "sha256": "273bb15d212b0a42701fa8c0aad08eb6452a35ddd045f21093d70418c942d3cf",
+      "triangles": 36660,
+      "materials": 11,
+      "surfaces": 13,
+      "rig_pivots_unchanged": 3,
+      "finite_unit_normals": 19817,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    },
+    {
+      "file": "mod\\art\\blasters\\blaster-4.glb",
+      "passed": true,
+      "sha256": "769bee7597d1621f179a51520f4db7b5db345559bb7e17361401308f82005ba6",
+      "triangles": 45420,
+      "materials": 11,
+      "surfaces": 17,
+      "rig_pivots_unchanged": 4,
+      "finite_unit_normals": 25258,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    },
+    {
+      "file": "mod\\art\\elder\\elder_neighbor.glb",
+      "passed": true,
+      "sha256": "5646cda980a0ef3c82b8b94fdc3ce3880449c3efd7e6134ed57e5802e6a6faa9",
+      "triangles": 71538,
+      "materials": 3,
+      "surfaces": 23,
+      "rig_pivots_unchanged": 21,
+      "finite_unit_normals": 36249,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    },
+    {
+      "file": "mod\\art\\elder\\waiting_spouse.glb",
+      "passed": true,
+      "sha256": "42360c3174177c36f4289e2bc8efa047e20b2cd90d91eeb76f202658a4d8e799",
+      "triangles": 59860,
+      "materials": 3,
+      "surfaces": 14,
+      "rig_pivots_unchanged": 12,
+      "finite_unit_normals": 30228,
+      "degenerate_triangles": 0,
+      "dependency_free_GL_Compatibility": true
+    }
+  ]
+}

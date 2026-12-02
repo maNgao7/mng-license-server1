@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "seeded jittered FCC with smooth angular radial lobes, shears, differential twist, oblique rotation and exact envelope rejection",
+  "asset": "mod/art/bunch-layout-1m.bin",
+  "format": "1000000 little-endian float32 (x,y,z,scale) records, 16 bytes each; unit-radius coordinates",
+  "capacity": 1000000,
+  "byteLength": 16000000,
+  "sha256": "e133420c22a3e79b1c8bb1ae57fde9e5ec51b368543da48e148b5336603dc633",
+  "generator": "tools/make-dense-layout.py",
+  "generatorSha256": "da61e5a6c69fb1fff41bb8d2a29cad1efeb07f0ff68876114e467f176bc17834",
+  "originalPrefix": {
+    "asset": "mod/art/bunch-layout.bin",
+    "count": 40000,
+    "sha256": "fcbd22677ef771b5932990a5200316a6b57924cada55dd3f2e60457d1e6f9e59",
+    "byteIdentical": true
+  },
+  "parameters": {
+    "seed": 8214609,
+    "randomGenerator": "NumPy PCG64",
+    "fccNearestSpacing": 3.25,
+    "jitterMaximumVectorLength": 1.1,
+    "newScaleRange": [
+      0.8,
+      1.1
+    ],
+    "newMinimumClearance": 0.08
+  },
+  "dependencies": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "source": "Original local procedural coordinates; no downloaded models or recordings",
+  "growth": {
+    "candidateRadius": 240.0,
+    "boundaryRejectedCandidates": 13835,
+    "mutualRejectedCandidates": 492263,
+    "acceptedCandidates": 1880211,
+    "lastGrowthRadius": 190.8666091803383,
+    "growthRadiiMonotone": true,
+    "growthOrder": "stable increasing undeformed radius, before smooth lobe warp and jitter"
+  },
+  "validation": {
+    "allFinite": true,
+    "prefixByteIdentical": true,
+    "prefixCount": 40000,
+    "newCount": 960000,
+    "noInterpenetration": true,
+    "clearanceUnits": "unit-radius coordinates before Godot RADIUS=0.56 and Y elongation",
+    "minimumSurfaceClearance": 0.0010024113469357943,
+    "prefixMinimumSurfaceClearance": 0.0010024113469357943,
+    "newMinimumSurfaceClearance": 0.08000064405302965,
+    "newToOriginalMinimumSurfaceClearance": 0.08001754862257293,
+    "prefixNearestCenterDistance": 1.7436621491807835,
+    "newNearestCenterDistance": 1.6916747761038335,
+    "newScaleRange": [
+      0.8000003099441528,
+      1.0999999046325684
+    ],
+    "newScaleQuantiles": [
+      0.813870307803154,
+      0.9428508579730988,
+      1.083329451084137
+    ],
+    "normalizedBounds": [
+      [
+        -187.3246612548828,
+        -187.14878845214844,
+        -184.30178833007812
+      ],
+      [
+        192.8716583251953,
+        193.28086853027344,
+        183.17156982421875
+      ]
+    ],
+    "silhouetteByCount": {
+      "100000": {
+        "angularBins": 256,
+        "occupiedAngularBins": 256,
+        "minimumDirectionalExtent": 73.1204833984375,
+        "maximumDirectionalExtent": 84.63736724853516,
+        "directionalExtentRatio": 1.157505575932007,
+        "directionalExtentCoefficientOfVariation": 0.03646451246767182,
+        "bestFitEllipsoidRelativeRmsResidual": 0.022279111973330698,
+        "bestFitEllipsoidRelativeResidualRange": [
+          -0.05603833289560156,
+          0.05239615875411646
+        ]
+      },
+      "500000": {
+        "angularBins": 256,
+        "occupiedAngularBins": 256,
+        "minimumDirectionalExtent": 130.72479248046875,
+        "maximumDirectionalExtent": 165.9993896484375,
+        "directionalExtentRatio": 1.2698386166743316,
+        "directionalExtentCoefficientOfVariation": 0.0561635049256069,
+        "bestFitEllipsoidRelativeRmsResidual": 0.04863428966599246,
+        "bestFitEllipsoidRelativeResidualRange": [
+          -0.13711263987945566,
+          0.08043209668438021
+        ]
+      },
+      "1000000": {
+        "angularBins": 256,
+        "occupiedAngularBins": 256,
+        "minimumDirectionalExtent": 167.98191833496094,
+        "maximumDirectionalExtent": 213.1803436279297,
+        "directionalExtentRatio": 1.2690672052145622,
+        "directionalExtentCoefficientOfVariation": 0.05351302591182105,
+        "bestFitEllipsoidRelativeRmsResidual": 0.04703474582649737,
+        "bestFitEllipsoidRelativeResidualRange": [
+          -0.1360132113556274,
+          0.07665804358458356
+        ]
+      }
+    },
+    "proof": "cKDTree nearest-center upper bound plus all radius-aware possible closer pairs; all new-new and original-new pairs covered"
+  },
+  "rebuildCommand": "python tools/make-dense-layout.py",
+  "verificationCommand": "python tools/make-dense-layout.py --check --reproduce",
+  "scope": "Offline packing only; cloud/shader integration and GPU visual validation belong to main"
+}

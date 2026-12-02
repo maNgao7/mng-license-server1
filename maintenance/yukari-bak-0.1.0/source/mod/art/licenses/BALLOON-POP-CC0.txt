@@ -1,0 +1,16 @@
+Balloon House - recorded balloon pop
+
+Balloon-Burst-05.wav by Gniffelbaf (Freesound #82119), edited by AntumDeluge as balloon_pop.flac (OpenGameArt, Balloon Sounds). CC0 1.0. Additional trim, high-pass, fades and level adjustment for Balloon House.
+
+Original creator page: https://freesound.org/people/Gniffelbaf/sounds/82119/
+Lossless redistribution: https://opengameart.org/content/balloon-sounds
+Downloaded FLAC: https://opengameart.org/sites/default/files/balloon_pop.flac
+License: CC0 1.0 Universal (CC0-1.0)
+License deed: https://creativecommons.org/publicdomain/zero/1.0/
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Attribution is optional under CC0; this notice preserves provenance.
+The delivered WAV is adapted from the openly downloadable AntumDeluge FLAC edit.
+The original Freesound WAV was not downloaded; no sign-in was performed.
+No author endorsement is implied. The license supplies no warranty.
+See ../BALLOON-SOUND-SOURCE.json for source/output SHA-256, edits and validation.

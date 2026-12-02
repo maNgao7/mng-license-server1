@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "active_model_count": 10,
+  "generator": "tools/model-blasters.py --refine-current",
+  "generator_sha256": "0cc4f7af7b39c91195318c629fd46487d3bdf1277335ed44a1335c76f58e22d5",
+  "tool": "Blender 4.5.16 LTS",
+  "third_party_assets": [],
+  "authorship": "Original project-authored meshes; no external model or dependency added",
+  "licensing": "Existing original art retained; Blender GPL tooling does not add third-party model content",
+  "changes": "Continuous slimmer grip skins; fewer rounded cups; tapered vented rocket breeches; compact M249 belt box; common satin palette",
+  "contract": "Original GLB node arrays, scenes, mesh references and all transforms preserved exactly",
+  "runtime_changes": false,
+  "native_preview": false,
+  "gpu_profile": false,
+  "live_test": false,
+  "validation": "CPU geometry/GLB contract and budgets only; main owns in-game/video capture and release gate"
+}

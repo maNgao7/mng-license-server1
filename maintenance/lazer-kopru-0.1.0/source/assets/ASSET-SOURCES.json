@@ -1,0 +1,26 @@
+{
+  "background": {
+    "file": "bridge-reference-v2.webp",
+    "method": "Built-in image_gen edit",
+    "source": "User reference WhatsApp Image 2026-11-29 at 7.35.19 PM.jpeg",
+    "prompt": "Preserve the actual photographic bridge, waterfront and water. Remove previous green text, hearts, beams and watermark. Extend naturally to 9:16 without stretching. Keep clean concrete fascia for runtime laser projection. No text, logos, lasers or UI in the plate."
+  },
+  "engine": {
+    "source": "D:/TikMnG-GitHub-Araclari/three-r170",
+    "version": "r170",
+    "license": "MIT",
+    "runtimeDependency": true
+  },
+  "font": {
+    "family": "Noto Sans Regular",
+    "source": "D:/TikMnG-GitHub-Araclari/sharp-source/test/fixtures/NotoSans-Regular.ttf",
+    "license": "SIL OFL 1.1",
+    "licenseURL": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/OFL.txt"
+  },
+  "developmentTools": [
+    "Existing local fontkit for glyph outline extraction",
+    "Existing local sharp for WebP encoding",
+    "Existing FFmpeg/FFprobe for reference frames",
+    "Existing Playwright and Electron for isolated tests"
+  ]
+}

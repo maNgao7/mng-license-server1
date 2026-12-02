@@ -13,6 +13,7 @@ export const MAX_UPLOAD_BYTES = 100 * 1024 * 1024;
 const MAX_CATALOG_BYTES = 2 * 1024 * 1024;
 const ASSET = /^\/content-assets\/([a-f0-9]{64})\.(mp4|webm)$/;
 const defaults = JSON.parse(fs.readFileSync(new URL("./content-defaults.json", import.meta.url), "utf8"));
+const twoGames742Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-two-games-8.0.0.json", import.meta.url), "utf8"));
 const widgets740Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-widgets-7.0.40.json", import.meta.url), "utf8"));
 const legacyDefaults = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-6.5.17.json", import.meta.url), "utf8"));
 const releasedDefaults = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-7.0.1.json", import.meta.url), "utf8"));
@@ -276,7 +277,8 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
         atomicWrite(stateFile, JSON.stringify(state));
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
-    const upgraded = upgradedBootstrapState(state, catalogShape(widgets740Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+    const upgraded = upgradedBootstrapState(state, catalogShape(twoGames742Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(widgets740Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileContest040Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileDuel059Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(fetih016Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })

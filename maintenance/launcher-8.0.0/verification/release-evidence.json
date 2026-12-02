@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "version": "8.0.0",
+  "checkedAt": "2026-12-02T17:02:59.380128+00:00",
+  "artifacts": [
+    {
+      "name": "yukari-bak-0.1.0-win-x64.zip",
+      "bytes": 138470196,
+      "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b"
+    },
+    {
+      "name": "lazer-kopru-0.1.0-win-x64.zip",
+      "bytes": 111725849,
+      "sha256": "f808c51ae4047a66991a4327d9f1497e97081a99c49200b4cab5dd95e7bf7fb8"
+    },
+    {
+      "name": "TikMnG-8.0.0-Portable.exe",
+      "bytes": 303618482,
+      "sha256": "de23113e5decda4a887c965fc80b4ee77976a846ba113c1daa68d6d437c14deb"
+    },
+    {
+      "name": "TikMnG-Setup-8.0.0.exe",
+      "bytes": 303797036,
+      "sha256": "51c5f09ffa5d256e82551060a7e7e8a5fe94e3b6d795d369ba470cf736e3a428"
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 550,
+      "sha256": "a9f46e0ed4ed10948fdb0456ea79f895cb3754545e89e877579c144a3408733c"
+    },
+    {
+      "name": "TikMnG-Setup-8.0.0.exe.blockmap",
+      "bytes": 314653,
+      "sha256": "84b2a5d1836eb12250e9aa904d2f06255d4f155d5e9cf17982f713eee40eea43"
+    }
+  ],
+  "checks": {
+    "launcher": {
+      "passed": 550,
+      "failed": 0
+    },
+    "yukariGodotReleaseGate": "passed",
+    "yukariPackControls": "passed",
+    "laserPortableGate": "passed",
+    "packagedLauncherNativeLaunch": "passed",
+    "personalRecordsUnchanged": true,
+    "actualLiveGiftDelivered": false,
+    "failingRemoteComputerTested": false,
+    "serverReleaseGate": {
+      "passed": true,
+      "skipped": 6
+    }
+  }
+}

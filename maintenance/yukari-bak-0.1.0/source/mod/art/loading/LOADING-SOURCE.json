@@ -1,0 +1,9 @@
+{
+  "asset": "yukari-bak-loading.png",
+  "tool": "built-in image_gen",
+  "type": "generated original narrative loading art",
+  "reference": "qa/preview.png (existing house and palette reference)",
+  "promptSummary": "Landscape cinematic stylized 3D. Elderly man in dark green cardigan with cap and cane in garden below, looking up to his wife inside upper window of a mint/coral timber house flying on colorful balloons; white picket fence and cozy neighborhood; open teal sky on upper left for separately typeset title; no generated text.",
+  "generatedFile": "exec-8abbc931-f7bf-42ff-a055-968a9b350d61.png",
+  "integration": "project boot image and mod/loading_screen.gd; title/status rendered by Godot"
+}

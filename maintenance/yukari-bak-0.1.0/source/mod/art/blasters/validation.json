@@ -1,0 +1,668 @@
+{
+  "passed": true,
+  "active_model_count": 5,
+  "active_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "models": [
+    {
+      "tier": 0,
+      "name": "Hava Tabancas\u0131",
+      "file": "blaster-0.glb",
+      "sha256": "5621c0bc1fa6dda7bee40f588339923b69d0f42b22649cc66d9d507293b94011",
+      "bytes": 700344,
+      "mesh_nodes": 4,
+      "material_surfaces": 16,
+      "triangles": 29328,
+      "materials": [
+        "Tier 1 satin house enamel",
+        "Warm ivory enamel",
+        "Slate blue recessed enamel",
+        "Jade ceramic marble",
+        "Brushed champagne brass",
+        "Oiled walnut",
+        "Walnut inset",
+        "Deep air passage",
+        "Signal red missile nose",
+        "Living tangerine octopus skin",
+        "Golden peach suction cups",
+        "Recessed feed inspection window - alpha blend"
+      ],
+      "solid_marbles": 6,
+      "transparent_materials": 1,
+      "bounds_godot": {
+        "min": [
+          -0.325271,
+          -0.521238,
+          -0.7664
+        ],
+        "max": [
+          0.24626,
+          0.2916,
+          0.465885
+        ]
+      },
+      "muzzle_godot": [
+        0.0,
+        0.1473,
+        -0.7664
+      ],
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            -0.06093749776482582,
+            -0.21897241473197937,
+            0.09000039100646973
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.036224640905857086,
+            -0.007759518921375275
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      },
+      "degenerate_triangles": 0,
+      "mesh_root_identity": true,
+      "baked_scale": 0.78,
+      "baked_shift": [
+        0,
+        0.12,
+        -0.08
+      ],
+      "launch_geometry_aligned": true,
+      "launch_geometry": "open bore centre",
+      "forward_godot": [
+        0,
+        0,
+        -1
+      ],
+      "weapon_screen_area_change_percent": 0.0,
+      "viewmodel_1280x720_fov60": {
+        "min": [
+          0.62364,
+          0.63956
+        ],
+        "max": [
+          0.80898,
+          1.20834
+        ],
+        "screen_box_fraction": 0.10542
+      },
+      "weapon_only_frame": {
+        "min": [
+          0.62364,
+          0.63956
+        ],
+        "max": [
+          0.74087,
+          1.00139
+        ],
+        "screen_box_fraction": 0.04241
+      },
+      "tentacle_bases_exit_bottom": true,
+      "sway_extremes_checked": 8,
+      "appendage_type": "orange_octopus_tentacles",
+      "tentacle_pose": "pistol grip double curl",
+      "design_checks": {
+        "authored_open_tubes": 2,
+        "grip_and_trigger_guard": true,
+        "compact_feed_window": true,
+        "tier_silhouette": true,
+        "appendage_type": "orange_octopus_tentacles",
+        "two_curved_tapered_tentacles": true,
+        "sucker_rows_per_tentacle": 2,
+        "suction_cups": 72,
+        "concave_peach_suckers": true,
+        "human_anatomy_and_clothing_absent": true,
+        "grip_fixed_distal_tips_separate": true
+      },
+      "checks_passed": true
+    },
+    {
+      "tier": 1,
+      "name": "SMG",
+      "file": "blaster-1.glb",
+      "sha256": "520976d91d3a25968552c794c4b018237e1092fe05a79768cf9c06c982103db0",
+      "bytes": 815124,
+      "mesh_nodes": 4,
+      "material_surfaces": 14,
+      "triangles": 34488,
+      "materials": [
+        "Tier 2 satin house enamel",
+        "Warm ivory enamel",
+        "Slate blue recessed enamel",
+        "Jade ceramic marble",
+        "Brushed champagne brass",
+        "Oiled walnut",
+        "Walnut inset",
+        "Deep air passage",
+        "Living tangerine octopus skin",
+        "Golden peach suction cups",
+        "Recessed feed inspection window - alpha blend"
+      ],
+      "solid_marbles": 6,
+      "transparent_materials": 1,
+      "bounds_godot": {
+        "min": [
+          -0.377242,
+          -0.529796,
+          -0.8834
+        ],
+        "max": [
+          0.246051,
+          0.264979,
+          0.46533
+        ]
+      },
+      "muzzle_godot": [
+        0.0,
+        0.1395,
+        -0.8834
+      ],
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.027732068672776222,
+            -0.07072477787733078,
+            -0.5012454390525818
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.044024623930454254,
+            0.03904047608375549
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      },
+      "degenerate_triangles": 0,
+      "mesh_root_identity": true,
+      "baked_scale": 0.78,
+      "baked_shift": [
+        0,
+        0.12,
+        -0.08
+      ],
+      "launch_geometry_aligned": true,
+      "launch_geometry": "open bore centre",
+      "forward_godot": [
+        0,
+        0,
+        -1
+      ],
+      "weapon_screen_area_change_percent": 0.0,
+      "viewmodel_1280x720_fov60": {
+        "min": [
+          0.59814,
+          0.63986
+        ],
+        "max": [
+          0.80997,
+          1.20794
+        ],
+        "screen_box_fraction": 0.12034
+      },
+      "weapon_only_frame": {
+        "min": [
+          0.61866,
+          0.63986
+        ],
+        "max": [
+          0.7458,
+          1.02094
+        ],
+        "screen_box_fraction": 0.04845
+      },
+      "tentacle_bases_exit_bottom": true,
+      "sway_extremes_checked": 8,
+      "appendage_type": "orange_octopus_tentacles",
+      "tentacle_pose": "SMG fore-end spiral",
+      "design_checks": {
+        "authored_open_tubes": 2,
+        "grip_and_trigger_guard": true,
+        "compact_feed_window": true,
+        "tier_silhouette": true,
+        "appendage_type": "orange_octopus_tentacles",
+        "two_curved_tapered_tentacles": true,
+        "sucker_rows_per_tentacle": 2,
+        "suction_cups": 92,
+        "concave_peach_suckers": true,
+        "human_anatomy_and_clothing_absent": true,
+        "grip_fixed_distal_tips_separate": true
+      },
+      "checks_passed": true
+    },
+    {
+      "tier": 2,
+      "name": "M249 Bilye Beslemeli",
+      "file": "blaster-2.glb",
+      "sha256": "c22ddce065020f9aca509eea2d5ed4e0620cdda74a42ff1fdb68d3ac06326568",
+      "bytes": 1061428,
+      "mesh_nodes": 4,
+      "material_surfaces": 14,
+      "triangles": 44692,
+      "materials": [
+        "Tier 3 satin house enamel",
+        "Warm ivory enamel",
+        "Slate blue recessed enamel",
+        "Jade ceramic marble",
+        "Brushed champagne brass",
+        "Oiled walnut",
+        "Walnut inset",
+        "Deep air passage",
+        "Living tangerine octopus skin",
+        "Golden peach suction cups",
+        "Recessed feed inspection window - alpha blend"
+      ],
+      "solid_marbles": 6,
+      "transparent_materials": 1,
+      "bounds_godot": {
+        "min": [
+          -0.42101,
+          -0.531383,
+          -0.8756
+        ],
+        "max": [
+          0.246114,
+          0.431744,
+          0.465429
+        ]
+      },
+      "muzzle_godot": [
+        0.0,
+        0.1278,
+        -0.8756
+      ],
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.06702221930027008,
+            0.000688895583152771,
+            -0.5583999752998352
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.044024623930454254,
+            0.03124047815799713
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      },
+      "degenerate_triangles": 0,
+      "mesh_root_identity": true,
+      "baked_scale": 0.78,
+      "baked_shift": [
+        0,
+        0.12,
+        -0.08
+      ],
+      "launch_geometry_aligned": true,
+      "launch_geometry": "open bore centre",
+      "forward_godot": [
+        0,
+        0,
+        -1
+      ],
+      "weapon_screen_area_change_percent": 6.38,
+      "viewmodel_1280x720_fov60": {
+        "min": [
+          0.57322,
+          0.58646
+        ],
+        "max": [
+          0.80928,
+          1.20801
+        ],
+        "screen_box_fraction": 0.14672
+      },
+      "weapon_only_frame": {
+        "min": [
+          0.57322,
+          0.58646
+        ],
+        "max": [
+          0.77811,
+          1.01832
+        ],
+        "screen_box_fraction": 0.08848
+      },
+      "tentacle_bases_exit_bottom": true,
+      "sway_extremes_checked": 8,
+      "appendage_type": "orange_octopus_tentacles",
+      "tentacle_pose": "M249 heat-shield wrap",
+      "design_checks": {
+        "authored_open_tubes": 2,
+        "grip_and_trigger_guard": true,
+        "compact_feed_window": true,
+        "tier_silhouette": true,
+        "appendage_type": "orange_octopus_tentacles",
+        "two_curved_tapered_tentacles": true,
+        "sucker_rows_per_tentacle": 2,
+        "suction_cups": 96,
+        "concave_peach_suckers": true,
+        "human_anatomy_and_clothing_absent": true,
+        "grip_fixed_distal_tips_separate": true
+      },
+      "checks_passed": true
+    },
+    {
+      "tier": 3,
+      "name": "Pompal\u0131",
+      "file": "blaster-3.glb",
+      "sha256": "273bb15d212b0a42701fa8c0aad08eb6452a35ddd045f21093d70418c942d3cf",
+      "bytes": 865648,
+      "mesh_nodes": 4,
+      "material_surfaces": 13,
+      "triangles": 36660,
+      "materials": [
+        "Tier 4 satin house enamel",
+        "Warm ivory enamel",
+        "Slate blue recessed enamel",
+        "Jade ceramic marble",
+        "Brushed champagne brass",
+        "Oiled walnut",
+        "Walnut inset",
+        "Deep air passage",
+        "Living tangerine octopus skin",
+        "Golden peach suction cups",
+        "Recessed feed inspection window - alpha blend"
+      ],
+      "solid_marbles": 6,
+      "transparent_materials": 1,
+      "bounds_godot": {
+        "min": [
+          -0.405728,
+          -0.528852,
+          -0.9926
+        ],
+        "max": [
+          0.25038,
+          0.264979,
+          0.465429
+        ]
+      },
+      "muzzle_godot": [
+        0.1677,
+        0.1512,
+        -0.9926
+      ],
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.061672430485486984,
+            -0.06447160989046097,
+            -0.5557144284248352
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.044024623930454254,
+            0.03124047815799713
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        }
+      },
+      "degenerate_triangles": 0,
+      "mesh_root_identity": true,
+      "baked_scale": 0.78,
+      "baked_shift": [
+        0,
+        0.12,
+        -0.08
+      ],
+      "launch_geometry_aligned": true,
+      "launch_geometry": "open bore centre",
+      "forward_godot": [
+        0,
+        0,
+        -1
+      ],
+      "weapon_screen_area_change_percent": 0.0,
+      "viewmodel_1280x720_fov60": {
+        "min": [
+          0.5822,
+          0.62637
+        ],
+        "max": [
+          0.80928,
+          1.20801
+        ],
+        "screen_box_fraction": 0.13208
+      },
+      "weapon_only_frame": {
+        "min": [
+          0.5822,
+          0.62637
+        ],
+        "max": [
+          0.775,
+          1.01832
+        ],
+        "screen_box_fraction": 0.07557
+      },
+      "tentacle_bases_exit_bottom": true,
+      "sway_extremes_checked": 8,
+      "appendage_type": "orange_octopus_tentacles",
+      "tentacle_pose": "shotgun pump coil",
+      "design_checks": {
+        "authored_open_tubes": 4,
+        "grip_and_trigger_guard": true,
+        "compact_feed_window": true,
+        "tier_silhouette": true,
+        "appendage_type": "orange_octopus_tentacles",
+        "two_curved_tapered_tentacles": true,
+        "sucker_rows_per_tentacle": 2,
+        "suction_cups": 94,
+        "concave_peach_suckers": true,
+        "human_anatomy_and_clothing_absent": true,
+        "grip_fixed_distal_tips_separate": true
+      },
+      "checks_passed": true
+    },
+    {
+      "tier": 4,
+      "name": "B\u00fcy\u00fck Alt\u0131 Namlulu Minigun",
+      "file": "blaster-4.glb",
+      "sha256": "769bee7597d1621f179a51520f4db7b5db345559bb7e17361401308f82005ba6",
+      "bytes": 1093076,
+      "mesh_nodes": 5,
+      "material_surfaces": 17,
+      "triangles": 45420,
+      "materials": [
+        "Tier 5 satin house enamel",
+        "Warm ivory enamel",
+        "Slate blue recessed enamel",
+        "Jade ceramic marble",
+        "Brushed champagne brass",
+        "Oiled walnut",
+        "Walnut inset",
+        "Living tangerine octopus skin",
+        "Golden peach suction cups",
+        "Recessed feed inspection window - alpha blend",
+        "Deep air passage"
+      ],
+      "solid_marbles": 6,
+      "transparent_materials": 1,
+      "bounds_godot": {
+        "min": [
+          -0.515101,
+          -0.536627,
+          -1.0082
+        ],
+        "max": [
+          0.272445,
+          0.417802,
+          0.465109
+        ]
+      },
+      "muzzle_godot": [
+        0.0,
+        0.1317,
+        -1.0082
+      ],
+      "rig": {
+        "TentacleTipLeft": {
+          "path": "TentacleTipLeft/TentacleTipLeftDraw",
+          "pivot_position_godot": [
+            0.03829091042280197,
+            0.357841819524765,
+            -0.28808069229125977
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "TentacleTipRight": {
+          "path": "TentacleTipRight/TentacleTipRightDraw",
+          "pivot_position_godot": [
+            0.05788847431540489,
+            -0.07522464543581009,
+            0.07024048268795013
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            1
+          ],
+          "amplitude_degrees": 10
+        },
+        "MinigunRotor": {
+          "path": "MinigunRotor/MinigunRotorDraw",
+          "pivot_position_godot": [
+            0,
+            -0.06719999760389328,
+            -0.22040000557899475
+          ],
+          "rotation_axis_local": [
+            0,
+            0,
+            -1
+          ],
+          "amplitude_degrees": null
+        }
+      },
+      "degenerate_triangles": 0,
+      "mesh_root_identity": true,
+      "baked_scale": 0.78,
+      "baked_shift": [
+        0,
+        0.12,
+        -0.08
+      ],
+      "launch_geometry_aligned": true,
+      "launch_geometry": "open bore centre",
+      "forward_godot": [
+        0,
+        0,
+        -1
+      ],
+      "weapon_screen_area_change_percent": 5.85,
+      "viewmodel_1280x720_fov60": {
+        "min": [
+          0.55971,
+          0.58922
+        ],
+        "max": [
+          0.81487,
+          1.208
+        ],
+        "screen_box_fraction": 0.15789
+      },
+      "weapon_only_frame": {
+        "min": [
+          0.5823,
+          0.61773
+        ],
+        "max": [
+          0.78381,
+          1.04951
+        ],
+        "screen_box_fraction": 0.08701
+      },
+      "tentacle_bases_exit_bottom": true,
+      "sway_extremes_checked": 8,
+      "appendage_type": "orange_octopus_tentacles",
+      "tentacle_pose": "minigun crossbar helix and S bend",
+      "design_checks": {
+        "authored_open_tubes": 12,
+        "grip_and_trigger_guard": true,
+        "compact_feed_window": true,
+        "tier_silhouette": true,
+        "appendage_type": "orange_octopus_tentacles",
+        "two_curved_tapered_tentacles": true,
+        "sucker_rows_per_tentacle": 2,
+        "suction_cups": 90,
+        "concave_peach_suckers": true,
+        "human_anatomy_and_clothing_absent": true,
+        "grip_fixed_distal_tips_separate": true
+      },
+      "checks_passed": true
+    }
+  ]
+}

@@ -1,7 +1,38 @@
 {
-  "revision": "20261129-ring-0.1.4",
-  "heading": "19 oyun. Her yayına başka bir heyecan.",
+  "revision": "20261202-two-games-8.0.0",
+  "heading": "21 oyun. Her yayına başka bir heyecan.",
   "games": [
+    {
+      "id": "yukari-bak",
+      "title": "Yukarı Bak",
+      "category": "Aksiyon & Strateji",
+      "cover": "yukari-bak",
+      "isNew": true,
+      "tagline": "Bir milyon balonu patlat. Evi yere indir. WIN kazan.",
+      "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+      "features": [
+        "Bir milyon balon · On silahla balon patlatma",
+        "Beğeni, takip ve seçili hediyelerle kayıtlı eylemler",
+        "Süreli yardımcılar · Ayarlanabilir WIN hedefi"
+      ],
+      "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+      "giftGuide": "/gift-guides/yukari-bak.png"
+    },
+    {
+      "id": "lazer-kopru",
+      "title": "Lazer Köprü",
+      "category": "İzleyici Oyunları",
+      "cover": "lazer-kopru",
+      "isNew": true,
+      "tagline": "İsim, kalp ve lazer gösterini elle yönet.",
+      "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+      "features": [
+        "Elle yönetilen isim, kalp ve lazer animasyonları",
+        "Ayrı kontrol ve 9:16 gösteri pencereleri",
+        "Kayıtlı gösteri ayarları · Yayın hesabı gerekmez"
+      ],
+      "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez."
+    },
     {
       "id": "ring",
       "title": "Ring",

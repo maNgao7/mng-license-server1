@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "game": "yukari-bak",
+  "version": "0.1.0",
+  "entryExe": "BalonluEv.exe",
+  "liveOwner": "launcher shared-live-v2",
+  "userData": "%APPDATA%/TikMnG/BalonluEv-Onizleme",
+  "files": [
+    {
+      "path": ".tikmng-package.json",
+      "bytes": 101,
+      "sha256": "0aebf5e3cafa2ecf6515a311ea9d4b6ef28d06f61e837183f3102a70ab809444"
+    },
+    {
+      "path": "BalonluEv.exe",
+      "bytes": 180858888,
+      "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424"
+    },
+    {
+      "path": "BalonluEv.pck",
+      "bytes": 60973664,
+      "sha256": "5bf0109e8216872901a1530de8ad72acfbfb4a8db86c5d415bd43fe3b2ffb503"
+    },
+    {
+      "path": "bridge/lib/actions.cjs",
+      "bytes": 15468,
+      "sha256": "a8358680130c2952012060daae2dc5765d1b51b3871afbd03aeac1c5225c66da"
+    },
+    {
+      "path": "bridge/lib/dependencies.cjs",
+      "bytes": 845,
+      "sha256": "654bc547e582c016ff78bdfb00f34c9588415dadec46ce10052435af6a2beaac"
+    },
+    {
+      "path": "bridge/lib/live.cjs",
+      "bytes": 10603,
+      "sha256": "6d5481069e2cea21a9e06234ce879380b79f47c4a221911363c7a604653387f0"
+    },
+    {
+      "path": "bridge/README.md",
+      "bytes": 17284,
+      "sha256": "37269e0f486d7e69e56c07ef1ee67e1a1b85f94ce8ff7c0adcced0b32233b8e7"
+    },
+    {
+      "path": "bridge/runtime/game-live-client.cjs",
+      "bytes": 6435,
+      "sha256": "0af5a723419cd7ef30e8918755425a693f36c0654228d975dd07a79c2e41d046"
+    },
+    {
+      "path": "bridge/runtime/gift-normalizer.cjs",
+      "bytes": 3652,
+      "sha256": "6e8d9a8ad50ae49403d670aa6655ca2d84e3a891955560a6a20d10bc12125999"
+    },
+    {
+      "path": "bridge/runtime/like-normalizer.cjs",
+      "bytes": 2358,
+      "sha256": "79d770dc24aaf51a73123098ec2684d148a4efc3701d1fb12bfd8e77d5999015"
+    },
+    {
+      "path": "bridge/runtime/live-session.cjs",
+      "bytes": 16295,
+      "sha256": "69418bab078e829f6be88db4e0f3fc1f2e46d6a5b40f923a6754f268a1103252"
+    },
+    {
+      "path": "bridge/runtime/owner.cjs",
+      "bytes": 3310,
+      "sha256": "a4ac36fa31b0fcefa9e1a59a00b365f3555d93794ee109a77daa17e8bf8d67d1"
+    },
+    {
+      "path": "bridge/runtime/pk-profiles.cjs",
+      "bytes": 3295,
+      "sha256": "3d87facb02db3c9e7be56ff95e3650d1f14282a4bae132db41d0872094f5c156"
+    },
+    {
+      "path": "bridge/runtime/sources.json",
+      "bytes": 1339,
+      "sha256": "61fc016880170cd412476d9e2258ee9dd2e24f33c7d0bbd55a67f33154b4965f"
+    },
+    {
+      "path": "bridge/server.cjs",
+      "bytes": 5543,
+      "sha256": "97216ab10d139897e1aa56a21e8390b5e578ebe8a533cd185d7284077104b045"
+    },
+    {
+      "path": "KULLANIM.txt",
+      "bytes": 387,
+      "sha256": "9cda2c78c825b1d54b64c17b3a258f80338530fd64766131429a6528e9478497"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 1062,
+      "sha256": "8e99e4045f71bb96d77a1765c815511c63c9f9185bfada2b8917e041ced00754"
+    },
+    {
+      "path": "licenses/BALLOON-BURST-CC0.txt",
+      "bytes": 1344,
+      "sha256": "869ed5839ce4298a58046c2c05e3d0dbfaf955ddc5bed53fdf6132dd37ef3a96"
+    },
+    {
+      "path": "licenses/BALLOON-BURST-SOURCE.json",
+      "bytes": 6182,
+      "sha256": "83d7507d7c8591085d6f264380ff6a17bf7b0aa49effb615438f24b3a2444513"
+    },
+    {
+      "path": "licenses/BALLOON-POP-CC0.txt",
+      "bytes": 1041,
+      "sha256": "67b552360899c3ea9769ef914cf1f9c2e325cc44f04fa0b6105a2f8d4dd9520d"
+    },
+    {
+      "path": "licenses/BALLOON-SOUND-SOURCE.json",
+      "bytes": 8449,
+      "sha256": "d34d53051feb92be71043f9f91e33b7d33d74a263acc12ef2e935798af37afb1"
+    },
+    {
+      "path": "licenses/BUBBLE-SOUND-SOURCE.json",
+      "bytes": 753,
+      "sha256": "3ca5cad0276f6779c923040e8168a34d45dcdeb7f502751039e77fa19c221b8a"
+    },
+    {
+      "path": "licenses/BUNCH-LAYOUT-SOURCE.json",
+      "bytes": 1164,
+      "sha256": "749b11b1c2e07f21a85bddd64b7b603499e534fbffc7acabad6e9d68958edc10"
+    },
+    {
+      "path": "licenses/DENSE-BALLOONS-SOURCE.json",
+      "bytes": 4634,
+      "sha256": "467633eeb56bfe65e6d67166343b5b874c6bbfd8ca9f848fb0f200d6c185fbbf"
+    },
+    {
+      "path": "licenses/FINAL-BLASTERS-SOURCE.json",
+      "bytes": 9303,
+      "sha256": "87ae90ed44684d8b81049c57218a725be23735b823833e8f77109178bcd6a14b"
+    },
+    {
+      "path": "licenses/GODOT-LICENSE.txt",
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
+      "path": "licenses/GODOT-THIRD-PARTY.txt",
+      "bytes": 100108,
+      "sha256": "cb1980c88089573bcacd7221d777c689bb8bbd778799f24c27fca0fe5f774d6d"
+    },
+    {
+      "path": "licenses/LOADING-SOURCE.json",
+      "bytes": 717,
+      "sha256": "000574ac4fa1b10157fbb0982e4d1f4488a4b9330dd7f09a8640c2bcdb24900d"
+    },
+    {
+      "path": "licenses/MIXKIT-SELECTED-SFX.txt",
+      "bytes": 608,
+      "sha256": "f077c774a70dd7ec8e9069a36b778393c9b617f0713725b8e74aebc1e5d74e2e"
+    },
+    {
+      "path": "licenses/NODE-LICENSE.txt",
+      "bytes": 157609,
+      "sha256": "5888dbb9a1d2b18f2c3e6c5f6af1b39de658372b402a0577b002777f14c62ace"
+    },
+    {
+      "path": "licenses/RECORDED-GAME-SFX-CC0.txt",
+      "bytes": 2723,
+      "sha256": "940a9293f32f21da019ff3eed6939bda9afdfea1e37738d276e12fdf9a21e291"
+    },
+    {
+      "path": "licenses/SELECTED-AUDIO-SOURCES.json",
+      "bytes": 3882,
+      "sha256": "995db51ea1f4cdb1f363ebb4a34cf160d5d74b20304ad2ca37fa8d12cc7fd02f"
+    },
+    {
+      "path": "licenses/WEAPON-SOUND-SOURCES.json",
+      "bytes": 3882,
+      "sha256": "995db51ea1f4cdb1f363ebb4a34cf160d5d74b20304ad2ca37fa8d12cc7fd02f"
+    },
+    {
+      "path": "package.json",
+      "bytes": 140,
+      "sha256": "85bcd3d55ad3325a4c36c559597fc036cc8b474afa8feb7703caf978c4a1c510"
+    },
+    {
+      "path": "SOURCE-RECORD.json",
+      "bytes": 3844,
+      "sha256": "ac9b5af341133dc78aacb65c4efd59cb8a25fbd643aadefc8b861e84da143320"
+    }
+  ]
+}

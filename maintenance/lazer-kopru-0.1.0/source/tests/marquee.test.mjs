@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {marqueePaths,clipPathsX} from '../src/vectors.mjs';
+const square=[[[0,0],[200,0],[200,80],[0,80],[0,0]]];
+test('text enters from the right, moves left and entirely exits without wrapping',()=>{assert.deepEqual(marqueePaths(square,0),[]);assert.deepEqual(marqueePaths(square,1),[]);const a=marqueePaths(square,.3).flat(),b=marqueePaths(square,.5).flat();assert(a.length&&b.length);assert(Math.min(...a.map(p=>p[0]))>Math.min(...b.map(p=>p[0])));for(let n=0;n<=100;n++)for(const point of marqueePaths(square,n/100).flat())assert(point[0]>=-1e-6&&point[0]<=1000+1e-6);});
+test('custom start/end markers clip crossing strokes and vertical strokes safely',()=>{for(let n=0;n<=100;n++)for(const p of marqueePaths(square,n/100,{entry:85,exit:15}).flat())assert(p[0]>=150-1e-6&&p[0]<=850+1e-6);assert.deepEqual(clipPathsX([[[-1,0],[-1,100]]],0,100),[]);assert.deepEqual(clipPathsX([[[-20,10],[120,10]]],0,100),[[[0,10],[100,10]]]);});
