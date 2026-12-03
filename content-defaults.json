@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120201,
-  "publishedAt": "2026-12-02T16:54:40.893399Z",
+  "revision": 2026120301,
+  "publishedAt": "2026-12-03T10:25:35.420Z",
   "games": [
     {
       "id": "yukari-bak",
@@ -96,10 +96,10 @@
       "id": "profile-duel",
       "title": "Teke Tek Profil",
       "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
-      "version": "0.5.10",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.10/profile-duel.zip",
-      "sha256": "cf8515a15f8faba387076d53fde56a22abd79c3b95ebe5d596c7db456e4cb4ba",
-      "bytes": 124546,
+      "version": "0.5.11",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.11/profile-duel.zip",
+      "sha256": "0d355139074c7e7e6c29ab9d8d963788614d0f3d941d877050755cbbf3bff88f",
+      "bytes": 120967,
       "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
       "resources": []
     },

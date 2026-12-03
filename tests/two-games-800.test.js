@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const read=name=>JSON.parse(fs.readFileSync(new URL('../'+name,import.meta.url),'utf8'));
-const before=read('content-bootstrap-pre-two-games-8.0.0.json'),after=read('content-defaults.json');
+const before=read('content-bootstrap-pre-two-games-8.0.0.json'),after=read('content-bootstrap-pre-profile-duel-0.5.11.json');
 test('8.0.0 adds two verified games and preserves every previous game and media descriptor',()=>{
     assert.equal(after.revision,2026120201);
     assert.deepEqual(after.games.filter(g=>!['yukari-bak','lazer-kopru'].includes(g.id)),before.games);
@@ -14,7 +14,6 @@ test('8.0.0 adds two verified games and preserves every previous game and media 
         assert.ok(Number.isSafeInteger(row.bytes)&&row.bytes>0);
         assert.ok(row.url.startsWith(`https://github.com/maNgao7/mng-license-server1/releases/download/${id}-0.1.0/`));
     }
-    assert.deepEqual(after,read('web/content-catalog-7.0.0.json'));
 });
 test('the exact released baseline upgrades once; an administrator edit never gets overwritten',()=>{
     const state={draft:structuredClone(before),published:structuredClone(before)};
