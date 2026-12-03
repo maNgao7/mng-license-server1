@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120301,
-  "publishedAt": "2026-12-03T10:25:35.420Z",
+  "revision": 2026120302,
+  "publishedAt": "2026-12-03T10:45:40.126Z",
   "games": [
     {
       "id": "yukari-bak",
@@ -49,10 +49,10 @@
       "id": "fetih",
       "title": "Fetih",
       "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
-      "version": "0.1.6",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.6/Fetih-Windows-x64.zip",
-      "sha256": "443dcf3309b118e4d0fa53c8d362ad27ebdccf466171e8023c939c550ff8a175",
-      "bytes": 178152718,
+      "version": "0.1.7",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
+      "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+      "bytes": 178155715,
       "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
       "resources": [
         {

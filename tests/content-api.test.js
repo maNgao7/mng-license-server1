@@ -159,6 +159,7 @@ for (const [filename, revision, arenaVersion] of [
     ['content-bootstrap-pre-fetih-0.1.5.json', 2026112401, '0.1.32'],
     ['content-bootstrap-pre-profile-duel-0.5.8.json', 2026112501, '0.1.32'],
     ['content-bootstrap-pre-profile-duel-0.5.11.json', 2026120201, '0.1.32'],
+    ['content-bootstrap-pre-fetih-0.1.7.json', 2026120301, '0.1.32'],
     ['content-bootstrap-pre-ring-0.1.2.json', 2026112801, '0.1.32']
 ]) test(`actual rev${revision} catalog receives the current games once and retains its full backup`, async t => {
     const previous = JSON.parse(fs.readFileSync(path.join(root, filename), 'utf8'));
@@ -265,9 +266,9 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120301);
-    assert.equal(byId.fetih.version, '0.1.6');
-    assert.match(byId.fetih.url, /\/fetih-0\.1\.6\/Fetih-Windows-x64\.zip$/);
+    assert.equal(response.data.revision, 2026120302);
+    assert.equal(byId.fetih.version, '0.1.7');
+    assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
     assert.equal(byId.caahr.bytes, 63233577);
     assert.equal(byId['frog-river'].version,'7.0.6');

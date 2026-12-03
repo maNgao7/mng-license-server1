@@ -20,7 +20,7 @@ test('Fetih 0.1.6 publishes the verified package and changes no other game or la
         games: before.games.map(item => item.id === 'fetih'
             ? { ...item, version: game.version, url: game.url, sha256: game.sha256, bytes: game.bytes } : item)
     });
-    assert.deepEqual(read('web/content-catalog-7.0.0.json').games.find(item => item.id === 'fetih'), game);
+    assert.deepEqual(read('content-bootstrap-pre-fetih-0.1.7.json').games.find(item => item.id === 'fetih'), game);
 });
 
 test('Fetih catalog migration preserves administrator edits and is idempotent', () => {

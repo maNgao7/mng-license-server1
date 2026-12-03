@@ -1,0 +1,222 @@
+{
+  "baseVersion": "0.1.6",
+  "version": "0.1.7",
+  "files": [
+    {
+      "file": "mod/LiveWar.gd",
+      "target": "project/mod/LiveWar.gd",
+      "sha256": "1a8cd7fa19913d94592647bce131f1f73e12481fda7c302fcbc148bae3322b4a"
+    },
+    {
+      "file": "mod/GiftActions.gd",
+      "target": "project/mod/GiftActions.gd",
+      "sha256": "614b35e724979332fdc0897796357f176e5687304e8ffb3086c1ec8458a6eda7"
+    },
+    {
+      "file": "mod/MapCanvas.gd",
+      "target": "project/mod/MapCanvas.gd",
+      "sha256": "a84328b4328213f1fc1af18d890bf34d4b5fd453ff681e3916c1935ad90d3c09"
+    },
+    {
+      "file": "project.godot",
+      "target": "project/project.godot",
+      "sha256": "6d514feb13c1a3408d50256ff9c5f528c689286ce23701808bdd0e791604610f"
+    },
+    {
+      "file": "bridge/assets/widgets/fetih-armies.html",
+      "target": "payload/bridge/assets/widgets/fetih-armies.html",
+      "sha256": "3ad2db831858d23af9c7da86dd00241542c494323bfdfdf0012161c965d92ce9"
+    },
+    {
+      "file": "README.txt",
+      "target": "payload/README.txt",
+      "sha256": "51ed3f82045001cfaccdbbcc282abbb05db8297ed6c4e500e381416928dc4bb7"
+    },
+    {
+      "file": "package.py",
+      "target": "package.py",
+      "sha256": "d2038d2a7e6935b9a3c0734a576def601add371af68c614f1ce361d83dcc11d0"
+    },
+    {
+      "file": "tests/release-gate.ps1",
+      "target": "tests/release-gate.ps1",
+      "sha256": "27bbfce38449fbd5ef8706f91fc0ce0324ed953aaafea8f2b510f65eb197534f"
+    },
+    {
+      "file": "qa/capture-missile-intro.gd",
+      "target": "project/qa/capture-missile-intro.gd",
+      "sha256": "5f64c70fa8c7e620387615af72f6d5c7f5f82b48e9a22c6877741b1bd303bd1a"
+    },
+    {
+      "file": "qa/check-air-show.gd",
+      "target": "project/qa/check-air-show.gd",
+      "sha256": "28bc14bb1145fbaa84e2fbc4eefae7dcc710a3884da84947c4e344f1c8a54352"
+    },
+    {
+      "file": "qa/check-aircraft-audio-cutoff.gd",
+      "target": "project/qa/check-aircraft-audio-cutoff.gd",
+      "sha256": "9025ded20d37350b292c65ee758633f6f9d53ef859308803440675e647a8fefd"
+    },
+    {
+      "file": "qa/check-atlas-visuals.gd",
+      "target": "project/qa/check-atlas-visuals.gd",
+      "sha256": "9d6bc9f84ebae051db0c4679b8c1018bcfcd74bdfc3acf4be8c7303f189c08e0"
+    },
+    {
+      "file": "qa/check-chat-join.gd",
+      "target": "project/qa/check-chat-join.gd",
+      "sha256": "edf4734ba5a81f4fbdc74256086aa65c0bca66f504aa8bc9b1813ee326aabddf"
+    },
+    {
+      "file": "qa/check-galaxy-roster.gd",
+      "target": "project/qa/check-galaxy-roster.gd",
+      "sha256": "c0b5958bfc1ec84352cfd1b3a0f672780169eb2018945cfd26ecbb3507d693d9"
+    },
+    {
+      "file": "qa/check-gift-actions-ui.gd",
+      "target": "project/qa/check-gift-actions-ui.gd",
+      "sha256": "55cb6228014695f0f4a15b74ff3ff8bdf74327a05f7334d6721bb330729b7968"
+    },
+    {
+      "file": "qa/check-gift-playtest.gd",
+      "target": "project/qa/check-gift-playtest.gd",
+      "sha256": "f44de18ca755bf6a37c8719dfe79eec96dcd579a8970f75e5c9b905cc34e277f"
+    },
+    {
+      "file": "qa/check-held-gifts.gd",
+      "target": "project/qa/check-held-gifts.gd",
+      "sha256": "ae9fe3622ebb71c40c0f2e9158bb9f7650a6123a310aeaac04c5a821809fa92e"
+    },
+    {
+      "file": "qa/check-infantry-density.gd",
+      "target": "project/qa/check-infantry-density.gd",
+      "sha256": "549626547666ff630656fd0a9d10234b2d08a4090f0f6a20d9f0a680fe4a3d3e"
+    },
+    {
+      "file": "qa/check-map-update.gd",
+      "target": "project/qa/check-map-update.gd",
+      "sha256": "9e90eb1eeb31868b5140bc74b9585bfb8c745618360542e2d0827be90519f25c"
+    },
+    {
+      "file": "qa/check-missile-audio-livewar.gd",
+      "target": "project/qa/check-missile-audio-livewar.gd",
+      "sha256": "c1eeb35debeccf54ceeafdb1196855977cb7087c6a5c80629a22462c5fa25c4b"
+    },
+    {
+      "file": "qa/check-missile-audio.gd",
+      "target": "project/qa/check-missile-audio.gd",
+      "sha256": "0d590dc09d48c8dcdfbd2fde04c97028e41a36cc0b239029f4b5c8ea3bee5180"
+    },
+    {
+      "file": "qa/check-missile-gift.gd",
+      "target": "project/qa/check-missile-gift.gd",
+      "sha256": "637ddf6bda717d0a1d0c02b1c1d83628074596cb108193613303a0cd0362b9c7"
+    },
+    {
+      "file": "qa/check-missile-gl-stress.gd",
+      "target": "project/qa/check-missile-gl-stress.gd",
+      "sha256": "0e9fc65fed43f3e406ac8db1b5bc7e74f0391378360a967e4c61a0538c8a18b8"
+    },
+    {
+      "file": "qa/check-missile-intro.gd",
+      "target": "project/qa/check-missile-intro.gd",
+      "sha256": "41452abc28e9f101df14f72f4ae4c211bd740a6b5bcf4a81bc761132aab51cbb"
+    },
+    {
+      "file": "qa/check-missile-salvo-visuals.gd",
+      "target": "project/qa/check-missile-salvo-visuals.gd",
+      "sha256": "0ea8f38484611422c13bdd6edc4e70bac3f93bdd7b9c53f510dcdb2b1127718e"
+    },
+    {
+      "file": "qa/check-mixed-battle-visuals.gd",
+      "target": "project/qa/check-mixed-battle-visuals.gd",
+      "sha256": "d9b03d619ebc644e2b1bc5e229619239fffe87835038a2d405cf57507d4451df"
+    },
+    {
+      "file": "qa/check-packaged-startup.gd",
+      "target": "project/qa/check-packaged-startup.gd",
+      "sha256": "6b40f4ac65bdcc848e81414a7cbd12654dda14725c3e8c25a0383220610e4d32"
+    },
+    {
+      "file": "qa/check-preview-live.gd",
+      "target": "project/qa/check-preview-live.gd",
+      "sha256": "1292ccda8427f74e9842833bd4a14b1c13481601c1ee16b31c58e4fd17db005e"
+    },
+    {
+      "file": "qa/check-ready-gift-preset.gd",
+      "target": "project/qa/check-ready-gift-preset.gd",
+      "sha256": "89d4c8e701fb89a957eb129e5d1bc7a1f001c64d995ce02b1a0b5eea9c0019b0"
+    },
+    {
+      "file": "qa/check-round-update.gd",
+      "target": "project/qa/check-round-update.gd",
+      "sha256": "c56dac0f9ce75d105ca20710d4bd0d4ea900ecaaa14a5890a30fb6795af18d7c"
+    },
+    {
+      "file": "qa/check-standalone-impact.gd",
+      "target": "project/qa/check-standalone-impact.gd",
+      "sha256": "fc816bcf58de391ad17303e5ffbc47bfa854a5f992120c6ff3b6dd4b65c01ce5"
+    },
+    {
+      "file": "qa/check-standalone-maps.gd",
+      "target": "project/qa/check-standalone-maps.gd",
+      "sha256": "689501fe0dcc5844f547535debf2d60cc7ff489598c22305dc35e591872eb636"
+    },
+    {
+      "file": "qa/check-widget-settings.gd",
+      "target": "project/qa/check-widget-settings.gd",
+      "sha256": "41bee096b04973a4a56f4cf8f8eca8ea3be1a497e7993c20bc075852c7722d50"
+    },
+    {
+      "file": "qa/gift-progress.test.cjs",
+      "target": "project/qa/gift-progress.test.cjs",
+      "sha256": "5e30b34c49de9384524efead5fe34d54e62c1c56d822bb6c9a68b278a9c78238"
+    },
+    {
+      "file": "qa/widget-browser.test.mjs",
+      "target": "project/qa/widget-browser.test.mjs",
+      "sha256": "f2f3e7e7db56b7c16266dad6d1c3872289e405454544f2b238c767fec18a5853"
+    },
+    {
+      "file": "qa/rules/check-concurrent-conquest.gd",
+      "target": "project/qa/rules/check-concurrent-conquest.gd",
+      "sha256": "575e5a7b01e2b8b17fb72e0813afe9e4313b5f08d01c6bf98429106e8582d8df"
+    },
+    {
+      "file": "qa/rules/check-missile-rules.gd",
+      "target": "project/qa/rules/check-missile-rules.gd",
+      "sha256": "594d8a39abfa44e96ab48c3303ef298d72ea36694be613c504319ae096aedad9"
+    },
+    {
+      "file": "qa/rules/check-turkiye-aviation.gd",
+      "target": "project/qa/rules/check-turkiye-aviation.gd",
+      "sha256": "2a1adb47ec5e8344c6e104a0e22e068758f4497cf94fc955e9585cf77123e7e4"
+    },
+    {
+      "file": "qa/rules/check-unit-gifts.gd",
+      "target": "project/qa/rules/check-unit-gifts.gd",
+      "sha256": "bebd61d8c72bf431a03729597e7f66ac17c2f87e5addeb464eb04e92a699dc5f"
+    },
+    {
+      "file": "qa/rules/check-war-rules.gd",
+      "target": "project/qa/rules/check-war-rules.gd",
+      "sha256": "69353dc95f9298f84a726160fd4cf334a0f5767e40ee538ba0f72859545b2d3e"
+    },
+    {
+      "file": "tools/check-install.cjs",
+      "target": "tools/check-install.cjs",
+      "sha256": "df482191c0ed9f57483c8f719a39268323811e41998478a18f9f8d67bc6d073d"
+    },
+    {
+      "file": "tools/turkiye-split-strokes.json",
+      "target": "tools/turkiye-split-strokes.json",
+      "sha256": "b6edde32ce4158dff72b0bfde445f39538e1a80ea350a603b9f6a31067cb695d"
+    },
+    {
+      "file": "tools/update-atlases.gd",
+      "target": "tools/update-atlases.gd",
+      "sha256": "4e7509787fc234021d45b6d32a07f3183632dc04db58c3255f0b193e9e274e17"
+    }
+  ],
+  "remove": []
+}
