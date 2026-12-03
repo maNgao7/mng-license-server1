@@ -1,0 +1,7 @@
+# Aslan görseli
+
+`lions.png`, yerleşik görsel üretim aracıyla oluşturulan şeffaf PNG'nin 224×112 piksele hazırlanmış halidir. Solda kapalı ağız, sağda açık ağız bulunur. Widget sağ taraftaki aslanı yatay çevirir. Görsel aynı CSS belgesinde veri adresiyle taşınır.
+
+Üretim metni
+
+> Create a transparent PNG game UI sprite sheet with exactly TWO matching small lion HEAD icons side by side in a single row of two equally sized square cells. Both lion heads face RIGHT in strict side profile, showing one eye, a bold golden amber mane, bronze shadow edges, warm ivory muzzle, no body or neck beyond a short base. First cell LEFT lion is calm with its mouth closed. Second cell RIGHT is the exact same lion design roaring with an open mouth, with a clearly visible ivory upper fang and dark open jaw. Each head is centered in its square cell with consistent visual size and at least 10% clear padding, mane and muzzle fully within its own cell, no overlap. Rich polished carved-gold fantasy game emblem style, crisp simple silhouette readable when reduced to 32 pixels high. Rounded sculptural mane tufts, dark bronze outline, golden highlights, subtle depth, restrained detail. Natural lion anatomy, clearly a lion, dignified and fierce. Do not include fire or glow outside the head, no lettering, no frame, no symbols, no backdrop, no shadow plane. True transparent background around both icons. Horizontal canvas with two square cells.
