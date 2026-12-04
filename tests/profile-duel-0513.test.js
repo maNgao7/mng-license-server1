@@ -11,6 +11,7 @@ const before = read('content-bootstrap-pre-profile-duel-0.5.13.json');
 const current = read('content-defaults.json');
 
 test('0.5.13 changes only Teke Tek package integrity and preserves Carrot, launcher and media', () => {
+  const current = read('content-bootstrap-pre-profile-duel-0.5.14.json');
   const {version, bytes, sha256, files} = read('maintenance/profile-duel-0.5.13/package-contents.json');
   const url = 'https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.13/profile-duel.zip';
   assert.equal(before.revision, 2026120402);
@@ -18,7 +19,7 @@ test('0.5.13 changes only Teke Tek package integrity and preserves Carrot, launc
   assert.ok(bytes > 0 && /^[a-f0-9]{64}$/.test(sha256));
   assert.deepEqual(current, {...before, revision:2026120403, publishedAt:current.publishedAt,
     games:before.games.map(game => game.id === 'profile-duel' ? {...game,version,bytes,sha256,url} : game)});
-  assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
+  assert.deepEqual(read('web/content-catalog-7.0.0.json'), read('content-defaults.json'));
   assert.equal(current.launcher.version, '8.0.2');
   for (const row of files) {
     assert.doesNotMatch(row.path, /^(tests|node_modules|art)\//);

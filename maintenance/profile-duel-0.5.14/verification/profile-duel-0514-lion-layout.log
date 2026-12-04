@@ -1,0 +1,12 @@
+✔ compact broadcast fits short canvases and reveals the right winner before returning them to their side (14312.0707ms)
+✔ compact empty, paused and leading states keep the clock central and effects on the leading bar only (4510.4975ms)
+✔ the relay-shaped result uses the selected portrait, reveals once, and cancels on a new snapshot (326.3216ms)
+✔ separate HTTPS-shaped profile/bar views share one round, preserve presentation and animate only the leading lion (23139.5907ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23328.9605

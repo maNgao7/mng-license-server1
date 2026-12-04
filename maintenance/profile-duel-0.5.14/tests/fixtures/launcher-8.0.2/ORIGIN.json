@@ -1,0 +1,13 @@
+{
+  "source": "published TikMnG Launcher 8.0.2 source",
+  "files": [
+    {
+      "path": "lib/profile-duel-overlay.cjs",
+      "sha256": "990c4f2a60092bbfd58fdd3fe9a885ba17978dac91cc6a59c88eacb0a3e011fa"
+    },
+    {
+      "path": "renderer/widgets/profile-duel-transport.js",
+      "sha256": "8eacd9cae01903c7fe703ac63f089f9f605675bbf89e17a2533de33ed0dc1730"
+    }
+  ]
+}
