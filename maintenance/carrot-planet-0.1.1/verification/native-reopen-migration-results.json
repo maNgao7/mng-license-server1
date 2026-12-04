@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-04T13:47:11.082Z",
+  "passed": true,
+  "scope": "real native legacy-v2 save recovery through exact matching completed backup, followed by native-v3 save/close/reopen; isolated data only",
+  "reopens": 2,
+  "configuredGiftRules": 13,
+  "grown": 1000000,
+  "bank": 0,
+  "settingsPreserved": true,
+  "normalExits": true
+}

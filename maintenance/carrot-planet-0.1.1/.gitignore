@@ -1,0 +1,7 @@
+# Generated local test builds; the reviewed source and verification JSON are kept.
+*.exe
+*.dll
+tests/.economy-qa-20261203/
+tests/.fart-qa/
+tests/.native-presentation-qa/
+tests/.preview-isolation-qa/

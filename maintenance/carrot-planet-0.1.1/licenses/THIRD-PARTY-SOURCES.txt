@@ -1,0 +1,29 @@
+TikMNG Havuç Gezegeni support runtime
+
+Unity Doorstop 4.6.0 (winhttp.dll), unmodified dynamic library, LGPL-2.1:
+https://github.com/NeighTools/UnityDoorstop/tree/v4.6.0
+Corresponding source: https://github.com/NeighTools/UnityDoorstop/archive/refs/tags/v4.6.0.zip
+License: UnityDoorstop-LGPL-2.1.txt
+
+.NET 6.0.7 CoreCLR and managed runtime, MIT and upstream third-party notices:
+https://github.com/dotnet/runtime/tree/v6.0.7
+Commit: 0ec02c8c96e2eda06dc5b5edfdbdba0f36415082
+Licenses: dotnet-MIT.txt and dotnet-THIRD-PARTY-NOTICES.txt
+
+Dobby unmodified dynamic hook library, Apache-2.0:
+https://github.com/jmpews/Dobby
+License: Dobby-Apache-2.0.txt
+
+The runtime files remain separate dynamically loaded libraries. Source code for
+the TikMNG mod and build recipe is published with the release source snapshot.
+No proprietary Steam game executable, assembly, game data or user save is included.
+
+The approved recording selected by the user is Morning Fart:
+https://soundza.com/sound/morning-fart
+The first three seconds are excluded. Processing and source SHA-256 are recorded
+in provenance/source-hashes.json and support/TikMnGAssets/audio/selected-fart-source.json.
+This notice records provenance and does not assert a different license for that recording.
+
+Gift catalog artwork is the existing TikMNG catalog used by the launcher.
+Launcher cover/poster illustrations are AI-generated original marketing artwork,
+not captured gameplay. Original Carrot Planet game assets are loaded locally from Steam.

@@ -1,0 +1,570 @@
+{
+  "scope": "real CoreCLR C# fingerprint on complete native v9 JSON snapshots and mutations",
+  "steps": [
+    {
+      "name": "runtimes",
+      "exitCode": 0,
+      "log": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\checkpoint-fingerprint\\runtimes.log"
+    },
+    {
+      "name": "references",
+      "exitCode": 0,
+      "log": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\checkpoint-fingerprint\\references.log"
+    },
+    {
+      "name": "compile",
+      "exitCode": 0,
+      "log": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\checkpoint-fingerprint\\compile.log"
+    },
+    {
+      "name": "fingerprint-tests",
+      "exitCode": 0,
+      "log": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\checkpoint-fingerprint\\fingerprint-tests.log"
+    }
+  ],
+  "unverified": [
+    "Native final close/reopen",
+    "Native pointer/ABI bridge",
+    "Actual NativeHelpers, profile and real LIVE"
+  ],
+  "sourceHashes": {
+    "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\CheckpointFingerprint.cs": "af0588e38e616227f15a8f8d7f285a076af1cb436ff71cf43da30620828deb92",
+    "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\native-checkpoint-fingerprint-tests.cs": "ef0c7dbc7f3c15e6f9cf8c1489d7447031739bc5bbb0038aad71e3731c81e6aa",
+    "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\native-checkpoint-fingerprint-check.cjs": "bab31bebcf2b89983aa43edc61ee8ede98919113dc73aac03d7edc8d324a0c30"
+  },
+  "snapshotHashes": {
+    "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\native-features-v9-data\\slot1\\planet.json": "2c76e32431b2fe775fb76fdc042c992e00522c040833db8f60da9d123553d592",
+    "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\native-features-v9-data\\slot1\\planet.json.bak": "90ed8bf8a1c42bcf2247180925c4d87c73ce504a6d681499a4908055ff6554f8"
+  },
+  "referenceCount": 172,
+  "jsonReference": {
+    "file": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\native-game\\dotnet\\System.Text.Json.dll",
+    "sha256": "b1f14f11dd6f2bdf15705fae316a945c9b97c5ce5da67c29bf998353287b76df"
+  },
+  "result": {
+    "checks": 121,
+    "failures": 0,
+    "evidence": [
+      {
+        "realSnapshots": true,
+        "planet": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\native-features-v9-data\\slot1\\planet.json",
+        "backup": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\native-features-v9-data\\slot1\\planet.json.bak",
+        "rawPlanet": "2c76e32431b2fe775fb76fdc042c992e00522c040833db8f60da9d123553d592",
+        "rawBackup": "90ed8bf8a1c42bcf2247180925c4d87c73ce504a6d681499a4908055ff6554f8",
+        "fingerprint": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "backupFingerprint": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "differences": [
+          "DayTime",
+          "Capsules[0].Pos.x",
+          "Capsules[0].Pos.y",
+          "Capsules[0].Pos.z",
+          "PlaySeconds",
+          "Players[0].LastSeen"
+        ]
+      },
+      {
+        "path": "DayTime",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "PlaySeconds",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "PlayersSeconds",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Players.0.LastSeen",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Players.0.Position",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Players.0.Heading",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Players.0.PlaySeconds",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Capsules.0.Pos",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Capsules.0.Facing",
+        "ignored": true,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353"
+      },
+      {
+        "path": "Version",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:3df4bc97ede915cb9da02a0c23eae9a64eb167499a268ed8eadb631882b880d3"
+      },
+      {
+        "path": "Edition",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:a8d2b90d3fcb8c89cf78324c7b2c375756faea4ac47eeb2e6180792e03c58d35"
+      },
+      {
+        "path": "CreatedWith",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:5e1684fb84d3474adfe2acc161a2ed8c384585350ce67f91a096e0f978f16880"
+      },
+      {
+        "path": "LastPlayedWith",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:b4f8c734c6f861da2dfbfe5fbb07b2ba7da5d1055b337a8a05ce666de955be79"
+      },
+      {
+        "path": "World",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:fcf91ddc7568d18d32d65ba3f13b820724c40d3c9dfccf64001efc47664b3de3"
+      },
+      {
+        "path": "CarrotCount",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:900ee8558379480dc41a690d74cf45f87cdf084c405d918de0671d63d136519a"
+      },
+      {
+        "path": "Bank",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:a8976d09005ce29c100ce09dc26cb1e4289724676e605b01892e469b6fb7159a"
+      },
+      {
+        "path": "Harvested",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:327c61ec2c4aef6fd7ba57658b57854a0c4eee3bd0d8a3b6e32c105f25d17db2"
+      },
+      {
+        "path": "Upgrades",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:d12f1d51ffadbbed8173c346c7a150104a236114866eb979ccc4f9dfa120b33c"
+      },
+      {
+        "path": "Burrows",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:1725e99ca568a5a05a4a4696a3076fd1af79c9b6c8bd489436eebcac63161c33"
+      },
+      {
+        "path": "Field",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:51e73194e08b2382f7d477ff1c926b4ee83a2661c9080121cef97794dd941f70"
+      },
+      {
+        "path": "StationMask",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:a2ee9056246c8d6a4ccfe3e168b9261394f2aa9f99c87aa1fc7c6adc214b5b41"
+      },
+      {
+        "path": "Content",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:9a02a10251d5eef7ec2f390adb983b99bdb4723cb7e593acb23d768c79c7888c"
+      },
+      {
+        "path": "Pieces",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8f9deb2b571790d4df6f2a5dcdff965cc5ab7bbe9d954115a917700e4c7c71c7"
+      },
+      {
+        "path": "Capsules",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:21b1b1e84655f5f05dd9b7fac1d7e989170f1eaf06990058be8da4f6b9e5f7fa"
+      },
+      {
+        "path": "Shelves",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:9d9398dfa9785cf769dcb0f4781453fdb8d3924c757dafddd42dcaba8f59195c"
+      },
+      {
+        "path": "Vehicles",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:77ec24c12ab6a01e2cccb0b04960013110718fd92ac49c769a0b4998e0b296a6"
+      },
+      {
+        "path": "Garages",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:1e0ae2a17c613ed0e59eb39a19273121eeca8a04061e6907f96fe02ae262f5f4"
+      },
+      {
+        "path": "Trays",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:9ea2549b5f2e9b6d0269612ac818e5abc09669046cb83da6f4a8c74f3cbc48d1"
+      },
+      {
+        "path": "Players",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:4d406c0fad7a61364350eccee2af5861c609b06287b267a0fab8cc27b894e0c1"
+      },
+      {
+        "path": "Boards",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:db186b777ac37bed1d12503b157d9033e6d1f366c8ad0f0963cf227d26981035"
+      },
+      {
+        "path": "Balloons",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:bb4e25bf1d57ef1bb92ede22b6832dafceb0fc225dd81015e0d62980cac1fdd5"
+      },
+      {
+        "path": "Npcs",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:6ea73c52f1af2ccfe43359197f551a63a73a486a340a088389b44be837cfb1bd"
+      },
+      {
+        "path": "Players.0.Id",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:7b4cd3e90f8e8edf2812b95c5b2d66bb1cc33cdd5594a8b16e3425754cb2d130"
+      },
+      {
+        "path": "Players.0.Name",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:0ab4d5c4b42879306edba3718913dcb386a6a7baf14c14673afa4dae3e997f9c"
+      },
+      {
+        "path": "Players.0.Placed",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:6e599b562f4b274b3623a53d949f83626f0452c880df0b4500b4edebc4220334"
+      },
+      {
+        "path": "Players.0.Basket",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:4f6caae3f265b629f4143db2d0cab3b994b0345049e3974c5322134b6efec1c6"
+      },
+      {
+        "path": "Players.0.BasketValue",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:a4c4657962cfd26080aa6a18b758ceec75a6144a4defc1e9fa0663ead251b3bd"
+      },
+      {
+        "path": "Players.0.BridgeFrom",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:4b5754ae6ade74a6d05b9a39277dcd9eec59e603823d9e670c40a0ea4140b4af"
+      },
+      {
+        "path": "Capsules.0.Id",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:9030f2ed22413d1ff47385f9376d89328220577701acdb05be50ba642f8d92b2"
+      },
+      {
+        "path": "Capsules.0.Kind",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:e9e57de0144ddca6692315ef32665816b6b7f4cedccfbb89edb7efd9d1aac08f"
+      },
+      {
+        "path": "Capsules.0.Count",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:95c4360ff0cdf1dc74c8a33f69b18188d28ecba1cffee008685cd613e856afca"
+      },
+      {
+        "path": "Capsules.0.Value",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:594d1584711595551643f407ede1dfc447248f9998b50072412c61539382e138"
+      },
+      {
+        "path": "Capsules.0.Shelf",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:80dcce606eb615e65256363a0c48fd0f2ff358ca6e5e4351983587eb02c74ba6"
+      },
+      {
+        "path": "Capsules.0.Slot",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:28f8dadd42d017167b012e3e6ee59cd77f9f5cab6b5ba2aedffeda7ab6432f43"
+      },
+      {
+        "path": "LastSeen",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:d0531884d19dce9d925e035ce09b37a7f9cd49ce429973cdea17d058575cff6d"
+      },
+      {
+        "path": "Position",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:1d9aebae4b1bfd4f1daee7fddbdb1b266edf6a08485f604a271121d50c9fe26f"
+      },
+      {
+        "path": "Heading",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:de988614382f2318ff31f6bbca7022484937b9ffa53a8de5be816369748dd165"
+      },
+      {
+        "path": "Pos",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:0de23e2621977f82e4b18937cc2ff2aa42270f338074db1c9c51fa6eecf106ee"
+      },
+      {
+        "path": "Facing",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:0c98758629960ba69307dc28e6631de2b5c1b64f50b203d5ca2ef86c0659b24f"
+      },
+      {
+        "path": "demoEditionContent",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:ab6e7af28d526c12bbe54ea0bf79c6fcd94706a986b5022975567bcae74e6e72"
+      },
+      {
+        "path": "FutureGiftState",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:8c708de67710a7a8c72b336ebaac3297573ee819e5e71be58829b086609eb54c"
+      },
+      {
+        "path": "Players.0.DayTime",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:de5b99498e11c178d391ca6c78073bef4f05c92c64d67ac9c0da396214def795"
+      },
+      {
+        "path": "Players.0.PlayersSeconds",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:9b693dbb7ab4e5a9fa192d96b317631ac5e17fddd1272aff727131993f0fa624"
+      },
+      {
+        "path": "Players.0.Pos",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:ab670873997d3a096599f57c76e2a9e9453e504621f2f762ff0b33ef82c5379f"
+      },
+      {
+        "path": "Players.0.Facing",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:066553c950ec46e2004ddd14ff06ef72610c42f48d90d10a4bdead1475bdab0b"
+      },
+      {
+        "path": "Players.0.FutureGiftState",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:b7a97e46001690e92f6d449198953e3a48e459e9fc1d9f5d121523753e6ab907"
+      },
+      {
+        "path": "Capsules.0.DayTime",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:72734ef871a7f611bf268f892a295b836a50e7705625a1c0dd7da427e0945264"
+      },
+      {
+        "path": "Capsules.0.PlaySeconds",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:887f84c4832f1e72d9eb84034bbe13d9cd685220c8d3e48a5da84d5f751867e5"
+      },
+      {
+        "path": "Capsules.0.LastSeen",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:fcbcbfaecd021352abbdb32553a590bdfd0d38194d12bffce82f2cf17bc51a55"
+      },
+      {
+        "path": "Capsules.0.Position",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:cfc3395a4ff93832a6e859821a24cc1dc402148584e3920f80b94949749a36ad"
+      },
+      {
+        "path": "Capsules.0.Heading",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:4e2717556895e36bce26753628cacc8cefb18f74d04f10571c51871412462770"
+      },
+      {
+        "path": "Capsules.0.FutureGiftState",
+        "ignored": false,
+        "before": "native-v3:8fb24f2a8c8c7c9f78936d0aa5d02e1ac92e3fdb53c053930d7010b6e969d353",
+        "after": "native-v3:ae88f158c5e11609f537d8f635c6e7ea3de1567f28f461cea0660f982b2c744f"
+      },
+      {
+        "path": "Players.1.LastSeen",
+        "ignored": true,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b"
+      },
+      {
+        "path": "Players.1.Position",
+        "ignored": true,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b"
+      },
+      {
+        "path": "Players.1.Heading",
+        "ignored": true,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b"
+      },
+      {
+        "path": "Players.1.PlaySeconds",
+        "ignored": true,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b"
+      },
+      {
+        "path": "Capsules.1.Pos",
+        "ignored": true,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b"
+      },
+      {
+        "path": "Capsules.1.Facing",
+        "ignored": true,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b"
+      },
+      {
+        "path": "Players.1.Id",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:81b11970f981768f061d673eb2c31b4913941cb779364e346faf07c7b31719d0"
+      },
+      {
+        "path": "Players.1.Basket",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:2ff45faef3081e39064b502e955f45e1eea91bd1ebce800703877b5626261968"
+      },
+      {
+        "path": "Players.1.BasketValue",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:fbe7da558647ad80e5a8e651352720a685fefc30b3c9de250d210bcacf6fdf07"
+      },
+      {
+        "path": "Capsules.1.Id",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:ed1a3cdb32d9134f0eaab0d4f69c4448a18abe45866a81cfc81b38d8c69c26f0"
+      },
+      {
+        "path": "Capsules.1.Count",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:3a9b07cc49d0f47f877fea47c7913cdf5e9c1ce24f10b88de81982e855809e83"
+      },
+      {
+        "path": "Capsules.1.Value",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:0f3333748dc17b4ac393e7314a16c666a08baee23ccac4af545b9be0c14125d2"
+      },
+      {
+        "path": "Capsules.1.Shelf",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:ef85925fddb3a6cbf2f0e96abc1eea466437b5d5a604b648042b65ba82fbfb0b"
+      },
+      {
+        "path": "Capsules.1.Slot",
+        "ignored": false,
+        "before": "native-v3:122f8e96e49cd747ba4b8776e337b027f50e3e4a6afa776b4480d29705821a8b",
+        "after": "native-v3:29a1d6cedb84205210abb4be319aafb10fd3e2dbcf52406fa3abcf486d4b419d"
+      },
+      {
+        "path": "FutureState.DayTime",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:47e26d8b459df3881f811446301b54c738efb46d1c958bbf514a926f4736f35a"
+      },
+      {
+        "path": "FutureState.PlaySeconds",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:a3c651398f812bb4908ab5aef58afa117dc6ee5dd8c6bfbd1617a937af172ae3"
+      },
+      {
+        "path": "FutureState.Players.0.LastSeen",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:42d78b7c453b39aed845c51da3f0c9e50658677993c2215e6e6927a60074e28e"
+      },
+      {
+        "path": "FutureState.Players.0.Position",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:bd19aa708345c0978daa71fe7d0a50e72257a9055c49e3d5428fa8970638ad54"
+      },
+      {
+        "path": "FutureState.Players.0.Heading",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:d9be99de102098f284f55d392b4190d61b313a2b2c311adcfd60f0405b427f9c"
+      },
+      {
+        "path": "FutureState.Capsules.0.Pos",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:0884631977aed37fdc2875fce3b46ef0ae4cb98fbacb88b110be3898f7ea6617"
+      },
+      {
+        "path": "FutureState.Capsules.0.Facing",
+        "ignored": false,
+        "before": "native-v3:c363a2ff6aa804f68669180112c84bfed0be8b8ce77e49fee713a058c0bcee47",
+        "after": "native-v3:4a829e8a2877069ff89527b6fe749362d08d91809930524e242edfab65363940"
+      }
+    ],
+    "jsonAssembly": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\6.0.36\\System.Text.Json.dll",
+    "runtime": ".NET 6.0.36"
+  },
+  "snapshotsUnchanged": true,
+  "sourcesStable": true,
+  "exitCode": 0
+}

@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-04T13:50:04.672Z",
+  "passed": true,
+  "scope": "actual 8.0.2 app.asar adapter and installed 0.1.1 mod; two real native launches, fresh isolated save then reopen; offline only",
+  "ready": true,
+  "grown": 1000000,
+  "configuredGiftRules": 13,
+  "menuOpened": true,
+  "normalExit": true,
+  "savedRulesUnchangedOnReopen": true,
+  "steamBuild": "27127388"
+}

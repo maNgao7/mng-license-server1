@@ -1,0 +1,75 @@
+{
+  "stage": "verified-native-reopen-final",
+  "checkedAt": "2026-12-04T13:49:00.281Z",
+  "baseline": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\launcher-update-8.0.1\\launcher",
+  "candidate": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\launcher-update-8.0.2\\launcher",
+  "unchangedFiles": 2230,
+  "changed": [
+    {
+      "file": "lib/catalog-defaults.json",
+      "oldHash": "aeaa598577596f241ad048357b8dcdf73ed18c7220c4b5901afc3c848b3d75ea",
+      "newHash": "2aabfae573d84d8577b72bcbd473cb02a1ba5e5af1b6803f60061f79c200d26d"
+    },
+    {
+      "file": "lib/platform.cjs",
+      "oldHash": "d7a15ef2a4713013c616fa5487c6d4d63bfa0e19c2c030dee65f242d12f58134",
+      "newHash": "19f2722902f76c2aa73d79efc11a6afbc72dfbcf4ee14bac409148adf1cfd410"
+    },
+    {
+      "file": "lib/published-games.json",
+      "oldHash": "4ccacb22b3201e21a5aa475f6def2bcb5b45e382be6cbeb2204d1d9c3b46dd3b",
+      "newHash": "fb8774bfe9df31ec9d8260c6029210a337b132b9807f18ee57e9c05bbbb4addc"
+    },
+    {
+      "file": "package-lock.json",
+      "oldHash": "7f1ad672150173cf5c976bff63d9296d4317d32bc7575a1e49706dc37b93b0a5",
+      "newHash": "3b5448a75295c0e7c5e9f6eece7751af990e1d2dbd0d3bab3e3736fe5a8a2841"
+    },
+    {
+      "file": "package.json",
+      "oldHash": "b089a88eef79e464fc89538d2e11c9a3b61a7cc2323a90aa671eb3c1592772ca",
+      "newHash": "5aa415a56822b9eda44a2bbcea0f7395578ed0cda0d80373fea37093b4411135"
+    },
+    {
+      "file": "tests/carrot-package.test.cjs",
+      "oldHash": "d06d2a09d00b85aa1e52259d8dae4f0e6c9d3912ffdfa37beb8d3aa057e2a79b",
+      "newHash": "49d350e6509acffc14eb94c8d766b1915d96fadc31f786021ab2c4216b6cc38b"
+    },
+    {
+      "file": "tests/carrot-workspace.test.cjs",
+      "oldHash": "95b3cf5b11e6316df0a36a9b0429ca7eedc4630f40bcfac0efbb34b8c561c3a5",
+      "newHash": "fa9bf59228fcfc64e24f5364c5e9b9e43c29d19cc7200cead5858d94544bfa85"
+    },
+    {
+      "file": "tests/release-gate.ps1",
+      "oldHash": "ae81b80e704e440ddd4ed19792ec0834d68877d98b1f6152b253df6169336519",
+      "newHash": "5b011fecd83f662a330050df9b43919d27d3bffa2f90e1a92e163a870a59b942"
+    },
+    {
+      "file": "tests/release-contract.test.cjs",
+      "oldHash": null,
+      "newHash": "42b2a9bc1281fce8c6c22ec584dbc0b66d226a4a2fd6b2ab6153303da22b1485"
+    }
+  ],
+  "preserved": [
+    "main.js",
+    "preload.js",
+    "lib/carrot-owner-entry.cjs",
+    "lib/live-session.cjs",
+    "lib/shared-live-connection.cjs"
+  ],
+  "packageSettingsPreserved": true,
+  "dependencyLocksPreserved": true,
+  "otherGameRecordsPreserved": true,
+  "testFixtureBindings": {
+    "prison": "outputs/launcher-801-test-fixtures/hapisten-kac-0.2.1",
+    "fastCheck": "outputs/profile-duel-release-0.1.0/node_modules/fast-check/lib/cjs/fast-check.js"
+  },
+  "game": {
+    "id": "carrot-planet",
+    "version": "0.1.1",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.1/TikMnG-Havuc-Gezegeni-Mod-0.1.1.zip",
+    "sha256": "3c2ac609beee68ffcf35e0ff5ef9c7aa511a60bf83af53fc5071873624b6b3d3",
+    "bytes": 52076747
+  }
+}

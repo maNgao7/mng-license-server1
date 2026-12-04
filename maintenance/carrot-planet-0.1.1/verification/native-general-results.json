@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-04T13:21:30.213Z",
+  "scope": "13 local native QA actions on Steam demo build 27127388; not purchased gifts",
+  "results": [
+    {
+      "action": "collect",
+      "passed": true,
+      "requested": 200,
+      "coins": 200
+    },
+    {
+      "action": "plant",
+      "passed": true,
+      "requested": 100,
+      "added": 100
+    },
+    {
+      "action": "upgrade_tool",
+      "passed": true,
+      "tool": 4
+    },
+    {
+      "action": "downgrade_tool",
+      "passed": true,
+      "tool": 0
+    },
+    {
+      "action": "helper_timed",
+      "passed": true,
+      "seconds": 4,
+      "scale": 1.5,
+      "harvested": 495,
+      "expired": true
+    },
+    {
+      "action": "big_helper_timed",
+      "passed": true,
+      "seconds": 4,
+      "scale": 4,
+      "harvested": 1119,
+      "expired": true
+    },
+    {
+      "action": "giant_helper_timed",
+      "passed": true,
+      "seconds": 4,
+      "scale": 10,
+      "harvested": 4442,
+      "expired": true
+    },
+    {
+      "action": "creature",
+      "passed": true,
+      "spawnAccepted": true
+    },
+    {
+      "action": "plant_creature",
+      "passed": true,
+      "requested": 100,
+      "finalCount": 993944
+    },
+    {
+      "action": "prison",
+      "passed": true,
+      "visible": true,
+      "seconds": 10
+    },
+    {
+      "action": "prison_release",
+      "passed": true,
+      "released": true
+    },
+    {
+      "action": "fart_small",
+      "passed": true,
+      "peakMetres": 25.014175,
+      "soundStopped": true
+    },
+    {
+      "action": "fart_big",
+      "passed": true,
+      "peakMetres": 99.999985,
+      "soundStopped": true
+    }
+  ]
+}

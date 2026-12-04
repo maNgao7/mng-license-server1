@@ -1,0 +1,306 @@
+{
+  "at": "2026-12-04T13:26:07.947Z",
+  "scope": "current Steam build 27127388 isolated native full round",
+  "id": "round-e4f71fbb-4ad1-402c-9766-7330e14b6463",
+  "elapsedMs": 251372,
+  "winsAdded": 1,
+  "grown": 1000000,
+  "bank": 1011215,
+  "roundWins": 1,
+  "pendingPlant": 0,
+  "pendingCollect": 0,
+  "replayIgnored": true,
+  "demoShown": false,
+  "samples": [
+    {
+      "ms": 0,
+      "grown": 993871,
+      "pending": 0,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 15090,
+      "grown": 707837,
+      "pending": 713987,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 30049,
+      "grown": 655542,
+      "pending": 661693,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 45099,
+      "grown": 604070,
+      "pending": 610221,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 60064,
+      "grown": 555423,
+      "pending": 561574,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 75096,
+      "grown": 504072,
+      "pending": 510223,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 90014,
+      "grown": 451308,
+      "pending": 457459,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 105052,
+      "grown": 399944,
+      "pending": 406095,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 120003,
+      "grown": 347231,
+      "pending": 353382,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 135049,
+      "grown": 295809,
+      "pending": 301960,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 150004,
+      "grown": 243043,
+      "pending": 249199,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 165076,
+      "grown": 191673,
+      "pending": 197829,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 180035,
+      "grown": 138834,
+      "pending": 145001,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 195079,
+      "grown": 88293,
+      "pending": 94460,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 210017,
+      "grown": 35984,
+      "pending": 42151,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 220824,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 10,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 221702,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 9,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 222900,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 8,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 223667,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 7,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 224869,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 6,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 225086,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 6,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 225636,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 5,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 226839,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 4,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 227603,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 3,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 228807,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 2,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 229677,
+      "grown": 0,
+      "pending": 0,
+      "phase": "countdown",
+      "countdown": 1,
+      "refill": "idle",
+      "wins": 0,
+      "demo": false
+    },
+    {
+      "ms": 230876,
+      "grown": 0,
+      "pending": 0,
+      "phase": "refilling",
+      "countdown": -1,
+      "refill": "RefillSelecting",
+      "wins": 1,
+      "demo": false
+    },
+    {
+      "ms": 240047,
+      "grown": 365959,
+      "pending": 0,
+      "phase": "refilling",
+      "countdown": -1,
+      "refill": "Applying",
+      "wins": 1,
+      "demo": false
+    },
+    {
+      "ms": 249869,
+      "grown": 1000000,
+      "pending": 0,
+      "phase": "waiting",
+      "countdown": -1,
+      "refill": "idle",
+      "wins": 1,
+      "demo": false
+    }
+  ]
+}

@@ -56,17 +56,17 @@ test('Carrot extends the latest rev2026120303 baseline and preserves existing ga
     assert.equal(before.games.find(game => game.id === 'profile-duel').version, '0.5.12');
     assert.equal(before.games.find(game => game.id === 'fetih').version, '0.1.7');
     assert.equal(before.games.some(game => game.id === 'carrot-planet'), false);
-    assert.equal(current.revision, 2026120401);
+    assert.equal(current.revision, 2026120402);
     assert.ok(Date.parse(current.publishedAt) > Date.parse(before.publishedAt));
     const carrot = current.games.find(game => game.id === 'carrot-planet');
     assert.deepEqual(current, { ...before, revision: current.revision, publishedAt: current.publishedAt, launcher: current.launcher,
         games: [carrot, ...before.games] });
     assert.equal(new Set(current.games.map(game => game.id)).size, before.games.length + 1);
     assert.equal(carrot.title, 'Havuç Gezegeni');
-    assert.equal(carrot.version, '0.1.0');
-    assert.match(carrot.url, /\/carrot-planet-0\.1\.0\/TikMnG-Havuc-Gezegeni-Mod-0\.1\.0\.zip$/);
-    assert.equal(carrot.sha256, '1ac4eb289e482275d6b9cafee58ce7e21b41391e68ce26317202ab4bfedea4fd');
-    assert.equal(carrot.bytes, 52073937);
+    assert.equal(carrot.version, '0.1.1');
+    assert.match(carrot.url, /\/carrot-planet-0\.1\.1\/TikMnG-Havuc-Gezegeni-Mod-0\.1\.1\.zip$/);
+    assert.equal(carrot.sha256, '3c2ac609beee68ffcf35e0ff5ef9c7aa511a60bf83af53fc5071873624b6b3d3');
+    assert.equal(carrot.bytes, 52076747);
     assert.match(carrot.requirements, /ücretsiz Carrot Planet Demo \(5533940\), build 27127388/);
     assert.deepEqual(carrot.resources, [{ title: 'Steam · Ücretsiz Carrot Planet Demo indir',
         url: 'https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/' }]);
@@ -75,10 +75,10 @@ test('Carrot extends the latest rev2026120303 baseline and preserves existing ga
 
 test('web and launcher source catalogs match the new server catalog', () => {
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
-    const bundled = read('maintenance/launcher-8.0.1/lib/catalog-defaults.json');
+    const bundled = read('maintenance/launcher-8.0.2/lib/catalog-defaults.json');
     assert.deepEqual({ ...bundled, launcher: current.launcher }, current);
     assert.equal(bundled.launcher.version, '8.0.0'); // Installer cannot embed its own final hash.
-    assert.equal(current.launcher.version, '8.0.1');
+    assert.equal(current.launcher.version, '8.0.2');
     const png = fs.readFileSync(new URL('../maintenance/launcher-8.0.1/renderer/assets/game-covers/carrot-planet.png', import.meta.url));
     assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });

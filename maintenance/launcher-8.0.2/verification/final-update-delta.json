@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-04T13:21:34.403Z",
+  "changedSinceFirstBuild": [
+    {
+      "file": "lib/catalog-defaults.json",
+      "oldHash": "23a6a6703215ae3053a7ba3fdb1f08ca2597a364dfad4a00a341115055c69736",
+      "newHash": "865a35539dd71d8b15c2334aaea89b346b43e9701fb6314858beec11e18d9b72"
+    },
+    {
+      "file": "lib/published-games.json",
+      "oldHash": "e83187cf6d7ad813b12a999ac313c15e3acbdf2ddbefa0c57404c440b7ff25f4",
+      "newHash": "b57d74d09f45f0168ef0f4c46c2857eff47f200d9ceacfc13f66645fc6bbdd9f"
+    }
+  ],
+  "game": {
+    "id": "carrot-planet",
+    "version": "0.1.1",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.1/TikMnG-Havuc-Gezegeni-Mod-0.1.1.zip",
+    "sha256": "c6d1606e4aaf6591c7a0eec713c00d9cabda34616aff07848ef7a6f6c41e5f42",
+    "bytes": 52076509
+  },
+  "productionLogicUnchanged": true
+}

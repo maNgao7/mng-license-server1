@@ -162,6 +162,7 @@ for (const [filename, revision, arenaVersion] of [
     ['content-bootstrap-pre-fetih-0.1.7.json', 2026120301, '0.1.32'],
     ['content-bootstrap-pre-profile-duel-0.5.12.json', 2026120302, '0.1.32'],
     ['content-bootstrap-pre-carrot-0.1.0.json', 2026120303, '0.1.32'],
+    ['content-bootstrap-pre-carrot-0.1.1.json', 2026120401, '0.1.32'],
     ['content-bootstrap-pre-ring-0.1.2.json', 2026112801, '0.1.32']
 ]) test(`actual rev${revision} catalog receives the current games once and retains its full backup`, async t => {
     const previous = JSON.parse(fs.readFileSync(path.join(root, filename), 'utf8'));
@@ -193,8 +194,8 @@ test('server advertises the Ring launcher release and the stable website downloa
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '8.0.1');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.1/TikMnG-Setup-8.0.1.exe');
+    assert.equal(response.data.latestVersion, '8.0.2');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.2/TikMnG-Setup-8.0.2.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -268,7 +269,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120401);
+    assert.equal(response.data.revision, 2026120402);
     assert.equal(byId.fetih.version, '0.1.7');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');

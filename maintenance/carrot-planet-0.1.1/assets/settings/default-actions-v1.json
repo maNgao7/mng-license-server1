@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "rules": [
+    {
+      "giftId": "5655",
+      "action": "collect",
+      "amount": 10000
+    },
+    {
+      "giftId": "5269",
+      "action": "plant",
+      "amount": 10000
+    },
+    {
+      "giftId": "5658",
+      "action": "collect",
+      "amount": 100000
+    },
+    {
+      "giftId": "17473",
+      "action": "plant",
+      "amount": 100000
+    },
+    {
+      "giftId": "6427",
+      "action": "collect",
+      "amount": 500000
+    },
+    {
+      "giftId": "6104",
+      "action": "plant",
+      "amount": 500000
+    },
+    {
+      "giftId": "5282",
+      "action": "upgrade_tool",
+      "amount": 1
+    },
+    {
+      "giftId": "8913",
+      "action": "downgrade_tool",
+      "amount": 1
+    },
+    {
+      "giftId": "7934",
+      "action": "big_helper_timed",
+      "amount": 30
+    },
+    {
+      "giftId": "5487",
+      "action": "giant_helper_timed",
+      "amount": 30
+    },
+    {
+      "giftId": "5319",
+      "action": "fart_big",
+      "amount": 1
+    },
+    {
+      "giftId": "6064",
+      "action": "prison",
+      "amount": 1
+    },
+    {
+      "giftId": "5827",
+      "action": "prison_release",
+      "amount": 1
+    }
+  ],
+  "interactions": {
+    "like": {
+      "enabled": true,
+      "threshold": 100,
+      "action": "plant_creature",
+      "amount": 1000
+    },
+    "follow": {
+      "enabled": true,
+      "action": "plant_creature",
+      "amount": 1000
+    }
+  }
+}

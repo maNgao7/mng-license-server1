@@ -966,10 +966,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.1";
+const EN_GUNCEL_SURUM = "8.0.2";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.1/TikMnG-Setup-8.0.1.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.1/TikMnG-8.0.1-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.2/TikMnG-Setup-8.0.2.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.2/TikMnG-8.0.2-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -984,6 +984,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.2: Havuç Gezegeni hazır eylem ayarları yeni kurulumlara eklendi; fare tekerleğiyle kamera yakınlaştırma düzeltildi. Kayıtlı kişisel ayarlar korunur.",
     "v8.0.1: Havuç Gezegeni eklendi. Ekim/silme hızlandırıldı; tekrarlanan olaylar için koruma ve canlı yayın testleri tamamlandı.",
     "v8.0.0: Yukarı Bak ve Lazer Köprü eklendi. Web ve TikMnG oyunları ayrıldı. Aynı yayın hesabını yeniden seçmenin bağlantıyı kesmesi düzeltildi. Yukarı Bak hazır hediye görseli ve düzenlenebilir WIN ayarları içerir.",
     "v7.0.41: Eksik sunucu adresi dosyasının lisans girişini engellemesi düzeltildi. Launcher, dosya bulunmasa da doğru HTTPS lisans ve widget sunucusuna bağlanır. Kurulu oyunlar, lisans ve ayarlar korunur.",
