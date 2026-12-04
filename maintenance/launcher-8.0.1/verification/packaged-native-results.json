@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-04T11:57:02.788Z",
+  "passed": true,
+  "scope": "actual built app.asar launchCarrot adapter, real installed mod/Steam copy, fresh isolated save; offline only",
+  "ready": true,
+  "grown": 1000000,
+  "menuOpened": true,
+  "normalExit": true,
+  "steamBuild": "27127388"
+}

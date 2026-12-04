@@ -1,0 +1,897 @@
+# Carrot Planet private preview
+
+## 4 December 2026 — general native / LIVE retest
+
+The user explicitly requested another general game/LIVE test. The isolated
+current-build game opened successfully on retry. Native full-round acceptance
+cleared a real million, observed the 10-second countdown, awarded exactly one
+WIN and refilled a fresh real million without any demo screen. Replayed command
+ID was ignored. The current native 13-action acceptance passed again. Two
+successive local big-flight commands maintained a continuous 100m flight and
+sound without landing between them. The B-menu test button visibly planted 100
+carrots and immediately showed its rose notification and angry reaction.
+
+@memobektas was no longer LIVE; its 120-second failure report is retained and
+is not a connection success. The user then authorized @burakking.ydktr. That
+first LIVE run connected but exposed a genuine delay: plant_creature waited for
+native wildlife capacity before enqueueing its planting. Pending amounts were
+preserved, but 31 observed commands were still waiting at the observation end.
+GameControl now commits planting and a deterministic, silent creature remainder
+independently. Planting and its single notice start on actual crop work, without
+waiting for wildlife; the creature retains its quantity and shared crop shield.
+A duplicate parent cannot expand either continuation. The production harness
+covers wildlife refusal, duplicate input and restart/resume (183 checks).
+
+The corrected 20-step mod gate passed with no skips. The test game saved and
+reopened normally, matching its checkpoint and retaining bank and pending work.
+The second actual @burakking.ydktr LIVE observation connected in 5.563 seconds:
+47 observed commands (13 gift, 3 like, 31 follow), all 47 accepted by the native
+receipt journal, all with sender/profile metadata; outgoing pending=0, no native
+error/checkpoint block/demo screen, and action settings unchanged. Actual rose
+gift notifications were visually checked with sender portraits, gift name/count
+and 10,000 / 30,000-carrot quantities. This is observational LIVE evidence, not
+a purchased controlled duplicate/combo experiment. The 28 deterministic
+normalization/replay/restart tests also passed again. Planting can legitimately
+wait for empty crop slots within 20m; such work remains saved until the player
+moves or clears room. Wildlife continuations likewise retain native capacity.
+
+Evidence: outputs/carrot-planet-current-steam-qa-20261204/
+- live-retest-2026-12-04T11-33-17-932Z.json (before correction, failed assertion)
+- live-retest-2026-12-04T11-37-15-572Z.json (after correction, passed)
+- native-general-results.json, current-repeat-flight-results.json
+- native-round-results.json, save-reopen-after-fix.json
+The desktop preview was prepared again with this correction. The old candidate1
+and first final ZIP predate it and MUST NOT be published as the final release.
+No GitHub publication or Render deployment has happened yet. Do not shut down
+this computer; the user revoked that instruction.
+
+## 4 December 2026 — update in progress, not yet published
+
+Crop work is configured at 1.8x the previous bounded throughput: planting cap
+512 -> 922 slots, harvesting cap 64 -> 116, scan cap 256 -> 461, shared soft
+native work allowance 2 -> 3.6ms per frame. Native calls cannot be preempted;
+this is the requested work-rate change, not a measured universal FPS guarantee.
+The production GameControl harness covers exact final partial batches, replayed
+IDs and distinct second gifts (176 checks). The first attempted native speed
+benchmarks were invalidated by old control-inbox work, native exploding carrots
+and the updated demo; their error reports are not performance acceptance.
+
+Direct gift normalization now retains all message aliases. Alias-only repeats
+also advance durable normalization state for gifts/likes, so M/A -> M/B -> B
+cannot create a second action, including after restart. Shared-owner delta IDs
+remain independent. Thirteen focused cardinality checks pass, including real
+second gift IDs, cumulative 1..5/end5, repeated like thresholds, follow replay,
+alias-only persistence and fail-closed capacity. The 20-step bounded mod release
+gate passed on 4 December with no skips; this is offline evidence only.
+
+Steam currently installs demo app 5533940, build 27127388 / demo 3.2.2, differing
+from the original private preview's demo 2.4. Its GameAssembly SHA-256 is
+1fe16be4b8cd96b3aed4d3991a90a4e069b3388391041300bcaccedf077c3682 and metadata is
+14701f6d397063fdee77dec4d55cc8e87dd4c21eb4891f4c4616834b783d203e. Read-only
+inspection in outputs/carrot-planet-current-steam-qa-20261204/inspection resolves
+StoryCheck 0x714c40, DemoEnd.Show 0x5743f0, Guide.Tick 0x5d9c70 and GuideHud.Hidden
+0x5d6640. The source verifies a complete old/new target table before hooking.
+QueryRadius adds a seventh bool sowable; callers adapt with false, while the
+native strike hook preserves the exact passed filter. Plot.Sparse shifts Health
+168 -> 176 and Ice 312 -> 320. WorldSetup uses the matching layout; the managed
+refill regression exercises both layouts (1010 checks) and protects Moving at312.
+Independent inspection additionally found NetWorld.Ready moved 500 -> 652;
+WorldSetup now calls the named native get_Ready getter. The 1010 refill checks
+passed again after this fix; the full gate must be rerun for that final revision.
+
+Native current-build testing first found the old RVA guard, then QueryRadius
+arity, then the old Plot offsets. Those failed sessions are retained as evidence,
+not reported as completed compatibility QA. The newest Plot fix has passed
+compilation/offline testing but still needs a native restart and million audit.
+A Windows firewall dialog on the isolated QA executable requires the user's
+manual choice; the agent does not operate that security dialog. No permission
+was granted automatically. Normal user saves/bindings were not used by QA.
+
+The 0.1.0 mod-only candidate ZIP is under outputs/carrot-release-0.1.0-candidate1;
+it separates shipped support files from hash-only local Steam baseFiles. It is
+not a public release. Launcher 8.0.1 integration is under
+outputs/launcher-update-8.0.1 and work/carrot-publication-20261204, based on
+origin/main 739c00fc. Its native-compatibility flag stays false until exact-build
+native acceptance. No GitHub publication, Render deployment or shutdown occurred.
+The user authorizes GitHub publication only after completed tests and leaves
+Render to themselves. The user subsequently REVOKED the shutdown request after
+returning to the computer: DO NOT shut down the PC. Latest LIVE test account is
+@memobektas, superseding @ozgurkarip for this run.
+
+Marketing originals (not gameplay screenshots) were generated with the built-in
+image tool: assets/marketing/carrot-planet-cover-v1.png and poster-v1.png.
+Prompts/provenance are in assets/marketing/prompts-v1.txt. Runtime notices are in
+licenses; package-mod.py never places original Steam binaries in the public ZIP.
+
+2026-12-03. The private preview shortcut exists and native game QA has run.
+The source update is validated in the isolated QA copy. Final desktop
+installation and shortcut verification are recorded below. Original Steam files
+remain the read-only input.
+Historical evidence below describes its own source revision; current results
+and remaining checks are recorded in the latest dated section.
+
+## 3 December 2026, LIVE portraits and hand harvesting
+
+The B menu keeps its existing owner and action settings. In the isolated
+desktop preview, accepted action messages persist the source, sender handle,
+source count and managed portrait key alongside the existing receipt. Verified
+sender IDs share a room-scoped key for changing avatar URLs. Native inbox jobs
+and timed robots use that same local portrait. The UI uses a verified handle
+when the game font cannot render a nickname and keeps the initials visible
+while an image loads. Older queued jobs remain readable.
+
+The original paw click validates and removes the first carrot. The isolated
+host then uses a 3.2 m native radius query and harvests up to 29 additional
+normal carrots through the native server path. A short circle marks the area.
+The native 1,000,000 → 999,970 test confirmed 30 real removals on one click.
+
+The read-only `@benyigit61` observation received 13 like packets, 6 gift
+packets and 1 chat message with handles and portraits. A separate pass through
+the updated source accepted 14 like events and downloaded and decoded all
+8 sampled profiles. The QA game showed the actual avatar on gift and like
+cards and above the robot using isolated test events. The LIVE observation
+did not apply actions to a game or send chat, gifts or reactions.
+
+The final QA run cleared the planet, awarded one win, and audited exactly
+1,000,000 native grown carrots at refill before play continued. The demo-end
+modal was absent in the final state. The installed desktop preview opened
+with a fresh bridge heartbeat in PowerShell 7 even when its parent had
+`ELECTRON_RUN_AS_NODE` set. Concurrent launch and installed manifest checks
+also passed.
+
+## Create the user's shortcut
+
+After editors finish, close this preview and its matching headless launcher.
+From the workspace root, main runs:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File apps/carrot-planet/prepare-preview.ps1
+```
+
+This requires the existing private game copy. It checks the original read-only,
+stages Doorstop/CoreCLR, compiles every project-root `*.cs` with `build.ps1` and
+the installed Framework compiler, then publishes verified files into the closed
+copy. Assets are `gifts.json` and 905 PNGs in `game/TikMnGAssets`. Root managed
+dependencies come from staged dotnet: System.Text.Json, System.Text.Encodings.Web,
+System.Collections, System.Linq, System.Memory and System.Runtime.CompilerServices.Unsafe.
+
+It creates **TikMnG Carrot Planet Önizleme.lnk** in Windows DesktopDirectory
+(including a redirected desktop). The shortcut runs hidden PowerShell, which
+verifies files then starts the existing Electron hidden with `desktop.cjs`.
+Native B is the product menu; no external BrowserWindow. Error dialogs report
+startup failure or timeout. `-SkipDesktopShortcut` stages without creating it.
+
+Main can check the manifest without launching:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File apps/carrot-planet/launch-preview.ps1 -VerifyOnly
+```
+
+Launch uses staged `game/TikMnG.Carrot.dll`, never an unstaged `.next.dll`.
+Source/asset/runtime drift requires preparation again. No process is killed.
+A matching running game is reused by desktop.cjs; an existing matching owner
+prevents a second Electron launch. Read failures refuse unsafe duplication.
+The 45-second readiness check requires fresh native control state and bridge
+heartbeat, not stale files; that is not gameplay certification.
+
+Preparation uses a separate `.prepare-*` staging directory, rechecks closed
+processes before publication, and guards interrupted publication with
+`preview-preparing.json`. On failure inspect the error and reprepare while closed.
+Do not manually start the game during preparation. Individual file replacements
+are atomic; the entire directory is not a transaction. Staging dirs are retained
+for inspection. No game assets are publicly packaged or distributed.
+
+## Paths and integrity
+
+| Item | Location |
+| --- | --- |
+| Original read-only game | `D:/SteamLibrary/steamapps/common/Carrot Planet Demo` |
+| Owned private preview | `outputs/carrot-planet-preview-0.1.0/game` |
+| Entry point | `Doorstop.Entrypoint.Start` in `TikMnG.Carrot.dll` |
+| Runtime source | `D:/TikMnG-Forza-0.5.5/public-package/support` |
+| Runtime payload | winhttp.dll, dotnet, BepInEx/core/dobby.dll |
+| Electron | `D:/TikMnG-Forza-0.5.5/launcher/node_modules/electron/dist/electron.exe` |
+| Existing SDK modules | `outputs/launcher-update-8.0.0/launcher/node_modules` via BALLOON_NODE_MODULES |
+| Gift source | `apps/balloon-house/mod/art/gifts.json` and `gifts/*.png` |
+| Save/settings root | `%APPDATA%/TikMnG/CarrotPlanet/million-v3-r140-dense` via CARROT_USER_DATA |
+| Launcher identity | `%APPDATA%/TikMnG/CarrotPlanet/launcher-v1` |
+| Rules | `<save root>/tikmng-actions-v1.json` |
+| Integrity manifest | `outputs/carrot-planet-preview-0.1.0/preview-manifest.json` |
+
+Required GameAssembly SHA-256:
+`8f480fe62e45712b9a35190bf54e88cd1012d5b5bb7c9553bae677df48a4c758`.
+Required `Game_Data/il2cpp_data/Metadata/global-metadata.dat` SHA-256:
+`98f3903a0315b8ee7b45533d6708104f4608c91f61c5cc9b1663f224437591e2`.
+Prepare checks both copies against these pins and compares Game.exe/UnityPlayer
+against the original. Doorstop targets TikMnG.Carrot.dll, with
+`coreclr_path = dotnet\coreclr.dll` and `corlib_dir = dotnet`; it does not launch
+BepInEx interop. Manifest records staged binaries/assets and current mod, bridge,
+catalog, Electron and direct SDK input hashes. These local integrity checks are
+not signatures, a full transitive SDK audit or native compatibility proof.
+
+## LIVE, profiles and filesystem
+
+`desktop.cjs` owns `bridge/lib/live.cjs` and reused `bridge/runtime` normalization,
+session and profile modules. Connect is explicit. Existing SDK/owner routes are
+reused; no credentials or launcher accounts are copied. Gift/like/follow IDs and
+Action/Amount/Text commands use `game/control/inbox`; outgoing requests use
+`control/outbox`. State, status and bridge heartbeat are in `game/control`.
+Logs: carrot-runtime.log, carrot-player.log, carrot-desktop.log in the private
+game; preview-launch-error.log in the package root.
+
+Profiles retain supplied ID/username/nickname/best portrait through reused
+helpers; no silent-viewer identities are invented. NativeImages/ActionToast are
+separate current presentation work. No portrait download/cache/render, audio or
+real LIVE delivery behavior is certified by these scripts.
+
+## Journal and checkpoint limits
+
+WorkJournal.Save(path,state)/Load(path) are native-independent. Schema 2 persists
+four FIFO command queues, up to 50,000 receipts, pending/requested amounts,
+HelperLeft and nullable ActivePlant/ActiveCollect/ActiveHelper. Nonzero active
+work needs a matching identity/action/requested amount; Text preserves opaque
+sender/gift presentation JSON (up to 16,384 chars). No SourceFile/native pointer
+is persisted. Receipts may coexist with unfinished jobs to suppress repeated
+acceptance while preserving remaining work.
+
+Save validates then flushes a unique sibling temporary file before replacing the
+committed journal. Missing file means first run; invalid/legacy data returns empty
+with Error and is preserved. An error state cannot silently overwrite evidence.
+Integration must surface Error and suspend replay. WorldKey/CheckpointId are
+caller-owned correlation values; the caller chooses a per-world journal path.
+
+Main integrates GameCheckpoint: capture SaveSystem.PlanetOfActive before
+Session.Quit, allow native quit/flush, then persist receipt/remainder/active
+presentation against the actual native save hash. Mismatched checkpoint recovery
+must fail closed without automatic replay. This timing still needs native QA.
+Native save and journal remain separate commits: a crash between them can leave
+a mutation saved without its receipt or a receipt ahead of saved mutation.
+Atomic journal IO and normal-quit hash matching do not prove crash-safe
+exactly-once native execution. Per-batch SaveNow may stutter; integration owns its
+frequency and native behavior.
+
+## Evidence and open verification
+
+Earlier schema-1 pure journal harness: Framework csc with preview .NET 6
+references, installed .NET 6 execution; 43 checks, compiler/harness exits 0/0.
+Schema-2 active identity/presentation harness: **49 checks passed**, compile and
+harness exits **0/0**. It covers FIFO/presentation round trips, 50k receipts,
+active identity/action/remainder consistency, malformed/legacy data rejection,
+failed atomic replacement and concurrent IO. No native execution is involved.
+Both preview scripts parsed without syntax errors. Neither script entrypoint
+has been invoked by this task. The catalog has 905 entries and 905 PNGs.
+Read-only input inspection found the approved launcher node_modules is a
+junction; external dependency hashing permits read-only links while all staging
+destinations retain the no-redirect guard.
+
+Main still owns final release-gate.ps1 on settled sources, actual preparation,
+shortcut creation/click-through, native harvesting/selling/end/clean-round,
+lazy install/eviction/save/reopen, checkpoint recovery and later code changes.
+Source inspection, file hashes and pure journal tests do not certify them.
+
+### Main-reported native v3 evidence, 2026-12-02
+
+The main task reports that the new v3 world reached actualReady with exactly
+1,000,000 actual grown/full carrots and matching native totals, with zero ice
+and zero invalid entries. This closes the initial-world count/ice checks for
+that native run only. Its HUD screenshot showed the infinite bag indicator,
+wallet, restored native crosshair, gift rows and the real gift 5655 PNG.
+These are main-task observations supplied in chat, not native tests or image
+inspection performed by this reviewer. No artifact path/hash was supplied in
+that handoff, so do not assign this evidence to a later build implicitly.
+
+The old qa_v3 session was being quit at handoff; successful close/reopen or
+pending-job persistence was not yet reported. The newest B-pulse fix and Nearby
+20m planting code are explicitly not native-verified. Wallet arithmetic/sales,
+helper behavior, later dense-world changes, ActionToast presentation, real LIVE
+delivery/reconnect/profile/audio, native checkpoint/crash recovery and complete
+round flow remain open. Older radius-200 reports remain historical.
+
+### Read-only checkpoint scope findings, same handoff
+
+Only this notes file was edited; no installer, launch, native/UI or test run was
+performed. Findings below describe the source read at handoff and require main
+fixes/validation; they are not native reproductions.
+
+1. **P1: pending jobs cross a new-world boundary and may duplicate on reentry.**
+   GameControl's field-change branch (line 122 at review) clears scan/empty/nearby
+   caches, but leaves the world queues, active jobs and remaining/requested
+   amounts in memory. GameCheckpoint.Enter (lines 13-15) returns immediately when
+   the destination has no journal, so A's unfinished plant/collect/helper jobs
+   can execute on new world B as soon as Work runs. Reentering a saved world
+   calls RestoreWork (GameControl line 24), which appends PlantQueue,
+   CollectQueue and HelperQueue to still-resident queues. Work dequeues those
+   jobs without a receipt check, allowing a saved queued job to execute twice;
+   duplicate job IDs can also make the next journal Save fail validation.
+   Detach current runtime work at the world boundary while preserving its
+   journal, bind pending work to a stable save/world identity, and restore a
+   destination once by replacing its runtime state. Keep unassigned LIVE work
+   separately so a fresh world does not automatically consume old-world jobs.
+
+2. **P1: checkpoint entry exceptions leave a latched, unblocked field.**
+   GameCheckpoint.Enter line 13 assigns `field=current; blocked=false` before
+   resolving/verifying PlanetOf and its private path. If a native/path operation
+   throws there, the outer tick catch logs it; subsequent Enter calls return
+   because current equals field, while Work and RequireWorld see Blocked=false.
+   On a failed switch, planet/journal can also retain incomplete or prior-world
+   binding. Keep entry blocked until path validation and journal binding/restore
+   succeed, and do not treat the field pointer as successfully entered before
+   that point. Reset/detach on quit and identify saves independently of a native
+   pointer that may be reused. Verify failed entry, A-to-new-B, same-world
+   reentry and repeated Enter using pending work once the native UI is stable.
+
+### Desktop shortcut re-entry fix — 2026-12-02
+
+- Reported lock errors occurred on concurrent shortcut clicks while the first launch was still validating/starting; the first game process and fresh native/bridge heartbeat were present.
+- Launch now treats a busy startup lock as an already-starting result, without a failure dialog or another game. Preparation and explicit verification still require exclusive access. Existing launcher re-entry returns before expensive file verification.
+- Path validation uses direct filesystem attribute reads while retaining boundary and reparse-point checks; runtime and source hashes remain checked on a cold launch. The deployed manifest was updated only for this verified launcher script; game binaries and saves were untouched.
+- Verified actual cold launch reached native UI ready. Subsequent shortcut invocation returned in 0.40 s with one game process before/after. A separate-process mutex contention regression passed; strict preparation rejection, normal lock release, path-boundary rejection and redirected-write rejection passed. Full offline release gate exit 0.
+- This verifies desktop startup/re-entry only; remaining helper, planting, exit-checkpoint and real LIVE validation remain separate.
+
+### Million-carrot round and desktop update, 2026-12-03
+
+- NativeRoundMode verifies the pinned native methods and private local host before
+  replacing story/demo goals with the mod's own round loop. Native StoryCheck
+  ends at 5% mastered sectors, independent of the carrot total. The own loop
+  starts ten seconds only at actual zero stock. Pending or actual planting
+  cancels it. Completion awards one WIN and refills the same world to exactly
+  1,000,000 audited native full-HP carrots. At that revision, wallet, equipped tool, settings and
+  accepted gift receipts are retained across the refill. This was the chosen
+  reset behavior because the user requested a new carrot round.
+- NativeSectorCleanup harvests a sector's last 1–15 carrots after its observed
+  count decreases. Actual new planting updates the baseline, protecting a new
+  single-carrot patch. Work is bounded per frame and uses native ServerHarvest.
+- NearbyRemoval now traverses all 735 native plots, including the nine elevated
+  decks omitted by get_SectorCount's 726 ground sectors. Bounded retries handle
+  late restored plots and the scanner restarts for saved pending work. This fixed
+  the observed 710 healthy carrots stranded at the end of the first full test.
+- Native v17 QA resumed those 710 carrots, reached zero, began countdown ten,
+  planted one carrot, canceled the countdown and retained that carrot for eleven
+  seconds. It then completed a WIN/refill and collected another complete million
+  through the normal action. A second WIN/refill returned to an audited exact
+  million. DemoEnd remained false throughout. Replaying the previous gift ID
+  left the next million intact. Native quit saved cleanly and native v18/v19
+  reopened that million with checkpoint work unblocked.
+- Evidence is qa/native-round-v15-results.json and native-game/native-round-v17.log.
+  One replay assertion initially read state.json during replacement and received
+  null, then passed on a successful read. The runner now waits for a valid state.
+  The earlier v13 coin assertion was removed from acceptance at the user's
+  explicit direction that wallet discrepancies are unimportant for this update.
+- Door branding uses the official logo with TikMNG above each native station
+  entrance. Native v19 screenshots verified both the inner wall plate and outer
+  entrance plate. The inner face has a separate 3.6m local offset to clear the
+  curved inner wall. No collider or station physics was added.
+- Save checkpoints use native-v2 canonical JSON identity, retaining gameplay,
+  inventory and content fields while ignoring only documented timing/player and
+  capsule position metadata. Real close/reopen and the separate CoreCLR
+  fingerprint regression passed. Quit requested during initial loading can retry
+  after save binding. Its new narrow exit regression and affected exit modes
+  passed 70 checks. Publication failures still preserve their evidence.
+- Final offline release-gate completed with exit 0 after the branding source
+  freeze. NearbyRemoval's 3,048 narrow checks and round refill/countdown/queue
+  tests passed for their recorded source hashes. Real LIVE gift/profile delivery
+  and reconnection remain unverified during this update.
+- Desktop startup diagnosis found `Preview input set changed. Prepare again.`
+  because source updates had not been staged into the existing preview manifest.
+  Final prepare-preview and launch-preview -VerifyOnly completed successfully.
+  The actual Windows desktop shortcut opened exactly one production-copy game
+  with fresh bridge/native state in 6.7 seconds. A second shortcut launch reused
+  that game. Native UI, resumed-world entry and normal quit/save were verified.
+  See qa/desktop-final-cold-launch.json, desktop-final-reentry.json,
+  desktop-final-world-entry.json and desktop-final-quit.json.
+- The user's existing private slot had an older unmatched inflight journal with
+  304 pending local-test plant operations and four legacy local helper calls.
+  Every command/receipt was verified local-* before recovery. The entire slot was
+  copied into the timestamped backup named in qa/local-test-work-recovery.json.
+  Only those pending local test commands were cleared, all eleven receipts were
+  retained, and the native planet's bytes were verified unchanged. Reopened
+  stock was 999,247, matching the existing progress. Checkpoint work unblocked.
+  This was a one-off recovery, not automatic replay or a relaxation for LIVE jobs.
+  Subsequent normal native quit published a completed checkpoint successfully.
+- Cleanup of the standalone, undeployed tests/.economy-qa-20261203 folder was
+  rejected by automatic approval review with `blocked by policy`. Those test
+  artifacts remain outside the shipped file set.
+
+### Character creation, round settings and helper revision, 2026-12-03
+
+- Title Appearance now hides only TitleScreen._preview while its own character
+  editor is visible. Native screenshots verified exactly one editor character,
+  the title preview returning on close, and the illuminated arrow pointing at
+  Görünüm with `Her yayıncı kendi karakterini oluşturuyor`. Arrow geometry is
+  native UIElements, non-interactive, with bounded pulsing lights; no texture
+  downloads or duplicate stage was added.
+- RoundSettings writes an atomic schema-1 global target, default 10. RoundProgress
+  writes per-slot cycle wins, lifetime wins and a pending-reset marker separately
+  from the native save and work journal. Completing a target remains visible;
+  the following successful WIN starts the next cycle at 1. A pending refill
+  cannot award the same WIN twice after restart. Malformed evidence is retained.
+- This supersedes the older retained-tool decision above: on WIN native upgrade
+  levels and the equipped tool reset, the player returns to station 0, and money
+  remains. The native basket shows cumulative Team.Harvested while immediate
+  native sales continue. The HUD includes W current/target, and B saves the target.
+- Native v21 bought a real upgrade, reopened it, equipped tool 3, spawned exactly
+  one giant helper at scale 10 for five seconds, confirmed actual harvest and
+  expiry, collected the remaining field, and observed actual zero -> countdown
+  -> WIN -> an audited exact million. Tool and upgrade sums returned to zero;
+  bank was retained. DemoEnd stayed false. Native v22 reopened WIN 1/target 2,
+  wallet, collected basket tally and receipts with an unblocked checkpoint.
+- The giant helper is 2.5 times the big model and uses a 20m collection radius.
+  Native special-carrot QA moved the player beside Golden and Giant field slots:
+  both actually disappeared, credited native money and left carried quantity 0.
+  No separately held giant object was created. Ambient native boomer scheduling
+  is restored; friendly NPC roots and their interaction prompts are removed.
+- ESC screenshots verified retained native controls, removed crew/unstuck and
+  community links, inset www.tikmng.com, and Yapımcı. Its destination is fixed
+  to https://www.tiktok.com/@mangao7tv, as confirmed by the user. Appearance,
+  settings, save confirmation and native menu behavior remain.
+- Real @thecadyxd observation received 3 gift and 11 like packets. A separate
+  actual headless-owner/native-game run applied at least 32 normalized LIVE
+  actions and drained their work. Afterwards the upstream reported LIVE ended;
+  the native status showed the ended/waiting/retry reason. No follow packet was
+  observed. QA-only bindings and the two-WIN goal are isolated from user data.
+- Shared-owner startup auto-connection is authorized only with a launch account
+  and complete owner URL/token pair; standalone stays explicit. Offline tests
+  verified one owner/game start and the fixed producer URL. Actual publication
+  through TikMnG Launcher is a separate, unperformed operation.
+- Evidence: qa/native-features-v21-results.json, golden-walk-after.json,
+  giant-walk-after.json, native-v22-reopen-results.json and
+  native-live-delivery-results.json. Focused tests passed 233 persistence, 28
+  reset, 688 existing refill, 111 helper, 60 special-carrot/cleanup, 283 UI,
+  4 wiring and 9 menu checks. Full release-gate passed after the UI/source freeze.
+  Ambient encounters and NPC removal have hook/static regression coverage;
+  their long-running natural timing was not separately observed in this run.
+
+### Installed desktop startup and LIVE delivery, 2026-12-03
+
+- Reproduced the desktop failure `Preview input set changed. Prepare again.`
+  The shortcut was validating the actively edited project and running its
+  launcher directly. Manifest schema 2 installs the launcher and its bridge
+  into `game/TikMnGLauncher`. Normal startup verifies that installed snapshot,
+  the game and the runtime. Preparation and `-VerifyOnly` also validate the
+  development inputs. The installed launcher uses its staged gift catalog.
+- Rebuilt and verified the private package. The actual desktop shortcut opened
+  the installed game in 5.3 seconds with one game and one owner. A second launch
+  reused both processes. Verified the illuminated arrow, single character in
+  Appearance and 905 catalog entries. The existing 999,247-carrot save reopened
+  with WIN target 10 and closed normally. The lock regression also verified that
+  development-source changes cannot reject an otherwise valid installation.
+- Accepted LIVE actions now retain their original IDs in the atomic, bounded
+  `tikmng-outgoing-v1.json` journal before passing into the native inbox. A full
+  inbox waits for capacity. Persistence errors pause LIVE and retain the accepted
+  command for retry. Successfully written commands leave the journal, and a retry
+  uses the same ID so the native work journal can reject duplicates. Offline
+  regressions covered full inbox, reopen, journal failures and invalid evidence.
+- Final offline release gate and 13 focused bridge tests passed. Live delivery
+  into the game was observed before the journal addition and the last journal
+  changes were verified offline after the upstream broadcast ended.
+- Desktop evidence: `qa/desktop-v23-cold-launch.json`,
+  `qa/desktop-v23-reentry.json`, and `qa/desktop-v23-save-and-quit.json`.
+
+### Havuç Gezegeni title, reactions and producer chat, 2026-12-03
+
+- The title shows the moving TikMnG name over Havuç Gezegeni. The existing
+  appearance prompt and menu still work. The HUD's TikMnG text sits under
+  and to the right of the carrot icon, in the marked area. Native screenshots
+  confirmed the title, relocated brand and full-body Angry/Happy reactions.
+- Planting shows the native Angry preset and collecting shows the native Happy
+  preset after the operation succeeds. The full-body preview and local face
+  reuse the native face masks (`1 << 1` and `1 << 6`). One native preview stage
+  is reused and the temporary local expression is restored afterwards.
+- Robot portraits stay with their owner by native bot identity; the async cache
+  uses the actual sender's CDN portrait or a name-based fallback while it loads.
+  A compact toast is enqueued only after the native bot exists. QA observed the
+  loaded round portrait and sender toast.
+- The exact case-insensitive `manga` comment from SDK sender `mangao7tv` uses
+  the currently subscribed LIVE room. Each new message ID creates one durable
+  command for two giant robots at 30 seconds each. Replays reuse the same ID;
+  other handles, history and mismatched room packets are rejected. This was
+  verified through standalone and Launcher 8 shared-owner fixtures; the older
+  relays without sufficient identity/room data cannot authorize the command.
+  A production TikTok comment from the real account was not replayed for testing.
+- Native QA confirmed two distinct robots with the same sender/portrait key,
+  an 8m initial separation, and no extra robot on replay. Two distinct commands
+  created four robots, all gone after their 30-second durations. Evidence:
+  `qa/native-manga-pair-results.json` and `qa/native-manga-repeat-duration-results.json`.
+- Only the boomer from a combined planting action is scoped when its native
+  blast runs. It skips crop damage to that action's newly planted slots and
+  retains native effects and knockback. Standard and ambient boomers still use
+  their normal crop damage. Recovering a partial combined series without its
+  native slot provenance keeps the blast effect and conservatively skips crop
+  damage for those remaining blasts. The real test planted 128 and recorded
+  eight actual protected blast hits in `qa/native-combo-protection-results.json`.
+
+## Timed prison and rescue gifts (3 December 2026)
+
+The B menu exposes Hapse At and Hapisten Kurtar both as gift bindings and in
+Eylem Denemesi. Each binding defaults to one second, configurable up to 3,600
+seconds per gift. The normal gift bridge applies streak increments and durable
+command IDs. One cage extends on additional gifts and rescue subtracts time down
+to zero. Its anchor follows the planet's local vertical. The player can walk
+inside the walls. Camera obstruction casts ignore those walls.
+
+The bars and lock use the game's mesh builder. The short two-part latch clip
+uses the game's effects player after the animated drop lands. An accepted
+extension of a closed cage plays one latch per command. Restoring a saved cage
+does not replay the drop or latch. The optional clock and anchor share the
+existing work checkpoint with gift receipts. A new round clears the cage.
+
+Private native QA exercised the one-second B-menu test, 100-second action,
+duplicate delivery, sprint at the wall, partial rescue, expiry, save/reopen
+and the next clean one-million-carrot round. Results are under the preview's
+qa/prison-native-{actions,restore-expiry,round,menu-result}.json. The effects
+playback call was observed. Real LIVE gift delivery and the sound heard on a
+viewer's device were not tested.
+
+## Centered rapid notices and forward harvest marker (3 December 2026)
+
+ActionToast now retains the five newest applied results for one second each,
+using a monotonic wallclock. New arrivals evict the oldest at capacity. All
+five native views stay bottom-centered above the equipped tool, with a rose
+outline, sender identity/portrait, trigger label, gift image/name/count and the
+applied action amount. Expiry continues through menus. Angry/happy reactions
+keep their independent 3.2-second presentation. The texture pool is bounded at
+36 slots to accommodate the five portrait/gift pairs alongside menu/helper UI.
+
+The hand marker is a 1.6m radius disc anchored 2.4m in front of the player,
+using the camera's horizontal heading and the native planet surface. The
+hand's native aim selection and up-to-30 harvest query share that center.
+Other tools show their native target centers. The fifth Strike tool now uses
+56m length and 6.4m impact radius, doubling both former dimensions. Its ready
+and cooling previews are blue. A thread-scoped wrapper expands only the local
+host's native StrikeBlast query and matching native effect. Normal hand,
+robot, planting and other-owner queries keep their own radii.
+
+The local release gate passed, including 34 harvest-aim checks, 10,052 flow
+checks and 110 notification presentation checks. Native QA confirmed a
+30-carrot fixed-forward hand harvest, a 19-impact expanded strike, compact
+profile/gift/like cards, and the next one-million-carrot round during earlier
+prison verification. A 45-second real connection to 2fan.live received nine
+gift packets, twelve like packets and one chat message. A subsequent native
+headless-owner session applied real like events with temporary QA bindings
+and populated portrait files. Some first-arrival portraits may load after
+their short card expires. The identity fallback remains available immediately.
+
+QA action bindings were deactivated and the test game was exited normally.
+No remote LIVE gift settings were changed. The desktop preview is staged via
+prepare-preview.ps1. Public Steam content redistribution is outside this mod.
+Fresh headless startup now writes disconnected status before any explicit
+connection, replacing a stale connected status from the previous run. The
+headless regression confirms this without opening LIVE.
+
+
+### Preview character isolation, 3 December 2026
+
+- Native title and appearance previews share layer 29 and the main preview spot.
+  Hiding a UI texture alone does not isolate what a preview camera can render.
+  NativePreviewIsolation assigns title/editor models, accessories and pedestals
+  to layers 30/31 and limits each camera to its own layer. Visibility switches
+  the active stage; the native rig and saved appearance remain owned by the game.
+  Replaces the old one-time +32 transform shift, avoiding cumulative offsets and
+  stale pointer caching when the editor stage is destroyed/recreated.
+- The actual helper passed 27 transition/replacement/null/destroyed-stage checks.
+  Native QA observed a single character on title, appearance, rabbit/robot body
+  change, close/reopen and clothes tab. Full local release gate passed. Native
+  evidence: qa/preview-isolation-native-20261203.json. No new LIVE claim.
+- Fart menu preparation is retained under qa/pending-fart-menu and is excluded
+  from this preview until the user selects audio and the native actions exist.
+  Ten separately sourced MP3 audition previews are in
+  outputs/havuc-gezegeni-ses-secimi-20261203 with SOURCES.json; none installed.
+
+
+### Selected fart actions and sustained sound, 3 December 2026
+
+- User selected audition 02 (Small Fart) from the local ten-sample audition.
+  The short 24kHz mono PCM copy is used once for a manual double-Space dash.
+  For upward gift flights, selected-fart-sustain.wav extends only its active
+  0.28-0.52 second body with pitch-preserving FFmpeg atempo, then gently levels
+  RMS. This avoids looping the original quiet tail and restarting every 0.95s.
+  The 7.057s sustained clip exceeds the 3.82s hard ascent sound deadline, so no
+  clip restart occurs during a normal 100m launch. Native source volume stays
+  constant and follows GameSettings master/SFX values; audio stops at the apex,
+  blocked UI, world detach, reset or timeout. The short dash source stays separate.
+  Audio source/provenance hashes are kept in assets/audio; regeneration uses
+  tools/prepare-fart-sustain.py and the existing local FFmpeg installation.
+- Native PlayerMotor.RocketJump, radial gravity 20 and original collisions/landing
+  remain in charge. No hover or transform teleport. Initial native QA measured
+  24.999924m and 99.99831m peaks, then grounded/no playing audio. Double-Space
+  chooses movement direction (camera heading fallback), boosts for 0.6s at
+  25m/s, then removes its own horizontal boost. Native geometry can stop a dash.
+- Green native pooled PuffRing particles originate behind the rabbit. Smoke was
+  increased to nine initial puffs and three every 75ms for the big action, with
+  larger soft puffs and a bounded maximum of 48 tracked puff slots. This does
+  not allocate a mesh or a persistent particle object for every incoming gift.
+- B lists Küçük Osuruk and Büyük Osuruk, unit kez and default one. Gift combos,
+  likes and follow use the shared bridge. A count N is one active flight plus
+  a deterministic persisted N-1 remainder; busy events remain pending. Toasts
+  are submitted after RocketJump succeeds. No source/identity is synthesized.
+- Pure input/trajectory/WAV/envelope, native command queue and bridge regressions
+  are included in release-gate.ps1. Synthetic/native-local tests and real LIVE
+  are separate; no new real LIVE delivery/profile test is claimed by this change.
+
+- Final native revision: sustained source stayed playing on every sampled rising
+  state, then stopped at apex/landing; 99.99974m big peak. Forward glide measured
+  14.9996m in open terrain and its one-shot stopped. A count-two small flight
+  series plus a duplicate incoming ID completed exactly twice. Dense green
+  smoke was observed behind the rabbit; tracked smoke peaked at 48. Both action
+  choices/count unit were visible in the real B menu. Evidence is retained in
+  qa/fart-final-native-results.json and the matching time series. Test panels
+  and the QA game were closed normally before staging. Actual keyboard timing
+  is covered by the tap classifier tests and synthetic QA tap sequence; the
+  measured native glide used that sequence, not a claimed physical key test.
+
+
+### Audio selection correction, 3 December 2026
+
+The user rejected the stretched selected-fart-sustain.wav as robotic. Do not
+reuse extreme time stretching for this action. Audition 02 remains the short
+sound choice; the long upward-flight sound needs a separate naturally long
+recording. Four unmodified source MP3 previews were downloaded and decoded in
+outputs/havuc-gezegeni-uzun-ses-secimi-20261203 with exact URLs, hashes and measured
+durations in SOURCES.json (5.97, 7.26, 11.34 and 7.18 seconds). These are awaiting
+the user's choice and have not replaced the staged game's long sound yet.
+
+### Approved recording 04, 3 December 2026
+
+The user selected Morning Fart from the four natural long audition recordings,
+omitting exactly the first three seconds for every fart action. This supersedes
+audition 02 and the rejected stretched sustain described above. Source MP3 SHA-256:
+594aa7428cc560c9fa4464b068ff8792fb84681adf31fdd8f0d296113ed244f5.
+
+- `selected-fart-long.wav`: unchanged decoded PCM from frame 72000 onward at
+  24 kHz mono, 4.181792 seconds. Used for both upward flight actions.
+- `selected-fart-short.wav`: first 0.65 seconds of that same trimmed recording,
+  with only a 12ms end fade. Used for the double-Space forward glide.
+- No time stretch, pitch change, RMS leveling, synthesized tone or repeated
+  fragment. The full long clip exceeds the ascent deadline, avoiding a restart.
+  The legacy `tools/prepare-fart-sustain.py` now prepares only this approved
+  recording; provenance and output hashes are in `selected-fart-source.json`.
+- Independent source regression compares the entire long PCM against a fresh
+  source decode after exactly 3 seconds. Short prefix matches the same source.
+  Full local release gate passed. Native QA saw sound on all 19 rising samples,
+  a 99.99945m peak, then stopped audio. Short audio started/stopped once with one
+  synthetic double-tap glide. Evidence: qa/fart-choice4-native-big.json and
+  qa/fart-choice4-native-short.json. No new real LIVE or hardware-key claim.
+
+### Last-carrot navigation, 3 December 2026
+
+NativeCarrotGuide is a read-only HUD direction arrow with surface distance,
+automatically enabled for 1..25,000 real grown carrots. It is hidden above that
+threshold, at zero, during world setup/refill, and while B/ESC/Tab or another
+native modal hides normal gameplay. The existing map glow is preserved.
+
+Targets come from real native grown plot counts and nonzero/nonvoid HP, with
+native IsGrown validation. Pos arrays remain rooted with pointer-sized handles
+while scanned. Search prioritizes nearby plot centres and continuously refines
+the live target using the player's current position. No old-origin winner is
+restored at sweep completion. There is one shared soft 1.2ms scan budget, at most
+one native plot materialization and 128 live points per frame; plot ranking is
+incremental. A native call cannot be preempted by the soft budget. One fixed
+arrow is reused; no per-carrot UI or gameplay/save/count changes.
+
+CarrotGuideRules has 1,345 pure checks, including the exact 25,000 boundary,
+menus/zero, bearings on rotated hemispheres, altitude-independent great-circle
+distance, and same/antipodal points. Initial native QA observed the arrow at
+24,714, retargeting after harvesting, suppression in B/ESC/both Tab map views,
+and suppression after planting to 25,713 and after the next million-carrot round.
+Final runtime refinement is checked separately in qa/guide-native-final.json.
+That revision kept a validated grown target while the player travelled 18.24m,
+completed 33 incremental sweeps, hid the arrow at an observed zero/countdown 10,
+then started a fresh real 1,000,000-carrot round with one added WIN and no demo
+screen. The largest measured scan was 3.41ms including a non-preemptible native
+call; 1.2ms is a soft loop budget, not a hard frame-time guarantee. A 1,000-carrot
+batch did not happen to remove that revision's selected target, so its unchanged
+target was not counted as a second retarget proof. The earlier explicit native
+retarget observation is retained in qa/guide-native-results.json. QA closed and
+saved normally. No real LIVE traffic was generated for these navigation checks.
+
+### Fresh start versus continue, 3 December 2026
+
+User reproduction was confirmed in the normal preview log: all five native
+slots were used, so `new` raised "Beş kayıt da dolu" and did not Host. The error
+only went to the hidden B status, while `continue` always selected slot zero.
+Selecting a different free slot also made the two menu choices inconsistent.
+
+`NativeGameStart.Open` now uses the primary slot for both choices. Continue
+forgets native loaded SaveData, validates the pre-Host checkpoint and opens that
+slot. Fresh start first atomically moves the complete previous primary folder
+into the same private root's `tikmng-start-backups/<UTC>-<GUID>/slot1`, then
+prepares and hosts a clean primary slot. It never deletes a save or overwrites
+one of the other four slots. Global settings, appearance, action bindings and
+LIVE ownership remain at their existing locations. Active world, unfinished
+close, busy native save, invalid slot path and failed backup veto Host. The
+normal menu keeps start errors visible below its choices. RoundProgress.Bind
+reloads its world-entry path so replacing the same slot cannot retain WIN memory.
+
+Evidence: 51 storage/native-routing checks including five occupied slots,
+verbatim malformed/inflight evidence, repeated unique backup, blocked destination
+and wrong paths; 236 persistence checks including same-path fresh WIN reset.
+Actual native UI "En Baştan Başla" was clicked on a private copy of all five
+occupied user slots. Initial WORLD_ACTUAL_READY audited exactly 1,000,000 healthy
+carrots. Incoming real likes/gifts then changed that QA planet as expected.
+After normal save/quit, continue restored 999,455 carrots, bank/harvested 555 and
+tool 4. A second fresh start without LIVE reset to 1,000,000 carrots, money,
+harvested, WINs and upgrades zero, tool 0. Two old primary folders were retained
+and slots 2..5 stayed byte-identical. Reports: qa/fresh-start-native-initial.json,
+qa/fresh-start-native-continue.json. All tests used a copied private QA root;
+the normal user's five save folders were not reset by testing.
+
+### alibisakinol LIVE and action acceptance, 3 December 2026
+
+- Actual headless launcher connected to @alibisakinol on attempt 1 in about 7.9s.
+  The first count-only observation received 8 gift, 46 like, 1 follow and 17 chat
+  packets, with identity/portrait metadata present in 72 packets. No connection
+  failure transition was seen. A separate later connection also reached connected.
+  Reports: qa/alibisakinol-live-observation.json, qa/alibisakinol-second-connect.json.
+- Real gift upgrades, repeated like-driven harvest and follow-driven planting
+  reached native gameplay. Real sender/like/follow toast identity and a portrait
+  were observed. 22 new native portrait PNGs were present during the final check;
+  a downloaded LIVE image also rendered on a locally requested robot and toast.
+  A new identity may initially show its letter while its asynchronous image loads.
+- All 13 native B actions completed separately: exact 200 removal and 100 planting;
+  four-step up/down; small/big/giant helper spawn, native harvest and timed expiry;
+  creature and protected compound planting; prison/release; 25m/100m fart flights
+  with playing then stopped sound. The local native report is
+  qa/all-actions-native-results.json. Offline action normalization additionally
+  checked all 13 for gift amounts, duplicate IDs, repeated same-user like
+  thresholds and follow dedup: qa/all-actions-bridge-matrix.json.
+- A multi-gift creature defect was found: its bridge deliberately sends amount 1
+  plus Triggers N, while GameControl previously ignored N for plain creature.
+  It now persists N-1 as a bounded deterministic native series; each successful
+  series spawn records its own receipt and next remainder. Parent retransmission
+  cannot expand it again. Offline real GameControl harness now passes 583 checks;
+  native final QA confirmed three successful receipts and an ignored duplicate
+  parent: qa/creature-combo-native-final.json.
+- The full local release gate passed. Synthetic action tests, observed real LIVE
+  packets and visual checks are distinct; all 13 were not purchased individually
+  as real gifts. These sessions establish behavior on this device, not universal
+  future network/TikTok availability. LIVE was disconnected and QA saved/closed
+  normally. Combined report: qa/start-live-complete-results.json.
+
+### B menu input recovery, 3 December 2026
+
+The user's normal session showed a valid first gift row and an empty second
+amount. CaptureRows previously validated every visible row during navigation,
+so tabs, action/gift selection and adding a row repeatedly failed. NativeMenu
+now retains incomplete amount drafts across those operations and validates when
+saving. Amount errors reveal the row/page and queue focus after the mouse has
+released. Missing or duplicate gifts reveal the relevant gift picker. Test
+commands use their own selected action and quantity. The save control is visible
+on gift/engagement tabs. Grouped Turkish integers such as 10.000 and 1.234 are
+accepted, with the existing per-action limits preserved.
+
+Empty/invalid usernames receive a Turkish message and focus the account field
+before a LIVE request can be queued. Valid usernames trim whitespace and @.
+Disabled incomplete engagement settings restore the last saved valid values in
+both the display and JSON. Reselecting an action with the same quantity unit
+preserves its amount. Validation messages remain visible for four seconds.
+NativeUi retains the latest suppressed status and displays it after that period,
+while GameControl consumes each changed bridge status once.
+
+The executable menu-input regression runs production NativeMenu with an in-memory
+native UI double. Its 30 checks cover incomplete drafts, off-page validation,
+unchanged files after failure, normalized quantities, manual test dispatch,
+username validation, disabled/active engagement errors, repeated action selection,
+and missing/duplicate gifts. The full bounded release gate passed with that test
+included. This harness does not implement Unity input or actual LIVE.
+
+Real UI checks used only qa/b-panel-input-a39cb60f8b8049999ff361ceab3a3377.
+The earlier UI revision connected to @alibisakinol, accepted 1.234 in Havuç Sil,
+and logged exactly 1,234 removed. Incoming LIVE engagement also modified that QA
+planet, so an isolated final carrot count was not used as proof of the amount.
+Saved 10.000 reloaded as 10000 after restart. The user confirmed physical B opens
+the menu; automated printable B injection was not used as physical-key proof.
+On the final DLL, real UI verified delayed username/amount focus, visible row
+errors, working tabs, hidden test-tab Save, a second @alibisakinol connection,
+restoration of connected status after validation, and a disabled blank like
+amount restoring its saved 1000 before saving. LIVE was disconnected and the
+normal Oyundan Çık button closed the QA game and launcher.
+
+The updated deliverable remains the existing private desktop preview. Its
+manifest covers the installed DLL and headless launcher. A portable public mod
+installer and clean installation on another device have not been verified.
+
+### Repeated LIVE actions and saved defaults, 3 December 2026
+
+Direct SDK normalization now prefers the original message ID over a transport
+wrapper ID. Like/follow receipts retain all supplied message aliases, so mirrored
+wrappers cannot advance an engagement threshold again. SDK decoded historical
+objects are rejected for gifts, likes and follows before action dispatch. Gift
+series still use cumulative maxima and apply only new increments, without
+waiting for a final series packet. A later genuine threshold from the same
+viewer remains eligible.
+
+Normalization receipts, cumulative gift maxima and like remainders are persisted
+with pending outgoing commands in one atomic schema-1 commit. Startup loads the
+saved action settings first, then restores compatible like progress. Changed
+like rules clear incompatible remainders. Invalid state fails closed and keeps
+its evidence. Legacy pending files without normalization remain readable.
+Unsaved normalization progress also prevents a clean launcher exit when its
+publication fails, even if no threshold/action was produced by that packet.
+An already baselined verified room stays eligible after the shared owner's
+journal changes or an HTTP 409/retry, so its first fresh gift/like/follow is not
+silently drained. Initial attach and changed/unverified rooms still baseline
+their backlog. Stable IDs skipped during baselining remain skipped across later
+journal replacements/reconnects (bounded 50,000, fail closed without eviction).
+The deterministic shared-owner restart regression covers initial/changed-room
+backlog replay, same-room fresh events, hydrated dedup and HTTP error recovery.
+
+Existing saved settings remain authoritative: no update seed overwrites the
+user's bindings. The normal 13-rule settings file was byte-identical to the
+pre-update SHA-256 13331C6416C84C67939149EFECE3811E8F8CFD5CD45D0C69B4A7496A348706BB.
+The settings regression reopens chosen gift quantities and like/follow settings
+three times. These are this installation's defaults; this change does not
+publish the user's settings as defaults for other installations.
+
+Native fart commands now pass their entire count to one finite powered flight.
+Additional counts extend its energy clock while preserving the original radial
+origin/apex; they do not queue another landing and RocketJump. Each count adds
+one existing ascent duration (about 3.17s for big and 1.59s for small at 20ms
+physics). All supported counts contribute, without a silent 120s truncation.
+Native gravity/collision own the final fall. The existing approved recording,
+loop and cloud pool are retained during powered ascent/hold. LaunchCount remains
+an accepted-command diagnostic; it is not a count of physical RocketJump calls.
+
+Plant/collect notices are emitted on the first actual slot change. Compound
+plant/creature and multi-helper series announce once, with the presentation flag
+stored in the work journal and propagated to continuation jobs. Completion
+status is separate from the toast. Local planting processes up to 512 slots per
+frame within its existing 2ms shared budget instead of throttling 24 every 40ms.
+The 20m empty-slot legality and bounded native work remain intact; an action
+waiting for legal empty ground announces when it can actually start planting.
+
+Evidence in the private preview's qa directory:
+- repeat-native-results.json: actual 2,000 removal, ignored same-ID replay,
+  immediate notice while work remained, and 200 compound planting with one
+  notice and no delayed completion notice. Its initial flight summary is NOT an
+  acceptance result: partial diagnostic file reads and the accepted-command
+  counter were misinterpreted by that first observer.
+- repeat-flight-native-results.json supersedes that flight observation: two
+  accepted commands of two big counts each kept native height at 100m during
+  the hold, sound powered continuously, then landed normally by 20.5s. No native
+  fart error was reported. The observer retries partial diagnostic reads.
+- repeat-live-native-results.json: the actual headless launcher connected to
+  @serkanwstt on attempt 1 in about 5.6s. One observed 100-like threshold produced
+  one 1,000-carrot compound action with sender/name and cached avatar metadata;
+  no outgoing work or planting remained after the observation. No real gift
+  packet arrived, so purchased gift-series behavior is covered by replay tests,
+  not a purchased live gift in this session.
+- repeat-round-native-results.json: native million removal, countdown, one WIN,
+  refill to exactly 1,000,000, no demo modal, and an ignored old command after
+  refill. Native gameplay/tests use an isolated QA data root, never the user's
+  normal save. Menu input, native motor double, persistence and repeat-delivery
+  checks remain part of the bounded release gate.
+- repeat-reopen-native-results.json: the final installed native build reopened
+  the last saved 999,692 carrots, bank and one WIN with no checkpoint block or
+  pending work. Replaying the old million-clear ID after reopening changed
+  nothing. The saved count is below the earlier refill snapshot because native
+  background/special harvesting continued before the normal close; reopening
+  preserved the actual saved state rather than resetting it.
+- Final installed build connected to @serkanwstt again at 20:55:08 UTC. A real
+  LIVE-triggered 10,000-carrot collection command was queued once at 20:55:09
+  and completed at 20:55:10. These settings assign that amount/action to a gift,
+  not engagement. This is additional real gift-path evidence, not proof that a
+  purchased five-count combo was exercised. LIVE was disconnected and the QA
+  game then saved/closed using the normal window-close control.
+
+### Downloadable user gift guide, 3 December 2026
+
+The user's GEZEGEN-HAVUC-1796326159964.png is bundled verbatim as
+assets/presentation/gift-guide.png (SHA-256
+160A20ACFAD53B92B1296F3409EA4C32BED54523871F992820FE29BC9FDFDCF1).
+The in-game B menu has Hediye Görselini İndir beside its tabs. This sends a
+fixed request to the existing headless owner; Electron resolves the current
+Windows Downloads folder. It writes TikMNG-Havuc-Gezegeni-Hediyeler.png without
+overwriting existing files, reuses an identical download, and chooses a suffix
+if the filename is occupied by different content. Request text cannot select a
+path or URL. The native B footer reports success/failure. It works without LIVE
+and without validating or saving incomplete gift rows. The supplied image does
+not silently replace the user's current bindings or quantities.
+
+Preview preparation and its manifest include the original PNG. Headless route
+tests check the exact exported bytes, occupied filenames, repeat-click reuse,
+unchanged settings and no extra window/LIVE connection; the native menu harness
+checks dispatch while a gift amount is incomplete.
+Actual final B UI click displayed the saved-to-Downloads success message;
+the exported file's SHA-256 equals the bundled original. A repeat click reused
+that same file. The final menu font was visually checked, and the final 18-step
+bounded release gate passed including the headless download route tests.

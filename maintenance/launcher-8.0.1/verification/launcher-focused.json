@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-04T10:13:26.765Z",
+  "scope": "focused offline launcher implementation; no UI/native install/publication",
+  "sourceBase": "739c00fcd4acfada45128712d022187611cf686a",
+  "branch": "codex/carrot-8.0.1",
+  "distinctTestsPassed": 28,
+  "failed": 0,
+  "fullReleaseGateRun": false,
+  "commands": [
+    {
+      "command": "node --test --test-reporter=spec outputs/launcher-update-8.0.1/launcher/tests/carrot-package.test.cjs",
+      "exitCode": 0,
+      "passed": 11,
+      "skipped": 1,
+      "note": "Package path was not available at this run; resolved by configured test below."
+    },
+    {
+      "command": "node --test --test-name-pattern=\"carrot reuses an exact supported game\" outputs/launcher-update-8.0.1/launcher/tests/carrot-package.test.cjs",
+      "exitCode": 0,
+      "passed": 1,
+      "note": "Narrow rerun after requiring fresh readiness on attachment; already counted among 11 package tests."
+    },
+    {
+      "command": "node --test outputs/launcher-update-8.0.1/launcher/tests/carrot-workspace.test.cjs outputs/launcher-update-8.0.1/launcher/tests/game-resources.test.cjs",
+      "exitCode": 0,
+      "passed": 11
+    },
+    {
+      "command": "node --test outputs/launcher-update-8.0.1/launcher/tests/workspace-two-games.test.cjs",
+      "exitCode": 0,
+      "passed": 4,
+      "note": "Ran in the earlier combined focused command."
+    },
+    {
+      "command": "node --test --test-name-pattern=\"both public definitions retain the existing catalog\" outputs/launcher-update-8.0.1/launcher/tests/two-new-games.test.cjs",
+      "environment": {
+        "TIKMNG_TEST_PUBLISHED_BASELINE": "work/carrot-publication-20261204/maintenance/launcher-7.0.40/lib/published-games.json"
+      },
+      "exitCode": 0,
+      "passed": 1
+    },
+    {
+      "command": "node --test --test-name-pattern=\"configured extracted Carrot release package\" outputs/launcher-update-8.0.1/launcher/tests/carrot-package.test.cjs",
+      "environment": {
+        "TIKMNG_CARROT_TEST_PACKAGE": "outputs/carrot-release-0.1.0-candidate1/package"
+      },
+      "exitCode": 0,
+      "passed": 1
+    },
+    {
+      "command": "node --check <8 modified JavaScript files>; platform.cjs rechecked after catalog resolution change",
+      "exitCode": 0
+    }
+  ],
+  "candidate1Inventory": {
+    "path": "outputs/carrot-release-0.1.0-candidate1/package",
+    "files": 1133,
+    "baseFiles": 45,
+    "zipBytes": 52073773,
+    "zipSha256": "3b8b02c9a164fddf1b73eb49ce2fd7234efe9ebd75a52d92ac2cd2e5a2981f30",
+    "inventoryOnly": true,
+    "notFinalSourceDll": true
+  },
+  "sourceAssembledIdentical": true,
+  "unchangedDependencies": true,
+  "nativeCompatibilityEnabled": false,
+  "files": {
+    "main.js": {
+      "bytes": 183042,
+      "sha256": "358245c56dcb95219a910d9b314171593c06a4cc3106211bfd6673710fc80f33"
+    },
+    "package.json": {
+      "bytes": 3784,
+      "sha256": "b089a88eef79e464fc89538d2e11c9a3b61a7cc2323a90aa671eb3c1592772ca"
+    },
+    "package-lock.json": {
+      "bytes": 29052,
+      "sha256": "7f1ad672150173cf5c976bff63d9296d4317d32bc7575a1e49706dc37b93b0a5"
+    },
+    "lib/carrot-package.cjs": {
+      "bytes": 29621,
+      "sha256": "9a4326d4389c19c4e2dea605284a5ac6875c39f38062f5434f4ad9605f59ba4c"
+    },
+    "lib/carrot-native-compatibility.json": {
+      "bytes": 276,
+      "sha256": "19cad38d657685d63bdda0d0a78405da39af424f18fe5df1e0cb60d43f950f71"
+    },
+    "lib/platform.cjs": {
+      "bytes": 36931,
+      "sha256": "d7a15ef2a4713013c616fa5487c6d4d63bfa0e19c2c030dee65f242d12f58134"
+    },
+    "lib/published-games.json": {
+      "bytes": 4331,
+      "sha256": "6ff4327645374b7b0272707a1b0d5a5e90ea03c657461ec686f24ca9f674dc7b"
+    },
+    "lib/game-resources.json": {
+      "bytes": 12060,
+      "sha256": "98a18fd19efc31260841f0473cb19bf94b93a060421379eaa260b3d6861a2699"
+    },
+    "renderer/workspace.js": {
+      "bytes": 149848,
+      "sha256": "6cb34cd96e96af4cd0bca3ba461fc561ed151159f6cf7bfede6a1a5f6586aa97"
+    },
+    "renderer/assets/game-covers/carrot-planet.png": {
+      "bytes": 2378638,
+      "sha256": "7a89fcdbc0459c3d83b1e5f2b7b9f94c6d0d13cd0808ab3369349ca6b4642dbe"
+    },
+    "renderer/assets/gift-guides/carrot-planet.png": {
+      "bytes": 2823831,
+      "sha256": "160a20acfad53b92b1296f3409ea4c32bed54523871f992820fe29bc9fdfdcf1"
+    },
+    "tests/carrot-package.test.cjs": {
+      "bytes": 24785,
+      "sha256": "b1b359cd46f534664ffa8235175aa266b03407b4e28dc7079bae82e01a9fa3d8"
+    },
+    "tests/carrot-workspace.test.cjs": {
+      "bytes": 5199,
+      "sha256": "95b3cf5b11e6316df0a36a9b0429ca7eedc4630f40bcfac0efbb34b8c561c3a5"
+    },
+    "tests/game-resources.test.cjs": {
+      "bytes": 8463,
+      "sha256": "b845e4367eecd6e464e0da666a9eb6eb54e62feee8646456b98bb9081eeb6a85"
+    },
+    "tests/two-new-games.test.cjs": {
+      "bytes": 23402,
+      "sha256": "3eca131dae1bbff5698f7a3be53d614c58bda655f469983a80eb2f92af9d10d5"
+    }
+  },
+  "openVerification": [
+    "Current native compatibility after user resolves Windows Security prompt",
+    "Final native/source changes and fresh complete Carrot gate; prior 20-step gate predates last WorldSetup patch",
+    "Regenerated final mod ZIP/index/hash plus fallback/catalog reconciliation",
+    "Actual clean install/repair/update and launch from final packaged launcher",
+    "Rendered launcher cover/detail/guide and real LIVE delivery",
+    "Main-owned full launcher/server release gates, installer build and GitHub publication; Render user-owned"
+  ]
+}

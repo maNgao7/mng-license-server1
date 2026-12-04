@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-04T11:10:54.334Z",
+  "account": "user-authorized LIVE account",
+  "scope": "actual headless owner and current native Steam build; no purchased test gifts",
+  "statuses": [
+    {
+      "ms": 0,
+      "status": "disconnected",
+      "message": "YayÄ±n: BaÄŸlantÄ± kapalÄ±."
+    },
+    {
+      "ms": 77,
+      "status": "connecting",
+      "message": "YayÄ±n: Connecting to the selected LIVE owner."
+    },
+    {
+      "ms": 5988,
+      "status": "connected",
+      "message": "YayÄ±n: @memobektas yayÄ±nÄ±na baÄŸlÄ±."
+    }
+  ],
+  "commands": [
+    {
+      "ms": 14298,
+      "idHash": "08eb52b2c83538e8",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 15105,
+      "idHash": "0a72372b33b4e6a6",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 29161,
+      "idHash": "4a1f2a0ed3736278",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 43119,
+      "idHash": "8fef2edc3eafa29b",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 54634,
+      "idHash": "4052f9082a64e9cd",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 55489,
+      "idHash": "2781aab73ff901ed",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 56303,
+      "idHash": "ab1b6170353fbc17",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    },
+    {
+      "ms": 58843,
+      "idHash": "922f37e25a052f7a",
+      "source": "follow",
+      "action": "plant_creature",
+      "amount": 1000,
+      "triggers": 1,
+      "hasSender": true,
+      "hasAvatar": true
+    }
+  ],
+  "normalizationReceipts": 80,
+  "pendingOutgoing": 0,
+  "final": {
+    "grown": 989990,
+    "pendingPlant": 1000,
+    "pendingCollect": 0,
+    "blocked": false,
+    "error": ""
+  }
+}

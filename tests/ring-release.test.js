@@ -57,7 +57,7 @@ async function fixture(t, initialState) {
 test('Ring 0.1.5 metadata identifies the supplied video and Steam demo without a gift image', () => {
     const ring = current.games.find(game => game.id === 'ring');
     const publicRing = website.games.find(game => game.id === 'ring');
-    assert.equal(read('package.json').version, '8.0.0');
+    assert.equal(read('package.json').version, '8.0.1');
     assert.equal(ring.title, 'Ring');
     assert.equal(ring.version, '0.1.5');
     assert.equal(ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip');
@@ -95,7 +95,7 @@ test('the Ring catalog adds exactly one game and preserves all 19 previous game 
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), read('content-defaults.json'));
     const publicIds = website.games.map(game => game.id);
     assert.equal(new Set(publicIds).size, publicIds.length);
-    assert.deepEqual([...publicIds].sort(), read('content-defaults.json').games.filter(game => game.id !== 'profile-contest').map(game => game.id).sort());
+    assert.deepEqual([...publicIds].sort(), read('content-defaults.json').games.filter(game => !['profile-contest', 'carrot-planet'].includes(game.id)).map(game => game.id).sort());
 });
 
 test('fresh content storage publishes Ring with the full current catalog and does not migrate again on restart', async t => {

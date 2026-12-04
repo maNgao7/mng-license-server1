@@ -1,0 +1,29 @@
+{
+  "launcherVersion": "8.0.1",
+  "modVersion": "0.1.0",
+  "launcherGate": {
+    "passed": true,
+    "skipped": 0,
+    "testCount": 566
+  },
+  "modGate": {
+    "passed": true,
+    "steps": 20,
+    "skipped": 0
+  },
+  "nativeAcceptance": "current Steam build 27127388; full round/countdown/WIN/refill/replay; 13 actions; continuous100m flight; save/reopen; installed package launch/B/exit",
+  "realLive": {
+    "observed": 47,
+    "gift": 13,
+    "like": 3,
+    "follow": 31,
+    "nativeAccepted": 47,
+    "pendingOutgoing": 0,
+    "settingsUnchanged": true
+  },
+  "appAsarSourceMatches": 6,
+  "updaterSha512Matched": true,
+  "steamOriginalDistributed": false,
+  "renderDeployed": false,
+  "shutdownRequested": false
+}

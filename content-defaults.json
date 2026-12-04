@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120303,
-  "publishedAt": "2026-12-03T11:34:58.685Z",
+  "revision": 2026120401,
+  "publishedAt": "2026-12-04T00:00:00.000Z",
   "games": [
+    {
+      "id": "carrot-planet",
+      "title": "Havuç Gezegeni",
+      "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
+      "version": "0.1.0",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.0/TikMnG-Havuc-Gezegeni-Mod-0.1.0.zip",
+      "sha256": "1ac4eb289e482275d6b9cafee58ce7e21b41391e68ce26317202ab4bfedea4fd",
+      "bytes": 52073937,
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27127388 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "resources": [
+        {
+          "title": "Steam · Ücretsiz Carrot Planet Demo indir",
+          "url": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/"
+        }
+      ]
+    },
     {
       "id": "yukari-bak",
       "title": "Yukarı Bak",
@@ -2709,10 +2725,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.0",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.0/TikMnG-Setup-8.0.0.exe",
-    "changelog": "Yukarı Bak ve Lazer Köprü oyunları eklendi. Web ve TikMnG oyunları ayrıldı. Yukarı Bak hazır hediye görseli, kayıtlı standart eylemler ve düzenlenebilir WIN hedefi/toplamı içerir.",
-    "bytes": 303797036,
-    "sha256": "51c5f09ffa5d256e82551060a7e7e8a5fe94e3b6d795d369ba470cf736e3a428"
+    "version": "8.0.1",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.1/TikMnG-Setup-8.0.1.exe",
+    "changelog": "Havuç Gezegeni eklendi. Ekim/silme hızı artırıldı; tekrarlanan olaylar engellendi ve canlı yayında sınandı. Steam demosu bağlantısı ile kayıtlı hediye ayarları korunur.",
+    "bytes": 308552376,
+    "sha256": "295e5032b3badd4f7a3db1a67229c2bcbcaa35aa497fe999bb3fe1db38e94b6f"
   }
 }

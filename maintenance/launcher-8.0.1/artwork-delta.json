@@ -1,0 +1,15 @@
+{
+  "base": "launcher-8.0.0/artwork-delta.json",
+  "assets": [
+    {
+      "path": "renderer/assets/game-covers/carrot-planet.png",
+      "bytes": 2378638,
+      "sha256": "7a89fcdbc0459c3d83b1e5f2b7b9f94c6d0d13cd0808ab3369349ca6b4642dbe"
+    },
+    {
+      "path": "renderer/assets/gift-guides/carrot-planet.png",
+      "bytes": 2823831,
+      "sha256": "160a20acfad53b92b1296f3409ea4c32bed54523871f992820fe29bc9fdfdcf1"
+    }
+  ]
+}

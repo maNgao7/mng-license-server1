@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-04T11:06:42.806Z",
+  "scope": "actual isolated native offline crop work; no LIVE",
+  "phase": "updated",
+  "runs": [
+    {
+      "action": "collect",
+      "amount": 1000,
+      "durationMs": 454,
+      "firstPendingMs": 236,
+      "observedDelta": 1000,
+      "sectorCleanup": 0,
+      "replayIgnored": true
+    },
+    {
+      "action": "plant",
+      "amount": 1000,
+      "durationMs": 189,
+      "observedDelta": 1000,
+      "sectorCleanup": 0,
+      "replayIgnored": true
+    },
+    {
+      "action": "collect",
+      "amount": 1000,
+      "durationMs": 280,
+      "firstPendingMs": 93,
+      "observedDelta": 1000,
+      "sectorCleanup": 0,
+      "replayIgnored": true
+    },
+    {
+      "action": "plant",
+      "amount": 1000,
+      "durationMs": 343,
+      "firstPendingMs": 154,
+      "observedDelta": 1000,
+      "sectorCleanup": 0,
+      "replayIgnored": true
+    },
+    {
+      "action": "collect",
+      "amount": 1000,
+      "durationMs": 280,
+      "firstPendingMs": 61,
+      "observedDelta": 1000,
+      "sectorCleanup": 0,
+      "replayIgnored": true
+    },
+    {
+      "action": "plant",
+      "amount": 1000,
+      "durationMs": 313,
+      "firstPendingMs": 125,
+      "observedDelta": 1000,
+      "sectorCleanup": 0,
+      "replayIgnored": true
+    }
+  ],
+  "final": {
+    "grown": 1000000,
+    "pendingPlant": 0,
+    "pendingCollect": 0,
+    "worldError": "",
+    "blocked": false
+  }
+}

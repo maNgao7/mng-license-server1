@@ -161,6 +161,7 @@ for (const [filename, revision, arenaVersion] of [
     ['content-bootstrap-pre-profile-duel-0.5.11.json', 2026120201, '0.1.32'],
     ['content-bootstrap-pre-fetih-0.1.7.json', 2026120301, '0.1.32'],
     ['content-bootstrap-pre-profile-duel-0.5.12.json', 2026120302, '0.1.32'],
+    ['content-bootstrap-pre-carrot-0.1.0.json', 2026120303, '0.1.32'],
     ['content-bootstrap-pre-ring-0.1.2.json', 2026112801, '0.1.32']
 ]) test(`actual rev${revision} catalog receives the current games once and retains its full backup`, async t => {
     const previous = JSON.parse(fs.readFileSync(path.join(root, filename), 'utf8'));
@@ -171,7 +172,7 @@ for (const [filename, revision, arenaVersion] of [
     const f = await fixture(t, {}, { initialCatalog: previous });
     const published = await f.public();
     assert.deepEqual(published, current);
-    const changed = new Set(['ring', 'fetih', 'yaratik-arena', 'minecraft-snake-arena', 'orbit', 'vs', 'puanlama', 'duck-hunt', 'pony-life', 'frog-river', 'turkish-forza-05', 'profile-duel', 'profile-contest', 'rezervuar-01', 'hapisten-kac', 'yukari-bak', 'lazer-kopru', ...withdrawn]);
+    const changed = new Set(['carrot-planet', 'ring', 'fetih', 'yaratik-arena', 'minecraft-snake-arena', 'orbit', 'vs', 'puanlama', 'duck-hunt', 'pony-life', 'frog-river', 'turkish-forza-05', 'profile-duel', 'profile-contest', 'rezervuar-01', 'hapisten-kac', 'yukari-bak', 'lazer-kopru', ...withdrawn]);
     assert.deepEqual(published.games.filter(game => !changed.has(game.id)), previous.games.filter(game => !changed.has(game.id)));
     assert.deepEqual(published.media, previous.media);
     assert.deepEqual(published.launcher, current.launcher);
@@ -192,8 +193,8 @@ test('server advertises the Ring launcher release and the stable website downloa
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '8.0.0');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.0/TikMnG-Setup-8.0.0.exe');
+    assert.equal(response.data.latestVersion, '8.0.1');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.1/TikMnG-Setup-8.0.1.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -242,7 +243,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.match(response.headers.get("etag"), /^"[a-f0-9]{64}"$/);
     assert.deepEqual(response.data.launcher, JSON.parse(fs.readFileSync(path.join(root, 'content-defaults.json'), 'utf8')).launcher);
     const byId = Object.fromEntries(response.data.games.map(item => [item.id, item]));
-    assert.equal(response.data.games.length, 22);
+    assert.equal(response.data.games.length, 23);
     assert.equal(byId.ring.version, '0.1.5');
     assert.equal(byId.ring.url, 'https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip');
     assert.equal(byId['yaratik-arena'].version, '0.1.32');
@@ -267,7 +268,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120303);
+    assert.equal(response.data.revision, 2026120401);
     assert.equal(byId.fetih.version, '0.1.7');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');

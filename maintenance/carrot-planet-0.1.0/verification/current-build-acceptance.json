@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "steamBuildId": "27127388",
+  "native13Actions": true,
+  "fullRoundAndReplay": true,
+  "savedAndReopened": true,
+  "actualLiveObserved": {
+    "gift": 13,
+    "like": 3,
+    "follow": 31,
+    "all47NativeAccepted": true,
+    "settingsUnchanged": true
+  },
+  "modGate": "20 steps, passed without skips",
+  "package": {
+    "bytes": 52073937,
+    "sha256": "1ac4eb289e482275d6b9cafee58ce7e21b41391e68ce26317202ab4bfedea4fd"
+  },
+  "limits": "LIVE observation is not a controlled purchased duplicate experiment; normal native wildlife capacity and planting within20m are retained; see TECHNICAL-NOTES.md"
+}

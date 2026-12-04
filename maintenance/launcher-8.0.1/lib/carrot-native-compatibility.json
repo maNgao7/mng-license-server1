@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "verified": true,
+  "steamBuildId": "27127388",
+  "gameAssemblySha256": "1fe16be4b8cd96b3aed4d3991a90a4e069b3388391041300bcaccedf077c3682",
+  "metadataSha256": "14701f6d397063fdee77dec4d55cc8e87dd4c21eb4891f4c4616834b783d203e",
+  "evidence": "maintenance/carrot-planet-0.1.0/verification/current-build-acceptance.json"
+}
