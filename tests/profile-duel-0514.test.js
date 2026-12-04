@@ -11,6 +11,7 @@ const before = read('content-bootstrap-pre-profile-duel-0.5.14.json');
 const current = read('content-defaults.json');
 
 test('0.5.14 changes only Teke Tek package integrity and preserves Carrot, launcher and media', () => {
+  const current = read('content-bootstrap-pre-profile-duel-0.5.15.json');
   const {version, bytes, sha256, files} = read('maintenance/profile-duel-0.5.14/package-contents.json');
   const url = 'https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.14/profile-duel.zip';
   assert.equal(before.revision, 2026120403);

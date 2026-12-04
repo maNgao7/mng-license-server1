@@ -1,0 +1,9 @@
+✔ separate HTTPS-shaped profile/bar views share one round, preserve presentation and animate only the leading lion (25229.2699ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25423.6401
