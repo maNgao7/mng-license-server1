@@ -36,6 +36,7 @@ function encryptedBackup(state) {
 const mock = `
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { mockGithubRequest } from ${JSON.stringify(new URL('./fixtures/github-license-provider.mjs', import.meta.url).href)};
 const root = process.env.MOCK_PROVIDER_DIR;
 const now = Date.now;
 Date.now = () => now() + Number(process.env.MOCK_CLOCK_OFFSET || 0);
@@ -44,15 +45,7 @@ const prices = { '/v1/products/5000': '300.00', '/v1/products/5002': '2000.00' }
 globalThis.fetch = async (input, options = {}) => {
     const url = new URL(input);
     if (url.hostname === 'api.github.com') {
-        const current = read('github');
-        if (options.method === 'GET') return Response.json(current);
-        const body = JSON.parse(options.body);
-        if (body.sha !== current.sha) return new Response(null, { status: 409 });
-        if (existsSync(root + '/reject-write.json')) return new Response(null, { status: 503 });
-        const sha = createHash('sha1').update(body.content).digest('hex');
-        writeFileSync(root + '/github.json', JSON.stringify({ sha, content: body.content }));
-        if (existsSync(root + '/lost-ack.json')) throw new Error('simulated lost acknowledgement');
-        return Response.json({ content: { sha } });
+        return mockGithubRequest(input, options, root);
     }
     if (url.hostname === 'api.shopier.com' && url.pathname === '/v1/products' && options.method === 'POST') {
         const products = existsSync(root + '/created-products.json') ? read('created-products') : [];
@@ -122,7 +115,7 @@ async function createLedgerFixture(t) {
     }
     t.after(async () => {
         await stop();
-        for (const name of ["github.json", "order.json", "block-order-reads.json", "reject-write.json", "lost-ack.json", "created-products.json",
+        for (const name of ["github.json", "git-objects.json", "order.json", "block-order-reads.json", "reject-write.json", "lost-ack.json", "created-products.json",
             "lisanslar.json", "lisanslar_backup.json", "aktivasyon_log.json", "talepler.json", "kara_liste.json", "content-state.json"]) {
             await rm(path.join(root, name), { force: true });
         }
@@ -176,6 +169,42 @@ function deploymentBackup(count=23) {
         durum:'beklemede',olusturma_zamani:Date.now(),aktivasyon_zamani:null,bitis_zamani:null,cihaz_kimlik:null,musteri_adi:'Existing test '+i,notlar:''})),
         blacklist:[],activationLogs:[],requests:[],shopierOrders:[],shopierCheckouts:[]};
 }
+
+test('10,000 mixed licenses remain intact while new individual and agency licenses are created beyond the old inline barrier', {timeout:60_000}, async t=>{
+    const {root,file,base,start,stop,post}=await createLedgerFixture(t);
+    const seed=deploymentBackup(10_000);
+    for(let i=0;i<seed.licenses.length;i++)if(i%2){Object.assign(seed.licenses[i],{tip:'ajans',ajans_adi:'Existing agency '+i,max_cihaz:20,cihazlar:[],yayinci_kayitlari:[],engelli_cihazlar:[]});}
+    const original=encryptedBackup(seed);
+    assert.ok(Buffer.from(original,'base64').length>1_000_000);
+    await file('github',{sha:createHash('sha1').update(`blob ${Buffer.from(original,'base64').length}\0`).update(Buffer.from(original,'base64')).digest('hex'),content:original});
+    await start({salesEnabled:false,trialEnabled:false});
+    let admin=await adminLedgerClient(base);
+    const individualResponse=await admin('/api/admin/lisans-olustur',{ad:'Large store individual',sure_birim:'sinirsiz',sure_miktar:-1});
+    assert.equal(individualResponse.status,200);const individual=await individualResponse.json();
+    const agencyResponse=await admin('/api/admin/ajans-lisansi-olustur',{ajans_adi:'Large store agency',max_yayinci:20,sure_birim:'sinirsiz',sure_miktar:-1,panel_lisansi:true});
+    assert.equal(agencyResponse.status,200);const agency=await agencyResponse.json();
+    const rows=await (await admin('/api/admin/lisanslar')).json();
+    assert.equal(rows.length,10_002);assert.equal(rows.filter(r=>r.kod.startsWith('RETAINED-')).length,10_000);
+    const large=JSON.parse(Buffer.from(JSON.parse(await readFile(path.join(root,'github.json'),'utf8')).content,'base64').toString());
+    assert.equal(large.v,2);assert.ok(large.parts.length>1);
+    assert.equal(rows.find(r=>r.kod===agency.kod).max_cihaz,20);
+    assert.equal((await post('/api/license/verify',{code:individual.kod,deviceId:'large-fixture-device'})).valid,true);
+    // An acknowledgement lost after atomic publication must be confirmed, not duplicated.
+    await file('lost-ack',true);
+    const second=await admin('/api/admin/lisans-olustur',{ad:'Lost ack individual',sure_birim:'gun',sure_miktar:7});
+    assert.equal(second.status,200);const {kod}=await second.json();await rm(path.join(root,'lost-ack.json'));
+    await stop();await start({salesEnabled:false,trialEnabled:false});admin=await adminLedgerClient(base);
+    const restored=await (await admin('/api/admin/lisanslar')).json();
+    assert.equal(restored.length,10_003);assert.equal(restored.filter(r=>r.kod===kod).length,1);
+    assert.equal(restored.filter(r=>r.tip==='ajans').length,5001);
+    assert.equal(restored.find(r=>r.kod===individual.kod).cihaz_kimlik,'large-fixture-device');
+    const retained=restored.filter(r=>r.kod.startsWith('RETAINED-'));
+    assert.equal(retained.length,seed.licenses.length);
+    for(let i=0;i<retained.length;i++) {
+        const {kullanim,...license}=retained[i];
+        assert.deepEqual(license,seed.licenses[i],`retained license ${i}`);
+    }
+});
 
 test('a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records', async t=>{
     const {root,file,base,start,stop}=await createLedgerFixture(t);

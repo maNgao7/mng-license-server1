@@ -134,7 +134,8 @@ async function main() {
         await page.locator('#export').click();
         const download = await downloadPromise;
         const backup = JSON.parse(fs.readFileSync(await download.path(), 'utf8'));
-        assert.equal(backup.length, 2);
+        assert.equal(backup.length, 3); // Agency, its portal publisher, and the standalone individual.
+        assert.ok(backup.some(license => license.kod === publisherCode));
         page.once('dialog', dialog => dialog.accept());
         await page.locator('#importFile').setInputFiles({ name: 'test-backup.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(backup)) });
         await page.waitForFunction(() => document.querySelector('#toast').textContent.includes('0 lisans eklendi'));
@@ -266,6 +267,11 @@ async function main() {
         await page.locator('#statusFilter').selectOption('all');
         assert.equal(await unlimitedRow.count(), 0);
         console.log('Permanent deletion hides unlimited licenses, survives reload and denies access; audit cannot reopen');
+        if (process.argv.includes('--admin-only')) {
+            assert.deepEqual(errors, []);
+            console.log('Administrator license flows passed.');
+            return;
+        }
         await page.goto(base + '/');
         await page.waitForFunction(() => document.querySelector('#heroCanvas')?.width > 0);
         const demoBox = await page.locator('#sim').boundingBox();

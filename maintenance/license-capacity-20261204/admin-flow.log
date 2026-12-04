@@ -1,0 +1,16 @@
+Isolated fixture server ready
+Browser ready
+Admin login passed
+Separate panel code can be created, copied and used to sign in without admin access
+Agency creation, expansion, member label and capacity passed
+Desktop and mobile overflow checks passed
+Individual license format unchanged
+Member block, access rejection and re-allow passed
+Backup export and merge without duplicate licenses passed
+Search, empty state and stored XSS escaping passed
+Connection failure and recovery passed
+Individual name creation and inline name/note editing preserve expiration
+Duration reset, increase, decrease and hour conversion passed through UI
+Expired renewal and active renewal retaining remaining time passed through UI
+Permanent deletion hides unlimited licenses, survives reload and denies access; audit cannot reopen
+Administrator license flows passed.

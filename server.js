@@ -22,6 +22,7 @@ import { createShopierPaymentProduct, disableShopierPaymentProduct, getShopierOr
 import { readShopierOsbForm, readShopierOsb, shopierOsbReceipt, shopierAutomaticOsbReceipt, sameShopierReceipt,
     receiptIsCurrent, shopierReceiptMatchesQuote } from "./shopier-osb.js";
 import { createLicenseLedger } from "./license-ledger.js";
+import { createGithubLicenseStorage } from "./github-license-storage.js";
 import { promoLicense, promoRecordCode, promoDeviceId, findLauncherLicense, createPromoLicense } from "./promo-license.js";
 import { manualShopierUrl, salesPlans } from "./web/sales-catalog.js";
 import { createLatestInstallerResolver, registerInstallerDownloads } from './release-downloads.js';
@@ -140,14 +141,15 @@ function githubBackupDecrypt(value) {
     throw lastError || new Error("GitHub yedeği çözülemedi");
 }
 
-async function githubBackupRequest(method, body) {
-    const response = await fetch(`https://api.github.com/repos/${GITHUB_BACKUP_REPO}/contents/${encodeURIComponent(GITHUB_BACKUP_PATH).replace(/%2F/g, "/")}`, {
+async function githubBackupRequest(method, resource, body, { raw = false } = {}) {
+    const response = await fetch(`https://api.github.com/repos/${GITHUB_BACKUP_REPO}${resource}`, {
         method,
         headers: {
-            "Accept": "application/vnd.github+json",
+            "Accept": raw ? "application/vnd.github.raw+json" : "application/vnd.github+json",
             "Authorization": `Bearer ${GITHUB_BACKUP_TOKEN}`,
             "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "mng-tiktok-game-license-server"
+            "User-Agent": "mng-tiktok-game-license-server",
+            ...(body ? { "Content-Type": "application/json" } : {})
         },
         redirect: "error",
         signal: AbortSignal.timeout(8000),
@@ -159,8 +161,10 @@ async function githubBackupRequest(method, body) {
         error.githubStatus = response.status;
         throw error;
     }
-    return response.json();
+    return raw ? response.text() : response.json();
 }
+
+const githubLicenseStorage = createGithubLicenseStorage({ path:GITHUB_BACKUP_PATH, request:githubBackupRequest });
 
 function githubBackupSnapshot() {
     return {
@@ -177,7 +181,7 @@ function githubBackupSnapshot() {
 
 async function githubBackupLoad() {
     if (!githubBackupEnabled) return false;
-    const remote = await githubBackupRequest("GET");
+    const remote = await githubLicenseStorage.read();
     if (!remote?.content) return false;
     const state = githubBackupDecrypt(Buffer.from(String(remote.content).replace(/\n/g, ""), "base64").toString("utf8"));
     if (!Array.isArray(state.licenses) || !Array.isArray(state.activationLogs) || !Array.isArray(state.requests) || !Array.isArray(state.blacklist)) throw new Error("GitHub yedeği eksik veri içeriyor");
@@ -196,19 +200,15 @@ async function githubBackupLoad() {
 async function githubBackupSave(snapshot = githubBackupSnapshot()) {
     if (!githubBackupEnabled || !githubBackupReady) throw storageUnavailable();
     const encrypted = githubBackupEncrypt(snapshot);
-    // The Contents API only returns inline file content for files up to 1 MB.
-    if (useGithubLicenseLedger && Buffer.byteLength(encrypted) > 1_000_000) throw storageUnavailable();
     const content = Buffer.from(encrypted, "utf8").toString("base64");
-    const body = { message: "MNG lisans verisi yedegi", content };
-    if (githubBackupSha) body.sha = githubBackupSha;
     try {
-        const result = await githubBackupRequest("PUT", body);
+        const result = await githubLicenseStorage.write(encrypted, githubBackupSha);
         if (!result?.content?.sha) throw storageUnavailable();
         githubBackupSha = result.content.sha;
     } catch (error) {
         // A lost response may still mean our write was committed. Never retry
         // an uncertain write. Only an explicit conflict proves it was rejected.
-        const current = await githubBackupRequest("GET").catch(() => null);
+        const current = await githubLicenseStorage.read().catch(() => null);
         if (current?.sha && String(current.content).replace(/\s/g, "") === content) {
             githubBackupSha = current.sha;
         } else {
@@ -1739,6 +1739,9 @@ app.post("/api/admin/lisans-olustur", adminKontrol, durableLicenseRoute((req, re
         }
         deneme++;
     }
+    if (!kod) {
+        return res.status(503).json({ error: "Benzersiz lisans kodu oluşturulamadı. Lütfen tekrar deneyin." });
+    }
 
     const simdi = Date.now();
     const sureMs = sureMsHesapla(sureObj);
@@ -1846,23 +1849,44 @@ app.post("/api/admin/ajans-lisansi-olustur", adminKontrol, durableLicenseRoute((
 app.post("/api/admin/lisanslar-senkronize", adminKontrol, durableLicenseRoute((req, res) => {
     const { lisanslar } = req.body;
     if (!Array.isArray(lisanslar)) return res.status(400).json({ error: "Geçersiz lisans verisi!" });
-    if (lisanslar.length > 10000 || lisanslar.some(l => !l || typeof l.kod !== "string" || l.kod.length > 160
-        || (l.tip === "ajans" && (!validCapacity(l.max_cihaz) || agencyMembers(l).length > Number(l.max_cihaz))))) {
+    if (lisanslar.some(l => !l || typeof l.kod !== "string" || l.kod.length > 160
+        || (l.tip === "ajans" && !validCapacity(l.max_cihaz)))) {
         return res.status(400).json({ error: "Yedek dosyasında geçersiz lisans veya ajans kapasitesi var." });
     }
+    const birlesik = lisanslarVeritabani.slice();
+    const kodIndeksleri = new Map();
+    birlesik.forEach((l, index) => {
+        if (!kodIndeksleri.has(l.kod)) kodIndeksleri.set(l.kod, index);
+    });
     let eklenen = 0;
     for (const gelen of lisanslar) {
-        if (!gelen || !gelen.kod) continue;
-        const mevcutIndex = lisanslarVeritabani.findIndex(l => l.kod === gelen.kod);
-        if (mevcutIndex === -1) {
-            lisanslarVeritabani.push(gelen);
+        if (!gelen.kod) continue;
+        const mevcutIndex = kodIndeksleri.get(gelen.kod);
+        if (mevcutIndex === undefined) {
+            kodIndeksleri.set(gelen.kod, birlesik.length);
+            birlesik.push(gelen);
             eklenen++;
         } else {
-            if (gelen.notlar && !lisanslarVeritabani[mevcutIndex].notlar && lisanslarVeritabani[mevcutIndex].durum !== "arsivlendi") {
-                lisanslarVeritabani[mevcutIndex].notlar = gelen.notlar;
+            const mevcut = birlesik[mevcutIndex];
+            if (gelen.notlar && !mevcut.notlar && mevcut.durum !== "arsivlendi") {
+                birlesik[mevcutIndex] = { ...mevcut, notlar: gelen.notlar };
             }
         }
     }
+    // Pending child codes reserve seats alongside legacy direct devices. Validate the
+    // entire proposed merge before replacing records or filling existing notes.
+    const ayrilanKoltuklar = new Map();
+    for (const l of birlesik) {
+        if (typeof l.agency_parent_id === "string" && l.agency_parent_id.trim()
+            && !["iptal", "arsivlendi"].includes(l.durum)) {
+            ayrilanKoltuklar.set(l.agency_parent_id, (ayrilanKoltuklar.get(l.agency_parent_id) || 0) + 1);
+        }
+    }
+    if (birlesik.some(l => l.tip === "ajans" && (!validCapacity(l.max_cihaz)
+        || agencyMembers(l).length + (ayrilanKoltuklar.get(l.id) || 0) > Number(l.max_cihaz)))) {
+        return res.status(400).json({ error: "Yedek dosyasında geçersiz lisans veya ajans kapasitesi var." });
+    }
+    lisanslarVeritabani = birlesik;
     dbKaydet();
     res.json({ basarili: true, eklenen, toplam: lisanslarVeritabani.length });
 }));
@@ -1984,6 +2008,13 @@ app.post(["/api/admin/lisans/:kod/aktif-et", "/api/admin/lisans-aktif/:kod"], ad
     const lisans = lisanslarVeritabani.find(l => l.kod === kod);
     if (!lisans) return res.status(404).json({ error: "Lisans bulunamadı." });
     assertLicenseEditable(lisans);
+
+    if (lisans.agency_parent_id && lisans.durum === "iptal") {
+        const parent = lisanslarVeritabani.find(l => l.id === lisans.agency_parent_id && l.tip === "ajans");
+        if (!parent || !validCapacity(parent.max_cihaz) || agencySummary(parent, lisanslarVeritabani).bos < 1) {
+            return res.status(409).json({ error: "Ajans yayıncı kapasitesi dolu veya ajans kaydı geçersiz." });
+        }
+    }
 
     karaListeVeritabani = karaListeVeritabani.filter(k => k !== kod);
     karaListeKaydet();

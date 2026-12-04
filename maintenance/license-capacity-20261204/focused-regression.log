@@ -1,0 +1,37 @@
+✔ large admin lists stay bounded, every record remains searchable, and a large backup imports through the actual UI (1398.4245ms)
+✔ legacy small backups retain their format; legacy large inline files are read by immutable blob (26.8301ms)
+✔ large encrypted snapshots atomically publish small parts and restore through a fresh store (57.627ms)
+✔ failure before publishing the manifest leaves the old backup authoritative (7.5058ms)
+✔ a simultaneous branch writer wins without having its data overwritten (77.5329ms)
+✔ a missing or corrupt part fails closed without replacing any backup (29.5986ms)
+✔ old revisions and malformed manifests never trigger an unconditional overwrite (3.9162ms)
+✔ growing, shrinking and growing again preserves the current revision and backup (97.3714ms)
+✔ a backup larger than 8 MB is restored in bounded requests with no total record quota (106.281ms)
+✔ parent agencies arrive before child codes without changing the backup (0.1554ms)
+✔ interrupted imports report confirmed progress and do not submit later batches (0.8608ms)
+✔ invalid or individually oversized records are rejected before the first request (6.9402ms)
+✔ only rejected revision conflicts reapply against a newly prepared state (0.894ms)
+✔ repeated conflicts are bounded and never publish an unconfirmed draft (0.7591ms)
+✔ an uncertain write is not replayed and does not block the next verified operation (0.2223ms)
+✔ a failed refresh never runs the requested license change (0.1151ms)
+✔ 10,000 mixed licenses remain intact while new individual and agency licenses are created beyond the old inline barrier (3849.5315ms)
+✔ a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records (703.443ms)
+✔ an unreadable changed backup is never overwritten and a later verified backup recovers without restarting (392.4936ms)
+✔ one public trial code starts separate, durable periods for each launcher device (1479.7533ms)
+✔ Shopier readiness requires admin login and checks all plans with live sales closed (389.5667ms)
+✔ individual-only sales deliver one weekly code and leave agencies on the manual route (406.0958ms)
+✔ Shopier's signed test can reach a closed store without writing the ledger (404.1911ms)
+✔ OSB claims require signed exact payment and deliver one durable code for each paid plan (1315.372ms)
+✔ manual storefront uses catalog products while an existing signed checkout can be recovered (720.9968ms)
+✔ automatic private-product checkout delivers without a buyer reference and survives restart (1109.9012ms)
+✔ only an administrator can recover an already paid legacy checkout without its note (732.2133ms)
+✔ Shopier code and agency membership survive restarts with no persistent Render disk (875.7315ms)
+✔ Paid individual licenses require their persisted row for verify and check (1088.6896ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13532.7135

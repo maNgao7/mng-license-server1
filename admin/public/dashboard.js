@@ -3,6 +3,9 @@
 const $ = id => document.getElementById(id);
 const agencyAdmin = /^\/admin\/ajans\/?$/i.test(location.pathname);
 const state = { licenses: [], requests: [], view: "licenses", mode: "agency", expanded: new Set(), details: new Map(), editing: null, editDuration: false, loading: false, authenticated: false };
+let licensePage = 0;
+let importPending = false;
+const LICENSE_PAGE_SIZE = 100;
 const escapeHtml = value => String(value ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const icon = name => `<i data-lucide="${name}" aria-hidden="true"></i>`;
 const date = value => value ? new Date(value).toLocaleString("tr-TR", { dateStyle: "short", timeStyle: "short" }) : "Kayıt yok";
@@ -102,7 +105,14 @@ function renderLicenses() {
     $("resultCount").textContent = `${filtered.length} kayıt`;
     $("listSummary").textContent = $("statusFilter").value === "arsivlendi" ? `${filtered.length} silinen lisans`
         : `${filtered.length} / ${state.licenses.filter(l => l.durum !== "arsivlendi").length} lisans`;
-    $("licensesBody").innerHTML = filtered.length ? filtered.map(licenseRow).join("")
+    const pages = Math.max(1, Math.ceil(filtered.length / LICENSE_PAGE_SIZE));
+    licensePage = Math.min(licensePage, pages - 1);
+    $("licensePagination").hidden = pages <= 1;
+    $("licensePage").textContent = `${licensePage + 1} / ${pages}`;
+    $("licensePrevious").disabled = licensePage === 0;
+    $("licenseNext").disabled = licensePage === pages - 1;
+    const visible = filtered.slice(licensePage * LICENSE_PAGE_SIZE, (licensePage + 1) * LICENSE_PAGE_SIZE);
+    $("licensesBody").innerHTML = filtered.length ? visible.map(licenseRow).join("")
         : '<tr><td colspan="6" class="empty">Bu filtrede lisans bulunamadı.</td></tr>';
     icons();
 }
@@ -205,6 +215,7 @@ async function refresh() {
 }
 
 function switchView(view) {
+    licensePage = 0;
     state.view = view;
     document.querySelectorAll("[data-view]").forEach(button => button.classList.toggle("active", button.dataset.view === view));
     $("viewTitle").textContent = { licenses: "Lisans yönetimi", agencies: "Ajanslar ve yayıncılar", requests: "Gelen talepler" }[view];
@@ -326,8 +337,10 @@ $("refresh").addEventListener("click", () => {
     state.editing = null;
     refresh();
 });
-$("search").addEventListener("input", renderLicenses);
-$("statusFilter").addEventListener("change", renderLicenses);
+$("search").addEventListener("input", () => { licensePage = 0; renderLicenses(); });
+$("statusFilter").addEventListener("change", () => { licensePage = 0; renderLicenses(); });
+$("licensePrevious").addEventListener("click", () => { licensePage = Math.max(0, licensePage - 1); renderLicenses(); });
+$("licenseNext").addEventListener("click", () => { licensePage++; renderLicenses(); });
 $("agencyName").addEventListener("input", updateKeyPreview);
 $("durationUnit").addEventListener("change", updateKeyPreview);
 $("copyNew").addEventListener("click", event => run(event.currentTarget, () => copy($("newCode").textContent)));
@@ -483,6 +496,19 @@ function downloadBackup() {
 }
 $("export").addEventListener("click", downloadBackup);
 $("import").addEventListener("click", () => $("importFile").click());
+async function restoreLicenseBackup(licenses) {
+    if (importPending) throw new Error("Bir yedek zaten yükleniyor.");
+    importPending = true;
+    $("import").disabled = true;
+    try {
+        const {importLicenseBackup} = await import('/admin/license-import.mjs');
+        return await importLicenseBackup(licenses, body => api('/api/admin/lisanslar-senkronize', body),
+            (done, total) => toast(`${done}/${total} lisans kaydı işlendi…`));
+    } finally {
+        importPending = false;
+        $("import").disabled = false;
+    }
+}
 $("importFile").addEventListener("change", async event => {
     const file = event.target.files[0];
     if (!file) return;
@@ -490,7 +516,7 @@ $("importFile").addEventListener("change", async event => {
         const licenses = JSON.parse(await file.text());
         if (!Array.isArray(licenses) || !licenses.length) throw new Error("Geçerli bir lisans yedeği seçin.");
         if (!confirm(`${licenses.length} lisans sunucuyla birleştirilsin mi? Mevcut lisansların kontenjan ve cihaz kayıtları değişmez.`)) return;
-        const result = await api("/api/admin/lisanslar-senkronize", { lisanslar: licenses });
+        const result = await restoreLicenseBackup(licenses);
         toast(`${result.eklenen} lisans eklendi.`);
         await refresh();
     } catch (error) { toast(error.message); }
@@ -510,7 +536,7 @@ function checkBrowserBackup() {
             $("import").parentElement.append(button);
             button.addEventListener("click", () => run(button, async () => {
                 if (!confirm("Eski tarayıcı yedeğindeki eksik lisanslar sunucuya eklensin mi?")) return;
-                await api("/api/admin/lisanslar-senkronize", { lisanslar: missing });
+                await restoreLicenseBackup(missing);
                 await refresh();
             }));
         }

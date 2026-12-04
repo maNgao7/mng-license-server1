@@ -104,8 +104,8 @@ export function touchAgencyMember(license, deviceId, isLogin = false) {
 
 export function agencySummary(license, licenses = []) {
     // Unused individual codes reserve a seat too. Legacy direct devices share this quota.
-    const reserved = licenses.filter(item => item.agency_parent_id === license.id
-        && !["iptal", "arsivlendi"].includes(item.durum)).length;
+    const reserved = license.id ? licenses.filter(item => item.agency_parent_id === license.id
+        && !["iptal", "arsivlendi"].includes(item.durum)).length : 0;
     const used = agencyMembers(license).length + reserved;
     const capacity = Number(license.max_cihaz) || 1;
     return { kullanilan: used, kapasite: capacity, bos: Math.max(0, capacity - used) };

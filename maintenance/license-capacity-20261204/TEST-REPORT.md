@@ -1,0 +1,12 @@
+# Lisans kapasitesi doğrulaması
+
+4 Aralık 2026 · yalnız yerel test kayıtları ve sahte dış servisler.
+
+- Odaklı kayıt/taşıma/yedek/ödeme regresyonu: 29 test, sıfır hata. Son kaynakla tam `tests/release-gate.ps1 -RequireReleaseIntegrity` geçti; mevcut altı isteğe bağlı test atlandı.
+- 5.000 bireysel + 5.000 ajans kaydı aynı anda korundu. Yeni bireysel ve ajans lisansı oluşturuldu. Son durumda 10.003 kayıt, önceki bütün kayıtların alanları, 20 kişilik seçili ajans kontenjanı, cihaz aktivasyonu ve yeniden açılış doğrulandı. Kayıt sonrası yanıt kaybolduğunda ikinci lisans üretilmedi.
+- Şifreli parçalı yazmanın yarıda kesilmesi, iki yazıcının çakışması, eski kayıt sürümü, eksik/bozuk parça, tek dosyadan geçiş ve büyük-küçük-büyük geri dönüş testleri geçti. Son kaydı ileri almadan önce bütün parçalar commit içinde bulunuyor.
+- 8 MB üstü ve 10.000 kayıt üstü dosya, korunan HTTP boyut sınırının altında kalan isteklerle geri yüklendi. Aynı yedek yeniden yüklenince sıfır ek lisans üretildi. Kesintide onaylanan ilerleme gösterildi.
+- Gerçek Chrome'da 10.003 satırlı yönetici listesinde son kayıt arandı, sayfalama denendi ve 10.005 kayıt UI üzerinden yüklendi. Ekranda en fazla 100 ana satır çizilir; veri veya dışa aktarım kesilmez.
+- Mevcut tarayıcı betiği `--admin-only` ile geçti: giriş, bireysel/ajans oluşturma, ayrı ajans paneli kodu, çocuk yayıncı oluşturma, erişim kapatma/açma, kontenjan, yedek dışa/içe aktarma, arama, ad/not düzenleme, süre değiştirme, yenileme, arşivleme ve masaüstü/mobil taşma kontrolleri. Betiğin genel web sitesi bölümü eski `heroCanvas` tasarımını beklediği için bu lisans değişikliğinin kapsamı dışında tutuldu; varsayılan davranışı değiştirilmedi. Yedek beklentisi mevcut üç kayıtla (ajans, panel yayıncısı, bireysel) düzeltildi.
+- Bağımsız incelemeyle dolu ajansın çocuk lisansını yeniden açma ve yedekten kontenjan aşma kapatıldı. Birleştirme hatasında mevcut lisanslar/notlar değişmiyor. 10.000 üstü içe aktarma, kimliksiz eski ajans ve tükenen rastgele kod üretimi regresyonları eklendi. Kimliksiz eski ajansın ilgisiz bireysel kayıtları koltuk saymaması da doğrulandı.
+- Canlı GitHub yedek deposuna test yazılmadı; gerçek ödeme veya müşteri lisansı üretilmedi. GitHub transport sözleşmesi resmî API belgeleri ve yerel sağlayıcı modeliyle kontrol edildi; canlı büyük-yedek sağlayıcı denemesi yapılmadı. Render dağıtımı ve gerçek sunucuda son doğrulama henüz yapılmadı.

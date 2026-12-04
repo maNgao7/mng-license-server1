@@ -1,0 +1,13 @@
+✔ large admin lists stay bounded, every record remains searchable, and a large backup imports through the actual UI (1483.591ms)
+✔ a backup larger than 8 MB is restored in bounded requests with no total record quota (87.5856ms)
+✔ parent agencies arrive before child codes without changing the backup (0.1543ms)
+✔ interrupted imports report confirmed progress and do not submit later batches (0.7256ms)
+✔ invalid or individually oversized records are rejected before the first request (6.9392ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1695.3539

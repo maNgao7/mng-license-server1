@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="/admin/dashboard.css?v=20261021c">
   <link rel="stylesheet" href="/admin/agency-access.css?v=20261110-2">
   <script src="/admin/lucide.js" defer></script>
-  <script src="/admin/dashboard.js?v=20261110-4" defer></script>
+  <script src="/admin/dashboard.js?v=20261204-capacity" defer></script>
 </head>
 <body>
   <main id="loginPage" class="login-page">
@@ -93,7 +93,7 @@
         </div>
         <div class="list-filters"><div class="search-field"><i data-lucide="search"></i><input id="search" type="search" placeholder="Ajans, lisans, yayıncı veya not ara" aria-label="Lisans ara"></div><select id="statusFilter" aria-label="Lisans durumu"><option value="all">Tüm durumlar</option><option value="aktif">Aktif</option><option value="beklemede">Beklemede</option><option value="suresi_doldu">Süresi dolmuş</option><option value="iptal">İptal edilmiş</option><option value="arsivlendi">Silinenler</option></select></div>
         <div class="table-scroll"><table class="license-table"><thead><tr><th>Ajans / yayıncı</th><th>Durum</th><th>Yayıncı / kapasite</th><th>Süre</th><th>Müşteri / not</th><th class="align-right">İşlemler</th></tr></thead><tbody id="licensesBody"><tr><td colspan="6" class="empty">Lisanslar yükleniyor…</td></tr></tbody></table></div>
-        <footer class="table-footer"><span id="listSummary"></span><span>Kontenjan, kayıtlı farklı cihaz sayısıdır.</span></footer>
+        <footer class="table-footer"><span id="listSummary"></span><nav id="licensePagination" aria-label="Lisans sayfaları" hidden><button id="licensePrevious" type="button">Önceki</button><span id="licensePage" aria-live="polite"></span><button id="licenseNext" type="button">Sonraki</button></nav><span>Kontenjan, kayıtlı farklı cihaz sayısıdır.</span></footer>
       </section>
 
       <section id="requestsSection" hidden>

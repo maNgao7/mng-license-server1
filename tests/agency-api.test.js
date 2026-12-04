@@ -8,19 +8,23 @@ import crypto from "node:crypto";
 import { once } from "node:events";
 import { WebSocket } from "ws";
 import { spawn } from "node:child_process";
-import { fileURLToPath } from "node:url";
-import { agencySlug, createAgencyKey, parseAgencyKey, validCapacity } from "../agency-licenses.js";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { agencySlug, createAgencyKey, parseAgencyKey, validCapacity, agencySummary } from "../agency-licenses.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const secret = crypto.randomBytes(32).toString("hex");
 const temporaryDirectories = new Set();
+test('ID-less legacy agency summaries do not count unrelated individual licenses as reserved seats', () => {
+    const legacy={tip:'ajans',max_cihaz:1,cihazlar:['legacy-device']};
+    assert.deepEqual(agencySummary(legacy,[legacy,{kod:'UNRELATED',durum:'beklemede'}]),{kullanilan:1,kapasite:1,bos:0});
+});
 after(() => {
     for (const dir of temporaryDirectories) {
         if (dir.startsWith(path.join(os.tmpdir(), "tikmng-agency-test-"))) fs.rmSync(dir, { recursive: true, force: true });
     }
 });
 
-async function fixture(t, initial = [], directory) {
+async function fixture(t, initial = [], directory, nodeArgs = []) {
     const dir = directory || fs.mkdtempSync(path.join(os.tmpdir(), "tikmng-agency-test-"));
     temporaryDirectories.add(dir);
     if (!directory) {
@@ -36,7 +40,7 @@ async function fixture(t, initial = [], directory) {
     });
     const env = { ...process.env, PORT: String(port), HOST: "127.0.0.1", ADMIN_SIFRE: secret, MNG_DATA_DIR: dir };
     for (const name of ["GITHUB_TOKEN", "GITHUB_LICENSE_TOKEN", "GITHUB_LICENSE_REPO", "BACKUP_REPO"]) env[name] = "";
-    const child = spawn(process.execPath, ["server.js"], { cwd: root, env, stdio: "ignore", windowsHide: true });
+    const child = spawn(process.execPath, [...nodeArgs, "server.js"], { cwd: root, env, stdio: "ignore", windowsHide: true });
     let stopped = false;
     const stop = async () => {
         if (stopped || child.exitCode !== null || child.signalCode !== null) return;
@@ -68,6 +72,13 @@ async function fixture(t, initial = [], directory) {
 const verify = (f, code, deviceId) => f.request("/api/license/verify", { code, deviceId, clientVersion: "6.5.16" });
 const check = (f, code, deviceId, token = {}) => f.request("/api/license/check", { code, deviceId, clientVersion: "6.5.16", ...token });
 const detail = (f, code) => f.request(`/api/admin/ajans/${code}`, undefined, true);
+const publisherLicense = (parent, overrides = {}) => ({
+    schema_version: 1, id: crypto.randomUUID(), kod: `MNGP-${crypto.randomBytes(10).toString("hex").toUpperCase()}`,
+    tip: "tekil", agency_parent_id: parent.id, musteri_adi: "Test publisher",
+    sure_birim: parent.sure_birim, sure_miktar: parent.sure_miktar, durum: "beklemede",
+    olusturma_zamani: Date.now(), aktivasyon_zamani: null, bitis_zamani: null, cihaz_kimlik: null,
+    ...overrides
+});
 const legacyKey = prefix => {
     const payload = `${prefix}-A1B2C3`;
     return `${payload}-${crypto.createHmac("sha256", secret).update(payload).digest("hex").slice(0, 6).toUpperCase()}`;
@@ -184,6 +195,132 @@ test("creation rejects invalid capacities, names and durations without creating 
     assert.equal((await f.request("/api/admin/lisanslar", undefined, true)).data.length, 0);
     assert.equal((await verify(f, {}, {})).data.valid, false);
     assert.equal((await check(f, "test", {})).data.valid, false);
+});
+
+test("exhausted individual key collisions fail before insertion and preserve the existing license", async t => {
+    const preloadDir = fs.mkdtempSync(path.join(os.tmpdir(), "tikmng-agency-test-"));
+    temporaryDirectories.add(preloadDir);
+    const preload = path.join(preloadDir, "fixed-license-random.mjs");
+    fs.writeFileSync(preload, `import crypto from "node:crypto";
+const randomBytes = crypto.randomBytes.bind(crypto);
+crypto.randomBytes = (size, ...args) => size === 3 && args.length === 0
+    ? Buffer.from("abcdef", "hex") : randomBytes(size, ...args);
+`);
+    const f = await fixture(t, [], undefined, ["--import", pathToFileURL(preload).href]);
+    const body = { sure_birim: "gun", sure_miktar: 30, ad: "Original" };
+    const first = await f.request("/api/admin/lisans-olustur", body, true);
+    assert.equal(first.status, 200);
+    assert.match(first.data.kod, /^MNG30D-ABCDEF-/);
+    const before = fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8");
+    const rejected = await f.request("/api/admin/lisans-olustur", { ...body, ad: "Must not insert" }, true);
+    assert.equal(rejected.status, 503);
+    assert.ok(rejected.data.error);
+    assert.equal(rejected.data.kod, undefined);
+    assert.equal(fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8"), before);
+    const licenses = (await f.request("/api/admin/lisanslar", undefined, true)).data;
+    assert.equal(licenses.length, 1);
+    assert.equal(licenses[0].kod, first.data.kod);
+    assert.equal(licenses[0].musteri_adi, "Original");
+    assert.equal((await verify(f, first.data.kod, "collision-original")).data.valid, true);
+    assert.equal((await f.request("/api/admin/lisans-olustur", { ...body, sure_miktar: 7 }, true)).status, 200);
+});
+
+test("backup merge validates all direct devices and child reservations before any record or note changes", async t => {
+    const f = await fixture(t);
+    const code = await f.create({ max_yayinci: 2 });
+    assert.equal((await verify(f, code, "direct-device")).data.valid, true);
+    const parent = (await f.request("/api/admin/lisanslar", undefined, true)).data[0];
+    const sync = lisanslar => f.request("/api/admin/lisanslar-senkronize", { lisanslar }, true);
+    async function rejectUnchanged(lisanslar) {
+        const before = (await f.request("/api/admin/lisanslar", undefined, true)).data;
+        const disk = fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8");
+        assert.equal((await sync(lisanslar)).status, 400);
+        assert.equal(fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8"), disk);
+        assert.deepEqual((await f.request("/api/admin/lisanslar", undefined, true)).data, before);
+    }
+    const first = publisherLicense(parent);
+    const second = publisherLicense(parent);
+    const unrelated = { ...publisherLicense(parent), agency_parent_id: undefined };
+    const staleParent = { ...parent, max_cihaz: 1000, cihazlar: [], notlar: "Must remain absent on rejection" };
+    await rejectUnchanged([unrelated, staleParent, first, second]);
+    const newParent = { ...parent, id: crypto.randomUUID(), kod: createAgencyKey("Imported", secret), max_cihaz: 1, cihazlar: [] };
+    await rejectUnchanged([publisherLicense(newParent), publisherLicense(newParent), newParent]);
+    await rejectUnchanged([{ ...newParent, cihazlar: ["one", "two"] }]);
+    const merged = await sync([first, first, publisherLicense(parent, { durum: "iptal" }),
+        publisherLicense(parent, { durum: "arsivlendi" }), { ...staleParent, notlar: "Saved after validation" }]);
+    assert.equal(merged.status, 200);
+    assert.equal(merged.data.eklenen, 3);
+    const usage = (await detail(f, code)).data;
+    assert.equal(usage.kapasite, 2);
+    assert.equal(usage.kullanilan, 2);
+    assert.equal(usage.bos, 0);
+    assert.deepEqual(usage.yayincilar.map(member => member.cihaz_kimlik), ["direct-device"]);
+    assert.equal((await f.request("/api/admin/lisanslar", undefined, true)).data.find(l => l.kod === code).notlar,
+        "Saved after validation");
+    await rejectUnchanged([unrelated, second]);
+});
+
+test("backup import exceeds 10000 records with an idless legacy agency and retains the 8 MB limit", async t => {
+    const f = await fixture(t);
+    const lisanslar = Array.from({ length: 10001 }, (_, i) => ({
+        id: `import-${i}`, kod: `IMPORT-${i}`, durum: "beklemede", sure_birim: "sinirsiz", sure_miktar: -1
+    }));
+    const legacy = { kod: createAgencyKey("Legacy", secret), tip: "ajans", ajans_adi: "Legacy without id",
+        max_cihaz: 1, cihazlar: [], durum: "beklemede", sure_birim: "sinirsiz", sure_miktar: -1 };
+    lisanslar.push(legacy);
+    const merged = await f.request("/api/admin/lisanslar-senkronize", { lisanslar }, true);
+    assert.equal(merged.status, 200);
+    assert.equal(merged.data.eklenen, lisanslar.length);
+    assert.equal(merged.data.toplam, lisanslar.length);
+    const before = fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8");
+    const saved = JSON.parse(before);
+    assert.equal(saved.length, lisanslar.length);
+    assert.deepEqual(saved.find(l => l.kod === legacy.kod), legacy);
+    // The parser rejects oversized JSON before the merge handler changes records.
+    const login = await fetch(f.base + "/api/admin/giris", { method: "POST",
+        headers: { "Content-Type": "application/json" }, body: JSON.stringify({ sifre: secret }) });
+    assert.equal(login.status, 200);
+    const oversized = await fetch(f.base + "/api/admin/lisanslar-senkronize", { method: "POST",
+        headers: { "Content-Type": "application/json", Cookie: login.headers.get("set-cookie").split(";")[0] },
+        body: JSON.stringify({ lisanslar: [], padding: "x".repeat(8 * 1024 * 1024) }) });
+    assert.equal(oversized.status, 413);
+    await oversized.text();
+    assert.equal(fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8"), before);
+});
+
+test("both admin reactivation aliases require a free child seat and preserve revocation on rejection", async t => {
+    for (const legacy of [false, true]) {
+        const f = await fixture(t);
+        const code = await f.create({ max_yayinci: 1 });
+        const parent = (await f.request("/api/admin/lisanslar", undefined, true)).data[0];
+        const first = publisherLicense(parent), replacement = publisherLicense(parent);
+        const sync = lisanslar => f.request("/api/admin/lisanslar-senkronize", { lisanslar }, true);
+        assert.equal((await sync([first])).status, 200);
+        if (!legacy) assert.equal((await verify(f, first.kod, "returning-device")).data.valid, true);
+        const revoke = kod => f.request(`/api/admin/lisans/${kod}/iptal`, {}, true);
+        const reopen = () => f.request(legacy ? `/api/admin/lisans-aktif/${first.kod}`
+            : `/api/admin/lisans/${first.kod}/aktif-et`, {}, true);
+        assert.equal((await revoke(first.kod)).status, 200);
+        assert.equal((await sync([replacement])).status, 200);
+        const before = (await f.request("/api/admin/lisanslar", undefined, true)).data;
+        const disk = fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8");
+        const blacklist = fs.readFileSync(path.join(f.dir, "kara_liste.json"), "utf8");
+        assert.equal((await reopen()).status, 409);
+        assert.equal(fs.readFileSync(path.join(f.dir, "lisanslar.json"), "utf8"), disk);
+        assert.equal(fs.readFileSync(path.join(f.dir, "kara_liste.json"), "utf8"), blacklist);
+        assert.deepEqual((await f.request("/api/admin/lisanslar", undefined, true)).data, before);
+        assert.equal((await verify(f, first.kod, "returning-device")).data.reason, "revoked");
+        assert.equal((await revoke(replacement.kod)).status, 200);
+        const reopened = await reopen();
+        assert.equal(reopened.status, 200);
+        assert.equal(reopened.data.durum, legacy ? "beklemede" : "aktif");
+        assert.equal((await reopen()).status, 200);
+        const usage = (await detail(f, code)).data;
+        assert.equal(usage.kapasite, 1);
+        assert.equal(usage.kullanilan, 1);
+        assert.equal(usage.bos, 0);
+        assert.equal((await verify(f, first.kod, "returning-device")).data.valid, true);
+    }
 });
 
 test("legacy agency and individual keys remain compatible; signed new keys can recover", async t => {
