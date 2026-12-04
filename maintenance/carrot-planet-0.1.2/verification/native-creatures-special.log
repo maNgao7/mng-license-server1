@@ -1,0 +1,12 @@
+NativeSpecialHarvest: 21 checks passed (offline native seam; game/sales/ABI unverified).
+
+NativeCreatures: 26 checks passed (offline native seam; random timing/blast/ABI unverified).
+NativeFieldCleanup: 24 checks passed (offline seam; in-game presentation unverified).
+Hash                                                             Path                                                  
+----                                                             ----                                                  
+DE21EA74120C94D01A75F3489C2490E322396E0ADA523A7C43BFA97E2F0B9C74 C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim...
+A98592A605E3A25CDAFB709FBC297E4B7658CFF36A328E6DF75135415D6583D5 C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim...
+08BC63BD1780758367953FA7B56E7F4479ABC39492F3627F882217A2B7A0FF8D C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim...
+Narrow native seams passed. No game process, UI or original game writes.
+
+

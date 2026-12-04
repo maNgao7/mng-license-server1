@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "count": 100,
+  "minimumActiveInFirst50Seconds": 100,
+  "actualDurationSeconds": 60,
+  "spawnDistanceRange": [
+    59.995167,
+    89.81123
+  ],
+  "minimumMetersWalked": 334.545420974493,
+  "harvested": 64711,
+  "carrotsRemoved": 64711,
+  "appearanceVariants": 100,
+  "spawnMs": 2281,
+  "maxStateGapMs": 405,
+  "samples": 184,
+  "expiryAndRejoin": true,
+  "toolPreserved": true,
+  "realLiveTest": false,
+  "normalExit": true
+}

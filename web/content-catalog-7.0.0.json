@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120405,
-  "publishedAt": "2026-12-04T16:37:33.453Z",
+  "revision": 2026120406,
+  "publishedAt": "2026-12-04T17:27:26.670Z",
   "games": [
     {
       "id": "carrot-planet",
       "title": "Havuç Gezegeni",
       "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
-      "version": "0.1.1",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.1/TikMnG-Havuc-Gezegeni-Mod-0.1.1.zip",
-      "sha256": "3c2ac609beee68ffcf35e0ff5ef9c7aa511a60bf83af53fc5071873624b6b3d3",
-      "bytes": 52076747,
+      "version": "0.1.2",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.2/TikMnG-Havuc-Gezegeni-Mod-0.1.2.zip",
+      "sha256": "334db824bc7b04f46bb75a24d2c58fdfadeccc4c77ddf0b1c453d45166c5fcbe",
+      "bytes": 52088316,
       "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27127388 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "resources": [
         {
@@ -34,10 +34,10 @@
       "id": "lazer-kopru",
       "title": "Lazer Köprü",
       "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
-      "version": "0.1.0",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.0/lazer-kopru-0.1.0-win-x64.zip",
-      "sha256": "f808c51ae4047a66991a4327d9f1497e97081a99c49200b4cab5dd95e7bf7fb8",
-      "bytes": 111725849,
+      "version": "0.1.1",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.1/lazer-kopru-0.1.1-win-x64.zip",
+      "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605",
+      "bytes": 111725841,
       "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
       "resources": []
     },

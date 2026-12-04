@@ -28,4 +28,10 @@ web/index.html whitespace=cr-at-eol
 
 maintenance/launcher-8.0.1/** -text whitespace=cr-at-eol,-blank-at-eof
 maintenance/carrot-planet-0.1.0/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/carrot-planet-0.1.2/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/lazer-kopru-0.1.1/** -text whitespace=cr-at-eol,-blank-at-eof
 maintenance/carrot-planet-0.1.0/GameControl.cs whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+maintenance/carrot-planet-0.1.2/GameControl.cs whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+maintenance/carrot-planet-0.1.2/verification/*.log -whitespace
+maintenance/lazer-kopru-0.1.1/source/assets/NOTO-OFL.txt -whitespace
+maintenance/lazer-kopru-0.1.1/source/assets/three.module.js -whitespace

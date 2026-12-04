@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "realNativeProcessReopen": true,
+  "lateActiveMessageRejected": true,
+  "freshMessageAccepted": true,
+  "expiredNormally": true,
+  "configuredGiftRules": 13,
+  "settingsPreserved": true,
+  "normalExit": true,
+  "realLiveTest": false
+}

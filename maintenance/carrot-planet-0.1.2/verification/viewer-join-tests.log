@@ -1,0 +1,25 @@
+✔ one hundred distinct viewers join once each, then rejoin only on a fresh message after expiry (15.0243ms)
+✔ only a standalone trimmed Turkish katıl/katil command joins, across I spellings (1.4892ms)
+✔ flat, nested and snake-case SDK identities retain a stable handle; nicknames never authorize (0.8371ms)
+✔ room, attach freshness, history, source and original message identity are required (0.2953ms)
+✔ active messages consume receipts without extending; expiry requires a genuinely fresh message (0.2758ms)
+✔ disabled messages stay consumed after enable and never become replay joins (0.5047ms)
+✔ aliases, receipts and pending join survive an atomic outbox restart (1.111ms)
+✔ outbox capacity reserves before join receipts; failed cleanup retries the same native ID (0.2996ms)
+✔ viewer_join is private chat delivery, never a gift, engagement or test action (1.787ms)
+✔ receipt exhaustion fails closed without evicting old viewer messages (0.3028ms)
+✔ old settings gain only the absent viewer default, and custom disabled duration survives reopen (12.3459ms)
+✔ native reload_rules applies viewer enable/duration without altering gift or engagement bindings (404.6721ms)
+✔ normal headless chat entry writes native identity/avatar hash, suppresses active and admits fresh post-expiry joins (404.919ms)
+✔ bounded inbox waits durably and restart preserves join ID and consumed messages (739.8578ms)
+✔ one normal LIVE owner/SDK connection serves joins, manga and history filtering (400.5576ms)
+VIEWER_JOIN_MENU checks=31 failures=0
+✔ apps\carrot-planet\tests\viewer-join-menu-check.cjs (315.3168ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2026.5545

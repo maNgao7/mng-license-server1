@@ -1,0 +1,14 @@
+✔ only Carrot viewer package and Lazer installer change; latest Teke Tek and Launcher remain intact (34.8289ms)
+✔ exact pre-Carrot 0.1.2 / Lazer 0.1.1 content migrates once with its full backup (66.7399ms)
+✔ a custom draft, published edit or mixed version is never overwritten by Carrot 0.1.2 / Lazer 0.1.1 (115.4446ms)
+✔ 0.5.15 changes only Teke Tek package integrity and preserves Carrot, launcher and media (5.7764ms)
+✔ exact pre-0.5.15 content migrates once with its full backup (67.7694ms)
+✔ a custom draft, published edit or mixed version is never overwritten by 0.5.15 (112.3882ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 406.7524

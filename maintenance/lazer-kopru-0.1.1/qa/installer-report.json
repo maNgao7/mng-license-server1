@@ -1,0 +1,77 @@
+{
+  "result": "passed",
+  "archive": {
+    "version": "0.1.1",
+    "asset": "lazer-kopru-0.1.1-win-x64.zip",
+    "bytes": 111725841,
+    "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605"
+  },
+  "launcherVersion": "8.0.2",
+  "launcherRoot": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\launcher-update-8.0.2\\launcher",
+  "dependencies": {
+    "extractZip": "2.0.1",
+    "yauzl": "2.10.0"
+  },
+  "delivery": "real Launcher installer over loopback HTTP; final asset is not published yet",
+  "rawCentralNames": 94,
+  "rawLocalNames": 94,
+  "backslashNames": 0,
+  "strictExtractPath": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1\\package-tools\\qa\\strict-extract-nsvixD",
+  "installedPath": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1\\package-tools\\qa\\Kurulum Türkçe boşluk rjfxSp\\.game-library\\lazer-kopru\\versions\\a4edb0be-d5ca-4dcf-9dcc-5ebc610da8d7",
+  "root": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1\\package-tools\\qa\\Kurulum Türkçe boşluk rjfxSp",
+  "progress": [
+    {
+      "phase": "checking",
+      "message": "Checking package information"
+    },
+    {
+      "phase": "downloading",
+      "message": "Downloading game package"
+    },
+    {
+      "phase": "extracting",
+      "message": "Checking archive paths and available space"
+    },
+    {
+      "phase": "preserving",
+      "message": "Preserving game settings and saves"
+    },
+    {
+      "phase": "validating",
+      "message": "Validating staged installation"
+    },
+    {
+      "phase": "activating",
+      "message": "Activating verified game version"
+    },
+    {
+      "phase": "complete",
+      "message": "Game installation complete"
+    },
+    {
+      "phase": "checking",
+      "message": "Checking package information"
+    },
+    {
+      "phase": "complete",
+      "message": "Game already up to date"
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "/lazer-kopru-0.1.1-win-x64.zip"
+    }
+  ],
+  "checks": [
+    "raw local and central entry names agree",
+    "all names canonical",
+    "strict yauzl accepts all entries",
+    "guarded extract-zip extraction",
+    "real download/hash/extract/activate path",
+    "all installed payload hashes match",
+    "library restart resolves installed version",
+    "repeat install performs no second download",
+    "staging cleared"
+  ]
+}

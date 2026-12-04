@@ -1,0 +1,66 @@
+{
+  "result": "passed",
+  "executablePath": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1\\package-tools\\qa\\Kurulum Türkçe boşluk rjfxSp\\.game-library\\lazer-kopru\\versions\\a4edb0be-d5ca-4dcf-9dcc-5ebc610da8d7\\LazerKopru.exe",
+  "paths": {
+    "userData": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1\\package-tools\\qa\\native-zfnAYU",
+    "appPath": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1\\package-tools\\qa\\Kurulum Türkçe boşluk rjfxSp\\.game-library\\lazer-kopru\\versions\\a4edb0be-d5ca-4dcf-9dcc-5ebc610da8d7\\resources\\app",
+    "isPackaged": true,
+    "versions": {
+      "node": "20.18.0",
+      "acorn": "8.12.1",
+      "ada": "2.9.0",
+      "ares": "1.33.1",
+      "base64": "0.5.2",
+      "brotli": "1.0.9",
+      "cjs_module_lexer": "1.4.1",
+      "cldr": "44.1",
+      "icu": "74.2",
+      "llhttp": "8.1.2",
+      "modules": "125",
+      "napi": "9",
+      "nghttp2": "1.61.0",
+      "openssl": "0.0.0",
+      "simdutf": "5.5.0",
+      "tz": "2024a",
+      "undici": "6.19.8",
+      "unicode": "15.1",
+      "uv": "1.46.0",
+      "uvwasi": "0.0.21",
+      "v8": "12.6.228.30-electron.0",
+      "zlib": "1.3.0.1-motley",
+      "electron": "31.7.7",
+      "chrome": "126.0.6478.234"
+    }
+  },
+  "secondExit": {
+    "code": 0,
+    "signal": null
+  },
+  "readySignals": [
+    "TIKMNG_GAME_READY lazer-kopru",
+    "TIKMNG_GAME_READY lazer-kopru"
+  ],
+  "checks": [
+    "two separate owned windows",
+    "stdout ready marker after both windows ready",
+    "second instance exits without duplicate windows",
+    "clean output without controls",
+    "idle until manual start",
+    "manual text/heart/animation",
+    "B restores hidden controls",
+    "compact resizable output",
+    "natural finish returns to empty stage",
+    "preferences survive restart",
+    "no automatic queued replay"
+  ],
+  "metrics": {
+    "engine": "Three.js r170 / WebGL",
+    "width": 540,
+    "height": 960,
+    "frames": 943,
+    "meanFrameMs": 3.1258333333333326,
+    "p95FrameMs": 3.200000000000273,
+    "drawCalls": 1
+  },
+  "errors": []
+}

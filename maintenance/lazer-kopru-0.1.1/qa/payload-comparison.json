@@ -1,0 +1,17 @@
+{
+  "result": "passed",
+  "actualPublishedZipSha256": "f808c51ae4047a66991a4327d9f1497e97081a99c49200b4cab5dd95e7bf7fb8",
+  "publishedPayloadFilesVerified": 94,
+  "newPayloadFiles": 94,
+  "unchangedFiles": 91,
+  "changedFiles": [
+    ".tikmng-package.json",
+    "KULLANIM.txt",
+    "resources/app/package.json"
+  ],
+  "allGameRuntimeAndVisualFilesByteIdentical": true,
+  "electronRuntimeUnchanged": true,
+  "scope": "Only new outputs/lazer-kopru-0.1.1* and maintenance/lazer-kopru-0.1.1 paths written",
+  "liveTest": "not applicable: manual game, no LIVE connection created",
+  "cleanup": "Native test closed both owned application windows; queue cleared before restart/exit; fixture junction removed"
+}

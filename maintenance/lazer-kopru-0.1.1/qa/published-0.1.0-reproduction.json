@@ -1,0 +1,40 @@
+{
+  "result": "reproduced",
+  "published": {
+    "version": "0.1.0",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.0/lazer-kopru-0.1.0-win-x64.zip",
+    "bytes": 111725849,
+    "sha256": "f808c51ae4047a66991a4327d9f1497e97081a99c49200b4cab5dd95e7bf7fb8"
+  },
+  "launcherVersion": "8.0.2",
+  "dependencies": {
+    "extractZip": "2.0.1",
+    "yauzl": "2.10.0"
+  },
+  "rawEntryCount": 94,
+  "backslashEntries": 75,
+  "firstBackslashEntry": "locales\\af.pak",
+  "strictError": "invalid characters in fileName: locales\\af.pak",
+  "installerError": "invalid characters in fileName: locales\\af.pak",
+  "directExtractZipWithoutPreflight": "passes (lenient yauzl default normalizes backslashes)",
+  "installerSource": "outputs\\launcher-update-8.0.2\\launcher\\lib\\game-library.cjs",
+  "root": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\lazer-kopru-0.1.1-incident\\qa\\launcher-8.0.2-repro-qD8yz4",
+  "progress": [
+    {
+      "phase": "checking",
+      "message": "Checking package information"
+    },
+    {
+      "phase": "downloading",
+      "message": "Downloading game package"
+    },
+    {
+      "phase": "extracting",
+      "message": "Checking archive paths and available space"
+    },
+    {
+      "phase": "error",
+      "message": "invalid characters in fileName: locales\\af.pak"
+    }
+  ]
+}

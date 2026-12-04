@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "game": "lazer-kopru",
+  "title": "Lazer Köprü",
+  "version": "0.1.1",
+  "platform": "win32-x64",
+  "entryExe": "LazerKopru.exe",
+  "archive": "lazer-kopru-0.1.1-win-x64.zip",
+  "electronVersion": "31.7.7",
+  "electronDist": "D:/TikMnG-Genel-Guncelleme-20261112/launcher-release/node_modules/electron/dist",
+  "appFiles": [
+    "desktop.cjs", "package.json", "index.html", "show.html", "style.css",
+    "src/app.mjs", "src/controller.mjs", "src/scene.mjs", "src/server.mjs",
+    "src/settings.mjs", "src/show.mjs", "src/show-queue.mjs", "src/vectors.mjs",
+    "assets/bridge-reference-v2.webp", "assets/tikmng-logo.png",
+    "assets/laser-glyphs.json", "assets/NotoSans-Regular.ttf",
+    "assets/NOTO-OFL.txt", "assets/three.module.js", "assets/THREE-LICENSE.txt"
+  ]
+}
