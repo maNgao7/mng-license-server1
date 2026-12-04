@@ -1,33 +1,43 @@
-export function createLicenseLedger({ read, write, checkpoint, scheduleBackup }) {
+export function createLicenseLedger({ read, write, checkpoint, scheduleBackup, prepare, isConflict }) {
     let queue = Promise.resolve();
     let staging = false;
 
     function transact(operation) {
         const result = queue.then(async () => {
-            const previous = read();
-            const draft = structuredClone(previous);
-            let reply;
-            let updated;
-            write(draft);
-            staging = true;
-            try {
-                reply = operation();
-                if (reply && typeof reply.then === "function") {
-                    throw new Error("License changes must be staged synchronously.");
+            for (let attempt = 0; ; attempt++) {
+                await prepare?.();
+                const previous = read();
+                const draft = structuredClone(previous);
+                let reply;
+                let updated;
+                write(draft);
+                staging = true;
+                try {
+                    reply = operation();
+                    if (reply && typeof reply.then === "function") {
+                        throw new Error("License changes must be staged synchronously.");
+                    }
+                    updated = read();
+                } finally {
+                    staging = false;
+                    write(previous);
                 }
-                updated = read();
-            } finally {
-                staging = false;
-                write(previous);
-            }
 
-            if (accessState(updated) !== accessState(previous)) {
-                await checkpoint(updated, () => write(updated));
-            } else {
-                write(updated);
+                try {
+                    if (accessState(updated) !== accessState(previous)) {
+                        await checkpoint(updated, () => write(updated));
+                    } else {
+                        write(updated);
+                    }
+                } catch (error) {
+                    // A rejected revision can be reapplied to a freshly verified
+                    // snapshot. An uncertain or unavailable write is never replayed.
+                    if (attempt < 2 && isConflict?.(error)) continue;
+                    throw error;
+                }
+                scheduleBackup();
+                return reply;
             }
-            scheduleBackup();
-            return reply;
         });
         queue = result.catch(() => {});
         return result;

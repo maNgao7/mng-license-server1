@@ -1,0 +1,24 @@
+✔ only rejected revision conflicts reapply against a newly prepared state (0.8702ms)
+✔ repeated conflicts are bounded and never publish an unconfirmed draft (0.7119ms)
+✔ an uncertain write is not replayed and does not block the next verified operation (0.2224ms)
+✔ a failed refresh never runs the requested license change (0.1144ms)
+✔ a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records (740.7915ms)
+✔ an unreadable changed backup is never overwritten and a later verified backup recovers without restarting (371.8385ms)
+✔ one public trial code starts separate, durable periods for each launcher device (1475.0987ms)
+✔ Shopier readiness requires admin login and checks all plans with live sales closed (403.6301ms)
+✔ individual-only sales deliver one weekly code and leave agencies on the manual route (415.3425ms)
+✔ Shopier's signed test can reach a closed store without writing the ledger (389.5106ms)
+✔ OSB claims require signed exact payment and deliver one durable code for each paid plan (1356.1995ms)
+✔ manual storefront uses catalog products while an existing signed checkout can be recovered (708.9ms)
+✔ automatic private-product checkout delivers without a buyer reference and survives restart (1155.8937ms)
+✔ only an administrator can recover an already paid legacy checkout without its note (745.9734ms)
+✔ Shopier code and agency membership survive restarts with no persistent Render disk (872.6829ms)
+✔ Paid individual licenses require their persisted row for verify and check (1103.3739ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9796.5698

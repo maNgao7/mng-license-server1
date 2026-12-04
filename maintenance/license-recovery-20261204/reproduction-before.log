@@ -1,0 +1,48 @@
+✖ a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records (377.7683ms)
+✖ an unreadable changed backup is never overwritten and a later verified backup recovers without restarting (370.5934ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 0
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 795.7427
+
+✖ failing tests:
+
+test at tests\shopier-ledger.test.js:180:1
+✖ a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records (377.7683ms)
+  AssertionError [ERR_ASSERTION]: a known stale revision must be rebased instead of permanently disabling creation
+
+  503 !== 200
+
+      at TestContext.<anonymous> (file:///C:/Users/User/Documents/Codex/2026-09-29/imdi-bizim-bir-projemiz-vard-bir-2/work/carrot-publication-20261204/tests/shopier-ledger.test.js:186:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 503,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\shopier-ledger.test.js:197:1
+✖ an unreadable changed backup is never overwritten and a later verified backup recovers without restarting (370.5934ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+  503 !== 200
+
+      at TestContext.<anonymous> (file:///C:/Users/User/Documents/Codex/2026-09-29/imdi-bizim-bir-projemiz-vard-bir-2/work/carrot-publication-20261204/tests/shopier-ledger.test.js:207:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 503,
+    expected: 200,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

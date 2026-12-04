@@ -154,7 +154,11 @@ async function githubBackupRequest(method, body) {
         body: body ? JSON.stringify(body) : undefined
     });
     if (response.status === 404 && method === "GET") return null;
-    if (!response.ok) throw new Error(`GitHub yedek hatası (${response.status})`);
+    if (!response.ok) {
+        const error = new Error(`GitHub yedek hatası (${response.status})`);
+        error.githubStatus = response.status;
+        throw error;
+    }
     return response.json();
 }
 
@@ -201,15 +205,19 @@ async function githubBackupSave(snapshot = githubBackupSnapshot()) {
         const result = await githubBackupRequest("PUT", body);
         if (!result?.content?.sha) throw storageUnavailable();
         githubBackupSha = result.content.sha;
-    } catch {
+    } catch (error) {
         // A lost response may still mean our write was committed. Never retry
-        // with a different revision or adopt an unverified ledger.
+        // an uncertain write. Only an explicit conflict proves it was rejected.
         const current = await githubBackupRequest("GET").catch(() => null);
         if (current?.sha && String(current.content).replace(/\s/g, "") === content) {
             githubBackupSha = current.sha;
         } else {
-            if (!current || current.sha !== githubBackupSha) githubBackupReady = false;
-            throw storageUnavailable();
+            const conflict = error.githubStatus === 409;
+            if (conflict || !current || current.sha !== githubBackupSha) githubBackupReady = false;
+            const unavailable = storageUnavailable();
+            if (conflict) unavailable.code = 'LICENSE_LEDGER_CONFLICT';
+            console.warn('GitHub lisans yedeği yazılamadı:', error.githubStatus ? `HTTP ${error.githubStatus}` : 'Kayıt onayı alınamadı.');
+            throw unavailable;
         }
     }
     console.log("GitHub lisans yedeği güncellendi.");
@@ -238,6 +246,19 @@ function githubBackupSchedule() {
 }
 
 const licenseLedger = createLicenseLedger({
+    prepare() {
+        return enqueueGithubWrite(async () => {
+            if (githubBackupReady) return;
+            try {
+                if (!await githubBackupLoad() || !githubBackupSha) throw storageUnavailable();
+                githubBackupReady = true;
+            } catch {
+                githubBackupReady = false;
+                throw storageUnavailable();
+            }
+        });
+    },
+    isConflict: error => error.code === 'LICENSE_LEDGER_CONFLICT',
     read: () => ({ licenses: lisanslarVeritabani, blacklist: karaListeVeritabani,
         activationLogs: aktivasyonLogVeritabani, shopierOrders, shopierCheckouts }),
     write({ licenses, blacklist, activationLogs, shopierOrders: orders, shopierCheckouts: checkouts }) {

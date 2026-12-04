@@ -164,6 +164,52 @@ async function createLedgerFixture(t) {
     return { root, file, resetLedger, base, start, stop, post };
 }
 
+async function adminLedgerClient(base) {
+    const login = await fetch(base + '/api/admin/giris', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({sifre:password}) });
+    assert.equal(login.status,200);
+    const cookie=login.headers.get('set-cookie').split(';')[0];
+    return (route,body)=>fetch(base+route,{method:body===undefined?'GET':'POST',headers:{cookie,'Content-Type':'application/json'},...(body===undefined?{}:{body:JSON.stringify(body)})});
+}
+
+function deploymentBackup(count=23) {
+    return {version:1,licenses:Array.from({length:count},(_,i)=>({id:'retained-'+i,kod:'RETAINED-'+i,sure_birim:'gun',sure_miktar:7,
+        durum:'beklemede',olusturma_zamani:Date.now(),aktivasyon_zamani:null,bitis_zamani:null,cihaz_kimlik:null,musteri_adi:'Existing test '+i,notlar:''})),
+        blacklist:[],activationLogs:[],requests:[],shopierOrders:[],shopierCheckouts:[]};
+}
+
+test('a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records', async t=>{
+    const {root,file,base,start,stop}=await createLedgerFixture(t);
+    await start({salesEnabled:false,trialEnabled:false});
+    let admin=await adminLedgerClient(base);
+    await file('github',{sha:'previous-instance-final-write',content:encryptedBackup(deploymentBackup())});
+    const created=await admin('/api/admin/lisans-olustur',{ad:'New test user',sure_birim:'gun',sure_miktar:7});
+    assert.equal(created.status,200,'a known stale revision must be rebased instead of permanently disabling creation');
+    const {kod}=await created.json();assert.ok(kod);
+    const rows=await (await admin('/api/admin/lisanslar')).json();
+    assert.equal(rows.length,24);assert.equal(rows.filter(r=>r.kod===kod).length,1);
+    assert.equal(rows.filter(r=>r.kod.startsWith('RETAINED-')).length,23);
+    await stop();await start({salesEnabled:false,trialEnabled:false});admin=await adminLedgerClient(base);
+    const restored=await (await admin('/api/admin/lisanslar')).json();
+    assert.equal(restored.length,24);assert.equal(restored.filter(r=>r.kod===kod).length,1);
+    assert.ok(JSON.parse(await readFile(path.join(root,'github.json'),'utf8')).sha);
+});
+
+test('an unreadable changed backup is never overwritten and a later verified backup recovers without restarting',async t=>{
+    const {root,file,base,start}=await createLedgerFixture(t);
+    await start({salesEnabled:false,trialEnabled:false});
+    const admin=await adminLedgerClient(base);
+    const unreadable={sha:'changed-but-invalid',content:Buffer.from('invalid encrypted backup').toString('base64')};
+    await file('github',unreadable);
+    assert.equal((await admin('/api/admin/lisans-olustur',{ad:'Rejected test',sure_birim:'gun',sure_miktar:7})).status,503);
+    assert.deepEqual(JSON.parse(await readFile(path.join(root,'github.json'),'utf8')),unreadable);
+    await file('github',{sha:'verified-latest',content:encryptedBackup(deploymentBackup(1))});
+    const response=await admin('/api/admin/lisans-olustur',{ad:'Recovered test',sure_birim:'sinirsiz',sure_miktar:-1});
+    assert.equal(response.status,200);
+    const rows=await (await admin('/api/admin/lisanslar')).json();assert.equal(rows.length,2);
+    assert.equal(rows.find(r=>r.musteri_adi==='Recovered test').sure_birim,'sinirsiz');
+    assert.equal(rows.some(r=>r.musteri_adi==='Rejected test'),false);
+});
+
 test("one public trial code starts separate, durable periods for each launcher device", async t => {
     const { base, start, stop, post, file, root } = await createLedgerFixture(t);
     const day = 86_400_000;
