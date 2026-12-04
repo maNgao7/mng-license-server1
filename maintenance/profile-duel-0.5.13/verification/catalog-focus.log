@@ -1,0 +1,20 @@
+✔ Carrot 0.1.1 catalogs retain unrelated games and media from the 8.0.1 release (2.7231ms)
+✔ Published source includes the approved public gift configuration, without account state (0.6226ms)
+✔ Carrot extends the latest rev2026120303 baseline and preserves existing games, media and order (1.6906ms)
+✔ web and launcher source catalogs match the new server catalog (4.007ms)
+✔ normal content startup migrates the exact pre-Carrot catalog once with a full backup (107.7109ms)
+✔ fresh content startup serves Carrot without generating migration backups or revision history (73.296ms)
+✔ previous Teke Tek and Fetih bootstrap links still reach the Carrot catalog (100.4671ms)
+✔ customized draft or published catalogs remain byte-for-byte unchanged on startup and restart (1388.5229ms)
+✔ mixed previous/current draft and published state is never treated as an untouched baseline (140.6821ms)
+✔ 0.5.13 changes only Teke Tek package integrity and preserves Carrot, launcher and media (11.1605ms)
+✔ exact pre-0.5.13 content migrates once with its full backup (67.2413ms)
+✔ a custom draft, published edit or mixed version is never overwritten by 0.5.13 (114.9854ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2010.9916

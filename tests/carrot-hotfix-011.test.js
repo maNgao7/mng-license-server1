@@ -6,7 +6,7 @@ const read = name => JSON.parse(fs.readFileSync(new URL('../' + name, import.met
 
 test('Carrot 0.1.1 catalogs retain unrelated games and media from the 8.0.1 release', () => {
     const previous = read('content-bootstrap-pre-carrot-0.1.1.json');
-    for (const name of ['content-defaults.json', 'web/content-catalog-7.0.0.json']) {
+    for (const name of ['content-bootstrap-pre-profile-duel-0.5.13.json']) {
         const current = read(name);
         assert.equal(current.revision, 2026120402);
         assert.deepEqual(current.media, previous.media);

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120402,
-  "publishedAt": "2026-12-04T00:00:00.000Z",
+  "revision": 2026120403,
+  "publishedAt": "2026-12-04T14:48:27.581Z",
   "games": [
     {
       "id": "carrot-planet",
@@ -112,10 +112,10 @@
       "id": "profile-duel",
       "title": "Teke Tek Profil",
       "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
-      "version": "0.5.12",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.12/profile-duel.zip",
-      "sha256": "b3a693b2fe0ebd12ad5248e22e220da4b08458e7a83bc2ce09f3e5a7490e52d5",
-      "bytes": 135913,
+      "version": "0.5.13",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.13/profile-duel.zip",
+      "sha256": "a78ad77110654281209545a7168edae1c4bec7bf00a72541563e90d95d1b94ff",
+      "bytes": 138030,
       "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
       "resources": []
     },

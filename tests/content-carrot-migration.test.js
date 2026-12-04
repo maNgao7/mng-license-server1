@@ -52,6 +52,7 @@ function fixture(t, initialState) {
 }
 
 test('Carrot extends the latest rev2026120303 baseline and preserves existing games, media and order', () => {
+    const current = read('content-bootstrap-pre-profile-duel-0.5.13.json');
     assert.equal(before.revision, 2026120303);
     assert.equal(before.games.find(game => game.id === 'profile-duel').version, '0.5.12');
     assert.equal(before.games.find(game => game.id === 'fetih').version, '0.1.7');
@@ -76,7 +77,7 @@ test('Carrot extends the latest rev2026120303 baseline and preserves existing ga
 test('web and launcher source catalogs match the new server catalog', () => {
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
     const bundled = read('maintenance/launcher-8.0.2/lib/catalog-defaults.json');
-    assert.deepEqual({ ...bundled, launcher: current.launcher }, current);
+    assert.deepEqual({ ...bundled, launcher: current.launcher }, read('content-bootstrap-pre-profile-duel-0.5.13.json'));
     assert.equal(bundled.launcher.version, '8.0.0'); // Installer cannot embed its own final hash.
     assert.equal(current.launcher.version, '8.0.2');
     const png = fs.readFileSync(new URL('../maintenance/launcher-8.0.1/renderer/assets/game-covers/carrot-planet.png', import.meta.url));
