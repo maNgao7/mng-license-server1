@@ -8,10 +8,11 @@ import {registerContentRoutes} from '../content-management.js';
 const read=name=>JSON.parse(fs.readFileSync(new URL('../'+name,import.meta.url),'utf8'));
 const before=read('content-bootstrap-pre-carrot-0.1.2.json'),current=read('content-defaults.json');
 test('only Carrot viewer package and Lazer installer change; latest Teke Tek and Launcher remain intact',()=>{
+ const current=read('content-bootstrap-pre-profile-duel-0.5.16.json');
  const changes=[read('maintenance/carrot-planet-0.1.2/package-descriptor.json'),read('maintenance/lazer-kopru-0.1.1/catalog-descriptor.suggestion.json')];
  assert.equal(before.revision,2026120405);
  assert.deepEqual(current,{...before,revision:2026120406,publishedAt:current.publishedAt,games:before.games.map(g=>{const update=changes.find(c=>c.id===g.id);return update?{...g,...update}:g;})});
- assert.deepEqual(read('web/content-catalog-7.0.0.json'),current);
+ assert.deepEqual(read('web/content-catalog-7.0.0.json'),read('content-defaults.json'));
  assert.equal(current.launcher.version,'8.0.2');assert.equal(current.games.find(g=>g.id==='profile-duel').version,'0.5.15');
  for(const d of changes){assert.match(d.sha256,/^[a-f0-9]{64}$/);assert.ok(d.bytes>0);}
  const provenance=read('maintenance/carrot-planet-0.1.2/package-source-hashes.json');assert.equal(provenance.originalSteamFilesIncluded,false);

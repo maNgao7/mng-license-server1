@@ -820,6 +820,19 @@ test("public reads forward only scoped paths and safe headers, preserving exact 
     assert.equal(response.headers["referrer-policy"], "no-referrer");
 });
 
+test('Teke Tek alone permits its embedded lion PNG while retaining sandbox and script restrictions',async t=>{
+ const f=await fixture(t),session=await f.session(),p=await f.connect(session.ticket);
+ const csp="default-src 'none'; script-src 'nonce-safe'; style-src 'unsafe-inline'; connect-src 'self'; img-src 'self'; base-uri 'none'; object-src 'none'";
+ for(const [route,allowed] of [['/widget/view/profile-duel',true],['/widget-overlay.html',true],['/widget/overlay',true],['/widget/overlay.html',true],['/widget/view/top-gift',false],['/tikmng/media',false],['/api/widget/state',false]]){
+  const pending=f.read(session.path+route),request=await p.next('request');
+  respond(p,request,'<html>fixture</html>',{'content-type':route.includes('/state')?'application/json':'text/html','content-security-policy':csp});
+  const result=await pending,policy=result.headers['content-security-policy'];
+  assert.equal(result.status,200);assert.equal(/img-src 'self' data:/.test(policy),allowed,route);
+  assert.ok(policy.includes("script-src 'nonce-safe'"));assert.ok(policy.includes("connect-src 'self'"));assert.ok(policy.includes('sandbox allow-scripts'));assert.ok(policy.includes("object-src 'none'"));assert.ok(policy.includes("base-uri 'none'"));
+  assert.doesNotMatch(policy,/img-src[^;]*https:/);
+ }
+});
+
 test("media Range, HEAD and binary bodies retain HTTP semantics", async t => {
     const f = await fixture(t);
     const session = await f.session();

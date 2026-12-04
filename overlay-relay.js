@@ -52,9 +52,17 @@ const SAFE_HEADERS = new Set([
 const FALLBACK_CSP = "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self' blob: https:; connect-src 'self'; font-src 'self' data:";
 const ISOLATION_CSP = "sandbox allow-scripts; base-uri 'none'; object-src 'none'; form-action 'none'";
 
-function publicCsp(value) {
+export function publicCsp(value, { inlineProfileDuelImages = false } = {}) {
     const policies = (value || FALLBACK_CSP).split(",").map(policy => policy.split(";")
-        .filter(directive => !/^\s*frame-ancestors(?:\s|$)/i.test(directive)).join(";").trim()).filter(Boolean);
+        .filter(directive => !/^\s*frame-ancestors(?:\s|$)/i.test(directive))
+        .map(directive => {
+            // Existing Launchers embed the approved lion PNG in the game's CSS.
+            // Permit that image only for the Teke Tek HTML document; keep script,
+            // connection, sandbox and every other widget policy unchanged.
+            const parts=directive.trim().split(/\s+/);
+            if(inlineProfileDuelImages&&parts[0]?.toLowerCase()==='img-src'&&parts.includes("'self'")&&!parts.includes('data:'))return directive+' data:';
+            return directive;
+        }).join(";").trim()).filter(Boolean);
     return [...policies, ISOLATION_CSP + "; frame-ancestors *"].join(", ");
 }
 
@@ -332,7 +340,9 @@ export function registerOverlayRelay(app, { secret, authorize, publicOrigin, rev
                         cachePolicy.length === 1 && /^private,\s*max-age=31536000,\s*immutable$/.test(cachePolicy[0][1])) {
                     context.res.setHeader('Cache-Control', IMMUTABLE_CACHE + ', no-transform');
                 }
-                context.res.setHeader("Content-Security-Policy", publicCsp(headers["content-security-policy"]));
+                const profileDuelHtml = /^text\/html(?:;|$)/i.test(headers['content-type'] || '') &&
+                    ['/widget/view/profile-duel','/widget-overlay.html','/widget/overlay','/widget/overlay.html'].includes(context.pathname);
+                context.res.setHeader("Content-Security-Policy", publicCsp(headers["content-security-policy"], { inlineProfileDuelImages: profileDuelHtml }));
                 context.res.setHeader("Content-Type", headers["content-type"] || "application/octet-stream");
                 context.res.statusCode = frame.status;
                 if (context.method === "HEAD" || [204, 205, 304].includes(frame.status)) {

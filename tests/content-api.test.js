@@ -167,6 +167,7 @@ for (const [filename, revision, arenaVersion] of [
     ['content-bootstrap-pre-profile-duel-0.5.14.json', 2026120403, '0.1.32'],
     ['content-bootstrap-pre-profile-duel-0.5.15.json', 2026120404, '0.1.32'],
     ['content-bootstrap-pre-carrot-0.1.2.json', 2026120405, '0.1.32'],
+    ['content-bootstrap-pre-profile-duel-0.5.16.json', 2026120406, '0.1.32'],
     ['content-bootstrap-pre-ring-0.1.2.json', 2026112801, '0.1.32']
 ]) test(`actual rev${revision} catalog receives the current games once and retains its full backup`, async t => {
     const previous = JSON.parse(fs.readFileSync(path.join(root, filename), 'utf8'));
@@ -260,11 +261,11 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['rezervuar-01'].sha256, '9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b');
     assert.match(byId['rezervuar-01'].url, /\/uslu-yaratik-0\.2\.10\/uslu-yaratik\.zip$/);
     assert.equal(byId['turkish-forza-05'].version, '0.5.6');
-    assert.equal(byId['profile-duel'].version, '0.5.15');
+    assert.equal(byId['profile-duel'].version, '0.5.16');
     assert.equal(byId['hapisten-kac'].version, '0.2.1');
     assert.match(byId['hapisten-kac'].requirements, /Punch Your Way Out Demo.*5466880/);
     for (const id of withdrawn) assert.equal(byId[id], undefined);
-    assert.match(byId['profile-duel'].url, /\/profile-duel-0\.5\.15\/profile-duel\.zip$/);
+    assert.match(byId['profile-duel'].url, /\/profile-duel-0\.5\.16\/profile-duel\.zip$/);
     assert.equal(byId['hapisten-kac'].url, 'https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip');
     assert.equal(byId.orbit.version, '7.0.4');
     assert.match(byId.orbit.files.find(file => file.path === 'launcher-live-client.cjs').sha256, /^[a-f0-9]{64}$/);
@@ -273,7 +274,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120406);
+    assert.equal(response.data.revision, 2026120501);
     assert.equal(byId.fetih.version, '0.1.7');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
