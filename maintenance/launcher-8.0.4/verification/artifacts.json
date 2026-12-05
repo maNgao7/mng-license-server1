@@ -1,0 +1,35 @@
+{
+  "launcherVersion": "8.0.4",
+  "game": {
+    "id": "carrot-planet",
+    "version": "0.1.4",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.4/TikMnG-Havuc-Gezegeni-Mod-0.1.4.zip",
+    "sha256": "0c72c692c142d14125d1571de40a7869f60995f9860938de0bd3c157285e30d2",
+    "bytes": 52088885
+  },
+  "artifacts": [
+    {
+      "file": "TikMnG-Setup-8.0.4.exe",
+      "bytes": 308552940,
+      "sha256": "5cc3173ce1acc88598ca33d484ab4e73db6e1ae1f4a0c74a74b8543aa2aee886"
+    },
+    {
+      "file": "TikMnG-8.0.4-Portable.exe",
+      "bytes": 308374386,
+      "sha256": "5147a0270679697ffb5e0d934c822b1858e0b06679d528ae8cd8878e8bfdcc48"
+    },
+    {
+      "file": "TikMnG-Setup-8.0.4.exe.blockmap",
+      "bytes": 318837,
+      "sha256": "d77ea79335932b582cb2aa84279a3151c5f3f6db3d19334217afa10bac98f893"
+    },
+    {
+      "file": "latest.yml",
+      "bytes": 494,
+      "sha256": "b47b80054b158cfc07c92ea773378003a10ae5941d9950e9803eedb4439718f7"
+    }
+  ],
+  "asarVerified": true,
+  "published": false,
+  "verifiedAt": "2026-12-05T14:36:19.807Z"
+}

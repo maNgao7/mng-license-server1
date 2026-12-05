@@ -76,11 +76,11 @@ test('Carrot extends the latest rev2026120303 baseline and preserves existing ga
 
 test('web and launcher source catalogs match the new server catalog', () => {
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
-    const bundled = read('maintenance/launcher-8.0.3/lib/catalog-defaults.json');
+    const bundled = read('maintenance/launcher-8.0.4/lib/catalog-defaults.json');
     assert.deepEqual(bundled.games, current.games);
     assert.deepEqual(bundled.media, current.media);
-    assert.equal(bundled.launcher.version, '8.0.2'); // Installer cannot embed its own final hash.
-    assert.equal(current.launcher.version, '8.0.3');
+    assert.equal(bundled.launcher.version, '8.0.3'); // Installer cannot embed its own final hash.
+    assert.equal(current.launcher.version, '8.0.4');
     const png = fs.readFileSync(new URL('../maintenance/launcher-8.0.1/renderer/assets/game-covers/carrot-planet.png', import.meta.url));
     assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });
@@ -120,7 +120,7 @@ test('fresh content startup serves Carrot without generating migration backups o
 });
 
 test('previous Teke Tek and Fetih bootstrap links still reach the Carrot catalog', async t => {
-    for (const filename of ['content-bootstrap-pre-profile-duel-0.5.12.json', 'content-bootstrap-pre-fetih-0.1.7.json']) {
+    for (const filename of ['content-bootstrap-pre-carrot-0.1.4.json', 'content-bootstrap-pre-profile-duel-0.5.12.json', 'content-bootstrap-pre-fetih-0.1.7.json']) {
         const previous = read(filename);
         const f = fixture(t, stateFor(previous));
         assert.deepEqual((await f.get()).body, current, filename);
@@ -168,6 +168,22 @@ test('mixed previous/current draft and published state is never treated as an un
         assert.deepEqual((await f.get('/api/admin/content')).body, initialState);
         assert.deepEqual((await f.get()).body, initialState.published);
         assert.deepEqual(fs.readFileSync(f.stateFile), retained);
+        assert.equal(fs.existsSync(f.backupFile), false);
+    }
+});
+
+test('0.1.4 preserves custom and mixed 0.1.3 catalogs instead of replacing administrator edits', async t => {
+    const previous = read('content-bootstrap-pre-carrot-0.1.4.json');
+    assert.equal(previous.games.find(game => game.id === 'carrot-planet').version, '0.1.3');
+    assert.equal(current.games.find(game => game.id === 'carrot-planet').version, '0.1.4');
+    const edited = stateFor(previous);
+    edited.draft.games[0].title = 'Administrator custom title';
+    for (const state of [edited, { draft: current, published: previous }, { draft: previous, published: current }]) {
+        const f = fixture(t, state);
+        const original = fs.readFileSync(f.stateFile);
+        f.start();
+        assert.deepEqual((await f.get('/api/admin/content')).body, state);
+        assert.deepEqual(fs.readFileSync(f.stateFile), original);
         assert.equal(fs.existsSync(f.backupFile), false);
     }
 });

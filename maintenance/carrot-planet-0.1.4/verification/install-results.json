@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-05T14:37:01.362Z",
+  "scope": "actual final release ZIP through game library download/extraction and local Steam-copy preparation; no game launch or LIVE",
+  "passed": true,
+  "bytes": 52088885,
+  "sha256": "0c72c692c142d14125d1571de40a7869f60995f9860938de0bd3c157285e30d2",
+  "steamBuild": "27155743",
+  "baseFiles": 45,
+  "preparedGame": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp014i\\library\\.game-library\\carrot-planet\\versions\\ca6bbfc4-ac87-4789-8ba8-cfacb8f59e99\\game",
+  "installedPackage": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp014i\\library\\.game-library\\carrot-planet\\versions\\ca6bbfc4-ac87-4789-8ba8-cfacb8f59e99",
+  "cachedReused": true,
+  "corruptOwnedModRepaired": true,
+  "pendingControlPreserved": true,
+  "steamOriginalUnchanged": true
+}

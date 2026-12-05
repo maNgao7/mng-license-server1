@@ -13,6 +13,7 @@ export const MAX_UPLOAD_BYTES = 100 * 1024 * 1024;
 const MAX_CATALOG_BYTES = 2 * 1024 * 1024;
 const ASSET = /^\/content-assets\/([a-f0-9]{64})\.(mp4|webm)$/;
 const defaults = JSON.parse(fs.readFileSync(new URL("./content-defaults.json", import.meta.url), "utf8"));
+const carrot014Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-carrot-0.1.4.json", import.meta.url), "utf8"));
 const carrot013Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-carrot-0.1.3.json", import.meta.url), "utf8"));
 const profileDuel0516Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-profile-duel-0.5.16.json", import.meta.url), "utf8"));
 const carrot012Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-carrot-0.1.2.json", import.meta.url), "utf8"));
@@ -288,7 +289,8 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
         atomicWrite(stateFile, JSON.stringify(state));
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
-    const upgraded = upgradedBootstrapState(state, catalogShape(carrot013Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+    const upgraded = upgradedBootstrapState(state, catalogShape(carrot014Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(carrot013Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileDuel0516Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(carrot012Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileDuel0515Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })

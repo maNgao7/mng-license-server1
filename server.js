@@ -987,10 +987,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.3";
+const EN_GUNCEL_SURUM = "8.0.4";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.3/TikMnG-Setup-8.0.3.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.3/TikMnG-8.0.3-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.4/TikMnG-Setup-8.0.4.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.4/TikMnG-8.0.4-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1005,6 +1005,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.4: Havuç Gezegeni sayacının altında katılım yazısı; eylem bildirimleri iki saniye görünür. Kayıtlı ayarlar ve ilerleme korunur.",
 "v8.0.3: Havuç Gezegeni Steam demosunun 27155743 derlemesiyle uyumlu açılır. Mevcut oyun davranışı ve kayıtlı ayarlar korunur.",
 "v8.0.2: Havuç Gezegeni hazır eylem ayarları yeni kurulumlara eklendi; fare tekerleğiyle kamera yakınlaştırma düzeltildi. Kayıtlı kişisel ayarlar korunur.",
     "v8.0.1: Havuç Gezegeni eklendi. Ekim/silme hızlandırıldı; tekrarlanan olaylar için koruma ve canlı yayın testleri tamamlandı.",

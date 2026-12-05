@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-05T14:31:24.550Z",
+  "noticeObservedMs": 1948,
+  "noticeAliveAt1200ms": true,
+  "duplicateApplied": false,
+  "worldReady": true,
+  "demo": false,
+  "scope": "native opening, harvest, notification duration, duplicate protection; visual screenshot follows; full native round not repeated",
+  "realLiveTested": false,
+  "modSha256": "d9d5924269a2658e813f6070743ccb81bff3b83b303cdc5fc0579719d412565f",
+  "sourceHashes": {
+    "NativeUi.cs": "35f6911dbecc4736f0347a74a62e0c9d1b9764f3e1b9998544e195d6c028bdc5",
+    "ToastFlow.cs": "50025caaa7ab257a53b23f528c1db5a822473ada8a7452418e567c75e03cd092"
+  },
+  "hintVisualChecked": {
+    "logicalY": 148,
+    "counterY": 15,
+    "counterHeight": 131,
+    "width": 310,
+    "height": 20,
+    "fontSize": 12,
+    "gap": 2
+  },
+  "review": "Independent source review approved; 28-step offline gate and 7 HUD guards passed. Full native round and real LIVE not rerun for presentation-only update."
+}

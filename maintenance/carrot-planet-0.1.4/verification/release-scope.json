@@ -1,0 +1,27 @@
+{
+  "scope": "Carrot 0.1.4 / Launcher 8.0.4 bounded release",
+  "otherGamesPreserved": 22,
+  "mediaPreserved": 285,
+  "runtimeChanged": [
+    "NativeUi.cs",
+    "ToastFlow.cs"
+  ],
+  "launcherRuntimeChanged": [
+    "package.json",
+    "package-lock.json",
+    "lib/catalog-defaults.json",
+    "lib/published-games.json"
+  ],
+  "sourceHashCount": 81,
+  "nativeSaveReopen": {
+    "at": "2026-12-05T14:38:38.301Z",
+    "passed": true,
+    "scope": "Actual packaged Launcher8.0.4 owner opens installed Carrot0.1.4; isolated native save/reopen and B panel",
+    "savedCount": 999900,
+    "worldReady": true,
+    "demo": false,
+    "realLiveTested": false
+  },
+  "realLiveTested": false,
+  "renderDeployed": false
+}
