@@ -5,9 +5,9 @@ import crypto from 'node:crypto';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const root=new URL('../',import.meta.url),read=p=>JSON.parse(fs.readFileSync(new URL(p,root),'utf8'));
 test('split widget release updates only the two game packages and the required Launcher compatibility',()=>{
- const before=read('content-bootstrap-pre-profile-split-20261206.json'),after=read('content-defaults.json');
+ const before=read('content-bootstrap-pre-profile-split-20261206.json'),after=read('content-bootstrap-pre-carrot-0.1.5.json');
  assert.equal(after.launcher.version,'8.0.5');assert.equal(read('package.json').version,'8.0.5');
- assert.deepEqual(read('web/content-catalog-7.0.0.json'),after);
+ assert.deepEqual(read('web/content-catalog-7.0.0.json'),read('content-defaults.json'));
  assert.equal(after.media.length,before.media.length);assert.deepEqual(after.media,before.media);
  for(const game of before.games)if(!['profile-contest','vs','puanlama'].includes(game.id))assert.deepEqual(after.games.find(g=>g.id===game.id),game,game.id+' preserved');
  for(const [id,version,folder]of [['profile-contest','0.4.2','profile-contest-0.4.2'],['vs','7.0.5','tiktok-vs-7.0.5'],['puanlama','7.0.5','tiktok-vs-7.0.5']]){

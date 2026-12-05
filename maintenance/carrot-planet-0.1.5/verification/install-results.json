@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-05T23:22:24.496Z",
+  "passed": true,
+  "scope": "actual 0.1.4 to 0.1.5 game-only installation through existing Launcher 8.0.5 game library",
+  "launcher": "8.0.5",
+  "oldVersion": "0.1.4",
+  "version": "0.1.5",
+  "preparedGame": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp015j\\library\\.game-library\\carrot-planet\\versions\\967f55af-7c3e-45e9-b88d-968d816ca369\\game",
+  "data": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp015j\\data",
+  "installedPackage": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp015j\\library\\.game-library\\carrot-planet\\versions\\967f55af-7c3e-45e9-b88d-968d816ca369",
+  "metadata": {
+    "version": "0.1.5",
+    "bytes": 52098759,
+    "sha256": "8ca4976661de8174b49659f01f90ba091c16f566d53d248bebd6836043652faa"
+  },
+  "cachedLaunchReused": true,
+  "controlPreserved": true,
+  "steamBaseFilesUnchanged": 45
+}

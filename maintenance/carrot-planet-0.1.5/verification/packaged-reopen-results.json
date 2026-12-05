@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-05T23:26:18.069Z",
+  "passed": true,
+  "scope": "final mod-only ZIP running through published Launcher8.0.5, real native close/reopen",
+  "version": "0.1.5",
+  "launcher": "8.0.5",
+  "pending": 100000,
+  "pendingPortraitRestored": true,
+  "toolTier": 5,
+  "nativeTool": 2,
+  "wins": 1,
+  "settingsUnchanged": true,
+  "syntheticPortrait": true,
+  "realTikTokLive": false
+}

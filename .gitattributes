@@ -42,3 +42,6 @@ maintenance/launcher-8.0.5/source/lib/vendor/** -whitespace
 maintenance/launcher-8.0.5/source/renderer/fonts/*.LICENSE.txt -whitespace
 maintenance/launcher-8.0.5/source/renderer/widgets/champion-motion.js -whitespace
 maintenance/launcher-8.0.5/source/renderer/widgets/cinematic/*.js -whitespace
+
+maintenance/carrot-planet-0.1.5/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/carrot-planet-0.1.5/GameControl.cs whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof

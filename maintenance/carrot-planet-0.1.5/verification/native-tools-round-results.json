@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-05T23:17:44.031Z",
+  "scope": "actual native harvest entry points and real complete round, isolated offline QA",
+  "steps": [
+    {
+      "name": "actual-native-harvest-5",
+      "passed": true,
+      "tool": 2,
+      "radius": 10.4,
+      "harvested": 256,
+      "ringRadius": 10.4
+    },
+    {
+      "name": "actual-native-harvest-8",
+      "passed": true,
+      "tool": 3,
+      "radius": 15.599999,
+      "harvested": 2863,
+      "ringRadius": 15.599999
+    },
+    {
+      "name": "actual-native-harvest-11",
+      "passed": true,
+      "tool": 4,
+      "radius": 20.279999,
+      "harvested": 1814,
+      "ringRadius": 20.279999
+    },
+    {
+      "name": "million-clear-countdown-one-win-clean-round",
+      "passed": true,
+      "elapsedMs": 53476,
+      "wins": 1,
+      "grown": 1000000,
+      "tier": 0,
+      "demo": false
+    }
+  ],
+  "status": "passed"
+}

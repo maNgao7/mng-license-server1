@@ -1,0 +1,118 @@
+{
+  "at": "2026-12-05T23:08:31.268Z",
+  "scope": "actual current Steam native/Dobby, isolated save; local commands, not real TikTok LIVE",
+  "steps": [
+    {
+      "name": "native-reopen-preserves-journal-tier",
+      "passed": true,
+      "savedTier": 6,
+      "initialNativeFamilyRestored": true
+    },
+    {
+      "name": "native-tier-1",
+      "passed": true,
+      "tier": 0,
+      "tool": 0,
+      "radius": 1.6
+    },
+    {
+      "name": "native-tier-2",
+      "passed": true,
+      "tier": 1,
+      "tool": 1,
+      "radius": 5
+    },
+    {
+      "name": "native-tier-3",
+      "passed": true,
+      "tier": 2,
+      "tool": 1,
+      "radius": 5.700877
+    },
+    {
+      "name": "native-tier-4",
+      "passed": true,
+      "tier": 3,
+      "tool": 2,
+      "radius": 8
+    },
+    {
+      "name": "native-tier-5",
+      "passed": true,
+      "tier": 4,
+      "tool": 2,
+      "radius": 9.121404
+    },
+    {
+      "name": "native-tier-6",
+      "passed": true,
+      "tier": 5,
+      "tool": 2,
+      "radius": 10.4
+    },
+    {
+      "name": "native-tier-7",
+      "passed": true,
+      "tier": 6,
+      "tool": 3,
+      "radius": 12
+    },
+    {
+      "name": "native-tier-8",
+      "passed": true,
+      "tier": 7,
+      "tool": 3,
+      "radius": 13.682106
+    },
+    {
+      "name": "native-tier-9",
+      "passed": true,
+      "tier": 8,
+      "tool": 3,
+      "radius": 15.599999
+    },
+    {
+      "name": "native-tier-10",
+      "passed": true,
+      "tier": 9,
+      "tool": 4,
+      "radius": 15.599999
+    },
+    {
+      "name": "native-tier-11",
+      "passed": true,
+      "tier": 10,
+      "tool": 4,
+      "radius": 17.786737
+    },
+    {
+      "name": "native-tier-12",
+      "passed": true,
+      "tier": 11,
+      "tool": 4,
+      "radius": 20.279999
+    },
+    {
+      "name": "native-eleven-step-downgrade",
+      "passed": true
+    },
+    {
+      "name": "global-planting-needs-no-player-travel",
+      "passed": true,
+      "added": 32651,
+      "elapsedMs": 872,
+      "globalPicks": 32651,
+      "maxDistance": 222.84767,
+      "pending": 67349
+    },
+    {
+      "name": "latest-portrait-full-capacity-and-dedup",
+      "passed": true,
+      "pending": 92349,
+      "hasCircularPortrait": true,
+      "syntheticPortrait": true,
+      "latestSender": true
+    }
+  ],
+  "status": "pending-visual-ready"
+}

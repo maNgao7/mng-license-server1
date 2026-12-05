@@ -1,0 +1,39 @@
+✔ fresh installation persists the approved thirteen rules before configuring actions (7.6486ms)
+✔ custom bindings, explicit empty list, and interaction choices survive startup byte for byte (2.8246ms)
+✔ corrupt saved settings are reported and never overwritten with defaults (1.4951ms)
+✔ failed initial persistence cannot activate unsaved actions (1.6611ms)
+✔ relocated packaged owner resolves bundled defaults beside assets, without publisher AppData (6.3088ms)
+✔ catalog matches every ID/name/coin/icon in the actual local dataset (458.6341ms)
+ℹ local rows=905, unique IDs=905, verified PNGs=905, sha256=d6e2de99f29f847f77bc49c5a3b429f26c3ae0bc2c27b00461683e0503fd9cfc
+✔ catalog IDs remain exact and duplicate aliases collapse by actual ID (0.2872ms)
+✔ live metadata supersedes cached names/coins while icons remain local (0.2898ms)
+✔ sparse live fields keep verified local values and zero coins is current data (0.0919ms)
+✔ catalog loader rejects missing/empty/malformed data without remote fallback (2.3193ms)
+✔ catalog icons are allowlisted PNGs; forged paths and oversized files are refused (3.4949ms)
+✔ settings normalization enforces four steps and migrates old five-step bindings (1.4753ms)
+✔ normalization canonicalizes IDs and rejects duplicate gift rules and invalid action amounts (0.264ms)
+✔ settings store writes atomically before activating and reloads canonical saved rules (7.4473ms)
+✔ failed persistence neither activates new bindings nor changes current settings (6.4454ms)
+✔ invalid settings never reach persistence or activation (0.6432ms)
+✔ atomic write failures preserve the previous file and remove temporary files (12.7371ms)
+✔ invalid saved schemas or broken JSON preserve bundled defaults and the saved evidence (3.2371ms)
+✔ ensureGame attaches to the same exact executable, independent of Windows case/separators (0.3165ms)
+✔ a different folder Game.exe does not block one requested launch (0.3483ms)
+✔ an empty verified process list permits exactly one spawn effect (0.2636ms)
+✔ unreadable/ambiguous process paths and process-query failures block duplicate launch (0.2526ms)
+✔ Windows query uses only a fixed encoded read-only script with hidden bounded execution (0.4968ms)
+✔ launcher 8 dependencies resolve read-only through the existing bridge resolver (4.9456ms)
+ℹ tiktok-live-connector: tiktok-live-connector\dist\index.js
+ℹ ws: ws\index.js
+✔ editor preserves added/removed gift rules, selection and confirmed interaction edits on state updates (10.8308ms)
+✔ editor save success/failure keeps the appropriate draft and never sends a test or LIVE effect (3.5636ms)
+✔ read-only review: typed interaction values survive a state update before blur (1.3553ms)
+✔ read-only review: a completed save does not clear edits made while it was pending (1.3925ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 585.9008

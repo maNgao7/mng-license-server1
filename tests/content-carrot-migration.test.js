@@ -74,10 +74,10 @@ test('Carrot extends the latest rev2026120303 baseline and preserves existing ga
     // Final installer/package integrity belongs to the packaging owner, not this migration test.
 });
 
-test('web and launcher source catalogs match the new server catalog', () => {
+test('web is current while existing Launcher retains its published embedded fallback', () => {
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
     const bundled = read('maintenance/launcher-8.0.5/source/lib/catalog-defaults.json');
-    assert.deepEqual(bundled.games, current.games);
+    assert.deepEqual(bundled.games, read('content-bootstrap-pre-carrot-0.1.5.json').games);
     assert.deepEqual(bundled.media, current.media);
     assert.equal(bundled.launcher.version, '8.0.3'); // Installer cannot embed its own final hash.
     assert.equal(current.launcher.version, '8.0.5');
@@ -175,7 +175,7 @@ test('mixed previous/current draft and published state is never treated as an un
 test('0.1.4 preserves custom and mixed 0.1.3 catalogs instead of replacing administrator edits', async t => {
     const previous = read('content-bootstrap-pre-carrot-0.1.4.json');
     assert.equal(previous.games.find(game => game.id === 'carrot-planet').version, '0.1.3');
-    assert.equal(current.games.find(game => game.id === 'carrot-planet').version, '0.1.4');
+    assert.equal(current.games.find(game => game.id === 'carrot-planet').version, '0.1.5');
     const edited = stateFor(previous);
     edited.draft.games[0].title = 'Administrator custom title';
     for (const state of [edited, { draft: current, published: previous }, { draft: previous, published: current }]) {

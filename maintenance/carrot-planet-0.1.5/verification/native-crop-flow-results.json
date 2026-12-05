@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-05T23:11:26.728Z",
+  "scope": "Actual native crop queue and rake; independent native special harvesting may also lower grown count",
+  "steps": [
+    {
+      "name": "pending-drains-and-restores-original-hud",
+      "passed": true,
+      "amount": 99968,
+      "elapsedMs": 7119,
+      "grown": 999985,
+      "visible": false
+    },
+    {
+      "name": "fast-nearby-collect",
+      "passed": true,
+      "removed": 10000,
+      "elapsedMs": 576,
+      "nearPicks": 3451
+    },
+    {
+      "name": "fast-near-to-global-plant",
+      "passed": true,
+      "added": 10000,
+      "elapsedMs": 379
+    },
+    {
+      "name": "real-tool-use-2",
+      "passed": true,
+      "tool": 1,
+      "radius": 5.700877,
+      "harvested": 17,
+      "ringRadius": 5.700877
+    }
+  ],
+  "remainingVerification": "Vacuum/launcher/strike follow-up is recorded separately in native-tools-round-results.json; original capture harness did not maintain the native input hold"
+}

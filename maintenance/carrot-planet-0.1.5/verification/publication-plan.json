@@ -1,0 +1,32 @@
+{
+  "version": "0.1.5",
+  "launcherUnchanged": "8.0.5",
+  "gameOnly": true,
+  "renderDeployment": false,
+  "realTikTokLive": false,
+  "package": {
+    "id": "carrot-planet",
+    "title": "Havuç Gezegeni",
+    "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
+    "version": "0.1.5",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.5/TikMnG-Havuc-Gezegeni-Mod-0.1.5.zip",
+    "sha256": "8ca4976661de8174b49659f01f90ba091c16f566d53d248bebd6836043652faa",
+    "bytes": 52098759,
+    "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27155743 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+    "resources": [
+      {
+        "title": "Steam · Ücretsiz Carrot Planet Demo indir",
+        "url": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/"
+      }
+    ]
+  },
+  "tests": {
+    "modGatePassed": true,
+    "installedPreviousVersion": "0.1.4",
+    "nativeRoundPassed": true,
+    "packagedReopenPassed": true,
+    "serverGate": "passed",
+    "serverExistingSkips": 6
+  },
+  "rollbackBaseline": "content-bootstrap-pre-carrot-0.1.5.json"
+}
