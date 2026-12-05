@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "source": "Main task actual native acceptance report, 2026-12-05",
+  "steamBuildId": "27155743",
+  "gameAssemblySha256": "222060590ba62060f3f0f396b02cc887072727809bbfd2bd8523c5f1a83b6fa7",
+  "metadataSha256": "d1b4423d3349b826ea9c9501bd5204417e239ad3f29b9869bb16259478b82879",
+  "nativeGame": "outputs/cp013-native/game",
+  "ready": true,
+  "inWorld": true,
+  "worldReady": true,
+  "checkpointBlocked": false,
+  "worldError": null,
+  "initialActualGrown": 1000000,
+  "roundMode": "active-private-host",
+  "demoModal": false,
+  "modGate": {
+    "steps": 28,
+    "exitCode": 0,
+    "skips": 0
+  },
+  "unverified": [
+    "Full million-clear/end/refill round still in progress with main",
+    "Final packaged launcher install/open acceptance owned by main"
+  ],
+  "live": "Skipped at explicit user request",
+  "verifiedAt": "2026-12-05T13:50:00.6934229Z"
+}

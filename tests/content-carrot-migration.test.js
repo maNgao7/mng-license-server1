@@ -76,11 +76,11 @@ test('Carrot extends the latest rev2026120303 baseline and preserves existing ga
 
 test('web and launcher source catalogs match the new server catalog', () => {
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), current);
-    const bundled = read('maintenance/launcher-8.0.4/lib/catalog-defaults.json');
+    const bundled = read('maintenance/launcher-8.0.5/source/lib/catalog-defaults.json');
     assert.deepEqual(bundled.games, current.games);
     assert.deepEqual(bundled.media, current.media);
     assert.equal(bundled.launcher.version, '8.0.3'); // Installer cannot embed its own final hash.
-    assert.equal(current.launcher.version, '8.0.4');
+    assert.equal(current.launcher.version, '8.0.5');
     const png = fs.readFileSync(new URL('../maintenance/launcher-8.0.1/renderer/assets/game-covers/carrot-planet.png', import.meta.url));
     assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });

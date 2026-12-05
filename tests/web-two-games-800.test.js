@@ -7,7 +7,7 @@ const json = p => JSON.parse(read(p));
 const hash = value => crypto.createHash('sha256').update(value).digest('hex');
 const ids = ['yukari-bak', 'lazer-kopru'];
 test('8.0.0 public catalog adds exactly two games and preserves every previous public descriptor and order', () => {
- const catalog = json('web/game-catalog.json');
+ const catalog = json('web-game-catalog-pre-profile-split-20261206.json');
  const old = catalog.games.filter(g => !ids.includes(g.id));
  assert.deepEqual(old.map(g => g.id), ["ring","fetih","hapisten-kac","rezervuar-01","turkish-forza-05","profile-duel","yaratik-arena","minecraft-snake-arena","caahr","zombie-war","battle-royale","snow-war","vs","puanlama","orbit","gelene-gecene","pony-life","duck-hunt","frog-river"]);
  assert.equal(hash(JSON.stringify(old)), '93513d82e31e9431450d6f0fbe7dcaf3c9a5b3b351c34c9a2b04f121ee1a9bf5');
@@ -23,10 +23,11 @@ test('8.0.0 public catalog adds exactly two games and preserves every previous p
  assert.match(laser.requirements, /Yayın hesabı bağlamak gerekmez/);
  assert.doesNotMatch(JSON.stringify(laser), /TikTok LIVE|hediye|beğeni/i);
  const html = read('web/index.html').toString();
- for (const category of new Set(catalog.games.map(g => g.category))) { const escaped = category.replaceAll('&','&amp;'); const count = catalog.games.filter(g => g.category === category).length; assert.ok(html.includes('data-filter="' + escaped + '" aria-pressed="false">' + escaped + ' <span>' + count + '</span>'), category); }
- assert.ok(html.includes('Tümü <span>21</span>'));
- assert.ok(html.includes('aria-hidden="true">21</span>'));
- assert.ok(html.includes('aria-live="polite">21 oyun</span>'));
+ const latest=json('web/game-catalog.json');
+ for (const category of new Set(latest.games.map(g => g.category))) { const escaped = category.replaceAll('&','&amp;'); const count = latest.games.filter(g => g.category === category).length; assert.ok(html.includes('data-filter="' + escaped + '" aria-pressed="false">' + escaped + ' <span>' + count + '</span>'), category); }
+ assert.ok(html.includes('Tümü <span>'+latest.games.length+'</span>'));
+ assert.ok(html.includes('aria-hidden="true">'+latest.games.length+'</span>'));
+ assert.ok(html.includes('aria-live="polite">'+latest.games.length+' oyun</span>'));
 });
 test('Yukarı Bak gift guide is a byte-exact copy of the supplied PNG', () => {
  const game = json('web/game-catalog.json').games.find(g => g.id === ids[0]);

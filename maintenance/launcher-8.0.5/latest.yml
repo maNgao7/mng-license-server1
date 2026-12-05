@@ -1,0 +1,9 @@
+version: 8.0.5
+files:
+  - url: TikMnG-Setup-8.0.5.exe
+    sha512: 4A5DMYMHdb8Aebjohspk7YQczCmEfam9VfmHFrHSeYcAlWQmowHNdV8mPqJ//ENwKfbayAuC3295/ZSNeXjWvA==
+    size: 308567016
+path: TikMnG-Setup-8.0.5.exe
+sha512: 4A5DMYMHdb8Aebjohspk7YQczCmEfam9VfmHFrHSeYcAlWQmowHNdV8mPqJ//ENwKfbayAuC3295/ZSNeXjWvA==
+releaseNotes: TikTok VS Profil ve Profil Yarışması için ayrı profil/süre ve hediye çubuğu bağlantıları. Yenilenen profil seçimi ve yüksek çözünürlüklü portre koruması. Havuç Gezegeni ve Teke Tek ayarları korunur.
+releaseDate: '2026-12-05T21:16:33.559Z'

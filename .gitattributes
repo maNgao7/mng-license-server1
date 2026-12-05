@@ -35,3 +35,10 @@ maintenance/carrot-planet-0.1.2/GameControl.cs whitespace=cr-at-eol,-blank-at-eo
 maintenance/carrot-planet-0.1.2/verification/*.log -whitespace
 maintenance/lazer-kopru-0.1.1/source/assets/NOTO-OFL.txt -whitespace
 maintenance/lazer-kopru-0.1.1/source/assets/three.module.js -whitespace
+maintenance/profile-contest-0.4.2/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/tiktok-vs-7.0.5/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/launcher-8.0.5/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/launcher-8.0.5/source/lib/vendor/** -whitespace
+maintenance/launcher-8.0.5/source/renderer/fonts/*.LICENSE.txt -whitespace
+maintenance/launcher-8.0.5/source/renderer/widgets/champion-motion.js -whitespace
+maintenance/launcher-8.0.5/source/renderer/widgets/cinematic/*.js -whitespace

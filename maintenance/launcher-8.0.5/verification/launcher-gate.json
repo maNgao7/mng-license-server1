@@ -1,0 +1,68 @@
+{
+  "preparedAt": "2026-12-05T21:15:50.643Z",
+  "candidate": "outputs/widget-split-launcher-compat-8.0.5",
+  "launcherVersion": "8.0.5",
+  "gate": {
+    "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File tests/release-gate.ps1",
+    "exitCode": 0,
+    "tests": 573,
+    "pass": 572,
+    "fail": 0,
+    "skipped": 1,
+    "rawLog": "verification/release-gate-raw.log"
+  },
+  "copiedFrom804": [
+    "build/installer-compatibility.nsh",
+    "build/safe-per-user-path.nsh"
+  ],
+  "changedByPreparation": [
+    "package.json",
+    "package-lock.json",
+    "tests/release-gate.ps1",
+    "tests/release-contract.test.cjs",
+    "tests/two-new-games.test.cjs"
+  ],
+  "addedTestInfrastructure": [
+    "tests/run-release-gate-logged.ps1",
+    "tests/release-current-metadata.test.cjs",
+    ".release-test-context/"
+  ],
+  "currentMetadataSource": "D:/TikMnG-Profile-Split-Release-20261205/games.json",
+  "catalogsManagedByMain": [
+    "lib/catalog-defaults.json",
+    "lib/published-games.json"
+  ],
+  "currentCatalogSHA256": {
+    "lib/catalog-defaults.json": "5c5fe96d2b230910a36a7020da03679621c266d3277bd74d0a2e82ade49f9075",
+    "lib/published-games.json": "191bccde800a538eef6e806b23e02940ac6b8d58ccdefbe2dbb281b9e192e130"
+  },
+  "historicalFixture": ".release-test-context/historical-carrot-8.0.4",
+  "protectedFiles": {
+    "lib/game-widget-host.cjs": {
+      "sha256": "b48e5ea07d9d9b21ae3dfab3351682f5174e2335cf878cbd215017ad233e88be",
+      "unchanged": true
+    },
+    "lib/game-widget-specs.cjs": {
+      "sha256": "3fccde789e5c5bcdc9b0ca691b0afaab7a4bba3ed08cdf4dbe79ba72f7090037",
+      "unchanged": true
+    },
+    "lib/native-game-widget.cjs": {
+      "sha256": "8f7345985c131cc9b13e32934bc8717705cea4dd42281755c041fdf7fcc05a59",
+      "unchanged": true
+    },
+    "renderer/widgets/native/vs-split.html": {
+      "sha256": "26fc6d449751c06bf4c135ac61fff2355fb4d8e41b29863b98b15e2905be17c8",
+      "unchanged": true
+    }
+  },
+  "nodeModulesJunctionPreserved": true,
+  "openVerification": [
+    "TIKMNG_CARROT_TEST_PACKAGE was not supplied; actual extracted Carrot package inventory test skipped.",
+    "Build, packaged installation/open acceptance and publication are owned by main."
+  ],
+  "missingIn804Base": [
+    "scripts/smoke-packaged-games.mjs (referenced only by npm run test:packaged-games; not used by release-gate or build)"
+  ],
+  "built": false,
+  "pushed": false
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "verified": true,
+  "steamBuildId": "27155743",
+  "gameAssemblySha256": "222060590ba62060f3f0f396b02cc887072727809bbfd2bd8523c5f1a83b6fa7",
+  "metadataSha256": "d1b4423d3349b826ea9c9501bd5204417e239ad3f29b9869bb16259478b82879",
+  "evidence": "verification/native-acceptance.json",
+  "status": "verified-opening-world-readiness"
+}

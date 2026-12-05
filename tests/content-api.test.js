@@ -168,6 +168,7 @@ for (const [filename, revision, arenaVersion] of [
     ['content-bootstrap-pre-profile-duel-0.5.15.json', 2026120404, '0.1.32'],
     ['content-bootstrap-pre-carrot-0.1.2.json', 2026120405, '0.1.32'],
     ['content-bootstrap-pre-profile-duel-0.5.16.json', 2026120406, '0.1.32'],
+    ['content-bootstrap-pre-profile-split-20261206.json', 2026120503, '0.1.32'],
     ['content-bootstrap-pre-ring-0.1.2.json', 2026112801, '0.1.32']
 ]) test(`actual rev${revision} catalog receives the current games once and retains its full backup`, async t => {
     const previous = JSON.parse(fs.readFileSync(path.join(root, filename), 'utf8'));
@@ -199,8 +200,8 @@ test('server advertises the Ring launcher release and the stable website downloa
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '8.0.4');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.4/TikMnG-Setup-8.0.4.exe');
+    assert.equal(response.data.latestVersion, '8.0.5');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.5/TikMnG-Setup-8.0.5.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -269,12 +270,12 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['hapisten-kac'].url, 'https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip');
     assert.equal(byId.orbit.version, '7.0.4');
     assert.match(byId.orbit.files.find(file => file.path === 'launcher-live-client.cjs').sha256, /^[a-f0-9]{64}$/);
-    assert.equal(byId['profile-contest'].version, '0.4.1');
-    assert.equal(byId['profile-contest'].bytes, 47226661);
-    assert.equal(byId['profile-contest'].sha256, '2f155574ed6a07c7492a257775ee01cb45370584adef546fa9f563d7ddeab892');
+    assert.equal(byId['profile-contest'].version, '0.4.2');
+    assert.equal(byId['profile-contest'].bytes, 49944539);
+    assert.equal(byId['profile-contest'].sha256, 'cab19a68efd74adbddc1873a05b29b736d3289d708989b0088f626d517fd9577');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120503);
+    assert.equal(response.data.revision, 2026120601);
     assert.equal(byId.fetih.version, '0.1.7');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
@@ -305,8 +306,8 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     for (const id of ['vs','puanlama','orbit','duck-hunt','pony-life','battle-royale','snow-war','minecraft-snake-arena']) {
         const game = byId[id];
         if(['vs','puanlama'].includes(id)){
-            assert.equal(game.version,'7.0.4');assert.match(game.url,/\/v7\.0\.40\/tiktok-vs-7\.0\.4\.zip$/);
-            assert.equal(game.sha256,'1f4f66c5ebaa238ed9d3f49a40d183f42f1dc4dfc33f3352492e83809f6a32f4');assert.equal(game.bytes,368655683);
+            assert.equal(game.version,'7.0.5');assert.match(game.url,/\/tiktok-vs-7\.0\.5\/tiktok-vs-7\.0\.5\.zip$/);
+            assert.equal(game.sha256,'dade64eb387b536730db75a9492f42bccb6e3c85d0435e965ad5672c11020a9f');assert.equal(game.bytes,66031099);
             assert.equal(game.files,undefined);continue;
         }
         const minecraftUpdate=['snow-war','battle-royale'].includes(id);

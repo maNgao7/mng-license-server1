@@ -95,7 +95,7 @@ test('the Ring catalog adds exactly one game and preserves all 19 previous game 
     assert.deepEqual(read('web/content-catalog-7.0.0.json'), read('content-defaults.json'));
     const publicIds = website.games.map(game => game.id);
     assert.equal(new Set(publicIds).size, publicIds.length);
-    assert.deepEqual([...publicIds].sort(), read('content-defaults.json').games.filter(game => !['profile-contest', 'carrot-planet'].includes(game.id)).map(game => game.id).sort());
+    assert.deepEqual([...publicIds].sort(), read('content-defaults.json').games.map(game => game.id).sort());
 });
 
 test('fresh content storage publishes Ring with the full current catalog and does not migrate again on restart', async t => {

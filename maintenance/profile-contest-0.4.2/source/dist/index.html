@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>TikMnG Profil Yarışması</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="frames.css">
+  <link rel="stylesheet" href="live.css">
+  <link rel="stylesheet" href="winner.css">
+  <link rel="stylesheet" href="panel.css">
+  <link rel="stylesheet" href="gift-feedback.css">
+  <link rel="stylesheet" href="frame-gallery.css">
+  <link rel="stylesheet" href="animated-frames.css">
+  <link rel="stylesheet" href="widget.css">
+  <script src="assets/lucide.js" defer></script>
+  <script type="module" src="control.mjs"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="identity"><img src="assets/logo.png" width="68" height="40" alt="TikMnG"><span class="brand-divider"></span><div><h1>Profil Yarışması</h1><span class="local-badge"><span></span>Canlı yayın</span></div></div>
+    <div class="header-tools"><button id="copy-widget" class="button secondary"><i data-lucide="link-2"></i><span>Widget bağlantısı</span></button><button id="open-widget" class="icon-button" title="Yayın ekranını aç" aria-label="Yayın ekranını aç"><i data-lucide="external-link"></i></button><button id="settings-button" class="icon-button" title="Yarışma ayarları" aria-label="Yarışma ayarları"><i data-lucide="settings-2"></i></button></div>
+  </header>
+
+  <main>
+    <section class="live-connection" aria-label="TikTok canlı yayın bağlantısı">
+      <form id="live-form"><label for="live-user">Yayıncı</label><div class="username-input"><span>@</span><input id="live-user" placeholder="Kullanıcı adı" autocomplete="off" maxlength="64" spellcheck="false" required></div><button id="connect-live" class="button primary"><i data-lucide="radio"></i><span>Bağlan</span></button><button id="disconnect-live" type="button" class="icon-button" title="Yayın bağlantısını kes" aria-label="Yayın bağlantısını kes"><i data-lucide="unplug"></i></button></form>
+      <div class="live-status-area"><span id="live-status" class="live-state">Hazırlanıyor</span><span id="live-message">Yayıncı hesabı bekleniyor.</span><span id="live-viewers"></span></div>
+    </section>
+    <div class="appearance-toolbar" aria-label="Çerçeve görünümü"><button id="frame-style-button" type="button" class="button"><i data-lucide="frame"></i><span>Çerçeveler</span><strong id="selected-frame-name">Altın Saray</strong><i data-lucide="chevron-down"></i></button><span class="appearance-count">15 sabit · 15 animasyonlu</span></div>
+    <section class="round-toolbar" aria-label="Tur kontrolü">
+      <div class="round-label"><span class="eyebrow">YARIŞMA</span><strong id="round-name">Tur 01</strong><span id="mode-label">4 yarışmacı</span></div>
+      <div class="clock-area"><button id="timer-settings" class="button secondary clock-settings" title="Süreyi ayarla" aria-label="Süreyi ayarla"><i data-lucide="timer"></i><span>Süreyi düzenle</span></button><strong id="clock">02:00</strong><span id="phase" class="phase">Hazır</span></div>
+      <div class="round-commands"><button id="timer-reset-button" class="button secondary" type="button" title="Yalnız saati sıfırla; hediyeler ve adetler korunur">Saati sıfırla</button><button id="reset-button" class="icon-button" title="Turu sıfırla" aria-label="Turu sıfırla"><i data-lucide="rotate-ccw"></i></button><button id="finish-button" class="icon-button" title="Turu bitir" aria-label="Turu bitir"><i data-lucide="square"></i></button><button id="pause-button" class="button secondary" disabled><i data-lucide="pause"></i><span>Durdur</span></button><button id="start-button" class="button primary"><i data-lucide="play"></i><span>Yarışmayı başlat</span></button></div>
+    </section>
+
+    <section class="duration-bar" aria-label="Süre ve çerçeve ayarları">
+      <div class="frame-capacity"><span>Katılımcı sayısı</span><div class="segmented" aria-label="Katılımcı sayısı"><button type="button" data-mode="2">2</button><button type="button" data-mode="3">3</button><button type="button" data-mode="4">4</button></div></div>
+      <div class="duration-presets segmented" aria-label="Hazır süreler"><button type="button" data-duration="30">30 sn</button><button type="button" data-duration="60">1 dk</button><button type="button" data-duration="120">2 dk</button><button type="button" data-duration="180">3 dk</button><button type="button" data-duration="300">5 dk</button><button type="button" data-duration="600">10 dk</button></div>
+      <form id="quick-duration-form"><label id="quick-duration-label" for="quick-minutes">Tur süresi</label><div class="duration-inputs"><label><input id="quick-minutes" type="number" min="0" max="60" value="2" required aria-label="Tur dakika"><span>dk</span></label><label><input id="quick-seconds" type="number" min="0" max="59" value="0" required aria-label="Tur saniye"><span>sn</span></label></div><button class="icon-button" title="Süreyi uygula" aria-label="Süreyi uygula"><i data-lucide="check"></i></button></form>
+    </section>
+
+    <div class="workspace">
+      <section class="competition-area" aria-label="Yarışma ekranı">
+        <div class="stage-heading"><div><span class="live-dot"></span><strong>Yayın görünümü</strong></div><span id="supporter-total">0 destekçi</span></div>
+        <div id="stage" class="stage">
+          <div id="board" class="contestants" data-mode="4"></div>
+          <div id="result-banner" class="result-banner" hidden></div>
+          <div class="stage-footer"><span id="score-total">Toplam 0 FPS</span><span id="gift-total"><i data-lucide="gift"></i>0 hediye FPS</span></div>
+        </div>
+        <div class="widget-address"><i data-lucide="link-2"></i><label id="widget-label" for="widget-url">Widget</label><input id="widget-url" readonly aria-label="Widget bağlantısı"><button id="copy-widget-address" class="button primary" title="Widget bağlantısını kopyala"><i data-lucide="copy"></i><span>Kopyala</span></button><button id="prepare-widget" class="icon-button" title="HTTPS widget bağlantısını hazırla" aria-label="HTTPS widget bağlantısını hazırla"><i data-lucide="cloud-upload"></i></button><a id="widget-link" target="_blank" rel="noopener" title="Widget ekranını aç" aria-label="Widget ekranını aç"><i data-lucide="external-link"></i></a><span id="widget-status" role="status"></span></div>
+        <section class="split-widget-cards" aria-label="Ayrı yayın görünümleri">
+          <article class="split-widget-card"><h2>Profil ve saat</h2><div id="profiles-widget-preview" class="split-preview broadcast profiles-view" aria-label="Profil ve saat önizlemesi"><div class="broadcast-shell"><div class="stage"><div id="profiles-preview-board" class="contestants"></div><div id="profiles-preview-clock" class="broadcast-top"><div class="broadcast-clock-face"><strong>02:00</strong></div></div></div></div></div><div class="split-widget-address"><input id="profiles-widget-url" readonly aria-label="Profil ve saat bağlantısı"><button id="copy-profiles-widget" class="button secondary" type="button">Kopyala</button><a id="profiles-widget-link" target="_blank" rel="noopener">Aç</a></div></article>
+          <article class="split-widget-card"><h2>Hediye çubuğu</h2><div id="bar-widget-preview" class="split-preview" aria-label="Hediye çubuğu önizlemesi"><div id="bar-preview-content" class="gift-count-bar"></div></div><div class="split-widget-address"><input id="bar-widget-url" readonly aria-label="Hediye çubuğu bağlantısı"><button id="copy-bar-widget" class="button secondary" type="button">Kopyala</button><a id="bar-widget-link" target="_blank" rel="noopener">Aç</a></div></article>
+        </section>
+        <section class="gift-bar-settings" aria-labelledby="gift-bar-title"><h2 id="gift-bar-title">Slotların hediyeleri</h2><label>Sayım modu <select id="scoring-mode"><option value="normal">Normal · mevcut FPS</option><option value="gift-count">Hediye adedi</option></select></label><p>Her slota bir hediye seç. İki kişilikte ilk iki, üç kişilikte ilk üç, dört kişilikte bütün slotlar görünür. Diğer slotların hediyeleri kayıtlı kalır. 1 hediye = 1 adet; fotoğraf ve kullanıcı adı sayımı değiştirmez. Duraklatıldığında hediyeler sayılmaya devam eder.</p><form id="gift-bar-form"><div id="slot-gift-settings"></div><button class="button primary" type="submit">Hediyeleri kaydet</button><span id="gift-bar-status" role="status"></span></form></section>
+        <section class="activity-section" aria-label="Son etkileşimler"><div class="section-heading"><h2>Son etkileşimler</h2><span id="activity-count">0 olay</span></div><div id="activity" class="activity-list"><div class="empty-line"><i data-lucide="message-circle"></i><span>Henüz etkileşim yok</span></div></div></section>
+      </section>
+
+      <aside class="audience" aria-labelledby="audience-title">
+        <div class="section-heading"><h2 id="audience-title">İzleyiciler</h2><span id="audience-count">0 profil</span></div>
+        <div class="search-field"><i data-lucide="search"></i><input id="viewer-search" type="search" placeholder="Ad veya kullanıcı adı" aria-label="Profil ara" autocomplete="off"></div>
+        <div class="slot-picker"><span>Çerçeve</span><div id="slot-picker" class="segmented" aria-label="Seçili çerçeve"></div></div>
+        <div class="audience-tabs" role="tablist" aria-label="İzleyici türü"><button type="button" role="tab" data-profile-group="chat"><i data-lucide="message-circle"></i><span>Mesaj atanlar</span><span data-group-count="chat">0</span></button><button type="button" role="tab" data-profile-group="like"><i data-lucide="heart"></i><span>Beğenenler</span><span data-group-count="like">0</span></button><button type="button" role="tab" data-profile-group="gift"><i data-lucide="gift"></i><span>Hediye atanlar</span><span data-group-count="gift">0</span></button></div>
+        <div id="audience-list" class="audience-list"></div>
+        <div class="audience-foot"><i data-lucide="users-round"></i><span id="audience-source">Canlı etkileşimler</span><span class="offline-dot"></span></div>
+      </aside>
+      <section class="engagement-settings" aria-labelledby="likes-title">
+        <div class="section-heading"><h2 id="likes-title">Beğeni → FPS</h2></div>
+        <form id="like-settings-form"><label>Beğeni<input id="likes-per-fps" type="number" min="1" max="1000000" value="100" required></label><span class="conversion-arrow" aria-hidden="true">→</span><label>FPS<input id="fps-per-reward" type="number" min="1" max="1000000" value="1" required></label><button class="button primary" type="submit">Kaydet</button></form>
+        <p id="likes-summary">100 beğeni → 1 FPS</p><p>Yorumda 1–4 yalnızca profil seçer. FPS, beğeni ve hediyelerden gelir.</p>
+      </section>
+      <aside class="top-panel" aria-labelledby="top-title">
+        <div class="section-heading"><h2 id="top-title">Top · Galibiyetler</h2><button id="top-reset" class="icon-button" type="button" title="Top listesini sıfırla" aria-label="Top listesini sıfırla"><i data-lucide="rotate-ccw"></i></button></div>
+        <form id="top-limit-form" class="top-limit-form"><label for="top-limit">Gösterilecek kişi</label><input id="top-limit" type="number" min="1" max="100" value="10" required><button class="button secondary" type="submit">Uygula</button></form>
+        <form id="top-add-form" class="top-add-form"><label class="sr-only" for="top-person">Galibiyet eklenecek profil</label><select id="top-person" required><option value="">Profil seç</option></select><button class="button primary" type="submit">+1</button></form>
+        <div id="top-list" class="top-rows"></div>
+        <div class="top-widget-address"><label for="top-widget-url">Top widget bağlantısı</label><input id="top-widget-url" readonly aria-label="Top widget bağlantısı"><div><button id="copy-top-widget" class="button secondary" type="button"><i data-lucide="copy"></i><span>Kopyala</span></button><a id="top-widget-link" class="button secondary" target="_blank" rel="noopener">Top ekranını aç</a></div></div>
+      </aside>
+    </div>
+
+  </main>
+  <footer class="app-foot"><span>TikMnG · Profil Yarışması</span><span>0.4.2</span></footer>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <dialog id="frame-style-dialog" class="frame-style-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">YAYIN GÖRÜNÜMÜ</span><h2>Çerçeveler</h2></div><button type="button" class="icon-button" data-close="frame-style-dialog" title="Çerçeveleri kapat" aria-label="Çerçeveleri kapat"><i data-lucide="x"></i></button></div>
+    <div class="frame-type-tabs" role="tablist" aria-label="Çerçeve türü"><button id="static-frames-tab" type="button" role="tab" data-frame-set="static" aria-selected="true" aria-controls="frame-style-grid"><i data-lucide="frame"></i><span>Sabit</span><small>15</small></button><button id="animated-frames-tab" type="button" role="tab" data-frame-set="animated" aria-selected="false" aria-controls="frame-style-grid" tabindex="-1"><i data-lucide="sparkles"></i><span>Animasyonlu</span><small>15</small></button></div>
+    <div class="frame-filter" role="group" aria-label="Çerçeve kategorisi"><button type="button" data-frame-group="every" aria-pressed="true">Tümü <span>15</span></button><button type="button" data-frame-group="women" aria-pressed="false">Kadın <span>5</span></button><button type="button" data-frame-group="men" aria-pressed="false">Erkek <span>5</span></button><button type="button" data-frame-group="all" aria-pressed="false">Ortak <span>5</span></button></div>
+    <div id="frame-style-grid" class="frame-style-grid" role="group" aria-label="Çerçeve tasarımı"></div>
+    <div class="dialog-footer"><span id="frame-style-status" role="status">Seçili: Altın Saray</span><button class="button primary" data-close="frame-style-dialog"><i data-lucide="check"></i><span>Tamam</span></button></div>
+  </dialog>
+  <dialog id="settings-dialog" class="settings-dialog">
+    <div class="dialog-heading"><div><span class="eyebrow">PROFİL YARIŞMASI</span><h2>Yarışma ayarları</h2></div><button class="icon-button" data-close="settings-dialog" title="Ayarları kapat" aria-label="Ayarları kapat"><i data-lucide="x"></i></button></div>
+    <div class="settings-content">
+      <div class="setting-row"><label>Katılımcı sayısı</label><div id="mode-controls" class="segmented"><button type="button" data-mode="2">2 kişi</button><button type="button" data-mode="3">3 kişi</button><button type="button" data-mode="4">4 kişi</button></div></div>
+      <div class="setting-row"><label id="duration-label" for="minutes">Tur süresi</label><div class="duration-inputs"><label><input id="minutes" type="number" min="0" max="60" aria-label="Dakika"><span>dk</span></label><label><input id="seconds" type="number" min="0" max="59" aria-label="Saniye"><span>sn</span></label></div></div>
+      <div class="setting-row"><span>Yorumda 1–4</span><strong>Yalnızca profil seçimi</strong></div>
+      <div class="setting-row"><span>Hediyeler</span><strong>Tüm hediyeler</strong></div>
+      <div class="setting-row"><span>Hediye FPS</span><strong>1 coin = 1 FPS</strong></div>
+      <div class="setting-row"><label for="winner-sound">Winner sesi</label><div class="audio-settings"><input id="winner-sound" type="checkbox" checked><button id="test-winner-sound" type="button" class="icon-button" title="Winner sesini dene" aria-label="Winner sesini dene"><i data-lucide="volume-2"></i></button></div></div>
+      <div class="setting-row"><label for="winner-volume">Ses seviyesi</label><div class="audio-settings"><input id="winner-volume" type="range" min="0" max="100" value="75"><output id="winner-volume-value">75%</output></div></div>
+      <div class="setting-row"><label for="gift-sound">Hediye sesi</label><div class="audio-settings"><input id="gift-sound" type="checkbox" checked><button id="test-gift-sound" type="button" class="icon-button" title="Hediye sesini dene" aria-label="Hediye sesini dene"><i data-lucide="volume-2"></i></button></div></div>
+      <div class="setting-row"><label for="gift-volume">Hediye ses seviyesi</label><div class="audio-settings"><input id="gift-volume" type="range" min="0" max="100" value="40"><output id="gift-volume-value">40%</output></div></div>
+      <div class="setting-row"><label for="gift-bubbles">Hediye destek bildirimleri</label><div class="audio-settings"><input id="gift-bubbles" type="checkbox" checked></div></div>
+      <div class="setting-row"><label for="shortcut-enabled">Başlat / durdur kısayolu</label><div class="shortcut-settings"><input id="shortcut-enabled" type="checkbox" checked><select id="shortcut-key" aria-label="Başlat durdur tuşu"><option value="KeyP">P</option><option value="Space">Boşluk</option><option value="F8">F8</option></select></div></div>
+    </div>
+    <div class="dialog-footer"><span id="settings-status">Ayarlar kaydedildi</span><button class="button primary" data-close="settings-dialog"><i data-lucide="check"></i><span>Tamam</span></button></div>
+  </dialog>
+
+  <dialog id="timer-dialog" class="timer-dialog"><form id="timer-form"><div class="dialog-heading"><div><span class="eyebrow">YARIŞMA SAATİ</span><h2 id="timer-title">Tur süresi</h2></div><button type="button" class="icon-button" data-close="timer-dialog" aria-label="Süre ayarını kapat" title="Kapat"><i data-lucide="x"></i></button></div><div class="timer-content"><div id="timer-presets" class="timer-presets" aria-label="Hazır tur süreleri"><button type="button" data-timer-preset="30">30 saniye</button><button type="button" data-timer-preset="60">1 dakika</button><button type="button" data-timer-preset="120">2 dakika</button><button type="button" data-timer-preset="180">3 dakika</button><button type="button" data-timer-preset="300">5 dakika</button><button type="button" data-timer-preset="600">10 dakika</button></div><div class="duration-inputs"><label><span>Dakika</span><input id="timer-minutes" type="number" min="0" max="60" required aria-label="Süre dakika"></label><span class="time-colon">:</span><label><span>Saniye</span><input id="timer-seconds" type="number" min="0" max="59" required aria-label="Süre saniye"></label></div><div class="timer-adjustments" aria-label="Süre ekle veya çıkar"><button type="button" data-time-adjust="-30">−30 sn</button><button type="button" data-time-adjust="-10">−10 sn</button><button type="button" data-time-adjust="10">+10 sn</button><button type="button" data-time-adjust="30">+30 sn</button></div><div id="timer-live-status" class="timer-live-status"></div></div><div class="dialog-footer"><span id="timer-status" role="status"></span><button class="button primary"><i data-lucide="check"></i><span>Uygula</span></button></div></form></dialog>
+  <dialog id="photo-dialog" class="photo-dialog"><div class="dialog-heading"><div><span class="eyebrow" id="photo-slot"></span><h2>Profil fotoğrafı</h2></div><button class="icon-button" data-close="photo-dialog" title="Kapat" aria-label="Fotoğraf ayarını kapat"><i data-lucide="x"></i></button></div><div class="photo-content"><div id="photo-preview" class="photo-preview"></div><strong id="photo-meta" class="photo-meta"></strong><span id="photo-source" class="photo-source"></span><label class="button primary upload-file-label" for="portrait-file"><i data-lucide="image-up"></i><span>Orijinal fotoğraf yükle</span></label><input id="portrait-file" type="file" accept="image/png,image/jpeg,image/webp" aria-label="Yüksek çözünürlüklü fotoğraf"><span class="photo-source">PNG / JPEG / WebP · 512–4096 px · En fazla 5 MB</span><button id="restore-portrait" class="button secondary"><i data-lucide="rotate-ccw"></i><span>TikTok fotoğrafını kullan</span></button><div id="photo-error" class="photo-error" role="status"></div></div></dialog>
+  <dialog id="reset-dialog" class="confirm-dialog"><h2>Turu sıfırla?</h2><p>Bu turun adetleri ve FPS değerleri temizlenecek. Yalnız saati sıfırlamak için Saati sıfırla düğmesini kullan.</p><div class="confirm-actions"><button class="button secondary" data-close="reset-dialog">Vazgeç</button><button id="confirm-reset" class="button danger"><i data-lucide="rotate-ccw"></i><span>Sıfırla</span></button></div></dialog>
+  <dialog id="profile-dialog" class="profile-dialog"><div class="dialog-heading"><div><span class="eyebrow">PROFİL SEÇİMİ</span><h2 id="picker-title">1. çerçeve</h2></div><button class="icon-button" data-close="profile-dialog" title="Profil seçimini kapat" aria-label="Profil seçimini kapat"><i data-lucide="x"></i></button></div><div class="search-field picker-search"><i data-lucide="search"></i><input id="picker-search" type="search" placeholder="Ad veya kullanıcı adı" aria-label="Çerçeve için profil ara"></div><div class="audience-tabs" role="tablist" aria-label="Seçilecek izleyici türü"><button type="button" role="tab" data-profile-group="chat"><i data-lucide="message-circle"></i><span>Mesaj atanlar</span><span data-group-count="chat">0</span></button><button type="button" role="tab" data-profile-group="like"><i data-lucide="heart"></i><span>Beğenenler</span><span data-group-count="like">0</span></button><button type="button" role="tab" data-profile-group="gift"><i data-lucide="gift"></i><span>Hediye atanlar</span><span data-group-count="gift">0</span></button></div><div id="profile-picker-list" class="profile-picker-list"></div></dialog>
+</body>
+</html>

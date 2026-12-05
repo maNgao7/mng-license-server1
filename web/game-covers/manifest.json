@@ -190,5 +190,29 @@
     "file": "penalty-kick-v3-1000.webp",
     "bytes": 142782,
     "sourceSha256": "45f0b01defca57964d8f079c1c8d8a7c17252a7a5e81a9da78b0856b4dc1e91c"
+  },
+  {
+    "id": "carrot-planet",
+    "file": "carrot-planet-500.webp",
+    "bytes": 44412,
+    "sourceSha256": "7a89fcdbc0459c3d83b1e5f2b7b9f94c6d0d13cd0808ab3369349ca6b4642dbe"
+  },
+  {
+    "id": "carrot-planet",
+    "file": "carrot-planet-1000.webp",
+    "bytes": 117114,
+    "sourceSha256": "7a89fcdbc0459c3d83b1e5f2b7b9f94c6d0d13cd0808ab3369349ca6b4642dbe"
+  },
+  {
+    "id": "profile-contest",
+    "file": "profile-contest-v1-500.webp",
+    "bytes": 58746,
+    "sourceSha256": "57cba90da07ef1ac9fc6fa6aecabe81502cd9b5a510eea5249bdabc9865255f6"
+  },
+  {
+    "id": "profile-contest",
+    "file": "profile-contest-v1-1000.webp",
+    "bytes": 175292,
+    "sourceSha256": "57cba90da07ef1ac9fc6fa6aecabe81502cd9b5a510eea5249bdabc9865255f6"
   }
 ]

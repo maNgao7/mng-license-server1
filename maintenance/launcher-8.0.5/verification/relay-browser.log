@@ -1,0 +1,15 @@
+✔ both split views run through the real Launcher host with relay prefix, key, pause counts and no profiles (2119.4413ms)
+✔ profiles retain original VS theme and background video while bar stays independent (2688.9555ms)
+✔ split relay preserves decoded HD portrait when the same identity later receives a smaller image (625.698ms)
+✔ VS split routes keep existing mode, API links, legacy documents and CSP (85.4419ms)
+✔ real game socket projects allowlisted barState with no profiles and no credentials (149.7566ms)
+✔ bar numbers, phases, images and result fields are sanitized without expanding proxies (31.2458ms)
+✔ VS catalog gift images accept only numeric local files and remain scoped to owner (332.4685ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6451.7911

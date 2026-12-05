@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-12-05T21:18:10.449Z",
+  "launcherVersion": "8.0.5",
+  "asarVerified": true,
+  "tekeTekChanged": 0,
+  "oldNativeDocumentsChanged": 0,
+  "carrotCompatibilityChanged": false,
+  "artifacts": [
+    {
+      "file": "TikMnG-Setup-8.0.5.exe",
+      "bytes": 308567016,
+      "sha256": "7145b6b68b599b7908cf749a2b616af6047d50ffe70c9d6be1a7ec7bd04e789b"
+    },
+    {
+      "file": "TikMnG-8.0.5-Portable.exe",
+      "bytes": 308388460,
+      "sha256": "a521c5ab6a810a6a00a4a7b3c24840f56fe1b5fc059b6b48f9421f8f0dd0c401"
+    },
+    {
+      "file": "TikMnG-Setup-8.0.5.exe.blockmap",
+      "bytes": 319016,
+      "sha256": "8ce643aa8933cf7b9c73c9dc33e3f43790148578e0e020b503cad803c4a78617"
+    },
+    {
+      "file": "latest.yml",
+      "bytes": 576,
+      "sha256": "e8a564ba98e006723c0d18dd05135d12f84e66359b75c07276398b0fef3b5810"
+    }
+  ],
+  "games": {
+    "profile-contest": {
+      "id": "profile-contest",
+      "version": "0.4.2",
+      "file": "profile-contest-0.4.2.zip",
+      "sha256": "cab19a68efd74adbddc1873a05b29b736d3289d708989b0088f626d517fd9577",
+      "bytes": 49944539,
+      "entryCount": 1008,
+      "runtimeRoot": "D:\\TikMnG-Profile-Split-Release-20261205\\verified\\profile-contest"
+    },
+    "tiktok-vs": {
+      "id": "tiktok-vs",
+      "version": "7.0.5",
+      "file": "tiktok-vs-7.0.5.zip",
+      "sha256": "dade64eb387b536730db75a9492f42bccb6e3c85d0435e965ad5672c11020a9f",
+      "bytes": 66031099,
+      "entryCount": 8535,
+      "runtimeRoot": "D:\\TikMnG-Profile-Split-Release-20261205\\verified\\tiktok-vs"
+    }
+  },
+  "published": false
+}
