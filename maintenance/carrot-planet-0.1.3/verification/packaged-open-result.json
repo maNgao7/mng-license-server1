@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-05T13:54:06.994Z",
+  "scope": "actual packaged Launcher8.0.3 owner, installed mod0.1.3, native save/reopen",
+  "passed": true,
+  "steamBuild": "27155743",
+  "game": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp013i\\library\\.game-library\\carrot-planet\\versions\\eaa9a37d-d1fe-4ff7-85aa-6495a20cea7f\\game",
+  "savedCount": 999600,
+  "wins": 1,
+  "worldReady": true,
+  "checkpointBlocked": false,
+  "demoVisible": false,
+  "liveTested": false
+}

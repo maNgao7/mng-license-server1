@@ -1,0 +1,29 @@
+{
+  "nativeEvidence": [
+    "native-round-results.json",
+    "crop-smoke-result.json",
+    "packaged-open-result.json",
+    "install-acceptance.json"
+  ],
+  "at": "2026-12-05T13:57:57.0909726Z",
+  "preserved": [
+    "native gameplay",
+    "B menu and saved action rules",
+    "viewer rabbits",
+    "gift cardinality",
+    "player save and WIN"
+  ],
+  "schemaVersion": 1,
+  "modBytes": 52088794,
+  "render": "User-managed; not deployed",
+  "scope": "Steam build 27155743 opening compatibility only",
+  "modSha256": "33d69cdeb6f3f1ded2cce5c22a073a379f6bc0c4b94026bd2efe962dd7272b94",
+  "liveTest": "Skipped at user request",
+  "modVersion": "0.1.3",
+  "modGate": {
+    "skips": 0,
+    "failures": 0,
+    "steps": 28
+  },
+  "launcherVersion": "8.0.3"
+}

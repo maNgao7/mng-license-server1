@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-05T13:53:22.099Z",
+  "steamBuild": "27155743",
+  "scope": "actual isolated native crop compatibility",
+  "removed": 500,
+  "planted": 100,
+  "worldReady": true,
+  "checkpointBlocked": false,
+  "demo": false,
+  "liveTested": false
+}

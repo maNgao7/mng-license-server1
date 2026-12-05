@@ -1,0 +1,24 @@
+{
+  "selection": 4,
+  "title": "Morning Fart",
+  "source": "https://soundza.com/sound/morning-fart",
+  "sourceFile": "04-morning-fart.mp3",
+  "sourceSha256": "594aa7428cc560c9fa4464b068ff8792fb84681adf31fdd8f0d296113ed244f5",
+  "sampleRate": 24000,
+  "trimStartSeconds": 3,
+  "trimStartFrame": 72000,
+  "decodedSourceFrames": 172363,
+  "processing": "Decode to mono 24 kHz PCM16; omit exactly the first 3 seconds. No stretching, pitch change, leveling or fragment repetition. Short clip uses the first 0.65 seconds of the trimmed recording, with only a 12ms end fade.",
+  "clips": {
+    "selected-fart-long.wav": {
+      "frames": 100363,
+      "seconds": 4.181791666666666,
+      "sha256": "42da4a300e2e7e3210ff5b4847f8dbc3a3ca9fd69769e3627efbe92f9c6c43c3"
+    },
+    "selected-fart-short.wav": {
+      "frames": 15600,
+      "seconds": 0.65,
+      "sha256": "77db09fc4541aaa17f4343e989411bcda7dfaec0c7f78c9eb97a61c7b7b585fd"
+    }
+  }
+}

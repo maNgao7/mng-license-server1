@@ -1,0 +1,12 @@
+{
+  "launcherVersion": "8.0.3",
+  "releaseGateExitCode": 0,
+  "tests": 568,
+  "failed": 0,
+  "skipped": 0,
+  "buildExitCode": 0,
+  "packageVerificationExitCode": 0,
+  "gamePackageConfigured": true,
+  "published": false,
+  "finishedAt": "2026-12-05T13:55:45.7376601Z"
+}

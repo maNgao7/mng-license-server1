@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "exitCode": 0,
+  "requireReleaseIntegrity": true,
+  "skipped": 6,
+  "scope": "Final server gate after release-version expectation corrections",
+  "finishedAt": "2026-12-05T13:59:04.1063129Z"
+}
