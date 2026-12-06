@@ -16,7 +16,11 @@ test('split widget release updates only the two game packages and the required L
   for(const file of manifest.files){
    assert.doesNotMatch(file.path,/(^|\/)(preview-data|qa|rooms|portraits|\.git)(\/|$)/);
    if(file.path.startsWith('node_modules/'))continue;
-   const bytes=fs.readFileSync(new URL('maintenance/'+folder+'/source/'+file.path,root));
+   // The later fa6f0985 preview edited three VS source files without republishing
+   // the 7.0.5 archive. Verify its immutable cde87a3 published bytes separately;
+   // keep those later preview changes intact rather than masking their hashes.
+   const released=new URL('maintenance/orbit-7.1.0/verification/profile-vs-7.0.5-published/'+file.path,root);
+   const bytes=fs.readFileSync(folder==='tiktok-vs-7.0.5'&&fs.existsSync(released)?released:new URL('maintenance/'+folder+'/source/'+file.path,root));
    assert.equal(bytes.length,file.bytes,file.path);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),file.sha256,file.path);
   }
  }

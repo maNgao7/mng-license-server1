@@ -11,7 +11,7 @@ test('Carrot 0.1.6 changes only native compatibility and LIVE status; other publ
  assert.equal(before.revision,2026120602);assert.equal(after.revision,2026120603);
  assert.deepEqual(after.media,before.media);
  for(const game of before.games)if(game.id!=='carrot-planet')assert.deepEqual(after.games.find(g=>g.id===game.id),game);
- assert.deepEqual(read('web/content-catalog-7.0.0.json').games,after.games);
+ assert.deepEqual(read('content-bootstrap-pre-orbit-7.1.0.json').games,after.games);
  const g=after.games.find(g=>g.id==='carrot-planet'),d=read('maintenance/carrot-planet-0.1.6/package-descriptor.json');
  for(const key of ['version','url','bytes','sha256'])assert.equal(g[key],d[key]);
  assert.equal(g.version,'0.1.6');assert.match(g.requirements,/27175814/);

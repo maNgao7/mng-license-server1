@@ -52,3 +52,5 @@ maintenance/launcher-8.0.6/source/lib/vendor/** -whitespace
 maintenance/launcher-8.0.6/source/renderer/fonts/*.LICENSE.txt -whitespace
 maintenance/launcher-8.0.6/source/renderer/widgets/champion-motion.js -whitespace
 maintenance/launcher-8.0.6/source/renderer/widgets/cinematic/*.js -whitespace
+
+maintenance/orbit-7.1.0/** -text whitespace=cr-at-eol,-blank-at-eof

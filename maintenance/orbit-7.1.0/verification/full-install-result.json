@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "launcherVersion": "8.0.7",
+  "installedVersion": "7.1.0",
+  "archiveBytes": 711193510,
+  "archiveSha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+  "checkedFiles": 4104,
+  "settingsPreserved": true,
+  "oldInstallPreserved": true,
+  "qaEndpointAbsentEvenWithQaEnv": true,
+  "gameStarts": true,
+  "liveConnected": false,
+  "videoCount": 71,
+  "posterCount": 71,
+  "installedPath": "D:\\TikMnG-Orbit-Release-20261207\\full-install-2\\library\\.game-library\\mng-orbit\\versions\\0d6a4ff6-1f70-4724-8bfd-dd36f3e8e2ed",
+  "phases": [
+    "checking",
+    "extracting",
+    "preserving",
+    "validating",
+    "activating",
+    "complete"
+  ]
+}

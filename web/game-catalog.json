@@ -259,12 +259,13 @@
       "category": "İzleyici Oyunları",
       "cover": "orbit-v4",
       "isNew": false,
-      "tagline": "Küçük başla. Arenanın en büyüğü ol.",
-      "description": "İzleyici profilleri hareketli bir yörünge arenasında karşılaşır. Canlı yayın etkileşimleriyle büyüyen profiller rakiplerine karşı alan kazanmaya çalışır.",
+      "tagline": "Top ver. Güçlendir. Arenayı başlat.",
+      "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
       "features": [
-        "Profil odaklı arena",
-        "Canlı yayın katılımı",
-        "Büyüme ve rekabet"
+        "Sol tuşla kütle, H ile 5× hız",
+        "Beş seviyeli dönen çevre efektleri ve çarpışmalı mücadele",
+        "Ayrı hediye, sıralama ve kazanan bağlantıları",
+        "71 arka plan ve Q ile sade yayın görünümü"
       ],
       "requirements": "Windows 10 / 11, 64 bit."
     },

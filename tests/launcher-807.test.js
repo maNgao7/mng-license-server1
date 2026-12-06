@@ -5,11 +5,11 @@ import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const root=new URL('../',import.meta.url),read=file=>JSON.parse(fs.readFileSync(new URL(file,root),'utf8'));
-const before=read('content-bootstrap-pre-launcher-8.0.7.json'),after=read('content-defaults.json');
+const before=read('content-bootstrap-pre-launcher-8.0.7.json'),after=read('content-bootstrap-pre-orbit-7.1.0.json');
 const sha=file=>createHash('sha256').update(fs.readFileSync(new URL(file,root))).digest('hex');
 test('8.0.7 updates only launcher delivery, preserving all games and media',()=>{
  assert.equal(after.revision,2026120604);assert.deepEqual(after.games,before.games);assert.deepEqual(after.media,before.media);
- assert.deepEqual(after,read('web/content-catalog-7.0.0.json'));assert.equal(after.launcher.version,'8.0.7');
+ assert.deepEqual(after.launcher,read('content-defaults.json').launcher);assert.equal(after.launcher.version,'8.0.7');
  assert.equal(after.launcher.sha256,'e1f926a982514e2c0ecc861a35e188b491e861e5cf7f3ed737aeb3a4c172e25c');assert.equal(after.launcher.bytes,308601804);
  const old='maintenance/launcher-8.0.6/source/',next='maintenance/launcher-8.0.7/source/';
  assert.equal(read(next+'package.json').version,'8.0.7');assert.deepEqual(read(next+'package.json').dependencies,read(old+'package.json').dependencies);

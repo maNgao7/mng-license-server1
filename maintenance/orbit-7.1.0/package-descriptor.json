@@ -1,0 +1,11 @@
+{
+  "id": "orbit",
+  "title": "MNG Orbit",
+  "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
+  "version": "7.1.0",
+  "url": "https://github.com/maNgao7/mng-license-server1/releases/download/orbit-7.1.0/mng-orbit-7.1.0.zip",
+  "sha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+  "bytes": 711193510,
+  "requirements": "Windows 10 / 11, 64 bit. Mevcut TikMnG Launcher üzerinden güncellenir. B: yayın ve eylemler; P: başlat; Q: görünümü gizle; sol tuş: top ver; H: 5× hız.",
+  "resources": []
+}

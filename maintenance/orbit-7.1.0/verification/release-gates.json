@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "orbitGate": {
+    "exitCode": 0,
+    "tests": 117,
+    "passed": 117,
+    "failed": 0
+  },
+  "serverGate": {
+    "exitCode": 0,
+    "failed": 0,
+    "skipped": 6
+  },
+  "packagedChrome": {
+    "passed": true,
+    "pageErrors": 0,
+    "backgroundCount": 71
+  },
+  "fullArchiveInstall": {
+    "passed": true,
+    "checkedFiles": 4104,
+    "settingsPreserved": true
+  },
+  "launcherCompatibility": {
+    "passed": 2,
+    "rebuilt": false,
+    "tests": 2,
+    "version": "8.0.7"
+  },
+  "realLiveTest": false,
+  "renderDeployed": false,
+  "archiveSha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+  "at": "2026-12-06T21:22:36.7688060Z"
+}

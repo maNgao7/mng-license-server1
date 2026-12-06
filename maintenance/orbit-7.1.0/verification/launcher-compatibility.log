@@ -1,0 +1,10 @@
+✔ actual game consumes 807 synthetic bridge; gifts stay SSE-only; 807 ranking/winners remain readers (442.1063ms)
+✔ staged stable catalog selects complete archive for cached 7.0.4 and preview.2 installs (34.7717ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 542.7981
