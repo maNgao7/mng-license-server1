@@ -1,0 +1,9 @@
+version: 8.0.6
+files:
+  - url: TikMnG-Setup-8.0.6.exe
+    sha512: gbsrEZUnVLEVEpe01j4gHrasJGEXvWCeFMCpj2n6j6kJ6FM8oE4AkjIW8C7G8iG01WCkcFKJntQheg6O8lPSig==
+    size: 308567444
+path: TikMnG-Setup-8.0.6.exe
+sha512: gbsrEZUnVLEVEpe01j4gHrasJGEXvWCeFMCpj2n6j6kJ6FM8oE4AkjIW8C7G8iG01WCkcFKJntQheg6O8lPSig==
+releaseNotes: 'Havuç Gezegeni 0.1.6: güncel Steam demosunun 27175814 derlemesi için native uyumluluk.'
+releaseDate: '2026-12-06T09:12:30.538Z'

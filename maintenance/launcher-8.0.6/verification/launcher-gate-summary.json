@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "exitCode": 0,
+  "tests": 589,
+  "failed": 0,
+  "skipped": 0,
+  "realTikTokLive": false,
+  "log": "launcher-gate.log"
+}

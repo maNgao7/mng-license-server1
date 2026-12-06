@@ -5,12 +5,11 @@ import crypto from 'node:crypto';
 import {createRequire} from 'node:module';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const root=new URL('../',import.meta.url),read=file=>JSON.parse(fs.readFileSync(new URL(file,root),'utf8').replace(/^\uFEFF/,''));
-const before=read('content-bootstrap-pre-carrot-0.1.5.json'),after=read('content-defaults.json');
+const before=read('content-bootstrap-pre-carrot-0.1.5.json'),after=read('content-bootstrap-pre-carrot-0.1.6.json');
 test('Carrot 0.1.5 changes only its game package and preserves Launcher 8.0.5 and all other games',()=>{
- assert.equal(after.revision,2026120602);assert.equal(read('package.json').version,'8.0.5');
+ assert.equal(after.revision,2026120602);assert.equal(read('maintenance/launcher-8.0.5/source/package.json').version,'8.0.5');
  assert.deepEqual(after.launcher,before.launcher);assert.deepEqual(after.media,before.media);
  for(const game of before.games)if(game.id!=='carrot-planet')assert.deepEqual(after.games.find(g=>g.id===game.id),game);
- assert.deepEqual(read('web/content-catalog-7.0.0.json'),after);
  const game=after.games.find(g=>g.id==='carrot-planet'),descriptor=read('maintenance/carrot-planet-0.1.5/package-descriptor.json');
  for(const key of ['version','url','bytes','sha256'])assert.equal(game[key],descriptor[key]);
  assert.equal(game.version,'0.1.5');assert.match(game.requirements,/27155743/);

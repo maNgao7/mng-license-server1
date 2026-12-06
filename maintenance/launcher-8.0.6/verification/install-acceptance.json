@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-06T09:11:04.705Z",
+  "passed": true,
+  "scope": "real old-to-new ZIP install and hash-verified Steam base refresh through Launcher8.0.6 game library",
+  "oldVersion": "0.1.5",
+  "version": "0.1.6",
+  "launcher": "8.0.6",
+  "steamBuild": "27175814",
+  "oldLauncherRejectsUnknownBuild": true,
+  "controlPreserved": true,
+  "savesPreserved": true,
+  "cachedLaunchReused": true,
+  "originalSteamFilesUnchanged": 45,
+  "preparedGame": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp016-install\\library\\.game-library\\carrot-planet\\versions\\f80d77d9-e78d-40f0-937c-c8b8f2dd5ac9\\game",
+  "installedPackage": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\cp016-install\\library\\.game-library\\carrot-planet\\versions\\f80d77d9-e78d-40f0-937c-c8b8f2dd5ac9"
+}

@@ -1,0 +1,20 @@
+{
+  "profile-contest": {
+    "id": "profile-contest",
+    "version": "0.4.2",
+    "file": "profile-contest-0.4.2.zip",
+    "sha256": "cab19a68efd74adbddc1873a05b29b736d3289d708989b0088f626d517fd9577",
+    "bytes": 49944539,
+    "entryCount": 1008,
+    "runtimeRoot": "D:\\TikMnG-Profile-Split-Release-20261205\\verified\\profile-contest"
+  },
+  "tiktok-vs": {
+    "id": "tiktok-vs",
+    "version": "7.0.5",
+    "file": "tiktok-vs-7.0.5.zip",
+    "sha256": "dade64eb387b536730db75a9492f42bccb6e3c85d0435e965ad5672c11020a9f",
+    "bytes": 66031099,
+    "entryCount": 8535,
+    "runtimeRoot": "D:\\TikMnG-Profile-Split-Release-20261205\\verified\\tiktok-vs"
+  }
+}

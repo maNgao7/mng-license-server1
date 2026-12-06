@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120602,
-  "publishedAt": "2026-12-05T23:23:33.986Z",
+  "revision": 2026120603,
+  "publishedAt": "2026-12-06T09:10:24.261550+00:00",
   "games": [
     {
       "id": "carrot-planet",
       "title": "Havuç Gezegeni",
       "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
-      "version": "0.1.5",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.5/TikMnG-Havuc-Gezegeni-Mod-0.1.5.zip",
-      "sha256": "8ca4976661de8174b49659f01f90ba091c16f566d53d248bebd6836043652faa",
-      "bytes": 52098759,
-      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27155743 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "version": "0.1.6",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.6/TikMnG-Havuc-Gezegeni-Mod-0.1.6.zip",
+      "sha256": "823c64c73428a7a92ca44b257e0612de36f802f15817b1d887aab3d2a299f7d5",
+      "bytes": 52101418,
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27175814 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "resources": [
         {
           "title": "Steam · Ücretsiz Carrot Planet Demo indir",
@@ -2725,10 +2725,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.5",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.5/TikMnG-Setup-8.0.5.exe",
-    "changelog": "TikTok VS Profil ve Profil Yarışması için ayrı profil/süre ve hediye çubuğu bağlantıları; yenilenen profil seçimi ve yüksek çözünürlüklü portre koruması. Havuç Gezegeni ve Teke Tek ayarları korunur.",
-    "bytes": 308567016,
-    "sha256": "7145b6b68b599b7908cf749a2b616af6047d50ffe70c9d6be1a7ec7bd04e789b"
+    "version": "8.0.6",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.6/TikMnG-Setup-8.0.6.exe",
+    "changelog": "Havuç Gezegeni güncel demo uyumluluğu ve yayında olmayan hesapların bağlantı durumunun düzeltilmesi. Kayıtlı eylemler ve diğer oyunlar korunur.",
+    "bytes": 308567444,
+    "sha256": "3ac2a8318900467248a0258b1a4f1e9aed18a18a74a690a0457d630fb2e9e23a"
   }
 }

@@ -1,0 +1,27 @@
+{
+  "launcherVersion": "8.0.6",
+  "artifacts": [
+    {
+      "file": "TikMnG-Setup-8.0.6.exe",
+      "sha256": "3ac2a8318900467248a0258b1a4f1e9aed18a18a74a690a0457d630fb2e9e23a",
+      "bytes": 308567444
+    },
+    {
+      "file": "TikMnG-8.0.6-Portable.exe",
+      "sha256": "aa4605aedc058a2f8bfca94e013c673ef3e2f09947984bbaf708d57ae4e65840",
+      "bytes": 308388878
+    },
+    {
+      "file": "TikMnG-Setup-8.0.6.exe.blockmap",
+      "sha256": "3fa079f94d6c54722211718338c1ef74924c0d56286193a15a2566d26d987853",
+      "bytes": 318736
+    },
+    {
+      "file": "latest.yml",
+      "sha256": "8536836d57b4d2e878a26cc773a4210ef1733e20a6912575fcc970021cdd88ad",
+      "bytes": 447
+    }
+  ],
+  "nativeCompatibilityRequired": true,
+  "otherGamesPreserved": true
+}

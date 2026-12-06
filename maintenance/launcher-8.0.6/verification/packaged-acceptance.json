@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-06T09:15:15.965Z",
+  "passed": true,
+  "scope": "real final Launcher8.0.6 executable opens final0.1.6 mod, resumes old save, shows latest synthetic portrait and disconnected LIVE",
+  "launcher": "8.0.6",
+  "game": "0.1.6",
+  "steamBuild": "27175814",
+  "pending": 2000,
+  "portraitShown": true,
+  "wins": 2,
+  "toolTier": 5,
+  "settingsUnchanged": true,
+  "actualOfflineStatus": "disconnected",
+  "realTikTokLive": false
+}
