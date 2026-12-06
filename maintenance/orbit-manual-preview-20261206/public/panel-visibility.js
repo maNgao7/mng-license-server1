@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const key = 'mng_orbit_panel_visibility_v1';
-  const panels = { gifts: 'orbitSideSpecials', winners: 'orbitWinnersPanel', ranking: 'orbitRankingPanel', timer: 'roundTimer' };
+  const panels = { gifts: 'orbitSideSpecials', winners: 'orbitWinnersPanel', ranking: 'orbitRankingPanel', timer: 'roundTimer', controls: 'orbitManualHud', feeding: 'orbitFeedingStatus' };
   const trigger = document.getElementById('panelVisibilityButton');
   const menu = document.getElementById('panelVisibilityMenu');
   const state = Object.fromEntries(Object.keys(panels).map(name => [name, true]));

@@ -110,7 +110,7 @@ function render(overrides = {}) {
 }
 function bladePaints(ctx) {
   return ctx.paints.filter(p => p.kind === 'fill' && p.rule === 'evenodd'
-    && p.path.filter(op => op[0] === 'bezierCurveTo').length >= 10);
+    && p.path.filter(op => op[0] === 'bezierCurveTo').length >= 9);
 }
 function maxBladeReach(ctx) {
   return Math.max(...bladePaints(ctx).flatMap(p => p.path.flatMap(op => {
@@ -143,22 +143,22 @@ test('inclusive mass boundaries use the new 300 entry while 250 safely falls bac
   }
 });
 
-test('five spectacular tiers have distinct geometry, with TWO complete saws even at entry', () => {
+test('five tiers have distinct geometry and two sculpted metallic blade layers at entry', () => {
   const frames = Array.from(api.tiers, t => render({mass: t.minMass}));
   const signatures = frames.map(ctx => JSON.stringify(geometrySignature(ctx)));
   assert.equal(new Set(signatures).size, 5, 'not merely palette variants');
   assert.deepEqual(frames.map(ctx => bladePaints(ctx).length), [2, 2, 2, 2, 2]);
   assert.ok(frames[0].ops.some(op => op[0] === 'bezierCurveTo'), 'entry already has fire trails');
   assert.ok(frames[3].paints.some(p => p.kind === 'fill'
-    && p.path.filter(op => op[0] === 'bezierCurveTo').length === 32), '16 long flame trails');
+    && p.path.filter(op => op[0] === 'bezierCurveTo').length === 24), '12 long slender flame trails');
   assert.ok(frames[4].paints.some(p => p.kind === 'stroke'
     && p.path.some(op => op[0] === 'bezierCurveTo')), 'hollow plasma ribbons');
   for (let i = 0; i < 5; i++) {
-    assert.ok(maxBladeReach(frames[i]) > 1.43, 'exposed fine outer wheel within compact core');
+    assert.ok(maxBladeReach(frames[i]) > 1.27, 'compact outer crescent blade layer');
   }
 });
 
-test('both complete jagged wheels rotate in OPPOSITE directions in both qualities', () => {
+test('both metallic blade layers rotate in OPPOSITE directions in both qualities', () => {
   for(const quality of ['low','high'])for(const tier of api.tiers){
     const a=bladePaints(render({mass:tier.minMass,time:0,quality}));
     const b=bladePaints(render({mass:tier.minMass,time:.05,quality}));
@@ -166,14 +166,14 @@ test('both complete jagged wheels rotate in OPPOSITE directions in both qualitie
     const angle=p=>Math.atan2(p.path[0][2],p.path[0][1]);
     assert.ok(angle(b[0])-angle(a[0])<0,'outer wheel counterclockwise');
     assert.ok(angle(b[1])-angle(a[1])>0,'inner wheel clockwise');
-    assert.ok(a[0].path.filter(op=>op[0]==='bezierCurveTo').length>=10);
+    assert.ok(a[0].path.filter(op=>op[0]==='bezierCurveTo').length>=9);
   }
 });
 
 test('entry and every later tier retain conspicuous BRANCHING arcs and flying sparks in low detail',()=>{
   for(const quality of ['low','high'])for(const tier of api.tiers){
     const ctx=render({mass:tier.minMass,quality});
-    const bolts=ctx.paints.find(p=>p.kind==='stroke'&&p.lineWidth===(quality==='low'?.085:.13));
+    const bolts=ctx.paints.find(p=>p.kind==='stroke'&&p.lineWidth===(quality==='low'?.055:.075));
     assert.ok(bolts,'wide electric halo');
     assert.ok(bolts.path.filter(op=>op[0]==='moveTo').length>=6,'two forks + stem per bolt');
     assert.ok(bolts.path.some(op=>op[0]==='lineTo'&&Math.hypot(op[1],op[2])>1.85),'outward branches');
@@ -192,34 +192,52 @@ test('mass grows blade reach within each tier and caps complexity above top tier
   assert.deepEqual(render({mass: 10000}).ops, render({mass: 1e300}).ops);
 });
 
-test('ALL solid metal, including crown tips and stroke edges, stays within 1.55r', () => {
+test('ALL solid metal, including bevel strokes, stays within compact 1.31r', () => {
   for(const quality of ['low','high'])for(const mass of [250,300,499.999,500,999.999,1000,2499.999,2500,4999.999,5000,10000,1e300]){
     const ctx=render({mass,quality});
     for(const paint of ctx.paints.filter(p=>p.composite==='source-over')){
       const padding=paint.kind==='stroke'?paint.lineWidth/2:0;
       for(const op of paint.path){
-        if(op[0]==='moveTo'||op[0]==='lineTo')assert.ok(Math.hypot(op[1],op[2])+padding<=1.55+1e-12,'compact metal vertex');
-        if(op[0]==='arc')assert.ok(Math.hypot(op[1],op[2])+op[3]+padding<=1.55+1e-12,'compact metal arc');
-        if(op[0]==='bezierCurveTo')for(let i=1;i<op.length;i+=2)assert.ok(Math.hypot(op[i],op[i+1])+padding<=1.55+1e-12,'compact curved tooth');
+        if(op[0]==='moveTo'||op[0]==='lineTo')assert.ok(Math.hypot(op[1],op[2])+padding<=1.31+1e-12,'compact metal vertex');
+        if(op[0]==='arc')assert.ok(Math.hypot(op[1],op[2])+op[3]+padding<=1.31+1e-12,'compact metal arc');
+        if(op[0]==='bezierCurveTo')for(let i=1;i<op.length;i+=2)assert.ok(Math.hypot(op[i],op[i+1])+padding<=1.31+1e-12,'compact curved blade');
       }
     }
   }
 });
 
-test('refined rotors use slim 0.016r carriers, curved narrow teeth and fine layered arcs',()=>{
+test('sculpted rotors use 3..7 crescent wings, negative space, bevels and two fine arc layers',()=>{
   for(const quality of ['low','high'])for(const tier of api.tiers){
     const ctx=render({mass:tier.minMass,quality});
     for(const gear of bladePaints(ctx)){
-      const arcs=gear.path.filter(op=>op[0]==='arc');
-      const baseRadius=arcs[0][3],holeRadius=arcs.at(-1)[3];
-      assert.ok(Math.abs(baseRadius-holeRadius-.016)<1e-12,'thin carrier, formerly 0.045r');
-      assert.ok(gear.path.some(op=>op[0]==='bezierCurveTo'),'curved swept cutting edge');
-      for(const op of gear.path.filter(op=>op[0]==='bezierCurveTo')){
-        assert.ok(Math.hypot(op[5],op[6])-baseRadius<.12,'shorter fine teeth');
-      }
+      const wings=gear.path.filter(op=>op[0]==='closePath').length;
+      assert.equal(wings,quality==='low'?Math.min(6,tier.id+2):tier.id+2);
+      assert.equal(gear.path.filter(op=>op[0]==='bezierCurveTo').length,wings*3,'sculpted outer/inner curves');
+      assert.equal(gear.path.filter(op=>op[0]==='moveTo').length,wings,'independent blade silhouettes with air between');
+      assert.equal(gear.path.filter(op=>op[0]==='arc').length,0,'no continuous gear / sawtooth body');
     }
-    assert.ok(ctx.paints.filter(p=>p.kind==='stroke'&&p.lineWidth<=.007
+    assert.ok(ctx.paints.filter(p=>p.kind==='stroke'&&p.lineWidth<=.008
       &&p.path.filter(op=>op[0]==='arc').length>1).length>=2,'two moving filament layers');
+  }
+});
+
+test('optional impact adds bounded fading contact glints without a new clock or input mutation',()=>{
+  for(const quality of ['low','high'])for(const tier of api.tiers){
+    const options={mass:tier.minMass,quality};
+    const plain=render(options).ops;
+    assert.deepEqual(render({...options,impact:0}).ops,plain);
+    assert.deepEqual(render({...options,impact:-1}).ops,plain);
+    assert.deepEqual(render({...options,impact:NaN}).ops,plain);
+    const full=render({...options,impact:1});
+    assert.deepEqual(render({...options,impact:10}).ops,full.ops,'impact clamps to 1');
+    assert.notDeepEqual(full.ops,plain);
+    const flash=full.paints.find(p=>p.kind==='stroke'&&p.lineWidth===.017);
+    assert.ok(flash&&flash.composite==='lighter');
+    assert.equal(flash.path.filter(op=>op[0]==='closePath').length,quality==='low'?3:6);
+    for(const op of flash.path.filter(op=>op[0]==='moveTo'||op[0]==='lineTo')){
+      assert.ok(Math.hypot(op[1],op[2])>1.2&&Math.hypot(op[1],op[2])<1.66,'local contact spark');
+    }
+    assert.ok(full.ops.length-plain.length<90,'bounded impact overhead');
   }
 });
 
@@ -326,14 +344,14 @@ test('bad geometry is a no-op; malformed appearance inputs and extreme times sta
 test('reduced quality preserves each silhouette and sharply reduces fixed per-player work', t => {
   let highMax = 0, lowMax = 0, paintMax = 0;
   for (const tier of api.tiers) {
-    const high = render({mass: tier.minMass, selected: true, boosted: true});
-    const low = render({mass: tier.minMass, selected: true, boosted: true, quality: 'low'});
+    const high = render({mass: tier.minMass, selected: true, boosted: true, impact:1});
+    const low = render({mass: tier.minMass, selected: true, boosted: true, impact:1, quality: 'low'});
     highMax = Math.max(highMax, high.ops.length);
     lowMax = Math.max(lowMax, low.ops.length);
     paintMax = Math.max(paintMax, high.paints.length);
     assert.ok(high.ops.length <= 1600, 'high Canvas operation cap');
     assert.ok(low.ops.length <= 700, '100-player low Canvas operation cap');
-    assert.ok(low.ops.length < high.ops.length * .62, 'at least 38% less work');
+    assert.ok(low.ops.length < high.ops.length * .62, `at least 38% less work, tier ${tier.id}: ${low.ops.length}/${high.ops.length}`);
     assert.equal(low.gradients, 0, 'no gradients or shadows on low');
     assert.ok(maxBladeReach(low) > 1.23, 'saw silhouette retained');
     assert.deepEqual(render({mass: tier.minMass, quality: 0}).ops,

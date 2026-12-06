@@ -22,6 +22,23 @@ const gift = (id, fields = {}) => ({ common: { msgId: id }, user: { ...fixtureUs
   giftId: 5655, giftType: 0, repeatCount: 1, ...fields });
 const slotCounts = snapshot => snapshot.slots.map(row => row.count);
 
+test('standalone preview serves the full bundled background library and static posters', {timeout:15000},async()=>{
+  await sandbox(async server=>{
+    await server.start();
+    const response=await server.request('/api/backgrounds');assert.equal(response.status,200);
+    const files=fs.readdirSync(path.join(appRoot,'public/background-library')).filter(f=>/\.mp4$/i.test(f));
+    assert.equal(response.body.length,files.length);assert.ok(response.body.length>=67);
+    for(const item of response.body){
+      assert.ok(item.src.startsWith('/shared-backgrounds/'));
+      const poster=await server.request(item.poster);assert.equal(poster.status,200,item.name);
+      assert.match(poster.headers['content-type'],/image\/jpeg/);assert.ok(Number(poster.headers['content-length'])>500);
+    }
+    for(let i=1;i<=4;i++)assert.equal((await server.request('/background-previews/orbit-'+i+'.jpg')).status,200);
+    const video=await server.request(response.body.at(-1).src,{headers:{Range:'bytes=0-31'}});
+    assert.equal(video.status,206);assert.equal(video.headers['content-length'],'32');
+  });
+});
+
 async function until(probe, description, timeout = 4000) {
   const deadline = Date.now() + timeout;
   do {

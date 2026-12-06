@@ -131,6 +131,9 @@
       <label><span>Tur galipleri ve widgetlar</span><input type="checkbox" data-orbit-panel="winners" checked></label>
       <label><span>Canlı sıralama</span><input type="checkbox" data-orbit-panel="ranking" checked></label>
       <label><span>Tur süresi</span><input type="checkbox" data-orbit-panel="timer" checked></label>
+      <label><span>Toplar ve H kontrolü</span><input type="checkbox" data-orbit-panel="controls" checked></label>
+      <label><span>Top verme sayacı</span><input type="checkbox" data-orbit-panel="feeding" checked></label>
+      <p class="clean-view-hint"><b>Q</b> · Tüm ekran panellerini gizle / geri getir</p>
     </section>
     <div class="background-menu" id="backgroundMenu" hidden>
       <p class="eyebrow">ARKA PLAN SEÇ</p>
@@ -258,7 +261,7 @@
       </div>
     </aside>
 
-    <aside class="orbit-manual-hud" aria-label="Elle oyun kontrolü">
+    <aside class="orbit-manual-hud" id="orbitManualHud" aria-label="Elle oyun kontrolü">
       <div class="manual-hud-head"><span class="manual-ball" aria-hidden="true"></span><strong>TOPLAR <b>∞</b></strong><span>Her top +50</span></div>
       <div class="manual-hud-actions"><span class="manual-mouse-hint">SOL TUŞU BASILI TUT<small>Her top +50 kütle</small></span><button type="button" data-orbit-manual="boost">5× HIZ <kbd>H</kbd></button></div>
       <button class="manual-start" type="button" data-orbit-manual="start">SAVAŞI BAŞLAT <kbd>P</kbd></button>
@@ -312,6 +315,7 @@
   <script src="manual-rules.js"></script>
   <script src="combat-rules.js"></script>
   <script src="orbit-rim-effects.js"></script>
+  <script src="orbit-backgrounds.js"></script>
   <script src="app.js"></script>
   <script src="display-gifts.js"></script>
   <script src="orbit-b-menu.js"></script>

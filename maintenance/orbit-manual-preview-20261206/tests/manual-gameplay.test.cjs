@@ -52,7 +52,7 @@ function game({query='?qa=1', saved={}}={}) {
   }
   const context2d = new Proxy({createRadialGradient:()=>({addColorStop(){}})}, {get(target,name){return target[name]??(()=>{});}});
   elements.get('orbitCanvas').getContext=()=>context2d;
-  const document={activeElement:null,hidden:false,getElementById:id=>elements.get(id)||null,createElement:tag=>new Element(tag),querySelector:()=>null,querySelectorAll:()=>[],
+  const document={body:new Element('body'),activeElement:null,hidden:false,getElementById:id=>elements.get(id)||null,createElement:tag=>new Element(tag),querySelector:()=>null,querySelectorAll:()=>[],
     elementFromPoint:()=>surface===undefined?elements.get('orbitCanvas'):surface,
     addEventListener(type,fn){const key='document:'+type;if(!listeners.has(key))listeners.set(key,[]);listeners.get(key).push(fn);}};
   class Socket {
@@ -127,6 +127,20 @@ test('pure manual round never starts from count, including reset',()=>{
   assert.equal(round.start(0),false);assert.equal(round.start(1),true);
   assert.equal(round.start(100),false);assert.equal(round.advance(0),true);
   round.reset();assert.equal(round.advance(100),false);
+});
+
+test('Q temporarily hides the HUD without changing preferences, P/H or the running round',()=>{
+  const h=game({saved:{mng_orbit_panel_visibility_v1:'{"winners":false,"controls":false}'}});
+  h.key('Q');assert.equal(h.evaluate('cleanView'),false,'intro ignores shortcut');
+  h.open();h.send('follow','a');h.key('q');assert.equal(h.evaluate('cleanView'),true);
+  assert.equal(h.evaluate("document.body.classList.contains('orbit-clean-view')"),true);
+  h.key('q',{repeat:true});assert.equal(h.evaluate('cleanView'),true);
+  h.key('p');assert.equal(h.state().running,true);const end=h.state().roundEndsAt;
+  h.key('h');assert.equal(h.state().players[0].boost,5);
+  h.key('Q');assert.equal(h.evaluate('cleanView'),false);assert.equal(h.state().roundEndsAt,end);
+  assert.equal(h.storage.get('mng_orbit_panel_visibility_v1'),'{"winners":false,"controls":false}');
+  const input=h.elements.get('username');h.key('q',{target:input});assert.equal(h.evaluate('cleanView'),false);
+  h.elements.get('orbitGameSettings').hidden=false;h.key('q');assert.equal(h.evaluate('cleanView'),false);
 });
 test('normal entry is empty and every legacy launch test stays inert',()=>{
   for(const testMode of [0,'gift','shatter','speed']){
@@ -374,6 +388,32 @@ test('pure pair cooldown is reciprocal and allows one hit per 650 ms without fra
   for(const now of [8,16,100,649])assert.equal(gate.tryHit('b','a',now),false);
   assert.equal(gate.tryHit('a','b',650),true);assert.equal(gate.tryHit('a','c',650),true);
   gate.reset();assert.equal(gate.tryHit('b','a',650),true);
+});
+
+test('metal rim collision rebounds equal opponents and larger bodies resist recoil',()=>{
+  const radius=m=>19+Math.sqrt(m)*5.5;
+  const a={id:'a',mass:300,x:0,y:0,vx:100,vy:0},b={id:'b',mass:300,x:250,y:0,vx:-100,vy:0};
+  const touch=combat.contact(a,b,radius);assert.ok(touch,'metal contacts before faces overlap');
+  combat.separateContact(a,b,touch);combat.rebound(a,b,touch,1000);
+  assert.ok(a.vx< -200&&b.vx>200);assert.equal(a.vx,-b.vx);
+  assert.ok(b.x-a.x>=2*radius(300)*combat.CONTACT_SCALE);
+  assert.equal(a.recoilUntil,1360);
+  const small={id:'s',mass:300,x:0,y:0,vx:0,vy:0},large={id:'l',mass:5000,x:200,y:0,vx:0,vy:0};
+  const mixed=combat.contact(small,large,radius);combat.rebound(small,large,mixed,0);
+  assert.ok(Math.abs(small.vx)>Math.abs(large.vx)*3);
+  const same={id:'x',mass:300,x:0,y:0,vx:0,vy:0},same2={id:'y',mass:300,x:0,y:0,vx:0,vy:0};
+  const exact=combat.contact(same,same2,radius);combat.separateContact(same,same2,exact);combat.rebound(same,same2,exact,0);
+  assert.ok([same.x,same2.x,same.vx,same2.vx].every(Number.isFinite));
+});
+
+test('actual hit has visible separation and can reengage without losing mass or frame-rate damage',()=>{
+  const h=game();h.open();h.send('follow','a');h.send('follow','b');pinPair(h);h.key('P');h.evaluate('update(0)');
+  const before=h.state().players.map(p=>p.x),initialHp=h.state().players.map(p=>p.hp);
+  h.advance(250);
+  const recoiled=h.state().players;assert.ok(recoiled[0].x<before[0]-25);assert.ok(recoiled[1].x>before[1]+25);
+  assert.deepEqual(recoiled.map(p=>p.hp),initialHp,'no touch damage while moving apart');
+  assert.ok(recoiled.every(p=>p.mass===300));
+  h.advance(6000);assert.ok(h.state().players.some(p=>p.hp<90),'profiles return for another impact');
 });
 test('battle AI engages similar power, flees much stronger nearby opponents and strongest chases smaller',()=>{
   const a={mass:300,x:0,y:0,hp:100},equal={mass:300,x:100,y:0,hp:100},large={mass:600,x:200,y:0,hp:200};

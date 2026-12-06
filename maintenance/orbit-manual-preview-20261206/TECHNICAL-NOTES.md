@@ -1,5 +1,40 @@
 # MNG Orbit manual preview — 6 December 2026
 
+## Feedback revision — 7.1.0-preview.2
+
+Q temporarily hides all in-game HUD panels and the WIN presentation; Q again
+restores the existing individual visibility preferences. It does not pause the
+round, disable P/H/manual feeding, change widgets, or save a new panel layout.
+Typing, composition, held repeats and open dialogs guard the shortcut. B can
+still deliberately open the configuration menu over the clean game view.
+The display menu separately persists Toplar/H and the feeding counter choices.
+
+Rim contact uses 1.18 times face radius. Each accepted reciprocal hit applies
+an inertia-weighted recoil; the lighter profile moves farther. Pursuit is reduced
+for 360 ms so the impact visibly separates opponents before they reengage.
+Positional overlap correction adds no extra velocity or damage during the
+650 ms pair cooldown. Speed remains bounded at 820 world units/second after
+multi-body impulses; HP, mass, manual input and gift isolation keep their rules.
+
+Revision-3 rims use two sculpted silver blade layers with opposite rotation,
+bevel highlights, electric arcs, flames and impact flashes. Metal stays within
+1.31r, effects within 2.35r. All rims still draw before all faces.
+
+The missing shared background directory previously returned an empty catalog.
+A dedicated background-library now contains the existing 67 shared videos, in
+addition to the four Orbit videos. 71 static 320x180 posters provide immediate
+picker previews; only one hover decoder is active and is disposed on exit,
+selection or hidden page. Background choice persists. Existing dependencies
+and original baseline packages remain unchanged.
+Videos and posters live under public/ so a static catalog fallback also works
+with the already-running older preview service, without restarting its process.
+
+Narrow runtime regressions and the isolated actual Chrome acceptance passed
+for recoil/reengagement, all 71 posters, hover playback, selection persistence,
+independent HUD visibility and Q restoration while battle continues.
+Evidence: outputs/orbit-manual-20261206/feedback/browser-result.json.
+This remains a local preview; no public Orbit catalog/package or LIVE test.
+
 Source baseline: staged mng-orbit7.0.4, existing shared LIVE client/server adapter,
 backgrounds, collision and frontend. Original staged package stays read-only.
 The user authorized a preview of manual growth and five progressive saw rims.

@@ -55,7 +55,8 @@ function findTikTokVsDir() {
 }
 
 const tiktokVsDir = findTikTokVsDir();
-const sharedBackgroundsPath = process.env.MNG_BACKGROUNDS_DIR || path.join(tiktokVsDir, "public", "assets", "backgrounds");
+const bundledBackgroundsPath=path.join(__dirname,'public','background-library');
+const sharedBackgroundsPath = process.env.MNG_BACKGROUNDS_DIR || (fs.existsSync(bundledBackgroundsPath)?bundledBackgroundsPath:path.join(tiktokVsDir, "public", "assets", "backgrounds"));
 const catalogAssetsPath = path.join(tiktokVsDir, "public", "assets");
 
 const app = express();
@@ -255,7 +256,7 @@ app.get("/api/gifts", (_req, res) => {
 app.get("/api/backgrounds", (_req, res) => {
   try {
     const files = fs.readdirSync(sharedBackgroundsPath).filter((file) => /\.mp4$/i.test(file)).sort();
-    res.json(files.map((file) => ({ name: file.replace(/\.mp4$/i, ""), src: `/shared-backgrounds/${encodeURIComponent(file)}` })));
+    res.json(files.map((file) => ({ name: file.replace(/\.mp4$/i, ""), src: `/shared-backgrounds/${encodeURIComponent(file)}`,poster:`/background-previews/${encodeURIComponent(file.replace(/\.mp4$/i,'.jpg'))}` })));
   } catch { res.json([]); }
 });
 

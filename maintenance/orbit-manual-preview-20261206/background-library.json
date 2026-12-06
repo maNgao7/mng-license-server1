@@ -1,0 +1,342 @@
+{
+  "source": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/tiktok-vs-7.0.3.zip",
+  "sourceSubdirectory": "public/assets/backgrounds",
+  "targetDirectory": "public/background-library",
+  "files": [
+    {
+      "file": "bg01.mp4",
+      "bytes": 3340777,
+      "sha256": "ce3f28938b5b8e0244208a47dceab127b0ed5b0789fb21e6f5f2a2a40f4a4b30"
+    },
+    {
+      "file": "bg02.mp4",
+      "bytes": 3381595,
+      "sha256": "079453d8b06439951f53653a61cb1664e9776ef733c72826b9452d275eb57da2"
+    },
+    {
+      "file": "bg03.mp4",
+      "bytes": 862534,
+      "sha256": "39775fcf199cf5ad3d26f7d1d73a97e06788852bbeefdf92743f476e3c57aad4"
+    },
+    {
+      "file": "bg04.mp4",
+      "bytes": 6738104,
+      "sha256": "533698cfda2e0c93f360fbe7ea5a5c1904940caf46257c5bb63ae7bbb335fe2f"
+    },
+    {
+      "file": "bg05.mp4",
+      "bytes": 3370061,
+      "sha256": "b64172bebc9bcd0b3537166190fd9fd27e98bec31f976cc16a716d45a9d4837b"
+    },
+    {
+      "file": "bg06.mp4",
+      "bytes": 7021601,
+      "sha256": "bed4979e7e5b225e32ab688141e774a981d4e2a8cf7ab68d95728ef4586654a0"
+    },
+    {
+      "file": "bg07.mp4",
+      "bytes": 7235901,
+      "sha256": "1d195ad94eb1c467c0eda55ac4908f765ada9cdf131a78263bcd1e21f593e8f5"
+    },
+    {
+      "file": "bg08.mp4",
+      "bytes": 2759394,
+      "sha256": "877fa3efb9195b7b933ffd731ad9b39e3616ba98263aa98fad7b0e2e7e3ec24f"
+    },
+    {
+      "file": "bg09.mp4",
+      "bytes": 2481535,
+      "sha256": "83eb93c7158e6935ac0a9c648ca2bb361be1f7f17ecca168564929d090a1b710"
+    },
+    {
+      "file": "bg10.mp4",
+      "bytes": 6105778,
+      "sha256": "fb74a880c1a32f92937a368c42930ab9d66496b7df35cda60e98090d34546121"
+    },
+    {
+      "file": "bg11.mp4",
+      "bytes": 8260537,
+      "sha256": "da6b4f90ed98c9a17c315e41eab13079b0c04b6d767be81fa45abe30754386b9"
+    },
+    {
+      "file": "bg12.mp4",
+      "bytes": 291512,
+      "sha256": "3c698b11ef299681e04ea51a1135942c6e683e42349b2231cec078ef98e5ded2"
+    },
+    {
+      "file": "bg13.mp4",
+      "bytes": 4495021,
+      "sha256": "8614e83d7bdce7d72d457a8b7a922ccfcfd4982a3dfd1452635d7b8aff6069c0"
+    },
+    {
+      "file": "bg14.mp4",
+      "bytes": 12426353,
+      "sha256": "0618aef1c44ad9d6352c17306b0269bf436c3820d3ac748fea46e1c843875019"
+    },
+    {
+      "file": "bg15.mp4",
+      "bytes": 4594071,
+      "sha256": "c6e272d4ac5ddd61c748089480ec6c3bc1fe5c794900b3ec1379788a33c4fc24"
+    },
+    {
+      "file": "bg16.mp4",
+      "bytes": 4916074,
+      "sha256": "0590d61bef9502bb0afc69e470d18bb246ae63a2ea8649cc1553973b56549941"
+    },
+    {
+      "file": "bg17.mp4",
+      "bytes": 9767163,
+      "sha256": "90ed10b56f49c6f29d40c8ed56655862c09bb0cf3ac79b1db755dfa72f1b9eee"
+    },
+    {
+      "file": "bg18.mp4",
+      "bytes": 1135049,
+      "sha256": "ff4a2ab95bc5942e86dc057db7020efa91061f72780e09ecf20df968518a6594"
+    },
+    {
+      "file": "bg19.mp4",
+      "bytes": 7882131,
+      "sha256": "ebc20e804a31572dd790082d3f2403b196db9d32a31fb2ae107bea92493c3e0f"
+    },
+    {
+      "file": "bg20.mp4",
+      "bytes": 3178360,
+      "sha256": "8b117a9c6c82effc2dcbb9ecd1325f03b03eda5cbed7ee14cd29295b243639fb"
+    },
+    {
+      "file": "bg21.mp4",
+      "bytes": 2239345,
+      "sha256": "589424286a5ae74545e4ab25465680e9e70def5f68c0edb0bff42a611b752536"
+    },
+    {
+      "file": "bg22.mp4",
+      "bytes": 418730,
+      "sha256": "0df33d631dd48cb5679d2f945d72141c10f4b8fe58df0b42b4c57152c6d53c54"
+    },
+    {
+      "file": "bg23.mp4",
+      "bytes": 1829704,
+      "sha256": "258ad9373837cd63078ecdcf5e815f29d3cef167816c53aec6f912f0be3bcfbf"
+    },
+    {
+      "file": "bg24.mp4",
+      "bytes": 42009534,
+      "sha256": "b7b992e08e4544526ad260dd12a25b88e17031513197cd0b3cbfda35f324d05c"
+    },
+    {
+      "file": "bg25.mp4",
+      "bytes": 31687518,
+      "sha256": "ad99c76f685ed81e0ee4c2b85d22ee43144974994a34905fdd1d42ae0ec16dab"
+    },
+    {
+      "file": "bg26.mp4",
+      "bytes": 1744465,
+      "sha256": "5846fd9023f14aaa0de88998a953128d1e680589c930bbeef59c879cd9f3f5b7"
+    },
+    {
+      "file": "bg27.mp4",
+      "bytes": 7923214,
+      "sha256": "0c351bc7bb6b17c112500ceca485ad5cef8c7d27340a984acc548d44a44292d5"
+    },
+    {
+      "file": "bg28.mp4",
+      "bytes": 5126199,
+      "sha256": "882f57a1a7031929479574ae0bbad983de97d2c2e5c25847156cdd4b5c40368d"
+    },
+    {
+      "file": "bg29.mp4",
+      "bytes": 2719312,
+      "sha256": "ee79b696b180ad9008b7fc6e0530d7c2472df85dcee3671d540d4f4f1e841d28"
+    },
+    {
+      "file": "bg30.mp4",
+      "bytes": 2460472,
+      "sha256": "da6ff96246b715da13da854aa427ed854c82ef6b1a6e52217584bfa3e03420e9"
+    },
+    {
+      "file": "bg31.mp4",
+      "bytes": 196766,
+      "sha256": "e1414d888eca884f0ee034cf8c93f666153a3d99b47e76c8f02dc48f3826426d"
+    },
+    {
+      "file": "bg32.mp4",
+      "bytes": 2416594,
+      "sha256": "5c6b9550f6c4c6b0222eed410b3fe349f1f9772c01726d87ca0423e42d275a2f"
+    },
+    {
+      "file": "bg33.mp4",
+      "bytes": 3717758,
+      "sha256": "fe4167af424c571bb5b0b82632c705061d27224fe62ed866d79f66c462e482a2"
+    },
+    {
+      "file": "bg34.mp4",
+      "bytes": 1562388,
+      "sha256": "4dcc90ba455986cbf85c48864c13042d9891769d928e89d932ecb0deab510f25"
+    },
+    {
+      "file": "bg35.mp4",
+      "bytes": 2548454,
+      "sha256": "c2b01bb269bb0bdc971a58f3332df760879f8082d2ed35d5615441cee200dd1d"
+    },
+    {
+      "file": "bg36.mp4",
+      "bytes": 836588,
+      "sha256": "ad4598e4d1c6eaeda27cf1c4b2399e8c5737f5f3c415687e6256e48fd688a230"
+    },
+    {
+      "file": "bg37.mp4",
+      "bytes": 1754559,
+      "sha256": "d4b1ee910e3f763aa27bf2e129b661124344f22ff539c5e3937e57466cefabda"
+    },
+    {
+      "file": "bg38.mp4",
+      "bytes": 6089928,
+      "sha256": "4bc98846456f69e463c398d81c8c307248f90d5f4f1c14ce1e93c5091c080416"
+    },
+    {
+      "file": "bg39.mp4",
+      "bytes": 1275723,
+      "sha256": "dcc4deb23e4149efd2540b72f8d44326cf918d19d1b6c01b9d11e8f5e1b007b8"
+    },
+    {
+      "file": "bg40.mp4",
+      "bytes": 2906771,
+      "sha256": "b102b5aa82f8f4da6e344c4c892e1375dd789c425d1c2b6243335192764ead09"
+    },
+    {
+      "file": "bg41.mp4",
+      "bytes": 974381,
+      "sha256": "db2cbab894843ecac14d9d81d11639c27f7a3b7e0409449b670860e753f74ef2"
+    },
+    {
+      "file": "bg42.mp4",
+      "bytes": 3534041,
+      "sha256": "59868e6f1ab9325ed66a2e545e8f5ef4af683128eb1281b9d6953f48cea742b4"
+    },
+    {
+      "file": "bg43.mp4",
+      "bytes": 2915742,
+      "sha256": "749c6bb5924402ffe4e6c87e283192c5836f244c079a78fb1e92e7f565a8edbd"
+    },
+    {
+      "file": "bg44.mp4",
+      "bytes": 5269242,
+      "sha256": "216603ae682f5366dd2b78ebd515eb0fa125f817ded9b0ff22cdaca3ed8c2f97"
+    },
+    {
+      "file": "bg45.mp4",
+      "bytes": 783091,
+      "sha256": "758a11d4867062a100b9e34ff349711d7c23124608bd92d6af466c9e4cb8d3b2"
+    },
+    {
+      "file": "bg46.mp4",
+      "bytes": 974433,
+      "sha256": "7d4d3faef418a0d32de5f3cfc335d4c3c1efe363f9aa562fd7b82f8d20eafabb"
+    },
+    {
+      "file": "bg47.mp4",
+      "bytes": 1406035,
+      "sha256": "192f92dbe95e3b0329330de6655ca731a79cd222daeb35c7f1814c5dfcb5e8f1"
+    },
+    {
+      "file": "bg48.mp4",
+      "bytes": 2800849,
+      "sha256": "202b8ed6b6b6367cbbbc9886a713085f8b7dcb3b8417e2b40e013677b0bfbc18"
+    },
+    {
+      "file": "bg49.mp4",
+      "bytes": 1528717,
+      "sha256": "10ef16d5f936262eb8c6a40e189cbc58e731686b7dce622abdfd6a5b3a4edcc5"
+    },
+    {
+      "file": "bg50.mp4",
+      "bytes": 2207893,
+      "sha256": "72589dcd16393efedc93ffb376565a9c7028712da3d2b3d11e56dc741d0154d8"
+    },
+    {
+      "file": "bg51.mp4",
+      "bytes": 853853,
+      "sha256": "6191341acb885c87c151629b10a1f320974621d92872eccdb354b17d17b0868d"
+    },
+    {
+      "file": "bg52.mp4",
+      "bytes": 1351198,
+      "sha256": "d05355043e3f75ff4d05989e43032e6e1d72ae299f315009e66ba4c36214b14c"
+    },
+    {
+      "file": "bg53.mp4",
+      "bytes": 420214,
+      "sha256": "96cf4b12dc4b7c5592ca5b7effd231780a6379523423aa99da9a826efb860705"
+    },
+    {
+      "file": "bg54.mp4",
+      "bytes": 2871734,
+      "sha256": "b4d5e354c100028fa4dc27b52f0409659754671a32a93986c7b96254b2585fd6"
+    },
+    {
+      "file": "bg55.mp4",
+      "bytes": 1352584,
+      "sha256": "edd5de0ec5a3148aec2983ee1d38ee1619aab3d3dccde4fd18cf41dc9c4b6c3a"
+    },
+    {
+      "file": "bg56.mp4",
+      "bytes": 3586301,
+      "sha256": "78d7e2d0bf7ec07b1a2d205177295ff70cc83876c8c6b9c73d857b710cf9854b"
+    },
+    {
+      "file": "bg57.mp4",
+      "bytes": 1543224,
+      "sha256": "01ac8d9fecd7c67467e7097863124220750702255b158c272c53df44e1588db3"
+    },
+    {
+      "file": "bg58.mp4",
+      "bytes": 4135618,
+      "sha256": "d57c258aac47db0a7e4a9220d48e5fe5f57570e6dc84953bf3c71dc7e0b323bc"
+    },
+    {
+      "file": "bg59.mp4",
+      "bytes": 893020,
+      "sha256": "1a75000d8ea30f093a8725aaaaebd9961070824d32d7f5b6e1841606c9b2a9d4"
+    },
+    {
+      "file": "bg60.mp4",
+      "bytes": 1300961,
+      "sha256": "b3dc4dd9fde1dc2dc05f5eb46dc5fc82f8d4d9b32ef3c43df05d2675188605b6"
+    },
+    {
+      "file": "bg61.mp4",
+      "bytes": 1294536,
+      "sha256": "9737f79311a769447919a97e1cd5c1972be89eb0ec823ac411138d514916ce17"
+    },
+    {
+      "file": "bg62.mp4",
+      "bytes": 2566460,
+      "sha256": "c5dccc1844f9833525219e4ef703b1ef76b4d878da4d0c12126b9925f5bc77cd"
+    },
+    {
+      "file": "bg63.mp4",
+      "bytes": 1382554,
+      "sha256": "41dbb8f1ceb318ac483af35d4be644adca3dbb45fa25618c36929dc24485adce"
+    },
+    {
+      "file": "bg64.mp4",
+      "bytes": 926256,
+      "sha256": "ad544b594850201a1ed0a739edff685aa85d91737af082603811f57847e80ee9"
+    },
+    {
+      "file": "bg65.mp4",
+      "bytes": 2576133,
+      "sha256": "e153d20902623f90f6fd39b19f32b49b8c38d8efa09820da7f7c0cdab024f98d"
+    },
+    {
+      "file": "bg66.mp4",
+      "bytes": 4657711,
+      "sha256": "fb7b450c85363591f35e7be282d8e9b1c3fe4af7551dca6eda0e578a756a15f5"
+    },
+    {
+      "file": "bg67.mp4",
+      "bytes": 2137428,
+      "sha256": "d09f1bc43fbbf12443b9fbc699e7cf45d525671a6fd82acf46245ec2ff429c25"
+    }
+  ]
+}

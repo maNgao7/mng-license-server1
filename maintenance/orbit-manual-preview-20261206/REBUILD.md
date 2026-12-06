@@ -1,4 +1,4 @@
-# MNG Orbit 7.1.0-preview.1
+# MNG Orbit 7.1.0-preview.2
 
 This is an isolated preview, not a public game/catalog update. The installed
 7.0.4 game and its existing assets remain unchanged. LIVE delivery has not been
@@ -29,3 +29,14 @@ ranking, largest-mass and winners widgets use separate read-only views.
 
 Actual desktop preview data lives outside the source in LOCALAPPDATA/TikMnG/
 OrbitPreview. The source snapshot contains no real viewer portraits.
+
+Feedback revision: recover the 67 videos into public/background-library from the
+existing TikTok VS 7.0.3 package in background-library.json; verify every SHA256.
+The included 71 public/background-previews JPGs come from those videos and the
+four Orbit videos. Static catalog fallback supports an older running preview
+server without restarting it. npm dependencies stay unchanged. Q toggles a clean
+HUD view without altering individual visibility preferences, timer or simulation.
+Top/H and the feeding counter have separate persistent display choices. Metal
+contact now pushes opponents apart before AI reengages. All 114 regressions
+and actual local Chrome acceptance pass. No real LIVE test or public Orbit
+package/catalog update is implied.

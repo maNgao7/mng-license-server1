@@ -25,7 +25,7 @@
  <div class="orbit-b-test"><div><strong>Savaşı başlat</strong><small>Çarpışmalarda can azalır · Son kalan kazanır · P</small></div><button type="button" data-test="start">Dene</button></div>
  <p id="orbitBTestStatus" role="status"></p>
  </section></div>
- <footer><span>Sağ tuş: etrafa bak · Sol tuşu basılı tut: top ver · H: 5× · P: başlat</span><button type="button" data-close>Oyuna Dön</button></footer>
+ <footer><span>Sağ tuş: etrafa bak · Sol tuş: top ver · H: 5× · P: başlat · Q: görünüm</span><button type="button" data-close>Oyuna Dön</button></footer>
  </div>`;
  document.body.append(root);
  const gifts=$('displayGiftSettings');gifts.hidden=false;$('orbitB-gifts').append(gifts);

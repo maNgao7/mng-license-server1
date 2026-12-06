@@ -1,13 +1,14 @@
-/* MNG Orbit — spectacular stateless Canvas2D rims, revision 2.1.
+/* MNG Orbit — layered metallic rotor rims, revision 3.
  * API: {tierForMass, draw, tiers, outerScale}. Tiers are ONE-BASED 1..5.
- * Draw AFTER portraits, BEFORE labels; x/y/radius in caller coordinates.
+ * Draw ALL rims BEFORE ALL portraits, then labels; x/y/radius in caller coordinates.
  * time is deterministic seconds. Caller owns animation and culling.
  * Reserve outerScale * radius (2.35r) for culling AND labels.
- * Solid metal stays within 1.55r; electricity/sparks use the full 2.35r.
+ * Solid metal stays within 1.31r; electricity/sparks use the full 2.35r.
+ * Optional impact=0..1 is the caller's fading contact intensity (default 0).
  * Pass a continuously accumulated time for smooth pre-/post-battle speed changes.
  * Face + one-screen-pixel gap is clipped out. No gameplay writes, clock,
  * RNG, timers or retained particles. quality='low' / numeric <.75 batches
- * geometry and cuts fixed counts for 100 players, keeping both saws,
+ * geometry and cuts fixed counts for 100 players, keeping both blade layers,
  * branching electricity, flames and flying hot sparks at EVERY tier.
  * Caller state/transform/clip/alpha are preserved; current path is reset.
  */
@@ -40,61 +41,76 @@
     ctx.arc(0,0,inside,0,TAU,true);ctx.fillStyle=ink;ctx.fill('evenodd');
   }
   function metal(ctx,hue,low){
-    if(low)return '#adc9da';
-    const g=ctx.createLinearGradient(-1.5,-1.5,1.5,1.5);
-    g.addColorStop(0,'#fcffff');g.addColorStop(.19,'#5a819c');
-    g.addColorStop(.38,'#d9f8ff');g.addColorStop(.48,'#263b53');
-    g.addColorStop(.6,color(hue,43,70,1));g.addColorStop(.78,'#344963');
-    g.addColorStop(1,'#e6faff');return g;
+    if(low)return '#b4c9d7';
+    const g=ctx.createLinearGradient(-1.3,-.9,1.3,1.1);
+    g.addColorStop(0,'#f5fbff');g.addColorStop(.2,'#536c80');
+    g.addColorStop(.37,'#c8dce7');g.addColorStop(.46,'#f4fcff');
+    g.addColorStop(.52,'#51687d');g.addColorStop(.73,color(hue,18,66,1));
+    g.addColorStop(.89,'#2d4358');g.addColorStop(1,'#d5e3ed');return g;
   }
-  // Slender swept teeth on a thin carrier, batched into one compound path.
-  // Distinct radii, tooth directions and opposite phases keep BOTH wheels visible.
-  function saw(ctx,count,base,depth,phase,direction,finish,edge,low,longTeeth){
-    const step=direction*TAU/count;
-    ctx.beginPath();point(ctx,base,phase,true);
+  // Sculpted crescent wings, with air between blades instead of a cog outline.
+  // Each entire layer is batched; the reverse layer remains readable at 80px.
+  function bladeLayer(ctx,count,base,reach,phase,direction,finish,accent,low){
+    ctx.beginPath();
     for(let i=0;i<count;i++){
-      const a=phase+i*step,tip=base+depth+(longTeeth&&i%3===0?.018:0);
-      point(ctx,base,a+step*.3);
-      ctx.bezierCurveTo(Math.cos(a+step*.4)*(base+depth*.25),Math.sin(a+step*.4)*(base+depth*.25),
-        Math.cos(a+step*.57)*tip,Math.sin(a+step*.57)*tip,
-        Math.cos(a+step*.68)*tip,Math.sin(a+step*.68)*tip);
-      point(ctx,base,a+step*.7);
-      // Circular roots keep the fine band continuous even in low detail.
-      ctx.arc(0,0,base,a+step*.7,a+step*1.3,direction<0);
+      const a=phase+i*TAU/count,d=direction;
+      point(ctx,base,a-.06*d,true);
+      ctx.bezierCurveTo(Math.cos(a+.04*d)*(base+.045),Math.sin(a+.04*d)*(base+.045),
+        Math.cos(a+.2*d)*(reach-.015),Math.sin(a+.2*d)*(reach-.015),
+        Math.cos(a+.36*d)*reach,Math.sin(a+.36*d)*reach);
+      ctx.bezierCurveTo(Math.cos(a+.41*d)*(reach-.02),Math.sin(a+.41*d)*(reach-.02),
+        Math.cos(a+.53*d)*(base+.045),Math.sin(a+.53*d)*(base+.045),
+        Math.cos(a+.49*d)*base,Math.sin(a+.49*d)*base);
+      point(ctx,base+.018,a+.28*d);
+      ctx.bezierCurveTo(Math.cos(a+.22*d)*(base+.025),Math.sin(a+.22*d)*(base+.025),
+        Math.cos(a+.08*d)*(base+.012),Math.sin(a+.08*d)*(base+.012),
+        Math.cos(a-.06*d)*base,Math.sin(a-.06*d)*base);
+      ctx.closePath();
     }
-    ctx.closePath();ctx.moveTo(base-.016,0);ctx.arc(0,0,base-.016,0,TAU,true);
     ctx.fillStyle=finish;ctx.fill('evenodd');
-    ctx.strokeStyle='#152d42';ctx.lineWidth=low?.009:.013;ctx.stroke();
-    ctx.strokeStyle=edge;ctx.lineWidth=low?.005:.006;ctx.stroke();
+    ctx.strokeStyle='#182c40';ctx.lineWidth=low?.014:.02;ctx.stroke();
+    if(low){ctx.strokeStyle='#d4e6f0';ctx.lineWidth=.006;ctx.stroke();return;}
+    // Silver bevel and recessed colored inlay are independent of the body fill.
+    ctx.beginPath();
+    for(let i=0;i<count;i++){
+      const a=phase+i*TAU/count,d=direction;
+      point(ctx,base+.025,a+.065*d,true);
+      ctx.bezierCurveTo(Math.cos(a+.13*d)*(reach-.06),Math.sin(a+.13*d)*(reach-.06),
+        Math.cos(a+.23*d)*(reach-.012),Math.sin(a+.23*d)*(reach-.012),
+        Math.cos(a+.36*d)*reach,Math.sin(a+.36*d)*reach);
+    }
+    ctx.strokeStyle='#eefaff';ctx.lineWidth=low?.008:.011;ctx.stroke();
+    ctx.beginPath();
+    for(let i=0;i<count;i++){
+      const a=phase+i*TAU/count,d=direction;
+      point(ctx,base+.026,a+.16*d,true);point(ctx,reach-.045,a+.31*d);
+    }
+    ctx.strokeStyle=accent;ctx.lineWidth=low?.012:.015;ctx.stroke();
   }
-  function rotorFilaments(ctx,phase,low){
-    const count=low?2:4;
+  function rotorFilaments(ctx,phase,low,tier){
+    const count=low?3:5;
     for(let layer=0;layer<2;layer++){
-      const r=layer?1.322:1.224,spin=phase*(layer?-.83:.61);
+      const r=layer?1.267:1.116,spin=phase*(layer?-.83:.61);
       ctx.beginPath();
       for(let i=0;i<count;i++){
         const a=spin+i*TAU/count;
-        point(ctx,r,a,true);ctx.arc(0,0,r,a,a+.36+layer*.16);
+        point(ctx,r,a,true);ctx.arc(0,0,r,a,a+.2+layer*.12+tier*.008);
       }
-      ctx.strokeStyle=layer?'rgba(191,226,243,.62)':'rgba(129,177,201,.64)';
-      ctx.lineWidth=low?.006:.007;ctx.stroke();
+      ctx.strokeStyle=layer?'rgba(207,227,243,.48)':'rgba(117,158,184,.72)';
+      ctx.lineWidth=low?.007:.008;ctx.stroke();
     }
   }
-  function wire(ctx,count,r,depth,phase,ink,low){
-    ctx.beginPath();
-    for(let i=0;i<=count*2;i++)point(ctx,r+(i%2?depth:0),phase+i*TAU/(count*2),i===0);
-    ctx.closePath();ctx.strokeStyle=ink;ctx.lineWidth=low?.022:.036;ctx.stroke();
-    if(!low){ctx.strokeStyle='#eaffff';ctx.lineWidth=.009;ctx.stroke();}
-  }
-  function crown(ctx,count,phase,tier,finish,low){
-    ctx.beginPath();
-    for(let i=0;i<count;i++){
-      const a=phase+i*TAU/count,reach=tier===5?1.535:1.515;
-      point(ctx,1.365,a-.012,true);point(ctx,reach,a+.12);
-      point(ctx,1.46,a+.07);point(ctx,1.38,a+.025);ctx.closePath();
+  function energyTrails(ctx,r,phase,hue,low){
+    // Tapered comet arcs replace the continuous neon zigzag / gear outline.
+    const segments=low?2:3,count=low?2:3;
+    for(let j=0;j<segments;j++){
+      ctx.beginPath();
+      for(let i=0;i<count;i++){
+        const a=phase+i*TAU/count+j*.18;
+        point(ctx,r,a,true);ctx.arc(0,0,r,a,a+.18);
+      }
+      ctx.strokeStyle=color(hue,95,76,.18+.25*j);ctx.lineWidth=.008+j*.006;ctx.stroke();
     }
-    ctx.fillStyle=finish;ctx.fill();ctx.strokeStyle=tier===5?'#b6c8ff':'#b8ffff';
-    ctx.lineWidth=low?.005:.007;ctx.stroke();
   }
   function lightning(ctx,count,tier,phase,time,hue,low){
     const segments=low?5:9,tick=Math.floor(time*18);
@@ -113,9 +129,9 @@
         point(ctx,1.73,origin+.13);point(ctx,reach,origin+.19);
       }
     }
-    ctx.strokeStyle=color(hue,100,60,.22);ctx.lineWidth=low?.085:.13;ctx.stroke();
-    ctx.strokeStyle=color(hue,100,72,.95);ctx.lineWidth=low?.032:.04;ctx.stroke();
-    if(!low){ctx.strokeStyle='#f4ffff';ctx.lineWidth=.013;ctx.stroke();}
+    ctx.strokeStyle=color(hue,100,60,.2);ctx.lineWidth=low?.055:.075;ctx.stroke();
+    ctx.strokeStyle=color(hue,100,72,.95);ctx.lineWidth=low?.023:.025;ctx.stroke();
+    if(!low){ctx.strokeStyle='#f4ffff';ctx.lineWidth=.008;ctx.stroke();}
   }
   function sparkPath(ctx,count,time,phase,heads){
     ctx.beginPath();
@@ -140,11 +156,11 @@
     for(let i=0;i<count;i++){
       const a=phase+i*TAU/count,flicker=.5+.5*Math.sin(time*10+i*2.7);
       const tip=1.4+length*(core?.63:1)*(.72+flicker*.28),bend=a+.3+(core?.18:.31);
-      point(ctx,1.32,a-.09,true);
+      point(ctx,1.32,a-.035,true);
       ctx.bezierCurveTo(Math.cos(a-.07)*1.65,Math.sin(a-.07)*1.65,
         Math.cos(bend-.19)*tip,Math.sin(bend-.19)*tip,Math.cos(bend)*tip,Math.sin(bend)*tip);
       ctx.bezierCurveTo(Math.cos(bend-.22)*(tip-.19),Math.sin(bend-.22)*(tip-.19),
-        Math.cos(a+.1)*1.5,Math.sin(a+.1)*1.5,Math.cos(a+.08)*1.32,Math.sin(a+.08)*1.32);
+        Math.cos(a+.03)*1.5,Math.sin(a+.03)*1.5,Math.cos(a+.025)*1.32,Math.sin(a+.025)*1.32);
       ctx.closePath();
     }
   }
@@ -152,7 +168,7 @@
     flamePath(ctx,count,phase,time,length,false);
     ctx.fillStyle=spectral?'rgba(129,65,255,.52)':'rgba(255,56,9,.68)';ctx.fill();
     ctx.strokeStyle=spectral?'rgba(201,124,255,.5)':'rgba(255,131,17,.5)';
-    ctx.lineWidth=low?.03:.055;ctx.stroke();
+    ctx.lineWidth=low?.02:.035;ctx.stroke();
     flamePath(ctx,count,phase,time,length,true);ctx.fillStyle=spectral?'rgba(95,224,255,.8)':'#ffb52e';ctx.fill();
     if(!low){ctx.strokeStyle=spectral?'#e8f9ff':'#fff3ab';ctx.lineWidth=.012;ctx.stroke();}
   }
@@ -162,10 +178,21 @@
       ctx.beginPath();point(ctx,1.48,a,true);
       ctx.bezierCurveTo(Math.cos(a+.13)*2.15,Math.sin(a+.13)*2.15,
         Math.cos(a+.48)*2.25,Math.sin(a+.48)*2.25,Math.cos(a+.86)*reach,Math.sin(a+.86)*reach);
-      ctx.strokeStyle=color(hue+(i%2?65:0),100,62,.27);ctx.lineWidth=low?.08:.14;ctx.stroke();
-      ctx.strokeStyle=i%2?'#f0b4ff':'#89f9ff';ctx.lineWidth=.029;ctx.stroke();
+      ctx.strokeStyle=color(hue+(i%2?65:0),100,62,.2);ctx.lineWidth=low?.05:.085;ctx.stroke();
+      ctx.strokeStyle=i%2?'#f0b4ff':'#89f9ff';ctx.lineWidth=.021;ctx.stroke();
       if(!low){ctx.strokeStyle='#f5faff';ctx.lineWidth=.009;ctx.stroke();}
     }
+  }
+  function contactGlints(ctx,impact,phase,low){
+    const count=low?3:6;
+    ctx.beginPath();
+    for(let i=0;i<count;i++){
+      const a=phase*.17+i*TAU/count;
+      point(ctx,1.22,a-.035,true);point(ctx,1.29+impact*.11,a);
+      point(ctx,1.22,a+.035);point(ctx,1.26,a);ctx.closePath();
+      point(ctx,1.36,a+.07,true);point(ctx,1.48+impact*.17,a+.12);
+    }
+    ctx.strokeStyle='rgba(255,211,140,'+impact*.9+')';ctx.lineWidth=.017;ctx.stroke();
   }
   function draw(ctx,options){
     if(!ctx||!options)return;
@@ -174,6 +201,7 @@
     const tier=tierForMass(mass);
     const low=quality==='low'||quality==='reduced'||quality===false||(typeof quality==='number'&&quality<.75);
     const time=Number.isFinite(options.time)?Math.max(-1e7,Math.min(1e7,options.time)):0;
+    const impact=Number.isFinite(options.impact)?Math.max(0,Math.min(1,options.impact)):0;
     const hue=Number.isFinite(options.hue)?((options.hue%360)+360)%360:185;
     const nextMass=tier<5?tiers[tier].minMass:10000;
     const growth=Number.isFinite(mass)?Math.max(0,Math.min(1,(mass-tiers[tier-1].minMass)/(nextMass-tiers[tier-1].minMass))):0;
@@ -191,23 +219,23 @@
       // Energy sits behind exposed rotating metal and is restricted to the annulus.
       ctx.globalCompositeOperation='lighter';
       if(tier<=2)flames(ctx,tier+2,phase*.64,time,tier===1?.34:.48,low,false);
-      if(tier===4)flames(ctx,low?9:16,phase*.67,time,.79,low,false);
+      if(tier===4)flames(ctx,low?7:12,phase*.67,time,.79,low,false);
       if(tier===5){flames(ctx,low?5:8,phase*.59,time,.73,low,true);plasma(ctx,low?4:8,phase,time,energyHue,low);}
       lightning(ctx,low?(tier===3?5:2+Math.floor(tier/2)):3+tier,tier,phase,time,energyHue,low);
       ctx.globalCompositeOperation='source-over';
       const finish=metal(ctx,hue,low);
-      saw(ctx,low?10+tier:16+tier*2,1.36+tier*.002,.07+tier*.003+growth*.012,
-        -phase*.71,-1,tier===4?'#e9a45b':'#7cacc3',color(energyHue,95,77,.9),low,tier===2);
-      saw(ctx,low?12+tier:20+tier*2,1.09,.078+tier*.005+growth*.012,
-        phase,1,finish,'#e0faff',low,false);
-      annulus(ctx,1.043,1.068,finish);circle(ctx,1.047,'#efffff',.011);circle(ctx,1.079,'#263e53',.006);
-      rotorFilaments(ctx,phase,low);
-      if(tier===3||tier===5)crown(ctx,low?6:(tier===5?10:8),phase*.43,tier,finish,low);
+      bladeLayer(ctx,low?Math.min(6,tier+2):tier+2,1.137,1.272+tier*.003+growth*.008,
+        -phase*.71,-1,tier===4?'#8297a9':'#617b91',color(energyHue,75,74,.85),low);
+      bladeLayer(ctx,low?Math.min(6,tier+2):tier+2,1.071,1.215+tier*.004+growth*.01,
+        phase,1,finish,color(energyHue,70,72,.8),low);
+      annulus(ctx,1.039,1.071,finish);circle(ctx,1.044,'#e5f3fc',.008);circle(ctx,1.078,'#344f65',.008);
+      rotorFilaments(ctx,phase,low,tier);
       ctx.globalCompositeOperation='lighter';
-      wire(ctx,low?12:24,1.285,.045+tier*.004,-phase*1.34,color(energyHue,100,67,.95),low);
-      if(tier>=2)wire(ctx,low?14:28,1.57,.05,phase*.5,color(energyHue,100,72,.65),low);
+      energyTrails(ctx,1.32,-phase*1.34,energyHue,low);
+      if(tier>=2)energyTrails(ctx,1.57,phase*.5,energyHue,low);
       if(tier===3&&!low)lightning(ctx,4,tier,-phase*.67,time+.17,207,false);
       sparks(ctx,low?6+tier*2:20+tier*5,time,phase,low,tier===5);
+      if(impact>0)contactGlints(ctx,impact,phase,low);
       ctx.globalCompositeOperation='source-over';
       if(selected){
         circle(ctx,Math.max(1.036,inner+.011),'#fff1ae',.025);

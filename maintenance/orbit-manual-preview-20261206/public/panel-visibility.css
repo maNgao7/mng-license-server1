@@ -1,4 +1,7 @@
 .orbit-panel-hidden { display: none !important; }
+/* Q is a temporary clean game view. Individual saved panel choices are untouched. */
+body.orbit-clean-view .game-shell > *,body.orbit-clean-view #victoryOverlay { visibility: hidden !important; pointer-events: none !important; }
+.clean-view-hint { margin:12px 0 0;padding-top:10px;border-top:1px solid #9eb5e526;color:#a9cbe1;font-size:12px;line-height:1.5; }
 .panel-visibility-trigger {
   position: fixed; bottom: 18px; left: 18px; z-index: 6;
   display: grid; place-items: center; width: 40px; height: 40px; padding: 0;

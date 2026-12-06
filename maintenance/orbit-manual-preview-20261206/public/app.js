@@ -4,7 +4,7 @@ const manualRules = OrbitManualRules;
 const combatRules = OrbitCombatRules, contactCooldown=new OrbitCombatRules.PairCooldown();
 const settings = { massPerCoin:20, coinMultipliers:{one:.8, fifty:1.5, hundred:1.7, fiveHundred:2, thousand:2.5}, followMass:250, giftMass:200, likeEnterThreshold:100, likeEnterMass:200, likeThreshold:100, likeReward:150, giftMultiplier:20, giftRules:{}, shatterId:"11879", maxMass:1000000, consumeRatio:1.2, roundDuration:300, arenaWidth:5200, protectionSeconds:8, minPlayersToConsume:5 };
 const combatGate = new OrbitCollision.RoundGate();
-let simulationAuthority = true, ownershipObserved = false, liveState = "idle";
+let simulationAuthority = true, ownershipObserved = false, liveState = "idle", cleanView=false;
 function combatStatus() {
   const label=byId('combatStatus');
   if(label)label.textContent=!simulationAuthority?'Oyun başka bir pencerede açık.':combatGate.started?'Karşılaşma başladı':`P ile başlat · ${world.players.size} oyuncu bekliyor`;
@@ -766,24 +766,29 @@ function update(delta) {
   if(combatRunning) for(const item of all){const {target,threat}=combatRules.opponents(item,all),targetDistance=target?Math.hypot(target.x-item.x,target.y-item.y):Infinity,threatDistance=threat?Math.hypot(threat.x-item.x,threat.y-item.y):Infinity;
     let ax=Math.sin(performance.now()/1000+item.hue)*3,ay=Math.cos(performance.now()/1200+item.hue)*3;
     if(threat&&threatDistance<900){ax+=(item.x-threat.x)/Math.max(1,threatDistance)*135;ay+=(item.y-threat.y)/Math.max(1,threatDistance)*135;}else if(target){ax+=(target.x-item.x)/Math.max(1,targetDistance)*300;ay+=(target.y-item.y)/Math.max(1,targetDistance)*300;}
-    const speedMult = manualRules.boostMultiplier(item, Date.now());
-    ax *= speedMult; ay *= speedMult;
-    item.vx+=ax*delta;item.vy+=ay*delta;const speed=Math.hypot(item.vx,item.vy),limit=Math.max(40,140-Math.sqrt(item.mass)*1.05)*speedMult;if(speed>limit){item.vx=item.vx/speed*limit;item.vy=item.vy/speed*limit;}const outside=radius(item.mass)*.5,minX=-outside,maxX=world.width+outside,minY=-outside,maxY=world.height+outside;item.x=Math.max(minX,Math.min(maxX,item.x+item.vx*delta));item.y=Math.max(minY,Math.min(maxY,item.y+item.vy*delta));if(item.x===minX||item.x===maxX)item.vx*=-.32;if(item.y===minY||item.y===maxY)item.vy*=-.32;item.pulse=Math.max(0,item.pulse-delta*2);}
+    const speedMult = manualRules.boostMultiplier(item, Date.now()),recoiling=item.recoilUntil>Date.now();
+    ax *= speedMult*(recoiling?.12:1); ay *= speedMult*(recoiling?.12:1);
+    if(recoiling){const drag=Math.exp(-delta*1.2);item.vx*=drag;item.vy*=drag;}
+    item.vx+=ax*delta;item.vy+=ay*delta;
+    const speed=Math.hypot(item.vx,item.vy),walkLimit=Math.max(40,140-Math.sqrt(item.mass)*1.05)*speedMult,limit=recoiling?Math.max(walkLimit,item.recoilSpeedLimit||250):walkLimit;
+    if(speed>limit){item.vx=item.vx/speed*limit;item.vy=item.vy/speed*limit;}
+    const outside=radius(item.mass)*.5,minX=-outside,maxX=world.width+outside,minY=-outside,maxY=world.height+outside;item.x=Math.max(minX,Math.min(maxX,item.x+item.vx*delta));item.y=Math.max(minY,Math.min(maxY,item.y+item.vy*delta));if(item.x===minX||item.x===maxX)item.vx*=-.32;if(item.y===minY||item.y===maxY)item.vy*=-.32;item.pulse=Math.max(0,item.pulse-delta*2);}
   if(combatRunning){
     const dead=new Set(),now=Date.now();
     for(let i=0;i<all.length;i++)for(let j=i+1;j<all.length;j++){
       const first=all[i],second=all[j];
       if(first.hp<=0||second.hp<=0)continue;
-      if(Math.hypot(first.x-second.x,first.y-second.y)>radius(first.mass)+radius(second.mass))continue;
-      OrbitCollision.separate(first,second,radius);
+      const touch=combatRules.contact(first,second,radius);
+      if(!touch)continue;
+      combatRules.separateContact(first,second,touch);
       if(now<first.spawnProtectedUntil||now<second.spawnProtectedUntil)continue;
       if(!contactCooldown.tryHit(first.id,second.id,now))continue;
       const hit=combatRules.exchange(first,second);
       if(!hit)continue;
+      combatRules.rebound(first,second,touch,now);
       first.hp=hit.firstHp;second.hp=hit.secondHp;
       first.hitUntil=second.hitUntil=now+combatRules.HIT_FLASH_MS;
-      const contactT=radius(first.mass)/(radius(first.mass)+radius(second.mass));
-      world.clashes.push({x:first.x+(second.x-first.x)*contactT,y:first.y+(second.y-first.y)*contactT,started:performance.now(),size:Math.max(14,Math.min(55,(radius(first.mass)+radius(second.mass))*.16))});
+      world.clashes.push({x:touch.x,y:touch.y,nx:touch.nx,ny:touch.ny,started:performance.now(),size:Math.max(14,Math.min(55,(radius(first.mass)+radius(second.mass))*.16))});
       if(world.clashes.length>32)world.clashes.splice(0,world.clashes.length-32);
       if(first.hp===0)dead.add(first.id);
       if(second.hp===0)dead.add(second.id);
@@ -810,7 +815,7 @@ function visibleAt(x,y,size){const extent=rimExtent(size)+75;return Math.abs(x-c
 let rimClock=0;
 function drawRim(item,x,y,size){
   if(!globalThis.OrbitRimEffects||!visibleAt(x,y,size))return;
-  OrbitRimEffects.draw(ctx,{x,y,radius:size,mass:item.mass,hue:item.hue,time:rimClock,selected:selectedId===item.id,boosted:manualRules.boostMultiplier(item,Date.now())>1,quality:world.players.size>30||size*camera.zoom<70?'low':'high'});
+  OrbitRimEffects.draw(ctx,{x,y,radius:size,mass:item.mass,hue:item.hue,time:rimClock,selected:selectedId===item.id,boosted:manualRules.boostMultiplier(item,Date.now())>1,impact:Math.max(0,Math.min(1,((item.hitUntil||0)-Date.now())/combatRules.HIT_FLASH_MS)),quality:world.players.size>30||size*camera.zoom<70?'low':'high'});
 }
 function drawPlayerRims(item){
   if(item.split){for(const piece of item.split.pieces)drawRim(item,piece.x,piece.y,radius(piece.mass));}
@@ -1062,6 +1067,7 @@ function winner(item){
 }
 function start(){gameStarted=true;byId("gameShell").hidden=false;byId("introScreen").classList.add("hidden");combatStatus();}
 function background(index){
+ globalThis.OrbitBackgrounds?.stopPreview();
  const videos=[...document.querySelectorAll('.background-video[data-background]')];
  if(!videos.some(v=>Number(v.dataset.background)===index))index=0;
  const custom=byId('customBgVideo'); if(custom){custom.pause();custom.style.display='none'}
@@ -1069,59 +1075,7 @@ function background(index){
  document.querySelectorAll('.background-option').forEach(button=>button.classList.toggle('selected',Number(button.dataset.background)===index));
  byId('backgroundMenu').hidden=true;try{localStorage.setItem('mng_orbit_selected_background',String(index))}catch{}
 }
-async function sharedBackgrounds(){
-  try{
-    let backgrounds = [];
-    try {
-      const res = await fetch("/api/backgrounds");
-      if (res.ok) backgrounds = await res.json();
-    } catch {}
-
-    if (!Array.isArray(backgrounds)) backgrounds = [];
-
-    const stage = document.querySelector(".background-stage");
-    const options = document.querySelector(".background-options");
-    if (!stage || !options) return;
-    const start = 4;
-    for (const button of options.querySelectorAll('[data-background]')) {
-      const original = document.querySelector('.background-stage video[data-background="' + button.dataset.background + '"]');
-      if (original && !button.querySelector('video')) {
-        const preview = original.cloneNode(); preview.removeAttribute('autoplay'); preview.className = ''; preview.removeAttribute('data-background'); preview.preload = 'metadata'; preview.muted = true;
-        button.prepend(preview);
-        button.onmouseenter = () => preview.play().catch(()=>{});
-        button.onmouseleave = () => preview.pause();
-      }
-    }
-
-    backgrounds.forEach((item, offset) => {
-      const index = start + offset;
-      const video = document.createElement("video");
-      const button = document.createElement("button");
-      video.className = "background-video";
-      video.dataset.background = index;
-      video.muted = true;
-      video.loop = true;
-      video.playsInline = true;
-      video.preload = "none";
-      video.src = item.src;
-      stage.append(video);
-
-      button.className = "background-option";
-      button.dataset.background = index;
-      button.type = "button";
-      button.innerHTML = `<video muted loop playsinline preload="metadata" src="${item.src}"></video><span>${String(index + 1).padStart(2, "0")}</span><b>${item.name}</b>`;
-      button.addEventListener("mouseenter", () => button.querySelector("video")?.play().catch(()=>{}));
-      button.addEventListener("mouseleave", () => { const preview=button.querySelector("video"); if(preview){preview.pause();preview.currentTime=0;} });
-      button.addEventListener("click", () => background(index));
-      options.append(button);
-    });
-
-    const savedBg = localStorage.getItem("mng_orbit_selected_background");
-    background(savedBg === null ? 0 : Number(savedBg));
-  } catch(e) {
-    console.warn("sharedBackgrounds error:", e);
-  }
-}
+async function sharedBackgrounds(){ await globalThis.OrbitBackgrounds?.init(background); }
 
 // =====================================================================
 // USERNAME HAFIZASI — Son kullanıcı adını localStorage'a kaydet
@@ -1234,14 +1188,20 @@ function hotkeysBlocked(e) {
     const panel=byId(id);return panel && !panel.hidden;
   }) || [...document.querySelectorAll('[data-orbit-hotkeys-block]')].some(panel=>!panel.hidden&&!panel.closest('[hidden]'));
 }
+function toggleCleanView(){
+  if(!gameStarted)return false;
+  cleanView=!cleanView;document.body.classList.toggle('orbit-clean-view',cleanView);
+  globalThis.OrbitBackgrounds?.stopPreview();
+  return true;
+}
 window.addEventListener("keydown", (e) => {
   if (hotkeysBlocked(e)) {stopFeeding();return;}
   if (e.repeat) return;
-  const action = {p:startBattle,h:boostSelected,delete:removeSelected}[String(e.key).toLowerCase()];
+  const action = {p:startBattle,h:boostSelected,q:toggleCleanView,delete:removeSelected}[String(e.key).toLowerCase()];
   if(action && action())e.preventDefault();
 });
 function readState(){return {
-  authority:simulationAuthority, gameStarted, running:combatGate.started, ending:!!roundEnding,
+  authority:simulationAuthority, gameStarted, running:combatGate.started, ending:!!roundEnding,cleanView,
   roundEndsAt, timerPaused, selectedId, queuedEntries:queuedEntries.size,
   playerCount:world.players.size,participation:getParticipation(),connectionState:liveState,username:byId("username")?.value||"",
   feeding:feedingState(),
