@@ -170,7 +170,10 @@ app.get("/api/backgrounds", (req, res) => {
             .map(function (ad) {
                 const isim = ad.replace(/\.mp4$/i, "");
                 const thumbYolu = path.join(klasor, "thumbs", isim + ".jpg");
-                const thumbVarMi = fs.existsSync(thumbYolu);
+                // Launcher keeps shared videos separately from bundled posters.
+                // Static serving already falls back to the package's thumbnails.
+                const thumbVarMi = fs.existsSync(thumbYolu)
+                    || fs.existsSync(path.join(paketKlasoru, "thumbs", isim + ".jpg"));
 
                 return {
                     dosya: "assets/backgrounds/" + ad,

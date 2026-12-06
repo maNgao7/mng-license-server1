@@ -68,3 +68,47 @@ Gerçek yerel sunucuyla seçim/silme kilidi, temiz tur, tekrar olayları, iki wi
 portre ve Puanlama regresyonları geçti. Masaüstünde iki yan panel açıldı, profil
 seçildi ve panel kapatılarak bekleyen temiz ana ekran bırakıldı. Teke Tek'in
 izlenen 17 kaynak dosyasında değişiklik yoktur. Bu çalışma özel önizlemedir.
+
+## 6 Aralık — arka plan küçük önizlemeleri
+
+Launcher'ın ortak arka plan dizininde 67 MP4 var, `thumbs` yok. Önceki API
+yalnız ortak dizinde JPG aradığı için pakette bulunan 48 küçük görseli
+kullanmıyordu. Seçici de `thumb` boş olduğunda MP4 adresini `img.src` yapıyor,
+dolayısıyla resim gösteremiyordu. API artık aynı adlı paket JPG'sini de kullanır;
+JPG bulunmazsa veya çözülemezse seçici `muted`, `playsInline`, `preload=auto`
+bir video ile ilk kareyi yükler. Hover veya otomatik ses/oynatma gerekmez.
+
+67 kayıtlı gerçek katalog ayrı bir yerleşim hatasını da gösterdi: grid satırları
+sıkışıyor, küçük resimler üst üste binip önceki kartların tıklamasını engelliyordu.
+`grid-auto-rows: max-content` ve `align-content: start` satır boyutunu korur.
+Resim ve video aynı mevcut 16:9 kartı kullanır. Profil/süre ve hediye/bar
+kaynakları, hediye makbuzları, puan, zamanlama ve Teke Tek değiştirilmedi.
+
+Yeni regresyon: `node --test tests/background-previews.browser.test.mjs`.
+Gerçek oyun sunucusu ve headless Chrome, geçici 67 videolu bir katalogla paket
+JPG'sini, bozuk JPG'nin video yedeğini, postersiz ilk kareyi, tıklama/örtüşme
+olmadığını ve iki widget'ın bağımsız kaldığını doğrular. Test gerçek LIVE açmaz.
+
+`outputs/tiktok-vs-split-preview-7.0.5` ürün dosyaları bu kaynakla eşitlendi.
+Gerçek yerel ortak kütüphanede 67 kart + Boş, 48 paket JPG'si ve 19 çözülen
+sessiz/duraklatılmış video ilk karesi hover öncesinde doğrulandı. Seçilen video
+profil iframe'inde oynadı; bar iframe'inde arka plan gizli kaldı, pageerror yok.
+Kanıtlar yerel önizlemenin `tests/artifacts/` dizinindeki
+`background-library-browser.json`, `background-picker-before-hover.png` ve
+`background-selected-split-previews.png` dosyalarındadır.
+
+Bu bir kaynak/yerel önizleme yamasıdır; sürüm, arşiv, paket manifesti, sunucu
+kataloğu veya Launcher değiştirilmedi ve yayın yapılmadı. Sonraki oyun paketi
+güncellemesinde üç ürün dosyası (`server.js`, `public/script.js`, `public/style.css`)
+birlikte alınmalıdır; yeni Launcher sürümü gerektirmez.
+
+Ek kapsam kontrolü: aynı regresyon gerçek sunucudaki iki gömülü iframe'i ve
+`/widget-split.html?view=profiles` / `?view=bar` doğrudan adreslerini açar.
+Yerel logo fixture'ları çözülür, iki profil arasında saat görünür; barın iki
+hediye resmi, adetleri ve çizgisi görünür. Seçili profil yokken profil alanının
+boş kalması mevcut sözleşmedir; yayın kaynağına sahte kişi eklenmedi.
+Launcher 8.0.7'nin mevcut `vs-split-native.test.cjs` (4 test) ve
+`vs-split-native.browser.cjs` (3 test) kontrolleri de geçti. Gerçek host'un
+yerel ve relay biçimli URL'leri, tema/arka plan, ayrı bar ve 1024 px portre
+koruması çalıştı. Bu yerel fixture sonucudur; üretim Render uç noktası veya
+gerçek TikTok bağlantısı sonucu değildir. Launcher ürün kaynağı değiştirilmedi.

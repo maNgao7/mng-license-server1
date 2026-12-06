@@ -795,9 +795,23 @@ function arkaPlanPaneliCiz() {
         const kutu = document.createElement("div");
         kutu.className = "bg-picker-item";
         const img = document.createElement("img");
-        img.src = v.thumb || v.dosya;
-        img.loading = "lazy";
-        kutu.appendChild(img);
+        const videoOnizlemesi = function () {
+            // MP4 is not an image. Decode a muted initial frame when no poster
+            // exists (or the poster fails), without hover or autoplay audio.
+            const video = document.createElement("video");
+            video.muted = true;
+            video.playsInline = true;
+            video.preload = "auto";
+            video.src = v.dosya;
+            if (img.parentNode === kutu) kutu.replaceChild(video, img);
+            else kutu.appendChild(video);
+        };
+        if (v.thumb) {
+            img.src = v.thumb;
+            img.loading = "lazy";
+            img.onerror = videoOnizlemesi;
+            kutu.appendChild(img);
+        } else videoOnizlemesi();
         kutu.onclick = function () { arkaPlanSec(v.dosya); };
         grid.appendChild(kutu);
     });
