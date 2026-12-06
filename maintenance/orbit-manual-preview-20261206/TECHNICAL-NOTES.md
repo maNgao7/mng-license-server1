@@ -1,0 +1,66 @@
+# MNG Orbit manual preview — 6 December 2026
+
+Source baseline: staged mng-orbit7.0.4, existing shared LIVE client/server adapter,
+backgrounds, collision and frontend. Original staged package stays read-only.
+The user authorized a preview of manual growth and five progressive saw rims.
+No TikTok moderation/compliance guarantee is made by changing these mechanics.
+
+New contract: chat katıl/katil variants, follow and configured like threshold
+join a 300-mass profile. Gifts are display-only on one dedicated gift endpoint;
+no gift event, donor identity or gift configuration enters simulation growth.
+Hold left mouse on a profile for +50 mass balls; G is disabled. H gives5x speed
+for15 seconds. P explicitly starts combat; Delete preserves moderation. New
+rounds wait for P. No viewer count or test automatically begins combat.
+
+The game view owns simulation. Gift/ranking/winners views only read snapshots;
+opening extra views cannot consume another LIVE event or change world state.
+Background choice, sounds, camera, collision and native existing ranking format
+remain. Old localStorage gift configuration is retained but not used for growth.
+Gift selection has separate versioned settings, immutable counters and receipts.
+
+Final 6 December direction: every entrant starts at 300 mass / 100 health /
+10 attack. Maximum health = round(mass / 3), attack = round(mass / 30).
+Growing increases max health and current health by the same amount, preserving
+existing damage. Contacts exchange damage every 650 ms; no automatic splitting,
+mass loss or absorption. Similar opponents approach; weaker profiles flee nearby
+strong threats. Contact sparks are capped at 32 and expire after 450 ms.
+
+Left hold gives one immediate +50 ball, then one every 100 ms while the pointer
+is over a profile. Moving onto another profile redirects the stream and restarts
+the lower-center counter. Empty space, release, blur, hidden page or opening a
+menu stops feeding. G has no binding. H gives the selected profile 5x movement
+for 15 seconds. Right-button pan and mouse-wheel zoom are preserved.
+
+Rim clock advances at .22 staging / 2.6 battle speed. All rims and impact sparks
+draw before all faces, so a neighboring rim cannot paint over a portrait.
+Five tiers start at 300/500/1000/2500/5000. Metal stays inside 1.55r; effects are
+clipped to 2.35r. Crowds use fixed bounded low detail and off-screen culling.
+
+B is the shared in-game three-tab menu. Participation preferences are saved
+under mng_orbit_participation_v1. Defaults: every 100 new likes from that viewer
+gives +50 mass to their existing profile. The first threshold creates a 300-mass
+entry; excess thresholds and remainders survive. Eliminated viewers cannot
+rejoin that round. Follow/chat do not repeat growth. Gift events never enter
+this logic. Legacy coin-era reward values are retained but not reused here.
+
+The default gift monitor has one Gül/5655/1-coin slot. Public gift data has only
+gift metadata, counts and opaque receipt IDs: no donor, profile, game target,
+mass or speed. Binding/counting survives restart without replaying gifts.
+The gift widget is a separate SSE reader. Ranking, largest and winners widgets
+are read-only WebSocket views. A second game window cannot control simulation.
+WIN celebration uses abstract sparks, with no gift icons surrounding a winner.
+
+Custom-mass tests create explicit local MNG fixtures without changing saved
+rules or starting battle. Preview can be reopened with Start-Orbit-Preview.ps1;
+port 3037, local data LOCALAPPDATA/TikMnG/OrbitPreview/manual-v1. The public
+game catalog and currently installed MNG Orbit package are not replaced by this
+preview. A production package must replace the junction dependencies with files.
+
+Assets/node_modules junctions are approved read-only local preview dependencies.
+No dependency/library upgrade or Steam file is involved. Final portable package
+must copy resolved public assets as regular files and exclude node_modules links,
+private user data, QA hooks/results and the real LIVE session/token.
+
+Current preview and test evidence: outputs/orbit-manual-20261206.
+Local QA uses explicit ORBIT_QA=1 and a random loopback-only QA token.
+It is not a real TikTok gift/chat delivery test. No real account is connected.

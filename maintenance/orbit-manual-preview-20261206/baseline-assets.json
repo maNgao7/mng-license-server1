@@ -1,0 +1,51 @@
+{
+  "baseline": "mng-orbit-7.0.4",
+  "source": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/mng-orbit-7.0.4.zip",
+  "files": [
+    {
+      "file": "audio/growth.mp3",
+      "bytes": 33164,
+      "sha256": "e67babcf430e3c6555fe16136c7ebdcc88a08a6dbefd4d03ed5d29d1e49bcfbc"
+    },
+    {
+      "file": "audio/swallow.mp3",
+      "bytes": 7148,
+      "sha256": "0f67ff08cc3cbb10c9c453c6f0e957d810b5c92b6c2eb4942e592d754b090d46"
+    },
+    {
+      "file": "audio/swallow2.mp3",
+      "bytes": 5228,
+      "sha256": "3c209bded4daec1e81660b29308f262afa72e71175e37b9dff6a8d4c0735faac"
+    },
+    {
+      "file": "audio/winner.mp3",
+      "bytes": 193347,
+      "sha256": "77f5d0b552be2306809f5f3d9f74f8f4937fd5b54e3661000d2802988c27dfa2"
+    },
+    {
+      "file": "backgrounds/orbit-1.mp4",
+      "bytes": 19331722,
+      "sha256": "41faf9622955feb68f144df353abaff11be1d9f8b36c5351a6bff62bfca23840"
+    },
+    {
+      "file": "backgrounds/orbit-2.mp4",
+      "bytes": 152895945,
+      "sha256": "9512506c74d2b267f146d9d1825668ae580b749120a458ebc6adbff6d9e89a49"
+    },
+    {
+      "file": "backgrounds/orbit-3.mp4",
+      "bytes": 112409013,
+      "sha256": "b2d92f0b3f7ebfe1590ed80efb9729a1bc18c30e544ccc66d5b364b5970c8b21"
+    },
+    {
+      "file": "backgrounds/orbit-4.mp4",
+      "bytes": 126303711,
+      "sha256": "939955d30e1497d4b69b9f67c89e2d9dfce81defc290a3ae888829d0ace454b5"
+    },
+    {
+      "file": "orbit-gift-guide.png",
+      "bytes": 1209402,
+      "sha256": "b38ca2be2b3d0e8eaf4004be49c5ba247040223606664353f3a19282954d0a7a"
+    }
+  ]
+}

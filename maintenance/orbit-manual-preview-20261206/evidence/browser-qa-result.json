@@ -1,0 +1,27 @@
+{
+  "scope": "Local synthetic browser only; no real LIVE connection; headless timing is not a hardware FPS guarantee",
+  "checks": [
+    "entry300",
+    "leftclick+50",
+    "heldmousecadence",
+    "Gdisabled",
+    "rightdrag camera",
+    "H5x",
+    "Pmanualstart",
+    "Bmenu3tabs",
+    "inputguard",
+    "savedLikeThresholdAndReward",
+    "repeatedLikeGrowthAndDedup",
+    "giftdedupdisplayonly",
+    "customMass5000",
+    "rankingAndLargestWidgets",
+    "newroundempty",
+    "100BattleProfilesWideView",
+    "settingsReopen"
+  ],
+  "frames": {
+    "median": 15.699999999999818,
+    "p95": 21.899999999999636
+  },
+  "pageErrors": []
+}
