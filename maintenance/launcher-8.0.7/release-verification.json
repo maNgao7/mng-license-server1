@@ -1,0 +1,85 @@
+{
+  "launcherVersion": "8.0.7",
+  "status": "built-and-verified-local",
+  "published": false,
+  "uploaded": false,
+  "installed": false,
+  "uiAcceptance": "owned by main; not run by packaging sidecar",
+  "fullGate": {
+    "exitCode": 0,
+    "tests": 605,
+    "passed": 604,
+    "failed": 0,
+    "skipped": 1,
+    "skipReason": "Optional extracted Carrot release package not configured"
+  },
+  "buildExitCode": 0,
+  "packageVerificationExitCode": 0,
+  "asar": {
+    "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\win-unpacked\\resources\\app.asar",
+    "bytes": 24449239,
+    "sha256": "8b41effdb33f01fb27296ef429a5444bd54d0a9b60707fa0db77c74716cc08ab",
+    "announcementModule": {
+      "file": "lib/game-announcements.cjs",
+      "sha256": "60b50b7c1551a4b0a23da124b51e902270e942add1881db52570f2d2bc603da8"
+    },
+    "sourceBytesMatch": true,
+    "bundledBehavior": "one latest game; dismissed backlog cannot replay"
+  },
+  "executables": [
+    {
+      "file": "TikMnG-Setup-8.0.7.exe",
+      "fileVersion": "8.0.7",
+      "productVersion": "8.0.7",
+      "bytes": 308601804
+    },
+    {
+      "file": "TikMnG-8.0.7-Portable.exe",
+      "fileVersion": "8.0.7",
+      "productVersion": "8.0.7",
+      "bytes": 308423244
+    },
+    {
+      "file": "win-unpacked/TikMnG.exe",
+      "fileVersion": "8.0.7",
+      "productVersion": "8.0.7.0",
+      "bytes": 180831232
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "TikMnG-Setup-8.0.7.exe",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\TikMnG-Setup-8.0.7.exe",
+      "bytes": 308601804,
+      "sha256": "e1f926a982514e2c0ecc861a35e188b491e861e5cf7f3ed737aeb3a4c172e25c"
+    },
+    {
+      "file": "TikMnG-8.0.7-Portable.exe",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\TikMnG-8.0.7-Portable.exe",
+      "bytes": 308423244,
+      "sha256": "70168f586dd3bff1e9c8b78ff69a13e5267a69991f06a254105a02a018711caa"
+    },
+    {
+      "file": "TikMnG-Setup-8.0.7.exe.blockmap",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\TikMnG-Setup-8.0.7.exe.blockmap",
+      "bytes": 318927,
+      "sha256": "504504159d9df52d27b24332d65a2d8558133d5cf548a7a6750ae442fb398e78"
+    },
+    {
+      "file": "latest.yml",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\latest.yml",
+      "bytes": 496,
+      "sha256": "fa5852074d3cd8dbd4cd7117e33c110c2bb1c761a13ba67c7ce551f1ea095fa5"
+    }
+  ],
+  "dependencies": {
+    "runtime": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\launcher-update-7.0.41\\launcher\\node_modules",
+    "builder": "24.13.3",
+    "electron": "31.7.7",
+    "dependencyUpgrades": false
+  },
+  "rootMetadataChanged": false,
+  "catalogsChanged": false,
+  "source806SafeToRestore": true,
+  "verifiedAt": "2026-12-06T10:49:28.800Z"
+}

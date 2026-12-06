@@ -1,0 +1,906 @@
+✔ the same live owner survives re-selection, case changes and inactive list removal (0.5048ms)
+✔ real account IPC handlers preserve an in-flight connection when saving or selecting the same account (2.0628ms)
+✔ real account IPC changes close each old owner once and update the channel (1.8509ms)
+✔ deleting an inactive account does not stop the current owner; deleting the active one does (1.9685ms)
+✔ packaged owner dispatch verifies staged bridge bytes and never creates the normal launcher (11.4762ms)
+✔ carrot manifest separates runtime from Steam and rejects missing, duplicate, private and unsafe entries (90.0324ms)
+✔ carrot Steam discovery follows libraryfolders, validates app/state, and rejects traversing install names (33.4865ms)
+✔ carrot refuses an unverified proof, mismatched native pins/build and overlapping Steam destination before staging (28.624ms)
+✔ Steam build 27155743 refuses prior-build proof before staging and accepts matching synthetic new-build proof (144.4443ms)
+✔ carrot installs from Steam, reuses verified copies, repairs changes and updates only its indexed runtime (309.469ms)
+✔ real game library installs and updates only the Carrot ZIP while preserving another game and Carrot work (2405.837ms)
+✔ carrot rejects altered support and original files despite unchanged lengths and restored mtimes (271.8566ms)
+✔ carrot cancellation leaves incomplete staging recoverable and refuses redirecting package roots (158.6925ms)
+✔ carrot launch uses trusted Electron/dependencies, selected account and one shared owner then releases resources (134.3036ms)
+✔ carrot reuses an exact supported game and refuses unreadable process identity without spawning or staging (142.1789ms)
+✔ carrot refuses concurrent launches and readiness failure cleans the shared server and lock (140.6207ms)
+✔ carrot readiness requires fresh native state, bridge heartbeat and exactly one matching Game.exe (142.8722ms)
+﹣ configured extracted Carrot release package has a complete runtime-only inventory and matching hashes (0.0767ms) # Main must configure TIKMNG_CARROT_TEST_PACKAGE after building the mod ZIP
+✔ Carrot detail resolves its own PNG, native instructions and official demo without any legacy card (6.7818ms)
+✔ Carrot catalogs cannot downgrade the bundled hotfix; current/newer remote packages and other game precedence remain supported (33.6562ms)
+✔ Carrot detail blocks play for missing Steam or unverified native compatibility and blocks unpublished download (2.8594ms)
+✔ central speech uses licensed POST requests and exact speaker IDs without exposing credentials (13.0557ms)
+✔ central failures never leak server details or silently fall back to a different speaker (1.2625ms)
+✔ license change invalidates central catalog cache; absent license makes no request (0.3395ms)
+✔ entry source polls while hidden and acknowledges only after a presented frame (3.1698ms)
+✔ unresolved play promise retains startup watchdog and advances the next queued video (2.9357ms)
+✔ rejected audible autoplay is reported, not marked played or retried forever (2.0277ms)
+✔ transient loading failures have bounded retries and do not consume a playback receipt (2.612ms)
+✔ scope is explicit, legacy usernames remain required, and any-sender gifts cannot be limited (0.8429ms)
+✔ entry and comment rules normalize all senders and aliases without crossing triggers (5.1933ms)
+✔ selected gift accepts every completed event, including nested and unnamed senders, while pending and playing (2.3733ms)
+✔ more than one poll page survives individual acknowledgements and eventually drains in order (77.3365ms)
+✔ receipts, queues and rules survive restart and reconnect; a verified new room resets receipts (1.668ms)
+✔ channel, game, item and preview scopes cannot consume another delivery (2.0558ms)
+✔ failures and late acknowledgements change only their delivery and retain playback errors (1.583ms)
+✔ person once/cooldown behavior remains independent when an event also matches any sender (2.2654ms)
+✔ legacy persisted v1/v2 rules migrate to person without losing media, settings or verified receipts (1.2076ms)
+✔ overflow is explicit and bounded, does not consume an ID, and preserves all accepted events (294.4522ms)
+✔ accepted any-sender gifts stay pending beyond five minutes and survive a late source or restart (1.6423ms)
+✔ gift IDs stay idempotent for the verified room beyond the recent receipt history cap (11.3446ms)
+✔ legacy pending deliveries remain deduplicated even without a retained recent receipt (1.1871ms)
+✔ legacy person deliveries retain their existing pending expiry (0.9175ms)
+✔ disabled rules, manual/test delivery and failed saves retain their existing boundaries (2.8709ms)
+✔ the actual overlay drains distinct gifts for one video across poll pages without repeats or queue loss (439.4878ms)
+✔ editor keeps person rules editable and submits an unrestricted any-sender gift without a username (3.0222ms)
+✔ editor restores person validation and repeat controls when scope or trigger changes (1.2044ms)
+✔ editor saves any-sender entry and comment rules with their own repeat settings (10.0308ms)
+✔ scope updates redraw list identity and use it in previews and removal prompts (1.1198ms)
+✔ manual live play stays out of previews and does not consume entry cooldown (5.3238ms)
+✔ disabled and removed manual videos cannot play; failures leave automatic eligibility intact (1.4217ms)
+✔ exact usernames, trigger filters, independent videos and once-per-live rules (2.843ms)
+✔ Entry rules repeat after the configured ten minutes, not before, including after restart (1.6712ms)
+✔ reconnect/restart retain receipts; a new room resets each viewer, tests do not consume receipts (1.6795ms)
+✔ any interaction excludes join, repeat rules dedupe final receipts, and account settings stay separate (2.2818ms)
+✔ entry waits for a real player acknowledgement, survives a late source and restart (1.5548ms)
+✔ failed video does not consume first entry, and next entry retries with a new delivery (1.0211ms)
+✔ legacy unconfirmed play markers are migrated without losing user videos (0.8997ms)
+✔ one receiver failure cannot override another receiver successful playback (0.9436ms)
+✔ delayed old-room events cannot roll back a verified session (1.0744ms)
+✔ invalid inputs and failing saves do not corrupt existing rules or media (1.048ms)
+✔ file uploads, replacement and removal preserve stable video IDs and owned assets (7.5737ms)
+✔ dedicated authenticated poll and file routes carry only entry events, with byte ranges (52.8449ms)
+✔ Ring demo opens its Steam store page once, without launching/installing the game (0.812ms)
+✔ missing Steam registration goes straight to the official HTTPS page (0.1284ms)
+✔ failed Steam opening falls back to HTTPS once (0.1049ms)
+✔ failed protocol detection still opens the HTTPS page (0.574ms)
+✔ other game store pages also open their own matching Steam app, including slugs (0.2068ms)
+✔ videos, ordinary HTTPS links and lookalike domains remain browser links (0.249ms)
+✔ untrusted direct protocols and credential-bearing URLs remain rejected (0.4821ms)
+✔ browser failures surface to the existing launcher error notice (0.2581ms)
+✔ Fetih is published with no local administrator archive or Steam prerequisite (3.0581ms)
+✔ Fetih original gift PNG remains byte-verified and available before installing the game (3.1375ms)
+▶ all root WebSocket contracts deliver exactly one connect message and close their own socket
+  ✔ vs (17.0934ms)
+  ✔ puanlama (3.3341ms)
+  ✔ orbit (1.9539ms)
+  ✔ crowd-control (1.7479ms)
+  ✔ crowdControl (1.8471ms)
+  ✔ battle-game (1.6785ms)
+  ✔ duck-hunt (1.5871ms)
+  ✔ penalty-kick (2.0695ms)
+✔ all root WebSocket contracts deliver exactly one connect message and close their own socket (32.2104ms)
+✔ HTTP handoff waits for the endpoint acknowledgement (3.3314ms)
+✔ frog fetches its token and sends the exact connect header and payload (2.3441ms)
+✔ parent abort after a flushed HTTP request rejects and closes the outstanding transport (1.7897ms)
+✔ pony authenticates first on /live with a local Origin, then sends connect (2.4162ms)
+▶ Frog rejects HTTP errors, negative acknowledgements and unrelated successful responses
+  ✔ 403 Forbidden (1.8834ms)
+  ✔ 500 {"ok":true} (1.8997ms)
+  ✔ 200 {"ok":false} (2.2781ms)
+  ✔ 200 {"status":"error"} (1.7078ms)
+  ✔ 200 {"unrelated":true} (1.7737ms)
+  ✔ 200 <html>game page</html> (1.79ms)
+  ✔ 204  (1.7037ms)
+✔ Frog rejects HTTP errors, negative acknowledgements and unrelated successful responses (13.5037ms)
+✔ Orbit ignores the bootstrap status and accepts only a fresh acknowledgement for the requested account (162.7361ms)
+✔ Puanlama accepts the structured response only for the requested account (202.4472ms)
+✔ WebSocket rejection in the same response batch wins over a connecting status (1.8065ms)
+▶ all native bridges use the supplied dynamic port and safe session IDs
+  ✔ snow-war (1.6742ms)
+  ✔ battle-royale (1.401ms)
+  ✔ zombie-war (1.4655ms)
+  ✔ minecraft-snake-arena (1.1982ms)
+✔ all native bridges use the supplied dynamic port and safe session IDs (6.1049ms)
+✔ native accepts a caller session ID and rejects unsafe values (1.464ms)
+✔ empty account is a no-op; unsupported games and invalid names fail without transport (0.1314ms)
+✔ remote, credentialed, redirected and unsupported protocol URLs are rejected (2.2963ms)
+✔ invalid session JSON and tokens do not proceed to connect or leak response data (4.6285ms)
+✔ abort works before transport and during HTTP and WebSocket handshakes (61.3445ms)
+✔ session and WebSocket transport handshakes have a five second deadline (5016.0022ms)
+▶ web window waits for both load and drawable events in either order
+  ✔ load (3.3494ms)
+  ✔ drawable (0.3182ms)
+✔ web window waits for both load and drawable events in either order (4.1662ms)
+✔ web readiness also awaits navigation completion (0.3454ms)
+✔ native closed event can destroy the BrowserWindow getter before session cleanup (0.4201ms)
+▶ web navigation rejection and readiness timeout destroy windows and owned children
+  ✔ rejection (0.3425ms)
+  ✔ timeout (15.8951ms)
+✔ web navigation rejection and readiness timeout destroy windows and owned children (16.4524ms)
+✔ subframe load failure is ignored; main-frame failure supplies a useful result (0.2116ms)
+✔ closing a starting window cancels pending readiness and stops only owned children once (0.238ms)
+✔ renderer crash after readiness tears down the session (0.2152ms)
+▶ all native ready markers work across output chunk boundaries
+  ✔ MNG_GAME_READY (0.3311ms)
+  ✔ MNG_WORLD_LOADED (0.0854ms)
+  ✔ MNG_STARTUP_WORLD_SECONDS=12 (0.1069ms)
+  ✔ MNG_SNOW_ARENA_READY (0.0785ms)
+  ✔ MNG_BATTLE_ARENA_READY (0.0682ms)
+✔ all native ready markers work across output chunk boundaries (0.9176ms)
+✔ native readiness emitted before the wait is retained for the owned child (0.0887ms)
+▶ native missing marker, spawn error without exit, and premature clean exit all fail and clean up
+  ✔ timeout (29.6171ms)
+  ✔ error (0.148ms)
+  ✔ exit (0.1119ms)
+✔ native missing marker, spawn error without exit, and premature clean exit all fail and clean up (30.0604ms)
+✔ a hung preparation stage is bounded, cleans up, and reports real phases without percentages (15.3392ms)
+✔ cleanup failure is surfaced and repeated close cannot kill twice (0.2591ms)
+✔ a failing disposer cannot prevent child termination or leave close pending (0.1054ms)
+✔ Windows tree termination targets only a live owned PID with bounded arguments (0.1825ms)
+✔ HTTP readiness timeout aborts its outstanding request without using a real service (30.8364ms)
+✔ the launch request uses the explicit, connected or saved account in that order (37.3082ms)
+✔ a compatible game opens immediately when an optional package update is available (1.2838ms)
+✔ urgent game correction completes before a server is spawned; failures do not launch stale code (2.0334ms)
+▶ every web game uses the hidden readiness flow and window close releases its services
+  ✔ vs (1.7893ms)
+  ✔ puanlama (0.9921ms)
+  ✔ orbit (1.1353ms)
+  ✔ duck-hunt (0.9261ms)
+  ✔ pony-life (0.9197ms)
+  ✔ frog-river (1.4093ms)
+✔ every web game uses the hidden readiness flow and window close releases its services (7.5541ms)
+✔ retired Crowd Control aliases never spawn a game or close another game (3.0926ms)
+▶ account handoff reaches non-query games and native bridge without changing game options
+  ✔ duck-hunt (0.957ms)
+  ✔ frog-river (0.8399ms)
+  ✔ pony-life (0.9321ms)
+  ✔ snow-war (2.3053ms)
+  ✔ battle-royale (1.0714ms)
+  ✔ zombie-war (1.5956ms)
+✔ account handoff reaches non-query games and native bridge without changing game options (8.0443ms)
+✔ account transport failure warns without pretending LIVE or blocking offline game entry (1.1433ms)
+▶ updated stable and preview Minecraft clients own their native LIVE session without a competing launcher connect
+  ✔ snow-war/false (1.4072ms)
+  ✔ battle-royale/false (3.3685ms)
+  ✔ snow-war/true (1.1125ms)
+  ✔ battle-royale/true (0.9671ms)
+✔ updated stable and preview Minecraft clients own their native LIVE session without a competing launcher connect (7.1861ms)
+✔ native missing bridge metadata never guesses a port or contacts another game (0.9692ms)
+✔ switching games waits for owned child termination and late old events cannot clear the new game (1.2909ms)
+✔ orbit configuration and TikTok user survive the new readiness flow; duplicate launch reuses the ready session (1.4581ms)
+▶ native launch waits for marker, uses no separate spinner, and spawn error without exit resets active state
+  ✔ snow-war (1.2995ms)
+  ✔ battle-royale (1.1547ms)
+  ✔ zombie-war (1.0199ms)
+✔ native launch waits for marker, uses no separate spinner, and spawn error without exit resets active state (3.6947ms)
+✔ switching away from native games terminates their owned wrapper before starting the web service (1.3687ms)
+✔ preview refuses occupied ports without spawning or stopping a stable process (0.9307ms)
+✔ failed cleanup prevents a replacement game from spawning (1.0653ms)
+✔ external Steam launch rejection cleans up the owned bridge and returns the actual failure (1.9536ms)
+▶ missing and expired licenses still block all process creation
+  ✔ {"lisans_kod":""} (0.7594ms)
+  ✔ {"is_unlimited":false,"lisans_bitis":1} (0.9072ms)
+✔ missing and expired licenses still block all process creation (1.8004ms)
+✔ before-quit waits for cleanup and launcher closure also stops native games (1.8402ms)
+✔ game retries share the current owner and respect manual disconnect and account selection (0.894ms)
+✔ child consumes the owner once, raw payloads survive and child disconnect keeps the owner (42.3564ms)
+✔ game reports a changed owner and cannot keep stale room data (3.8834ms)
+✔ wrong bearer and unavailable LIVE are explicit failures (3.9587ms)
+✔ remote addresses and embedded credentials are rejected (0.1799ms)
+✔ complete real-sized SDK profiles flow across socket backpressure without disconnecting (4.4201ms)
+✔ repeated real disconnect and reconnect releases every old stream slot (94.709ms)
+✔ manifest accounts for every catalog game without conflating package aliases (55.5022ms)
+✔ all ready guides are bundled, byte-verified PNGs usable without installed games or a server (37.8395ms)
+✔ latest user-supplied Zombie War and PUBG guides cannot be swapped (13.2699ms)
+✔ unknown IDs, URLs, traversal and object coercion cannot select a source file (3.3072ms)
+✔ save helper exports identical bytes and preserves existing files unless overwrite is explicit (28.0677ms)
+✔ save refuses relative paths, wrong extensions, and any bundled-asset destination (9.8561ms)
+✔ missing or corrupt bundled content fails before writing a destination (3.3264ms)
+✔ source/destination links and junctions are rejected (3.1344ms)
+▶ canonical and legacy document routes select native VS and Puanlama views
+  ✔ vs/vs: /widget-overlay.html (3.1205ms)
+  ✔ vs/vs: /widget/overlay (1.3235ms)
+  ✔ vs/vs: /widget/overlay.html (1.2155ms)
+  ✔ vs/winners: /widget-overlay.html (1.1485ms)
+  ✔ vs/winners: /widget/overlay (0.8686ms)
+  ✔ vs/winners: /widget/overlay.html (0.8328ms)
+  ✔ puanlama/profile: /widget-overlay.html (1.1887ms)
+  ✔ puanlama/profile: /widget/overlay (1.3032ms)
+  ✔ puanlama/profile: /widget/overlay.html (1.3007ms)
+  ✔ puanlama/leaderboard: /widget-overlay.html (1.0893ms)
+  ✔ puanlama/leaderboard: /widget/overlay (0.9015ms)
+  ✔ puanlama/leaderboard: /widget/overlay.html (0.7095ms)
+✔ canonical and legacy document routes select native VS and Puanlama views (15.9329ms)
+✔ VS native state retains scores, result and round winners while projecting portrait URLs (3.0616ms)
+✔ Puanlama native state retains selected profile, countdown, votes and saved results (1.1544ms)
+✔ portrait boundary accepts the game image endpoint and CDN, rejecting unrelated endpoints (10.3898ms)
+✔ a downloaded portrait remains available during a transient upstream failure (0.9421ms)
+✔ simultaneous requests for one portrait share its download (1.0736ms)
+✔ restarted game revokes old portrait URLs until fresh state registers them (1.0442ms)
+✔ portrait download completing after a game restart cannot publish stale bytes (0.9225ms)
+✔ VS and Puanlama widgets share the actual running runtime without opening another game (0.691ms)
+✔ unrelated games and obsolete child processes cannot expose a widget target (0.0824ms)
+✔ Racon pool persists through new lives, reconnects and service restarts (10.0375ms)
+✔ manual X increase, decrease and removal persist; later gifts continue from edited counts (9.0843ms)
+✔ gifts received while pool editor is open are not overwritten by manual edits (4.1801ms)
+✔ old editor cannot restore a reset or concurrently edited pool (5.7942ms)
+✔ pool reset and gift changes are explicit and isolated by publisher (4.8639ms)
+✔ duplicate receipts stay deduplicated across live changes and restarts (1.5014ms)
+✔ invalid pool edits never partially mutate stored counts (11.5349ms)
+✔ updating one game preserves another game and survives a launcher restart (155.7098ms)
+✔ download export resumes an interrupted response with Range and If-Range (47.1577ms)
+✔ unknown-size streaming progress stays indeterminate, including completion (14.4163ms)
+✔ wrong hashes and byte counts never replace an existing destination (17.6513ms)
+✔ abort retains partial data; a later call safely resumes it (1010.2256ms)
+✔ a server ignoring Range restarts instead of appending different bytes (11.1898ms)
+✔ timeouts, retryable HTTP failures, redirects, and permanent failures are bounded (92.4253ms)
+✔ malformed Content-Range is discarded and retried from byte zero (24.6773ms)
+✔ old external installs remain playable and report update availability synchronously (4.5401ms)
+✔ atomic install honors configured root, preserves settings, and retains the legacy tree (58.3941ms)
+▶ all current game families preserve their mutable data
+  ✔ battle-royale (48.0849ms)
+  ✔ snow-war (46.8129ms)
+  ✔ zombie-war (47.4213ms)
+  ✔ vs (43.4755ms)
+  ✔ puanlama (42.7886ms)
+  ✔ pony-life (43.0134ms)
+  ✔ frog-river (42.9714ms)
+  ✔ tightrope-balance (42.9706ms)
+  ✔ gelene-gecene (41.6543ms)
+  ✔ orbit (43.6799ms)
+  ✔ crowd-control (39.8651ms)
+  ✔ battle-game (42.381ms)
+  ✔ duck-hunt (40.634ms)
+  ✔ penalty-kick (42.4402ms)
+✔ all current game families preserve their mutable data (609.3387ms)
+✔ same-package aliases deduplicate installs and share their pointer (96.2993ms)
+✔ validation and activation failures keep the previous pointer and playable version (124.6856ms)
+✔ abort at activation keeps the previous pointer unchanged (36.2046ms)
+✔ running games block install/remove and activation rechecks running state (30.2582ms)
+✔ remove deactivates aliases, retains all versions and legacy saves, and allows reinstall (73.5454ms)
+✔ manifest patches hash real files, copy rather than hardlink, and fetch only changed files (49.33ms)
+✔ manifest missing URLs/hash metadata fail without unsafe archive fallback (21.3236ms)
+✔ repair reuses a verified archive and downloads a replacement if the cache changed (98.975ms)
+▶ ZIP traversal, device paths, links, duplicates and case conflicts fail before extraction
+  ✔ 0 (19.3682ms)
+  ✔ 1 (17.6219ms)
+  ✔ 2 (18.7965ms)
+  ✔ 3 (17.687ms)
+  ✔ 4 (18.1339ms)
+  ✔ 5 (17.6132ms)
+  ✔ 6 (18.3062ms)
+  ✔ 7 (17.8451ms)
+  ✔ 8 (17.4876ms)
+  ✔ 9 (18.4724ms)
+  ✔ 10 (18.9949ms)
+✔ ZIP traversal, device paths, links, duplicates and case conflicts fail before extraction (201.1495ms)
+✔ unsafe identifiers, preserve paths, manifests and activation pointers are rejected (10.7824ms)
+✔ junctions in roots, legacy trees, preserved data and download destinations are rejected (6.4521ms)
+✔ legacy DLL installs outside root are recognized without requiring the latest version (4.1838ms)
+✔ availability cache refreshes on install errors and never marks newer installed versions outdated (15.2561ms)
+✔ disk checks reject impossible reservations before transfer (3.1486ms)
+✔ state reflects a synchronous cached catalog and tolerates offline metadata readers (6.7486ms)
+✔ changing the root preserves settings from the owner's previous-path resolver (76.1644ms)
+✔ install and remove cannot overlap through aliases (10.1372ms)
+✔ manifest path conflicts are rejected regardless of file order (20.5731ms)
+✔ shared-package aliases use one catalog reader and expose consistent availability (4.0101ms)
+✔ fresh installation with all config files missing uses the trusted production HTTPS origin (1.0556ms)
+✔ explicit environment URL precedes every file and retains local test overrides (0.6821ms)
+✔ file precedence stays resources, bundled app, working directory, then user data (0.3702ms)
+✔ Windows BOM, whitespace and trailing slashes normalize in environment and file values (0.1689ms)
+✔ malformed configuration never invents a localhost fallback (1.3178ms)
+✔ credential-bearing URLs are discarded for both environment and files (0.2435ms)
+✔ invalid high-priority values and unreadable files preserve the next valid source (0.1371ms)
+✔ external repair file is reread without restarting or caching an old address (0.0992ms)
+✔ non-Electron callers can omit resources and user-data directories (0.112ms)
+✔ release source supplies the production config and includes config plus resolver in packaging (1.7017ms)
+▶ wrapped transport, HTTP, offline and timeout errors preserve precise evidence
+  ✔ DNS cause (2.2346ms)
+  ✔ TLS cause (0.1639ms)
+  ✔ HTTP 429 beats signing class (0.1059ms)
+  ✔ HTTP 403 (0.0894ms)
+  ✔ typed offline with Error.name (0.0647ms)
+  ✔ SDK offline wording (0.0665ms)
+  ✔ typed SDK timeout (0.0523ms)
+  ✔ timeout code (0.06ms)
+  ✔ network code (0.0931ms)
+✔ wrapped transport, HTTP, offline and timeout errors preserve precise evidence (3.6873ms)
+▶ flattened SDK messages and legacy messages parse only known codes/status forms
+  ✔ 0 (0.551ms)
+  ✔ 1 (0.0963ms)
+  ✔ 2 (0.0949ms)
+  ✔ 3 (0.0901ms)
+  ✔ 4 (0.0784ms)
+  ✔ 5 (0.2034ms)
+  ✔ 6 (0.0497ms)
+  ✔ 7 (0.0388ms)
+  ✔ 8 (0.0419ms)
+  ✔ 9 (0.0331ms)
+  ✔ 10 (0.0435ms)
+✔ flattened SDK messages and legacy messages parse only known codes/status forms (1.8366ms)
+✔ every supported SDK alternative container is traversed (0.3417ms)
+✔ composite alternatives do not turn one failed fallback into root auth or offline (0.4833ms)
+✔ stages use exact route IDs, typed errors, or allowlisted explicit stages (0.2528ms)
+✔ missing discovery data, generic signature and offline speculation are not auth/offline proof (0.1444ms)
+✔ cycles, repeated references, malformed input and throwing getters are safe (0.4233ms)
+✔ bounded traversal ignores excessive depth, breadth and message tails (2.5262ms)
+✔ diagnostics are bounded, deduplicated, immutable from input and exclude secrets (0.2197ms)
+✔ updated gifts are available with the verified ID, coin value and PNG (4.7267ms)
+✔ widgets resolve new artwork by exact ID and allow LIVE artwork for an unlisted ID (3.1728ms)
+✔ shared LIVE events pass new numeric gift IDs, count and completion fields to games (0.3971ms)
+✔ 800 report retains every classifier code, including previously dropped DNS/TLS codes (3.2908ms)
+✔ 800 report bounds controls and sanitizes malformed, private and cancellation data (0.2085ms)
+✔ 800 canceled connecting is balanced and timed: stop (1.9538ms)
+✔ 800 canceled connecting is balanced and timed: close (0.358ms)
+✔ 800 canceled connecting is balanced and timed: replace (0.4718ms)
+✔ 800 last failure survives manual stop/restart and success with independent snapshots (0.6172ms)
+✔ 800 automatic retry keeps failure evidence while connecting (0.4693ms)
+✔ support report excludes accounts, room IDs, URLs and credentials even in malformed diagnostic fields (1.9687ms)
+✔ event traffic does not overwrite connection transitions in the support report (0.3893ms)
+✔ launcher can finish slow room discovery without being retired at the old 25-second deadline (3.9185ms)
+✔ wrapped SDK room errors expose DNS diagnostics and recover on a fresh attempt (1.7746ms)
+✔ service rate limiting waits instead of immediately retrying every two seconds (0.4236ms)
+✔ contract exposes independent status snapshots without importing the SDK (0.7462ms)
+✔ connected room seeds the exact host ID and highest-quality portrait after session setup (0.6037ms)
+✔ initial SDK data restores only PK packets from the room verified by connect (0.5973ms)
+✔ entering a username, loading the SDK and SDK connected events cannot assert connected (0.4011ms)
+▶ missing, malformed, unsafe and zero room IDs never become connected
+  ✔ undefined (0.3673ms)
+  ✔ undefined (0.7555ms)
+  ✔ undefined (0.3582ms)
+  ✔ <anonymous> (0.2652ms)
+  ✔     (0.2421ms)
+  ✔ 0 (0.4059ms)
+  ✔ 000 (0.2458ms)
+  ✔ 0 (0.2116ms)
+  ✔ -1 (0.2118ms)
+  ✔ true (0.2612ms)
+  ✔ invalid (0.2541ms)
+  ✔ 123?signApiKey=SECRET (0.1996ms)
+  ✔ [object Object] (0.5423ms)
+  ✔ 1.5 (0.2068ms)
+  ✔ Infinity (0.1797ms)
+  ✔ 7381234567890124000 (0.1792ms)
+  ✔ 7381234567890123456 (0.3043ms)
+✔ missing, malformed, unsafe and zero room IDs never become connected (6.0561ms)
+▶ safe numeric, bigint and string room IDs are preserved as decimal strings
+  ✔ 123 (0.391ms)
+  ✔ 7381234567890123456 (0.1909ms)
+  ✔ 7381234567890123456 (0.197ms)
+✔ safe numeric, bigint and string room IDs are preserved as decimal strings (1.004ms)
+✔ a false documented isConnected getter vetoes a successful-looking connect result (0.2979ms)
+✔ empty and invalid usernames do not invoke the factory or echo untrusted input (0.246ms)
+✔ SDK event names map to normalized types while payload objects and viewer counts remain raw (0.4299ms)
+✔ social legacy labels and SDK display keys become follow/share only (0.7305ms)
+✔ native battle-item-card listener forwards raw PK packets and retires with its session (0.3572ms)
+✔ native item-card fallback matches the pinned SDK event name without extra polling (0.2294ms)
+✔ native bonus tasks use the existing publisher and retire when its account changes (0.2752ms)
+✔ bonus task fallback forwards unmodified native config and settlement packets (0.2868ms)
+✔ streak progress is suppressed for legacy and current SDK gift types (0.3796ms)
+✔ nested SDK offline errors enter waiting and repeat near 10 seconds (0.5489ms)
+✔ SDK loading failures retry with a sanitized explicit reason and can recover (0.3861ms)
+✔ factories returning no SDK connection retry instead of silently returning (0.2441ms)
+✔ transient failures back off exponentially and cap the jittered delay at 60 seconds (0.9859ms)
+▶ jitter changes retry delays within bounds for offline and transient failures
+  ✔ 0/false (0.6116ms)
+  ✔ 1/false (0.5272ms)
+  ✔ 0/true (0.7711ms)
+  ✔ 1/true (0.7003ms)
+✔ jitter changes retry delays within bounds for offline and transient failures (2.8878ms)
+▶ errors expose useful allowlisted reasons without exception text or credentials
+  ✔ auth (0.4619ms)
+  ✔ rate-limit (0.2611ms)
+  ✔ timeout (0.2636ms)
+  ✔ network (0.2039ms)
+  ✔ connection (0.5713ms)
+✔ errors expose useful allowlisted reasons without exception text or credentials (2.0644ms)
+✔ 25-second connect timeout aborts the old transport and ignores its late success and errors (0.4927ms)
+✔ 25-second deadline also covers SDK loading and disposes factories resolving after timeout (0.3011ms)
+▶ streamEnd/disconnected pairs schedule exactly one reconnect in either order
+  ✔ streamEnd (0.3517ms)
+  ✔ disconnected (0.2521ms)
+✔ streamEnd/disconnected pairs schedule exactly one reconnect in either order (0.7435ms)
+✔ error event, disconnect and rejected connect promise count as one failed attempt (0.3231ms)
+✔ a quiet connected stream stays connected; only actual SDK state triggers health recovery (0.4284ms)
+✔ health checks do not invent a missing SDK connectivity flag or rely on getState (0.2399ms)
+✔ timestamps survive automatic retries and reset when the user starts another account (0.2872ms)
+✔ success and offline waiting reset transient backoff (0.5521ms)
+▶ stop cancels connecting, retrying and connected sessions and permits a subsequent start
+  ✔ connecting (0.3435ms)
+  ✔ retrying (0.3564ms)
+  ✔ connected (0.2285ms)
+✔ stop cancels connecting, retrying and connected sessions and permits a subsequent start (1.1087ms)
+✔ close settles pending start and permanently disables restarts and retries (0.304ms)
+▶ switching accounts guards against late connection results, rejection and stale SDK events
+  ✔ resolve (0.3236ms)
+  ✔ reject (0.2421ms)
+✔ switching accounts guards against late connection results, rejection and stale SDK events (0.7066ms)
+✔ late SDK factories never connect after replacement, including repeated same-user starts (0.8914ms)
+▶ callbacks throwing or rejecting cannot escape SDK events or break the session
+  ✔ false (0.3369ms)
+  ✔ true (0.2068ms)
+✔ callbacks throwing or rejecting cannot escape SDK events or break the session (0.7059ms)
+✔ callback mutation cannot change internal status or the snapshot returned by start (0.2262ms)
+✔ callbacks may stop during connecting or replace an account during a retry notification (0.3799ms)
+▶ foreign disconnect callbacks can start another session during failure or explicit cleanup
+  ✔ error (0.3244ms)
+  ✔ stop (0.2077ms)
+  ✔ start (0.2259ms)
+✔ foreign disconnect callbacks can start another session during failure or explicit cleanup (0.9301ms)
+✔ stopping from event telemetry prevents event forwarding and cancels health checks (0.3622ms)
+▶ cleanup does not await a stuck disconnect, absorbs rejection, and preserves foreign listeners
+  ✔ reject (0.4187ms)
+  ✔ throw (0.2974ms)
+  ✔ hang (0.2954ms)
+✔ cleanup does not await a stuck disconnect, absorbs rejection, and preserves foreign listeners (1.2229ms)
+✔ auto-connect callers reuse the same pending and established publisher session (0.4283ms)
+✔ Forge arguments use paths relative to a Unicode install, including shared runtime paths (0.6756ms)
+✔ copied widget links use the connected HTTPS relay and omit the local key (10.4107ms)
+✖ prison: finds the actual Steam app manifest through a library folder and rejects traversal (14.5775ms)
+✖ prison: first prepare hashes original source, cached prepare reads no base content, changed target repairs (11.1513ms)
+✖ prison: a corrupted Steam source fails even with a matching previously prepared local target (10.2269ms)
+✖ prison: a prior verification of the mod cannot authorize edited package content (10.5856ms)
+✖ prison: tampering with metadata receipts cannot authorize altered base files (10.1846ms)
+✖ prison: config, saves and user deletions survive preparation and a fresh package version (10.2299ms)
+✖ prison: an interrupted preparation can resume without accepting an unrelated installation (10.6208ms)
+✖ prison: rejects build mismatch and never prepares in the Steam source (9.9136ms)
+✖ prison: rejects traversal, original binaries, generated libraries, aliases and file/directory collisions (9.8941ms)
+✖ prison: rejects missing, altered and unlisted support files before copying Steam content (10.3124ms)
+✖ prison: rejects junctions and hardlinks in package, Steam source and config (10.0489ms)
+✖ prison: shared owner authenticates, preserves room/series/sender IDs, deduplicates and isolates accounts (9.9108ms)
+✖ prison: offline publisher binds once on first authenticated connect and reuses a connecting owner (10.5091ms)
+✖ prison: packaged stdio bridge works offline-first, forwards once and stop leaves the owner connected (10.2169ms)
+✖ prison: packaged bridge refuses external owner endpoints and never imports a standalone SDK (0.2429ms)
+✔ contest host receives the exact optional shared-cache reader, including pending and later ready bytes (4.0535ms)
+✔ omitting or supplying a non-function cache reader preserves the previous host option shape (3.9902ms)
+✔ legacy host ignores the new optional property and the existing single account-start path is retained (1.0266ms)
+✔ host construction failure still disposes the existing desktop portrait provider (1.1178ms)
+✖ Duel projection observes the selected source then upgrades to a verified local portrait (0.5025ms)
+node:internal/modules/cjs/loader:1568
+  throw err;
+  ^
+
+Error: Cannot find module '../../update-carrot-release.cjs'
+Require stack:
+- C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\release-contract.test.cjs
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)
+    at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+    at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+    at Module._load (node:internal/modules/cjs/loader:1341:5)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.require (node:internal/modules/cjs/loader:1674:12)
+    at require (node:internal/modules/helpers:157:16)
+    at Object.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\release-contract.test.cjs:8:41)
+    at Module._compile (node:internal/modules/cjs/loader:1929:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\widget-split-launcher-compat-8.0.5\\tests\\release-contract.test.cjs'
+  ]
+}
+
+Node.js v24.20.0
+✖ C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\release-contract.test.cjs (32.3476ms)
+✔ Ring metadata has its independent package, selected cover, Steam prerequisite and no gift PNG (9.4251ms)
+✔ Ring uses six existing numbered rule paragraphs and its tutorial (1.5922ms)
+✔ Ring validates root Electron layout and safe entry point without shipping the Steam executable (18.2541ms)
+✔ Ring finds installed app 4793540 through Steam libraryfolders and rejects unsafe or wrong manifests (13.2167ms)
+✔ Ring requires the hash-pinned external Steam demo before any owner or process (9.8786ms)
+✔ Ring accepts exactly the old native and current Steam source hashes without modifying Steam (7.7506ms)
+✔ Ring shares one owner, preserves event identities, waits for 4 and cleans its signal on success (219.5477ms)
+✔ Ring readiness has a 45-second deadline and cleans up on timeout (45.8141ms)
+✔ Ring early process failure is visible and releases the owner (15.3303ms)
+✔ Ring cancellation while creating an owner closes it without spawning (8.4231ms)
+✔ TikFinity-selected games share one bridge request and do not open a direct SDK session (1.663ms)
+✔ direct source uses its existing shared session and bridge timeout does not invent an active room (23.1251ms)
+✔ managed games receive public shared gifts without copying game code or overwriting user files (12.5207ms)
+✔ verified union public metadata and PNGs replace stale shared copies while mappings stay intact (13.9919ms)
+✔ authority depends on numeric IDs and valid metadata, independent of catalog size (47.996ms)
+✔ shared artwork and fallback directory junctions cannot write outside the library (3.5797ms)
+✔ warm synchronization repairs in-place edits to authoritative gift artwork and groups (12.3803ms)
+✔ a new launcher process validates the saved gift snapshot and repairs modified artwork (17.9365ms)
+✔ game subscribes to the verified owner room and closing it leaves the owner connected (0.92ms)
+✔ switching rooms retires the old subscriber and offline is reported explicitly (0.3511ms)
+✔ Minecraft Yılan Oyunu uses its own YouTube link on the game detail page (1.5203ms)
+✔ comment speech is message-only even if an old snapshot still has names enabled (1.6443ms)
+✔ message-only narration preserves length, command, URL, blocked-word and per-viewer cooldown guards (0.9131ms)
+✔ Each supported prefix gates speech and is stripped exactly once (1.5633ms)
+✔ Profanity and configured words are rejected without rejecting normal Turkish words (0.6596ms)
+✔ ordinary capitalized words and optional handles reach the model as words; repeated local sentences reuse bounded audio (15.0714ms)
+✔ local catalog exposes ten distinct styles over installed Turkish voices (1.2898ms)
+✔ Azure uses documented authenticated REST, real catalog IDs and escaped SSML (12.7463ms)
+✔ actual multilingual speakers advertising Turkish are offered and selected by exact voice ID (0.8214ms)
+✔ Azure HTTP failures are sanitized; there are no retries or fallback voices (1.3709ms)
+✔ configuration changes invalidate cached catalogs and never return keys (0.311ms)
+✔ all styles remain available with one installed voice; bad text/audio fail explicitly (0.3314ms)
+✔ renderer plays returned audio and frees resources; ignores pitch and credentials (2.6041ms)
+✔ stop during synthesis prevents late audio playback and settles the caller (0.3837ms)
+✔ Azure fallback requires explicit opt-in and preserves the selected style (0.5334ms)
+✔ cancel aborts backend production and a later request can still succeed (0.3305ms)
+✔ eligible comments begin synthesis immediately while the voice picker is loading (1.7869ms)
+✔ a transient synthesis failure never holds the next comment behind a retry delay (0.6072ms)
+✔ permanent audio failure skips only that comment and leaves the queue running (0.5997ms)
+✔ temporary voice lookup failure retains previously discovered voices (0.4257ms)
+✔ stopping during synthesis discards queued comments (0.4523ms)
+✔ renderer timeout cancels backend work and ignores late audio (25.7353ms)
+✔ Arena hashes cold files once per copy and checks warm files without rehashing (111.1588ms)
+✔ Arena warm preparation rejects additions, missing files, junctions and same-size edits (105.2829ms)
+✔ Arena stages repairs and leaves the destination intact on hash failure or cancellation (103.59ms)
+✔ Forza hashes cold files once per copy and checks warm files without rehashing (392.6833ms)
+✔ Forza warm preparation rejects additions, missing files, junctions and same-size edits (329.7563ms)
+✔ Forza stages repairs and leaves the destination intact on hash failure or cancellation (333.729ms)
+✔ Steam status responds immediately, coalesces probes and reports completion (129.2499ms)
+✔ abandoned handshake cannot create a late socket or change the next attempt (1.8038ms)
+✔ attempt disposal cancels HTTP and signing together while preserving SDK global state (0.2046ms)
+✔ pinned SDK cancels a real pending HTTP request and performs no hidden 503 retry (307.2344ms)
+✔ equal unit prices keep the incumbent regardless of repeat count (1.0307ms)
+✔ same sender and gift accumulate, different gifts do not merge and data survive restart (0.2235ms)
+✔ 501 roses cannot beat one money gun; saved cumulative rankings migrate to unit price (0.2604ms)
+✔ legacy champion retained; partial streak and invalid coins cannot change it (0.1838ms)
+✖ both public definitions retain the existing catalog and validate every required package file (2.2371ms)
+✔ saved window preferences are read only, with a compact default for missing or invalid data (0.6604ms)
+✔ Yukarı Bak owns one asynchronous child and bridge; only the bridge receives shared credentials (3.1092ms)
+✔ GUI readiness comes from this launch log, ignoring older logs and handling split markers (324.3606ms)
+✔ readiness captured by ownChild before the waiter attaches is preserved for both games (1.0385ms)
+✔ Lazer Köprü stays offline and requires its own complete two-window marker (14.2466ms)
+▶ missing package, spawn error, early exit, cancellation and timeout never report ready
+  ✔ missing (0.7695ms)
+  ✔ spawn (0.8263ms)
+  ✔ exit (0.5599ms)
+  ✔ cancel (0.7704ms)
+  ✔ timeout (44.6057ms)
+  ✔ log-error (107.4323ms)
+✔ missing package, spawn error, early exit, cancellation and timeout never report ready (156.1878ms)
+✔ a bridge completing after cancellation is disposed and cannot spawn a game (1.7203ms)
+✔ bridge setup failure disposes its shared server before any executable starts (0.8829ms)
+✔ normal launcher IPC validates packages, serializes duplicate clicks and closes owned games (6.7911ms)
+✔ actual balloon bridge consumes only the shared server; replay and reconnect award once and cleanup detaches SSE (173.8612ms)
+✔ native Windows discovery/window/cleanup uses only disposable Unturned fixtures (3865.2591ms)
+✔ Steam dispatch is insufficient: ready requires our process, nonzero window and responding state (10.1642ms)
+✔ a pre-existing game is neither launched again nor adopted nor stopped (0.8473ms)
+✔ only the exact installation executable is accepted, including separator and case normalization (0.9942ms)
+✔ discovery failure before dispatch is visible and never launches Steam (0.273ms)
+✔ a same-path new PID without the private launch token is never owned (0.3114ms)
+✔ an older process carrying the same token is not attributed to this dispatch (0.2453ms)
+✔ multiple matching processes never produce readiness; cleanup stops only nonce-matched processes (0.3163ms)
+✔ a foreign process alongside our game is left untouched (0.1989ms)
+✔ same-session concurrent calls coalesce; a second owner never dispatches Steam (0.2843ms)
+▶ no process, no window, or a hung Steam request times out with no false ready
+  ✔ no-process (25.3173ms)
+  ✔ no-window (30.1849ms)
+  ✔ hung-request (30.9255ms)
+✔ no process, no window, or a hung Steam request times out with no false ready (86.7771ms)
+✔ a dispatch failure cleans up only an already-created owned game and preserves the actual error (0.2278ms)
+▶ early exit and PID reuse before window creation are reported without killing a replacement
+  ✔ exit (15.4683ms)
+  ✔ reuse (0.4164ms)
+✔ early exit and PID reuse before window creation are reported without killing a replacement (16.0929ms)
+✔ cancellation before dispatch prevents launch, and late discovery cannot become ready (0.418ms)
+✔ cancellation after dispatch aborts pending discovery and uses an independent cleanup probe (0.414ms)
+✔ closed sessions and invalid paths/bounds cannot dispatch Steam (0.2349ms)
+✔ native discovery sends only a bounded hidden read-only path-filtered query and reports errors (0.662ms)
+✔ native cleanup validates all identity fields and opens a handle before the guarded kill (0.2726ms)
+✔ discovered C and custom E installations work without a hardcoded Steam library (0.354ms)
+✔ Steam without an OS nonce uses the unique exact-path process created after dispatch (0.1632ms)
+✔ game exit after readiness closes the owner session and its bridge disposer (1002.8935ms)
+✔ PID reuse after readiness closes the session without killing the new owner (1011.2897ms)
+✔ cleanup failure stays visible to the launcher instead of pretending the game closed (0.3486ms)
+✔ the visible wing scene resolves to topgift and publishes the original art and thresholds (4.8637ms)
+✔ the wing scene inherits only saved legacy thresholds and preserves its own overrides (0.6297ms)
+✔ VS split routes keep existing mode, API links, legacy documents and CSP (108.0327ms)
+✔ real game socket projects allowlisted barState with no profiles and no credentials (148.2339ms)
+✔ bar numbers, phases, images and result fields are sanitized without expanding proxies (30.2689ms)
+✔ VS catalog gift images accept only numeric local files and remain scoped to owner (359.7325ms)
+✔ selected identity starts portrait discovery without a new live event (4.1408ms)
+✔ late event URL bypasses a pending username-only lookup and userInfo is normalized (4.4618ms)
+✔ verified owner and nickname survive restart without querying every cached image at startup (3.7151ms)
+✔ deleted cached file falls back to fresh discovery and malformed owner index is harmless (5.2912ms)
+✔ live portrait URLs and explicit selections still resolve after the background discovery budget (8.5881ms)
+✔ race portrait lookup repairs a persisted owner whose cached file was removed (5.2821ms)
+✔ Racon follows the latest matching live sender across restarts and rooms (190.1295ms)
+✔ copied Racon link receives the saved portrait and rejects a delayed portrait from a former holder (3.2173ms)
+✔ cached portrait can render again when TikTok source URL is absent after restart (0.4416ms)
+✔ Viral Benim and highest-gift pools reset on a verified new room only (2.4943ms)
+✔ Stream Buddies includes only configured preview and reset state (0.9139ms)
+✔ hydrated jars omit old gifts while new sources retain full restoration history (0.2401ms)
+✔ each interaction source receives only its own screen configuration and reset (0.1181ms)
+✔ PK overlay exposes only active native bonus state; per-gift receipts cannot start a timer (0.2379ms)
+✔ all studio widgets have complete defaults and validated schemas (20.7916ms)
+✔ jar schema no longer exposes sender, ranking or coin labels from legacy settings (0.1322ms)
+✔ PK side reversal controls are not user-editable and the host side is authoritative (0.0863ms)
+✔ settings survive service recreation, are scoped by account and all eight screens (0.9031ms)
+✔ individual test events never modify persistent live stats or scores (8.9ms)
+✔ polling decrypts the account store once, not once per widget per request (52.2826ms)
+✔ penalty uses exact gift ID and coin filters; reset remains widget/account scoped (6.7475ms)
+✔ TikTok names matching Object properties remain ordinary scoreboard entries (3.0853ms)
+✔ new room resets live contents once; reconnect and settings persist across restarts (6.8915ms)
+✔ old saved list/mute defaults migrate once and later explicit choices survive (0.3761ms)
+✔ action wheel gift picker persists exact and unknown IDs; empty means all gifts (0.1561ms)
+✔ all broadcast widgets ignore obsolete black settings and preserve other settings (39.7241ms)
+✔ wing coin thresholds are ordered, bounded and persist independently by account (0.1696ms)
+✔ like alerts accumulate per person, use configurable screen thresholds, and survive reconnect (1.2906ms)
+✔ Web contains only the four requested games; every other game belongs to TikMnG (2.5085ms)
+✔ library tabs, counts, search and installation filters share the same categories (1.8844ms)
+✔ new native games use WebP covers and retain the common installed game and resources UI (1.8561ms)
+✔ game descriptions and guides explain the actual balloon and manual laser workflows (0.713ms)
+ℹ tests 572
+ℹ suites 0
+ℹ pass 553
+ℹ fail 18
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 27300.637
+
+✖ failing tests:
+
+test at tests\prison-package.test.cjs:50:1
+✖ prison: finds the actual Steam app manifest through a library folder and rejects traversal (14.5775ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:51:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:62:1
+✖ prison: first prepare hashes original source, cached prepare reads no base content, changed target repairs (11.1513ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:63:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:82:1
+✖ prison: a corrupted Steam source fails even with a matching previously prepared local target (10.2269ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:83:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:92:1
+✖ prison: a prior verification of the mod cannot authorize edited package content (10.5856ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:93:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:103:1
+✖ prison: tampering with metadata receipts cannot authorize altered base files (10.1846ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:104:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:116:1
+✖ prison: config, saves and user deletions survive preparation and a fresh package version (10.2299ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:117:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:141:1
+✖ prison: an interrupted preparation can resume without accepting an unrelated installation (10.6208ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:142:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:151:1
+✖ prison: rejects build mismatch and never prepares in the Steam source (9.9136ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:152:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:158:1
+✖ prison: rejects traversal, original binaries, generated libraries, aliases and file/directory collisions (9.8941ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:162:19)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:174:1
+✖ prison: rejects missing, altered and unlisted support files before copying Steam content (10.3124ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:175:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:184:1
+✖ prison: rejects junctions and hardlinks in package, Steam source and config (10.0489ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:185:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:213:1
+✖ prison: shared owner authenticates, preserves room/series/sender IDs, deduplicates and isolates accounts (9.9108ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async liveFixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:200:15)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:214:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:243:1
+✖ prison: offline publisher binds once on first authenticated connect and reuses a connecting owner (10.5091ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async liveFixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:200:15)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:244:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:259:1
+✖ prison: packaged stdio bridge works offline-first, forwards once and stop leaves the owner connected (10.2169ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\shared\normalize.cjs'
+      at async open (node:internal/fs/promises:1345:25)
+      at async Object.readFile (node:internal/fs/promises:1996:14)
+      at async fixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:34:54)
+      at async liveFixture (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:200:15)
+      at async TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:260:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\hapisten-kac-package\\shared\\normalize.cjs'
+  }
+
+test at tests\prison-package.test.cjs:292:1
+✖ prison: packaged bridge refuses external owner endpoints and never imports a standalone SDK (0.2429ms)
+  Error: Cannot find module 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\hapisten-kac-package\bridge.cjs'
+  Require stack:
+  - C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs
+      at Module._resolveFilename (node:internal/modules/cjs/loader:1564:15)
+      at wrapResolveFilename (node:internal/modules/cjs/loader:1118:27)
+      at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1142:10)
+      at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1169:12)
+      at Module._load (node:internal/modules/cjs/loader:1341:5)
+      at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+      at Module.require (node:internal/modules/cjs/loader:1674:12)
+      at require (node:internal/modules/helpers:157:16)
+      at TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\prison-package.test.cjs:293:29)
+      at Test.runInAsyncScope (node:async_hooks:227:14) {
+    code: 'MODULE_NOT_FOUND',
+    requireStack: [ 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\widget-split-launcher-compat-8.0.5\\tests\\prison-package.test.cjs' ]
+  }
+
+test at tests\profile-duel-overlay-portraits.test.cjs:4:1
+✖ Duel projection observes the selected source then upgrades to a verified local portrait (0.5025ms)
+  Error: ENOENT: no such file or directory, open 'C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\profile-duel-0.5.10\web\styles.css'
+      at Object.readFileSync (node:fs:484:20)
+      at read (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\lib\profile-duel-overlay.cjs:10:29)
+      at createProfileDuelOverlay (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\lib\profile-duel-overlay.cjs:11:20)
+      at TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\profile-duel-overlay-portraits.test.cjs:8:16)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    errno: -4058,
+    code: 'ENOENT',
+    syscall: 'open',
+    path: 'C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\profile-duel-0.5.10\\web\\styles.css'
+  }
+
+test at tests\release-contract.test.cjs:1:1
+✖ C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\release-contract.test.cjs (32.3476ms)
+  'test failed'
+
+test at tests\two-new-games.test.cjs:109:1
+✖ both public definitions retain the existing catalog and validate every required package file (2.2371ms)
+  AssertionError [ERR_ASSERTION]: Missing existing launcher dependency: ../launcher-7.0.40/lib/published-games.json
+      at baseFile (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\two-new-games.test.cjs:17:12)
+      at TestContext.<anonymous> (C:\Users\User\Documents\Codex\2026-09-29\imdi-bizim-bir-projemiz-vard-bir-2\outputs\widget-split-launcher-compat-8.0.5\tests\two-new-games.test.cjs:111:71)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

@@ -1,0 +1,9 @@
+# Local approved runtime/fixture junctions; never vendor or archive their targets.
+source/node_modules/
+source/.release-test-context/launcher/
+source/.release-test-context/launcher-7.0.40/
+source/.release-test-context/profile-duel-0.5.10/
+source/.release-test-context/hapisten-kac-package/
+source/.release-test-context/launcher-update-8.0.4/
+source/.release-test-context/tiktok-vs-split-preview-7.0.5/
+source/.release-test-context/widget-split-launcher-compat-8.0.5/

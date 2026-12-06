@@ -1,0 +1,20 @@
+[
+  {
+    "file": "TikMnG-Setup-8.0.7.exe",
+    "fileVersion": "8.0.7",
+    "productVersion": "8.0.7",
+    "bytes": 308601804
+  },
+  {
+    "file": "TikMnG-8.0.7-Portable.exe",
+    "fileVersion": "8.0.7",
+    "productVersion": "8.0.7",
+    "bytes": 308423244
+  },
+  {
+    "file": "win-unpacked/TikMnG.exe",
+    "fileVersion": "8.0.7",
+    "productVersion": "8.0.7.0",
+    "bytes": 180831232
+  }
+]

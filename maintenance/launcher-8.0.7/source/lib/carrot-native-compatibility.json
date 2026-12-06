@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "verified": true,
+  "steamBuildId": "27175814",
+  "gameAssemblySha256": "4b762c1a1ba34e1537142e44c34709bdba8ef06ad9d6dfe405d03c2fe1dc4ef2",
+  "metadataSha256": "65f6b63747054c5a76aa95772d0c904d4048b3cb29043d7f7b3e7c91f874a593",
+  "evidence": "verification/native-acceptance.json",
+  "status": "verified-opening-world-work-save-round"
+}

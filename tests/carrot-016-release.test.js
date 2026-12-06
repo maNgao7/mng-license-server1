@@ -5,13 +5,13 @@ import crypto from 'node:crypto';
 import {createRequire} from 'node:module';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const root=new URL('../',import.meta.url),read=f=>JSON.parse(fs.readFileSync(new URL(f,root),'utf8').replace(/^\uFEFF/,''));
-const before=read('content-bootstrap-pre-carrot-0.1.6.json'),after=read('content-defaults.json');
+const before=read('content-bootstrap-pre-carrot-0.1.6.json'),after=read('content-bootstrap-pre-launcher-8.0.7.json');
 const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(new URL(f,root))).digest('hex');
 test('Carrot 0.1.6 changes only native compatibility and LIVE status; other published games remain intact',()=>{
  assert.equal(before.revision,2026120602);assert.equal(after.revision,2026120603);
  assert.deepEqual(after.media,before.media);
  for(const game of before.games)if(game.id!=='carrot-planet')assert.deepEqual(after.games.find(g=>g.id===game.id),game);
- assert.deepEqual(read('web/content-catalog-7.0.0.json'),after);
+ assert.deepEqual(read('web/content-catalog-7.0.0.json').games,after.games);
  const g=after.games.find(g=>g.id==='carrot-planet'),d=read('maintenance/carrot-planet-0.1.6/package-descriptor.json');
  for(const key of ['version','url','bytes','sha256'])assert.equal(g[key],d[key]);
  assert.equal(g.version,'0.1.6');assert.match(g.requirements,/27175814/);

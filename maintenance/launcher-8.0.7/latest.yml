@@ -1,0 +1,9 @@
+version: 8.0.7
+files:
+  - url: TikMnG-Setup-8.0.7.exe
+    sha512: DqvUwX9nnx7YFy2Myan3OAxvpUa8rUGXNgju+Iu9UlolpiZq8qrlkA37G7KzGlmDCNYyUshwmqhO5wsp4z/inw==
+    size: 308601804
+path: TikMnG-Setup-8.0.7.exe
+sha512: DqvUwX9nnx7YFy2Myan3OAxvpUa8rUGXNgju+Iu9UlolpiZq8qrlkA37G7KzGlmDCNYyUshwmqhO5wsp4z/inw==
+releaseNotes: Yeni oyun duyurusu yalnız en son eklenen oyunu gösterir; eski duyurular ve kapatılan oyunlar sonraki açılışlarda tekrar gösterilmez.
+releaseDate: '2026-12-06T10:46:10.732Z'

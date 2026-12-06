@@ -1,0 +1,119 @@
+{
+  "launcherVersion": "8.0.7",
+  "output": "D:/TikMnG-Orbit-Preview-20261206/launcher-8.0.7",
+  "source": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\work\\carrot-publication-20261204\\maintenance\\launcher-8.0.7\\source",
+  "published": false,
+  "asarVerified": true,
+  "packagedAnnouncementRegression": "passed",
+  "productionDependencies": 112,
+  "omittedBuildMetadata": [
+    "node_modules/@types/http-cache-semantics",
+    "node_modules/@types/node",
+    "node_modules/@types/yauzl",
+    "node_modules/undici-types"
+  ],
+  "shippedDependencyFilesPreserved": true,
+  "verifiedDependencyFiles": 4103,
+  "extraDependencyFiles": [
+    "node_modules/debug/Makefile",
+    "node_modules/debug/component.json",
+    "node_modules/debug/node.js",
+    "node_modules/debug/src/debug.js",
+    "node_modules/debug/src/inspector-log.js"
+  ],
+  "criticalFiles": [
+    {
+      "file": "main.js",
+      "sha256": "c5eb3eb418649f36889cd5d51e9378ef34073c49557a039ad751e178f4c14f25"
+    },
+    {
+      "file": "preload.js",
+      "sha256": "051be2741fa3dcd74987d1397ff5cab2eb2dcf2608f2431cd8c9715a2e613ca7"
+    },
+    {
+      "file": "lib/game-announcements.cjs",
+      "sha256": "60b50b7c1551a4b0a23da124b51e902270e942add1881db52570f2d2bc603da8"
+    },
+    {
+      "file": "lib/platform.cjs",
+      "sha256": "19f2722902f76c2aa73d79efc11a6afbc72dfbcf4ee14bac409148adf1cfd410"
+    },
+    {
+      "file": "lib/catalog-defaults.json",
+      "sha256": "effe4489116e5130bfea37d39c34d4a06f3dc679f7f50ea5b7892c4ea9e04d75"
+    },
+    {
+      "file": "lib/published-games.json",
+      "sha256": "8ee492b12880ffd38077f3bde15431b789b6114807dddb2fc635dc2606757d71"
+    },
+    {
+      "file": "lib/carrot-package.cjs",
+      "sha256": "19b06a2da5453d7e7f071e82d87e349d2de15597822d08e3cacc932a9ab8611f"
+    },
+    {
+      "file": "lib/carrot-native-compatibility.json",
+      "sha256": "4738486abb8f983cd7840c0681f11e1f1a309cb877642d7ccdf742d0c3baa097"
+    },
+    {
+      "file": "lib/live-session.cjs",
+      "sha256": "4a2ee76e9791deba870f4a148982f57bf8e8ff77812eb8512e82a8b3bb2efdb9"
+    },
+    {
+      "file": "lib/shared-live-connection.cjs",
+      "sha256": "4ba1d45ea1fe6c5c48ef4b070773a431349ee85dbb86e2b9a7c6be0fc79bfa9b"
+    },
+    {
+      "file": "lib/game-widget-host.cjs",
+      "sha256": "b48e5ea07d9d9b21ae3dfab3351682f5174e2335cf878cbd215017ad233e88be"
+    },
+    {
+      "file": "lib/game-widget-specs.cjs",
+      "sha256": "3fccde789e5c5bcdc9b0ca691b0afaab7a4bba3ed08cdf4dbe79ba72f7090037"
+    },
+    {
+      "file": "lib/native-game-widget.cjs",
+      "sha256": "8f7345985c131cc9b13e32934bc8717705cea4dd42281755c041fdf7fcc05a59"
+    },
+    {
+      "file": "renderer/workspace.js",
+      "sha256": "6cb34cd96e96af4cd0bca3ba461fc561ed151159f6cf7bfede6a1a5f6586aa97"
+    },
+    {
+      "file": "renderer/widgets/native/vs-split.html",
+      "sha256": "26fc6d449751c06bf4c135ac61fff2355fb4d8e41b29863b98b15e2905be17c8"
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "TikMnG-Setup-8.0.7.exe",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\TikMnG-Setup-8.0.7.exe",
+      "bytes": 308601804,
+      "sha256": "e1f926a982514e2c0ecc861a35e188b491e861e5cf7f3ed737aeb3a4c172e25c"
+    },
+    {
+      "file": "TikMnG-8.0.7-Portable.exe",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\TikMnG-8.0.7-Portable.exe",
+      "bytes": 308423244,
+      "sha256": "70168f586dd3bff1e9c8b78ff69a13e5267a69991f06a254105a02a018711caa"
+    },
+    {
+      "file": "TikMnG-Setup-8.0.7.exe.blockmap",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\TikMnG-Setup-8.0.7.exe.blockmap",
+      "bytes": 318927,
+      "sha256": "504504159d9df52d27b24332d65a2d8558133d5cf548a7a6750ae442fb398e78"
+    },
+    {
+      "file": "latest.yml",
+      "path": "D:\\TikMnG-Orbit-Preview-20261206\\launcher-8.0.7\\latest.yml",
+      "bytes": 496,
+      "sha256": "fa5852074d3cd8dbd4cd7117e33c110c2bb1c761a13ba67c7ce551f1ea095fa5"
+    }
+  ],
+  "dependencies": {
+    "runtime": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\launcher-update-7.0.41\\launcher\\node_modules",
+    "builder": "24.13.3",
+    "electron": "31.7.7",
+    "dependencyUpgrades": false
+  },
+  "verifiedAt": "2026-12-06T10:48:08.649Z"
+}

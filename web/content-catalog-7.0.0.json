@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120603,
-  "publishedAt": "2026-12-06T09:10:24.261550+00:00",
+  "revision": 2026120604,
+  "publishedAt": "2026-12-06T10:51:06.268397+00:00",
   "games": [
     {
       "id": "carrot-planet",
@@ -2725,10 +2725,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.6",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.6/TikMnG-Setup-8.0.6.exe",
-    "changelog": "Havuç Gezegeni güncel demo uyumluluğu ve yayında olmayan hesapların bağlantı durumunun düzeltilmesi. Kayıtlı eylemler ve diğer oyunlar korunur.",
-    "bytes": 308567444,
-    "sha256": "3ac2a8318900467248a0258b1a4f1e9aed18a18a74a690a0457d630fb2e9e23a"
+    "version": "8.0.7",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.7/TikMnG-Setup-8.0.7.exe",
+    "changelog": "Yeni kurulumda yalnız en son eklenen oyun duyurulur. Eski oyun duyuruları sırayla açılmaz; kapatılan duyurular tekrar gösterilmez.",
+    "bytes": 308601804,
+    "sha256": "e1f926a982514e2c0ecc861a35e188b491e861e5cf7f3ed737aeb3a4c172e25c"
   }
 }

@@ -198,12 +198,12 @@ for (const [filename, revision, arenaVersion] of [
     assert.equal(fs.readFileSync(backup, 'utf8'), retained);
 });
 
-test('server advertises the Ring launcher release and the stable website download route', async t => {
+test('server advertises the current launcher release and the stable website download route', async t => {
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '8.0.6');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.6/TikMnG-Setup-8.0.6.exe');
+    assert.equal(response.data.latestVersion, '8.0.7');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.7/TikMnG-Setup-8.0.7.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -277,7 +277,7 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['profile-contest'].sha256, 'cab19a68efd74adbddc1873a05b29b736d3289d708989b0088f626d517fd9577');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120603);
+    assert.equal(response.data.revision, 2026120604);
     assert.equal(byId.fetih.version, '0.1.7');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');

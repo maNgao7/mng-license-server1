@@ -1,0 +1,44 @@
+▶ canonical and legacy document routes select native VS and Puanlama views
+  ✔ vs/vs: /widget-overlay.html (2.4112ms)
+  ✔ vs/vs: /widget/overlay (1.0235ms)
+  ✔ vs/vs: /widget/overlay.html (0.8757ms)
+  ✔ vs/winners: /widget-overlay.html (0.8517ms)
+  ✔ vs/winners: /widget/overlay (0.5802ms)
+  ✔ vs/winners: /widget/overlay.html (0.6058ms)
+  ✔ puanlama/profile: /widget-overlay.html (1.1067ms)
+  ✔ puanlama/profile: /widget/overlay (0.7277ms)
+  ✔ puanlama/profile: /widget/overlay.html (0.9567ms)
+  ✔ puanlama/leaderboard: /widget-overlay.html (0.76ms)
+  ✔ puanlama/leaderboard: /widget/overlay (0.5227ms)
+  ✔ puanlama/leaderboard: /widget/overlay.html (0.6781ms)
+✔ canonical and legacy document routes select native VS and Puanlama views (12.0527ms)
+✔ VS native state retains scores, result and round winners while projecting portrait URLs (2.5539ms)
+✔ Puanlama native state retains selected profile, countdown, votes and saved results (0.6624ms)
+✔ portrait boundary accepts the game image endpoint and CDN, rejecting unrelated endpoints (9.9878ms)
+✔ a downloaded portrait remains available during a transient upstream failure (0.6506ms)
+✔ simultaneous requests for one portrait share its download (0.6168ms)
+✔ restarted game revokes old portrait URLs until fresh state registers them (0.7448ms)
+✔ portrait download completing after a game restart cannot publish stale bytes (0.6751ms)
+✔ VS and Puanlama widgets share the actual running runtime without opening another game (0.6919ms)
+✔ unrelated games and obsolete child processes cannot expose a widget target (0.0814ms)
+✔ all four original documents execute at canonical/legacy routes, locally and below a relay prefix (3063.5914ms)
+✔ VS preserves FPS, independent timer, default/custom gift icons, background, winner dedup and clean reset (3693.0076ms)
+✔ same identity accepts a higher quality portrait without resetting scores, votes or countdown (557.3501ms)
+✔ a failed first portrait download retries for the same identity on a fresh native state (2935.2852ms)
+✔ Puanlama gift leaderboard retains native rows, order, totals, images and clears on an empty feed (937.1144ms)
+✔ transient transport failures, offline/reconnect and wrong channel hide stale widgets; closure stops polling (3613.1814ms)
+✔ background proxy preserves HEAD/ranges and rejects invalid paths, wrong scope and revoked sessions (484.5825ms)
+✔ both split views run through the real Launcher host with relay prefix, key, pause counts and no profiles (2005.1446ms)
+✔ profiles retain original VS theme and background video while bar stays independent (2683.3298ms)
+✔ VS split routes keep existing mode, API links, legacy documents and CSP (93.6125ms)
+✔ real game socket projects allowlisted barState with no profiles and no credentials (148.0006ms)
+✔ bar numbers, phases, images and result fields are sanitized without expanding proxies (31.0297ms)
+✔ VS catalog gift images accept only numeric local files and remain scoped to owner (359.9798ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 21481.3059
