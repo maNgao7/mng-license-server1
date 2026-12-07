@@ -1,0 +1,8 @@
+{
+  "path": "LastCallMarket_Data/globalgamemanagers",
+  "offset": 1815,
+  "before": 0,
+  "after": 1,
+  "originalSha256": "8465d96ffcf9071dfafd968d9cbd3ef432515124f9935b577df8c18ba009983d",
+  "patchedSha256": "9da0294486ef12218890139bb5bf298efa2f4521662dbde982e346f4e9372dc3"
+}

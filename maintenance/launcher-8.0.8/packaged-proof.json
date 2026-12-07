@@ -1,0 +1,13 @@
+{
+  "version": "8.0.8",
+  "allMatch": true,
+  "checked": [
+    "main.js",
+    "lib/market-package.cjs",
+    "lib/market-policy.json",
+    "lib/published-games.json",
+    "lib/game-resources.json",
+    "renderer/workspace.js",
+    "renderer/assets/gift-guides/korku-seansi.png"
+  ]
+}

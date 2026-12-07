@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "appId": "5603940",
+  "steamBuildId": "27181954",
+  "type": "tikmng-market-support",
+  "executable": "LastCallMarket.exe",
+  "dataDirectory": "LastCallMarket_Data/",
+  "pins": {
+    "LastCallMarket_Data/Managed/LastCall.dll": "a2626bbf3b24a433bcf91e7cc8a4ae93938a6e3970d2e84bbadd278e71b0a1bd",
+    "LastCallMarket_Data/Managed/Assembly-CSharp.dll": "97f5812020788ad9b56e9e44b353044c8b0981807c63fc2514fc8a3e93137241",
+    "UnityPlayer.dll": "3bdc6e4cd1b5eb85e1562b1c6018949145cdedf50cf7aceab0d1518143f9aa7c"
+  },
+  "windowPatch": {
+    "path": "LastCallMarket_Data/globalgamemanagers",
+    "offset": 1815,
+    "before": 0,
+    "after": 1,
+    "originalSha256": "8465d96ffcf9071dfafd968d9cbd3ef432515124f9935b577df8c18ba009983d",
+    "patchedSha256": "9da0294486ef12218890139bb5bf298efa2f4521662dbde982e346f4e9372dc3"
+  },
+  "runtimeCore": [
+    "0Harmony.dll",
+    "0Harmony20.dll",
+    "BepInEx.dll",
+    "BepInEx.Harmony.dll",
+    "BepInEx.Preloader.dll",
+    "HarmonyXInterop.dll",
+    "Mono.Cecil.dll",
+    "Mono.Cecil.Mdb.dll",
+    "Mono.Cecil.Pdb.dll",
+    "Mono.Cecil.Rocks.dll",
+    "MonoMod.RuntimeDetour.dll",
+    "MonoMod.Utils.dll"
+  ],
+  "bridge": [
+    "main.cjs",
+    "settings.cjs",
+    "storage.cjs",
+    "portrait-images.cjs",
+    "shared/lib/actions.cjs",
+    "shared/lib/catalog.cjs",
+    "shared/lib/dependencies.cjs",
+    "shared/lib/live.cjs",
+    "shared/lib/outgoing.cjs",
+    "shared/lib/portraits.cjs",
+    "shared/lib/sender-profiles.cjs",
+    "shared/lib/viewer-join.cjs",
+    "shared/runtime/game-live-client.cjs",
+    "shared/runtime/gift-normalizer.cjs",
+    "shared/runtime/like-normalizer.cjs",
+    "shared/runtime/live-failure.cjs",
+    "shared/runtime/live-session.cjs",
+    "shared/runtime/owner.cjs",
+    "shared/runtime/pk-profiles.cjs"
+  ],
+  "imagePackages": [
+    "sharp",
+    "detect-libc",
+    "semver",
+    "@img/colour",
+    "@img/sharp-win32-x64"
+  ],
+  "baseRootFiles": [
+    "LastCallMarket.exe",
+    "UnityPlayer.dll",
+    "UnityCrashHandler64.exe",
+    "baselib.dll",
+    "steam_api64.dll",
+    "steam_appid.txt",
+    "DirectML.dll",
+    "dstorage.dll",
+    "dstoragecore.dll"
+  ],
+  "basePrefixes": [
+    "LastCallMarket_Data/",
+    "MonoBleedingEdge/",
+    "D3D12/"
+  ]
+}

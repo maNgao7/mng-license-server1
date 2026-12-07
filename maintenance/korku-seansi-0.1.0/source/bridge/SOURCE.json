@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "source": "apps/carrot-planet/bridge",
+  "policy": "Byte-for-byte local shared modules; no Steam assets, account files or credentials.",
+  "files": [
+    {
+      "path": "shared/lib/live.cjs",
+      "sha256": "ab3c30a923e58ac84898ecbe8a7861925f933c42505c7525c267a9328eb58ecc"
+    },
+    {
+      "path": "shared/lib/dependencies.cjs",
+      "sha256": "654bc547e582c016ff78bdfb00f34c9588415dadec46ce10052435af6a2beaac"
+    },
+    {
+      "path": "shared/lib/actions.cjs",
+      "sha256": "24abc782ce136e92d52217fdfc49411c274b896b807bafbabb55d83c93b9df01"
+    },
+    {
+      "path": "shared/lib/outgoing.cjs",
+      "sha256": "5f74fde7789b5663a969a727aac35eb646d48c3247394c64c9127196f3e94d32"
+    },
+    {
+      "path": "shared/lib/sender-profiles.cjs",
+      "sha256": "3623a8c5819fa8bfdd2091bee3bc21f14dacda9c88b53ac852242b70dd3873ce"
+    },
+    {
+      "path": "shared/lib/portraits.cjs",
+      "sha256": "88ce21f769c3a783b28112fa98bb62f97f7fc283bfcf3825265ad96d29c2c0b2"
+    },
+    {
+      "path": "shared/lib/viewer-join.cjs",
+      "sha256": "b192cd71ef6a374209ba2525ea844ce24bf4e2ba6036247c754221200de7e5df"
+    },
+    {
+      "path": "shared/lib/catalog.cjs",
+      "sha256": "a211b3e65df19b1bc14db4037ef76fd353c2fb350e190a5ca4df9a39a4f7fa6b"
+    },
+    {
+      "path": "shared/runtime/live-session.cjs",
+      "sha256": "8427a375fc32d96261110e132f918e6f11f5016c1be4e823ddcba2a7bd88a49d"
+    },
+    {
+      "path": "shared/runtime/game-live-client.cjs",
+      "sha256": "c9afbde957c057c7fe2a95bb7eae54bb85e32eeebf25bed79c1beb34acbbc236"
+    },
+    {
+      "path": "shared/runtime/owner.cjs",
+      "sha256": "a4ac36fa31b0fcefa9e1a59a00b365f3555d93794ee109a77daa17e8bf8d67d1"
+    },
+    {
+      "path": "shared/runtime/live-failure.cjs",
+      "sha256": "de3bc0b49b0b2ff7ea4ab61e2946a12b925e5950401fc075efb647cf5780f147"
+    },
+    {
+      "path": "shared/runtime/pk-profiles.cjs",
+      "sha256": "3d87facb02db3c9e7be56ff95e3650d1f14282a4bae132db41d0872094f5c156"
+    },
+    {
+      "path": "shared/runtime/gift-normalizer.cjs",
+      "sha256": "107e48ba31b18af9ced1119a3c8b02260ee8460104d72c92830b40aca1a2c956"
+    },
+    {
+      "path": "shared/runtime/like-normalizer.cjs",
+      "sha256": "79d770dc24aaf51a73123098ec2684d148a4efc3701d1fb12bfd8e77d5999015"
+    }
+  ]
+}

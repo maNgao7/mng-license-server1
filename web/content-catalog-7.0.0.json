@@ -1,8 +1,28 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120701,
-  "publishedAt": "2026-12-06T21:10:14.156Z",
+  "revision": 2026120702,
+  "publishedAt": "2026-12-07T11:07:20.395Z",
   "games": [
+    {
+      "id": "korku-seansi",
+      "title": "Korku Seansı",
+      "version": "0.1.0",
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27181954 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "resources": [
+        {
+          "title": "Hazır hediye görselini indir (PNG)",
+          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+        },
+        {
+          "title": "Steam: Last Call Market Demo",
+          "url": "https://store.steampowered.com/app/5603940/"
+        }
+      ],
+      "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Mod-0.1.0.zip",
+      "sha256": "5879d54f2cdf856954c42b046ee53c60622c4fb64ae3b682524fc4bb6fb1b448",
+      "bytes": 58874765
+    },
     {
       "id": "carrot-planet",
       "title": "Havuç Gezegeni",
@@ -2693,10 +2713,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.7",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.7/TikMnG-Setup-8.0.7.exe",
-    "changelog": "Yeni kurulumda yalnız en son eklenen oyun duyurulur. Eski oyun duyuruları sırayla açılmaz; kapatılan duyurular tekrar gösterilmez.",
-    "bytes": 308601804,
-    "sha256": "e1f926a982514e2c0ecc861a35e188b491e861e5cf7f3ed737aeb3a4c172e25c"
+    "version": "8.0.8",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.8/TikMnG-Setup-8.0.8.exe",
+    "changelog": "Yeni oyun: Korku Seansı. İlk açılışta 12 hazır hediye eylemi ve beğeni/takip ayarları; indirilebilir hediye görseli. Steam Last Call Market Demo gerektirir.",
+    "bytes": 312192821,
+    "sha256": "8c780edb1408e9221df6d6dc065f6f69248245367a38c4c28fccf8421bb6d9a1"
   }
 }

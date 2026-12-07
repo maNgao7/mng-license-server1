@@ -9,7 +9,7 @@ import {registerContentRoutes} from '../content-management.js';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const require=createRequire(import.meta.url),root=new URL('../',import.meta.url);
 const read=file=>JSON.parse(fs.readFileSync(new URL(file,root),'utf8').replace(/^\uFEFF/,''));
-const before=read('content-bootstrap-pre-orbit-7.1.0.json'),after=read('content-defaults.json');
+const before=read('content-bootstrap-pre-orbit-7.1.0.json'),after=read('content-bootstrap-pre-korku-seansi-0.1.0.json'),current=read('content-defaults.json');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 
 test('Orbit 7.1.0 updates only its game package; existing Launcher and all other packages remain byte-equivalent',()=>{
@@ -20,7 +20,7 @@ test('Orbit 7.1.0 updates only its game package; existing Launcher and all other
  assert.equal(orbit.version,'7.1.0');assert.match(orbit.url,/\/orbit-7\.1\.0\/mng-orbit-7\.1\.0\.zip$/);
  assert.equal(orbit.sha256,proof.sha256);assert.equal(orbit.bytes,proof.bytes);assert.ok(proof.zipCrcPassed&&proof.regularFilesOnly);
  assert.equal(orbit.files,undefined,'old supplemental server/adapter overrides must not revert the embedded release');
- assert.deepEqual(read('web/content-catalog-7.0.0.json'),after);
+ assert.deepEqual(read('web/content-catalog-7.0.0.json'),current);
 });
 
 test('release is complete and rebuildable; no user data, dependency junctions or synthetic event route is shipped',()=>{
@@ -58,6 +58,6 @@ test('normal content startup really serves the new Orbit and preserves the prior
   const response={set(){return this},type(){return this},send(value){body=JSON.parse(value);return this},json(value){body=structuredClone(value);return this}};
   await routes.get('/api/content/catalog')({get:()=>undefined},response);return body;
  }
- assert.deepEqual(await start(),after);assert.deepEqual(JSON.parse(fs.readFileSync(path.join(dir,'content-state.backup.json'))),initial);
- const saved=fs.readFileSync(file);assert.deepEqual(await start(),after);assert.deepEqual(fs.readFileSync(file),saved);
+ assert.deepEqual(await start(),current);assert.deepEqual(JSON.parse(fs.readFileSync(path.join(dir,'content-state.backup.json'))),initial);
+ const saved=fs.readFileSync(file);assert.deepEqual(await start(),current);assert.deepEqual(fs.readFileSync(file),saved);
 });

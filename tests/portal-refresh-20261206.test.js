@@ -31,11 +31,11 @@ test('website refresh renders on desktop/tablet/mobile, searches, filters and op
   await page.screenshot({path:path.join(qa,'website-'+width+'.png')});
   await page.locator('#games').scrollIntoViewIfNeeded();
   for(const image of await page.locator('.catalog-card img').all()){await image.scrollIntoViewIfNeeded();await image.evaluate(i=>i.decode());}
-  assert.equal(await page.locator('.catalog-card:visible').count(),23);
+  assert.equal(await page.locator('.catalog-card:visible').count(),read('web/game-catalog.json').games.length);
   await page.locator('#gameSearch').fill('havuç');assert.equal(await page.locator('.catalog-card:visible').count(),1);
   assert.equal(await page.locator('.catalog-card:visible').getAttribute('data-game'),'carrot-planet');
   await page.locator('#gameSearch').fill('bulunmayan-oyun');assert.equal(await page.locator('#catalogEmpty').isVisible(),true);
-  await page.locator('#clearGameFilters').click();assert.equal(await page.locator('.catalog-card:visible').count(),23);
+  await page.locator('#clearGameFilters').click();assert.equal(await page.locator('.catalog-card:visible').count(),read('web/game-catalog.json').games.length);
   await page.locator('[data-filter="İzleyici Oyunları"]').click();assert.ok(await page.locator('.catalog-card:visible').count()>1);await page.locator('[data-filter=""]').click();
   for(const id of ['carrot-planet','yukari-bak','lazer-kopru','profile-contest']){
    await page.locator('.catalog-card[data-game="'+id+'"] a').click();await page.locator('#portalDetail').waitFor({state:'visible'});

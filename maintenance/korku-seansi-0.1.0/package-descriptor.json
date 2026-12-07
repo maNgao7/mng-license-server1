@@ -1,0 +1,20 @@
+{
+  "id": "korku-seansi",
+  "title": "Korku Seansı",
+  "version": "0.1.0",
+  "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27181954 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+  "resources": [
+    {
+      "title": "Hazır hediye görselini indir (PNG)",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+    },
+    {
+      "title": "Steam: Last Call Market Demo",
+      "url": "https://store.steampowered.com/app/5603940/"
+    }
+  ],
+  "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+  "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Mod-0.1.0.zip",
+  "sha256": "5879d54f2cdf856954c42b046ee53c60622c4fb64ae3b682524fc4bb6fb1b448",
+  "bytes": 58874765
+}

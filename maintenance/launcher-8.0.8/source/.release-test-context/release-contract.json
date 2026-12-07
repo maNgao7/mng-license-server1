@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "launcherVersion": "8.0.7",
+  "status": "metadata-ready",
+  "nativeAcceptance": "See embedded proof; not implied by asset metadata.",
+  "game": {
+    "id": "carrot-planet",
+    "version": "0.1.6",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.6/TikMnG-Havuc-Gezegeni-Mod-0.1.6.zip",
+    "sha256": "823c64c73428a7a92ca44b257e0612de36f802f15817b1d887aab3d2a299f7d5",
+    "bytes": 52101418
+  },
+  "nativeTarget": {
+    "steamBuildId": "27175814",
+    "gameAssemblySha256": "4b762c1a1ba34e1537142e44c34709bdba8ef06ad9d6dfe405d03c2fe1dc4ef2",
+    "metadataSha256": "65f6b63747054c5a76aa95772d0c904d4048b3cb29043d7f7b3e7c91f874a593"
+  },
+  "artifacts": [
+    "release/TikMnG-Setup-8.0.7.exe",
+    "release/TikMnG-8.0.7-Portable.exe",
+    "release/latest.yml"
+  ],
+  "rollback": {
+    "launcherVersion": "8.0.5",
+    "gameVersion": "0.1.4",
+    "preserveExistingRelease": true,
+    "limitation": "Previous Carrot release targets Steam build 27155743; it does not certify build 27175814."
+  },
+  "publish": false,
+  "verification": "Native acceptance, final gates and packaged verification are separate requirements."
+}

@@ -1,0 +1,19 @@
+{
+  "source": "Final release ZIP, production Launcher owner dispatch",
+  "steamBuild": "27181954",
+  "ready": true,
+  "actions": 12,
+  "exactDefaults": true,
+  "userUnchanged": true,
+  "giftGuideFileHash": "fe83bed155c1e38167c80771c75f08ffa3a39268fb15601b4143c62407f1e550",
+  "saveDialogObserved": true,
+  "saveCompleted": false,
+  "native": {
+    "entranceEntered": true,
+    "timerStarted": true,
+    "stage": 1,
+    "seconds": 300,
+    "creatures": 3,
+    "windowResizable": true
+  }
+}

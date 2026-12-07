@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "account": "",
+  "escapeSeconds": 600,
+  "winGoal": 10,
+  "stagedDifficulty": true,
+  "giftContinuity": false,
+  "rules": [
+    {
+      "giftId": "5655",
+      "action": "noise",
+      "amount": 1,
+      "soundId": "yetersiz-bakiye-iett",
+      "durationSeconds": 0.0,
+      "volumePercent": 226.6,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "5319",
+      "action": "noise",
+      "amount": 1,
+      "soundId": "clash-royale",
+      "durationSeconds": 0.0,
+      "volumePercent": 218.0,
+      "startSeconds": 0.480597436,
+      "endSeconds": 4.51761675
+    },
+    {
+      "giftId": "5658",
+      "action": "noise",
+      "amount": 1,
+      "soundId": "benekli-ayhan-2021",
+      "durationSeconds": 0.0,
+      "volumePercent": 300.0,
+      "startSeconds": 0.0,
+      "endSeconds": 4.05528545
+    },
+    {
+      "giftId": "5282",
+      "action": "health_add",
+      "amount": 1,
+      "soundId": "",
+      "durationSeconds": 0.0,
+      "volumePercent": 180.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "8913",
+      "action": "health_remove",
+      "amount": 1,
+      "soundId": "",
+      "durationSeconds": 0.0,
+      "volumePercent": 180.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "17473",
+      "action": "reverse_mouse",
+      "amount": 10,
+      "soundId": "",
+      "durationSeconds": 0.0,
+      "volumePercent": 180.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "5879",
+      "action": "noise",
+      "amount": 1,
+      "soundId": "original04",
+      "durationSeconds": 0.0,
+      "volumePercent": 299.7,
+      "startSeconds": 1.1271261,
+      "endSeconds": 12.47291
+    },
+    {
+      "giftId": "5303",
+      "action": "noise",
+      "amount": 1,
+      "soundId": "original03",
+      "durationSeconds": 0.0,
+      "volumePercent": 289.7,
+      "startSeconds": 5.889566,
+      "endSeconds": 15.4080572
+    },
+    {
+      "giftId": "5486",
+      "action": "stage_up",
+      "amount": 1,
+      "soundId": "",
+      "durationSeconds": 0.0,
+      "volumePercent": 180.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "5660",
+      "action": "stage_down",
+      "amount": 1,
+      "soundId": "",
+      "durationSeconds": 0.0,
+      "volumePercent": 180.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "7934",
+      "action": "jumpscare",
+      "amount": 1,
+      "soundId": "",
+      "durationSeconds": 0.0,
+      "volumePercent": 180.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    },
+    {
+      "giftId": "5994",
+      "action": "noise",
+      "amount": 1,
+      "soundId": "memati-elma",
+      "durationSeconds": 0.0,
+      "volumePercent": 300.0,
+      "startSeconds": 0.0,
+      "endSeconds": 0.0
+    }
+  ],
+  "like": {
+    "enabled": true,
+    "threshold": 100,
+    "action": "noise",
+    "amount": 1,
+    "soundId": "",
+    "durationSeconds": 0.0,
+    "volumePercent": 180.0,
+    "startSeconds": 0.0,
+    "endSeconds": 0.0
+  },
+  "follow": {
+    "enabled": true,
+    "threshold": 100,
+    "action": "jumpscare",
+    "amount": 1,
+    "soundId": "",
+    "durationSeconds": 0.0,
+    "volumePercent": 180.0,
+    "startSeconds": 0.0,
+    "endSeconds": 0.0
+  }
+}
