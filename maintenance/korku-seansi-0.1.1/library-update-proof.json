@@ -1,0 +1,12 @@
+{
+  "productionGameLibrary": true,
+  "oldInstalled": "0.1.0",
+  "newActivated": "0.1.1",
+  "originalVersionRetained": true,
+  "gamePreservedAcrossActivation": true,
+  "productionOwner": true,
+  "ready": true,
+  "existingUserSettingsUnchanged": true,
+  "savedRules": 12,
+  "nativeBuild": "27201904"
+}

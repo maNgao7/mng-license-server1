@@ -1,0 +1,407 @@
+{
+  "mode": "local synthetic only; no TikTok LIVE connection",
+  "productionPath": "Launcher 8.0.2 single-document relay + deployed publicCsp",
+  "fingerprint": {
+    "markup": "<span class=\"balance-lion lion-left\"><span class=\"lion-rig\">\n    <svg class=\"lion-body\" viewBox=\"0 0 82 52\" aria-hidden=\"true\" focusable=\"false\">\n      <defs><linearGradient id=\"duel-lion-1-fur\" x1=\"0\" y1=\"0\" x2=\"0.8\" y2=\"1\"><stop stop-color=\"#f6cc6e\"></stop><stop offset=\".45\" stop-color=\"#bf7727\"></stop><stop offset=\"1\" stop-color=\"#7d3e12\"></stop></linearGradient><linearGradient id=\"duel-lion-1-belly\"><stop stop-color=\"#ffdc8d\"></stop><stop offset=\"1\" stop-color=\"#ce9344\"></stop></linearGradient></defs>\n      <g stroke=\"#703e17\" stroke-width=\".8\" stroke-linejoin=\"round\">\n        <g class=\"lion-tail\"><path d=\"M17 27C4 24 3 10 7 7c5-3 7 0 7 3\" fill=\"none\" stroke=\"#c58b3a\" stroke-width=\"2.6\"></path><path d=\"M14 6c-4 1-4 5-1 6 4 0 5-4 1-6Z\" fill=\"#643014\"></path></g>\n        <path d=\"M24 30c-3 4-3 10-4 14l-2 3c-1 2 0 3 3 3h8l1-2-5-2 6-11M50 28l-2 18-2 2c-1 2 0 2 2 2h8l1-2-4-2 5-18\" fill=\"#a25d20\"></path>\n        <path d=\"M15 22c5-6 15-7 26-6 8 1 12-2 18-2l7 8-4 10c-7 1-13-1-17 1l-14 1-11-3c-5-2-7-5-5-9Z\" fill=\"url(#duel-lion-1-fur)\"></path>\n        <path d=\"M21 28c10 4 20 4 31-1l5 4c-11 4-24 6-34 2Z\" fill=\"url(#duel-lion-1-belly)\" stroke=\"none\"></path>\n        <g class=\"lion-back-leg\"><path d=\"M24 26c7 2 9 6 5 11l-4 8 4 2c2 2 1 3-2 3H17c-3-1-2-3-1-4l4-10c-4-3-2-8 4-10Z\" fill=\"url(#duel-lion-1-fur)\"></path><path d=\"m19 47 1 3m3-3 1 3\" fill=\"none\"></path></g>\n        <g class=\"lion-arm\"><path d=\"M55 23c5-2 8 0 7 6l-3 16 4 2c2 2 0 3-2 3H51c-2-1-1-3 1-4l1-13c-2-5-2-8 2-10Z\" fill=\"url(#duel-lion-1-fur)\"></path><path d=\"m54 47 1 3m3-3 1 3\" fill=\"none\"></path><g class=\"lion-talons\" fill=\"#fce9ba\"><path d=\"m56 49 2 2h-3Zm4 0 2 2h-3Z\"></path></g></g>\n        <path d=\"M18 23c5-4 12-5 19-3M33 28l9-2\" fill=\"none\" stroke=\"#f8d180\" stroke-opacity=\".7\"></path>\n      </g>\n    </svg>\n    <span class=\"lion-face lion-calm\"></span><span class=\"lion-face lion-roar\"></span>\n    <span class=\"lion-fire\">\n      <svg viewBox=\"0 0 64 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\">\n        <defs>\n          <linearGradient id=\"duel-lion-1-fire\" x1=\"0\" y1=\"1\" x2=\".5\" y2=\"0\">\n            <stop stop-color=\"#ffffd7\"></stop><stop offset=\".22\" stop-color=\"#ffe75b\"></stop>\n            <stop offset=\".57\" stop-color=\"#ff961c\"></stop><stop offset=\".86\" stop-color=\"#ed4915\"></stop>\n            <stop offset=\"1\" stop-color=\"#94200b\" stop-opacity=\"0\"></stop>\n          </linearGradient>\n          <radialGradient id=\"duel-lion-1-soot\">\n            <stop stop-color=\"#101014\" stop-opacity=\".86\"></stop><stop offset=\".62\" stop-color=\"#18181d\" stop-opacity=\".68\"></stop>\n            <stop offset=\"1\" stop-color=\"#121216\" stop-opacity=\"0\"></stop>\n          </radialGradient>\n        </defs>\n        <g class=\"lion-smoke\" fill=\"url(#duel-lion-1-soot)\">\n          <ellipse class=\"lion-smoke-puff\" cx=\"37\" cy=\"33\" rx=\"14\" ry=\"14\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"40\" cy=\"29\" rx=\"15\" ry=\"13\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"34\" cy=\"25\" rx=\"14\" ry=\"12\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"43\" cy=\"22\" rx=\"15\" ry=\"12\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"36\" cy=\"19\" rx=\"14\" ry=\"12\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"42\" cy=\"17\" rx=\"15\" ry=\"11\"></ellipse>\n        </g>\n        <g class=\"lion-flame-tongues\">\n          <path d=\"M0 97C12 96 20 89 22 77c2-11-4-17 0-26 2 8 6 12 9 13 8-13-3-25 6-36-1 12 8 13 10 24 2-4 3-8 2-13 12 12-1 25 0 33 3-2 5-5 6-8 3 17-14 29-29 32L0 100Z\" fill=\"url(#duel-lion-1-fire)\"></path>\n          <path d=\"M0 98c21-3 28-11 28-25 7 6 2 11 4 13 9-10 3-20 9-29-1 17 8 19 2 30-9 10-25 12-43 12Z\" fill=\"#ffd544\"></path>\n          <path d=\"M0 98c16-1 30-7 34-16 2 7-6 14-15 16l-19 2Z\" fill=\"#fff5ab\"></path>\n        </g>\n      </svg>\n    </span>\n    <svg class=\"lion-claws\" viewBox=\"0 0 20 24\" aria-hidden=\"true\" focusable=\"false\">\n      <path d=\"M3 2 10 15M8 1l7 14M13 0l6 13\" fill=\"none\" stroke=\"#ffedac\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n    </svg>\n  </span></span><span class=\"balance-lion lion-right\"><span class=\"lion-rig\">\n    <svg class=\"lion-body\" viewBox=\"0 0 82 52\" aria-hidden=\"true\" focusable=\"false\">\n      <defs><linearGradient id=\"duel-lion-2-fur\" x1=\"0\" y1=\"0\" x2=\"0.8\" y2=\"1\"><stop stop-color=\"#f6cc6e\"></stop><stop offset=\".45\" stop-color=\"#bf7727\"></stop><stop offset=\"1\" stop-color=\"#7d3e12\"></stop></linearGradient><linearGradient id=\"duel-lion-2-belly\"><stop stop-color=\"#ffdc8d\"></stop><stop offset=\"1\" stop-color=\"#ce9344\"></stop></linearGradient></defs>\n      <g stroke=\"#703e17\" stroke-width=\".8\" stroke-linejoin=\"round\">\n        <g class=\"lion-tail\"><path d=\"M17 27C4 24 3 10 7 7c5-3 7 0 7 3\" fill=\"none\" stroke=\"#c58b3a\" stroke-width=\"2.6\"></path><path d=\"M14 6c-4 1-4 5-1 6 4 0 5-4 1-6Z\" fill=\"#643014\"></path></g>\n        <path d=\"M24 30c-3 4-3 10-4 14l-2 3c-1 2 0 3 3 3h8l1-2-5-2 6-11M50 28l-2 18-2 2c-1 2 0 2 2 2h8l1-2-4-2 5-18\" fill=\"#a25d20\"></path>\n        <path d=\"M15 22c5-6 15-7 26-6 8 1 12-2 18-2l7 8-4 10c-7 1-13-1-17 1l-14 1-11-3c-5-2-7-5-5-9Z\" fill=\"url(#duel-lion-2-fur)\"></path>\n        <path d=\"M21 28c10 4 20 4 31-1l5 4c-11 4-24 6-34 2Z\" fill=\"url(#duel-lion-2-belly)\" stroke=\"none\"></path>\n        <g class=\"lion-back-leg\"><path d=\"M24 26c7 2 9 6 5 11l-4 8 4 2c2 2 1 3-2 3H17c-3-1-2-3-1-4l4-10c-4-3-2-8 4-10Z\" fill=\"url(#duel-lion-2-fur)\"></path><path d=\"m19 47 1 3m3-3 1 3\" fill=\"none\"></path></g>\n        <g class=\"lion-arm\"><path d=\"M55 23c5-2 8 0 7 6l-3 16 4 2c2 2 0 3-2 3H51c-2-1-1-3 1-4l1-13c-2-5-2-8 2-10Z\" fill=\"url(#duel-lion-2-fur)\"></path><path d=\"m54 47 1 3m3-3 1 3\" fill=\"none\"></path><g class=\"lion-talons\" fill=\"#fce9ba\"><path d=\"m56 49 2 2h-3Zm4 0 2 2h-3Z\"></path></g></g>\n        <path d=\"M18 23c5-4 12-5 19-3M33 28l9-2\" fill=\"none\" stroke=\"#f8d180\" stroke-opacity=\".7\"></path>\n      </g>\n    </svg>\n    <span class=\"lion-face lion-calm\"></span><span class=\"lion-face lion-roar\"></span>\n    <span class=\"lion-fire\">\n      <svg viewBox=\"0 0 64 100\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\">\n        <defs>\n          <linearGradient id=\"duel-lion-2-fire\" x1=\"0\" y1=\"1\" x2=\".5\" y2=\"0\">\n            <stop stop-color=\"#ffffd7\"></stop><stop offset=\".22\" stop-color=\"#ffe75b\"></stop>\n            <stop offset=\".57\" stop-color=\"#ff961c\"></stop><stop offset=\".86\" stop-color=\"#ed4915\"></stop>\n            <stop offset=\"1\" stop-color=\"#94200b\" stop-opacity=\"0\"></stop>\n          </linearGradient>\n          <radialGradient id=\"duel-lion-2-soot\">\n            <stop stop-color=\"#101014\" stop-opacity=\".86\"></stop><stop offset=\".62\" stop-color=\"#18181d\" stop-opacity=\".68\"></stop>\n            <stop offset=\"1\" stop-color=\"#121216\" stop-opacity=\"0\"></stop>\n          </radialGradient>\n        </defs>\n        <g class=\"lion-smoke\" fill=\"url(#duel-lion-2-soot)\">\n          <ellipse class=\"lion-smoke-puff\" cx=\"37\" cy=\"33\" rx=\"14\" ry=\"14\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"40\" cy=\"29\" rx=\"15\" ry=\"13\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"34\" cy=\"25\" rx=\"14\" ry=\"12\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"43\" cy=\"22\" rx=\"15\" ry=\"12\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"36\" cy=\"19\" rx=\"14\" ry=\"12\"></ellipse>\n          <ellipse class=\"lion-smoke-puff\" cx=\"42\" cy=\"17\" rx=\"15\" ry=\"11\"></ellipse>\n        </g>\n        <g class=\"lion-flame-tongues\">\n          <path d=\"M0 97C12 96 20 89 22 77c2-11-4-17 0-26 2 8 6 12 9 13 8-13-3-25 6-36-1 12 8 13 10 24 2-4 3-8 2-13 12 12-1 25 0 33 3-2 5-5 6-8 3 17-14 29-29 32L0 100Z\" fill=\"url(#duel-lion-2-fire)\"></path>\n          <path d=\"M0 98c21-3 28-11 28-25 7 6 2 11 4 13 9-10 3-20 9-29-1 17 8 19 2 30-9 10-25 12-43 12Z\" fill=\"#ffd544\"></path>\n          <path d=\"M0 98c16-1 30-7 34-16 2 7-6 14-15 16l-19 2Z\" fill=\"#fff5ab\"></path>\n        </g>\n      </svg>\n    </span>\n    <svg class=\"lion-claws\" viewBox=\"0 0 20 24\" aria-hidden=\"true\" focusable=\"false\">\n      <path d=\"M3 2 10 15M8 1l7 14M13 0l6 13\" fill=\"none\" stroke=\"#ffedac\" stroke-width=\"1.4\" stroke-linecap=\"round\"></path>\n    </svg>\n  </span></span>",
+    "bodies": 2,
+    "puffs": 12,
+    "canvases": 0,
+    "animations": 13,
+    "states": [
+      {
+        "face": "visible",
+        "rig": "matrix(1, 0, 0, 1, 6.97662, -0.0233811)",
+        "arm": "none",
+        "flame": "1"
+      },
+      {
+        "face": "hidden",
+        "rig": "matrix(1, 0, 0, 1, 0, 0)",
+        "arm": "none",
+        "flame": "0"
+      }
+    ]
+  },
+  "firePixels": {
+    "gold": 980,
+    "dark": 3,
+    "clear": 3008
+  },
+  "envelope": [
+    {
+      "width": 800,
+      "height": 174,
+      "rects": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 125.90506744384766,
+          "y": 99.552978515625,
+          "width": 106.18592071533203,
+          "height": 45.447021484375,
+          "top": 99.552978515625,
+          "right": 232.0909881591797,
+          "bottom": 145,
+          "left": 125.90506744384766
+        },
+        {
+          "x": 125.265625,
+          "y": 93.640625,
+          "width": 120,
+          "height": 51.359375,
+          "top": 93.640625,
+          "right": 245.265625,
+          "bottom": 145,
+          "left": 125.265625
+        },
+        {
+          "x": 223.65625,
+          "y": 21.25,
+          "width": 46,
+          "height": 88,
+          "top": 21.25,
+          "right": 269.65625,
+          "bottom": 109.25,
+          "left": 223.65625
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 262.28900146484375,
+          "y": 88.48130798339844,
+          "width": 132,
+          "height": 56.49531555175781,
+          "top": 88.48130798339844,
+          "right": 394.28900146484375,
+          "bottom": 144.97662353515625,
+          "left": 262.28900146484375
+        },
+        {
+          "x": 262.28900146484375,
+          "y": 88.48130798339844,
+          "width": 132,
+          "height": 56.49531555175781,
+          "top": 88.48130798339844,
+          "right": 394.28900146484375,
+          "bottom": 144.97662353515625,
+          "left": 262.28900146484375
+        },
+        {
+          "x": 243.89837646484375,
+          "y": 21.22661590576172,
+          "width": 46,
+          "height": 88.00000762939453,
+          "top": 21.22661590576172,
+          "right": 289.89837646484375,
+          "bottom": 109.22662353515625,
+          "left": 243.89837646484375
+        }
+      ],
+      "ancestors": [
+        "visible",
+        "visible",
+        "visible",
+        "visible"
+      ],
+      "scroll": 800
+    },
+    {
+      "width": 640,
+      "height": 110,
+      "rects": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 120.9142837524414,
+          "y": 49.65067672729492,
+          "width": 84.94873809814453,
+          "height": 36.34932327270508,
+          "top": 49.65067672729492,
+          "right": 205.86302185058594,
+          "bottom": 86,
+          "left": 120.9142837524414
+        },
+        {
+          "x": 121.65625,
+          "y": 44.921875,
+          "width": 96,
+          "height": 41.078125,
+          "top": 44.921875,
+          "right": 217.65625,
+          "bottom": 86,
+          "left": 121.65625
+        },
+        {
+          "x": 200.375,
+          "y": 21.40625,
+          "width": 46,
+          "height": 36,
+          "top": 21.40625,
+          "right": 246.375,
+          "bottom": 57.40625,
+          "left": 200.375
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 235.879638671875,
+          "y": 40.790679931640625,
+          "width": 105.5999755859375,
+          "height": 45.185943603515625,
+          "top": 40.790679931640625,
+          "right": 341.4796142578125,
+          "bottom": 85.97662353515625,
+          "left": 235.879638671875
+        },
+        {
+          "x": 235.879638671875,
+          "y": 40.790679931640625,
+          "width": 105.5999755859375,
+          "height": 45.185943603515625,
+          "top": 40.790679931640625,
+          "right": 341.4796142578125,
+          "bottom": 85.97662353515625,
+          "left": 235.879638671875
+        },
+        {
+          "x": 211.96087646484375,
+          "y": 21.38287353515625,
+          "width": 46,
+          "height": 35.999996185302734,
+          "top": 21.38287353515625,
+          "right": 257.96087646484375,
+          "bottom": 57.382869720458984,
+          "left": 211.96087646484375
+        }
+      ],
+      "ancestors": [
+        "visible",
+        "visible",
+        "visible",
+        "visible"
+      ],
+      "scroll": 640
+    },
+    {
+      "width": 320,
+      "height": 110,
+      "rects": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 97.26498413085938,
+          "y": 69.33931732177734,
+          "width": 38.934844970703125,
+          "height": 16.660682678222656,
+          "top": 69.33931732177734,
+          "right": 136.1998291015625,
+          "bottom": 86,
+          "left": 97.26498413085938
+        },
+        {
+          "x": 101,
+          "y": 67.171875,
+          "width": 44,
+          "height": 18.828125,
+          "top": 67.171875,
+          "right": 145,
+          "bottom": 86,
+          "left": 101
+        },
+        {
+          "x": 137.078125,
+          "y": 36.90625,
+          "width": 46,
+          "height": 36,
+          "top": 36.90625,
+          "right": 183.078125,
+          "bottom": 72.90625,
+          "left": 137.078125
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 165.82337951660156,
+          "y": 65.26568603515625,
+          "width": 48.40000915527344,
+          "height": 20.7109375,
+          "top": 65.26568603515625,
+          "right": 214.223388671875,
+          "bottom": 85.97662353515625,
+          "left": 165.82337951660156
+        },
+        {
+          "x": 165.82337951660156,
+          "y": 65.26568603515625,
+          "width": 48.40000915527344,
+          "height": 20.7109375,
+          "top": 65.26568603515625,
+          "right": 214.223388671875,
+          "bottom": 85.97662353515625,
+          "left": 165.82337951660156
+        },
+        {
+          "x": 129.94525146484375,
+          "y": 36.882869720458984,
+          "width": 46,
+          "height": 35.999996185302734,
+          "top": 36.882869720458984,
+          "right": 175.94525146484375,
+          "bottom": 72.88286590576172,
+          "left": 129.94525146484375
+        }
+      ],
+      "ancestors": [
+        "visible",
+        "visible",
+        "visible",
+        "visible"
+      ],
+      "scroll": 320
+    },
+    {
+      "width": 320,
+      "height": 174,
+      "rects": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 97.26498413085938,
+          "y": 128.33932495117188,
+          "width": 38.934844970703125,
+          "height": 16.660675048828125,
+          "top": 128.33932495117188,
+          "right": 136.1998291015625,
+          "bottom": 145,
+          "left": 97.26498413085938
+        },
+        {
+          "x": 101,
+          "y": 126.171875,
+          "width": 44,
+          "height": 18.828125,
+          "top": 126.171875,
+          "right": 145,
+          "bottom": 145,
+          "left": 101
+        },
+        {
+          "x": 137.078125,
+          "y": 43.90625,
+          "width": 46,
+          "height": 88,
+          "top": 43.90625,
+          "right": 183.078125,
+          "bottom": 131.90625,
+          "left": 137.078125
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 165.82337951660156,
+          "y": 124.26568603515625,
+          "width": 48.40000915527344,
+          "height": 20.7109375,
+          "top": 124.26568603515625,
+          "right": 214.223388671875,
+          "bottom": 144.97662353515625,
+          "left": 165.82337951660156
+        },
+        {
+          "x": 165.82337951660156,
+          "y": 124.26568603515625,
+          "width": 48.40000915527344,
+          "height": 20.7109375,
+          "top": 124.26568603515625,
+          "right": 214.223388671875,
+          "bottom": 144.97662353515625,
+          "left": 165.82337951660156
+        },
+        {
+          "x": 129.94525146484375,
+          "y": 43.88286590576172,
+          "width": 46,
+          "height": 88.00000762939453,
+          "top": 43.88286590576172,
+          "right": 175.94525146484375,
+          "bottom": 131.88287353515625,
+          "left": 129.94525146484375
+        }
+      ],
+      "ancestors": [
+        "visible",
+        "visible",
+        "visible",
+        "visible"
+      ],
+      "scroll": 320
+    }
+  ],
+  "nodeCount": 110,
+  "errors": [],
+  "violations": []
+}

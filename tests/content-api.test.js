@@ -202,8 +202,8 @@ test('server advertises the current launcher release and the stable website down
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '8.0.8');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.8/TikMnG-Setup-8.0.8.exe');
+    assert.equal(response.data.latestVersion, '8.0.9');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.9/TikMnG-Setup-8.0.9.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
@@ -264,21 +264,21 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
     assert.equal(byId['rezervuar-01'].sha256, '9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b');
     assert.match(byId['rezervuar-01'].url, /\/uslu-yaratik-0\.2\.10\/uslu-yaratik\.zip$/);
     assert.equal(byId['turkish-forza-05'].version, '0.5.6');
-    assert.equal(byId['profile-duel'].version, '0.5.16');
+    assert.equal(byId['profile-duel'].version, '0.5.17');
     assert.equal(byId['hapisten-kac'].version, '0.2.1');
     assert.match(byId['hapisten-kac'].requirements, /Punch Your Way Out Demo.*5466880/);
     for (const id of withdrawn) assert.equal(byId[id], undefined);
-    assert.match(byId['profile-duel'].url, /\/profile-duel-0\.5\.16\/profile-duel\.zip$/);
+    assert.match(byId['profile-duel'].url, /\/profile-duel-0\.5\.17\/profile-duel\.zip$/);
     assert.equal(byId['hapisten-kac'].url, 'https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip');
     assert.equal(byId.orbit.version, '7.1.0');
     assert.equal(byId.orbit.files, undefined);
     assert.match(byId.orbit.sha256, /^[a-f0-9]{64}$/);
-    assert.equal(byId['profile-contest'].version, '0.4.2');
-    assert.equal(byId['profile-contest'].bytes, 49944539);
-    assert.equal(byId['profile-contest'].sha256, 'cab19a68efd74adbddc1873a05b29b736d3289d708989b0088f626d517fd9577');
+    assert.equal(byId['profile-contest'].version, '0.4.3');
+    assert.equal(byId['profile-contest'].bytes, 47220436);
+    assert.equal(byId['profile-contest'].sha256, '703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87');
     assert.equal(byId['crowd-control'], undefined);
     assert.equal(response.data.media.length, 285);
-    assert.equal(response.data.revision, 2026120702);
+    assert.equal(response.data.revision, 2026120703);
     assert.equal(byId.fetih.version, '0.1.7');
     assert.match(byId.fetih.url, /\/fetih-0\.1\.7\/Fetih-Windows-x64\.zip$/);
     assert.equal(byId.caahr.version, '0.6.12');
@@ -314,8 +314,8 @@ test("public defaults include Ring and the existing games and exclude withdrawn 
             assert.equal(game.files,undefined);continue;
         }
         if(['vs','puanlama'].includes(id)){
-            assert.equal(game.version,'7.0.5');assert.match(game.url,/\/tiktok-vs-7\.0\.5\/tiktok-vs-7\.0\.5\.zip$/);
-            assert.equal(game.sha256,'dade64eb387b536730db75a9492f42bccb6e3c85d0435e965ad5672c11020a9f');assert.equal(game.bytes,66031099);
+            assert.equal(game.version,'7.0.6');assert.match(game.url,/\/tiktok-vs-7\.0\.6\/tiktok-vs-7\.0\.6\.zip$/);
+            assert.equal(game.sha256,'3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d');assert.equal(game.bytes,58407502);
             assert.equal(game.files,undefined);continue;
         }
         const minecraftUpdate=['snow-war','battle-royale'].includes(id);

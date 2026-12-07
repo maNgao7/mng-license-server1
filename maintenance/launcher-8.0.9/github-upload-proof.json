@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "releases": [
+    {
+      "assets": [
+        {
+          "digest": "sha256:416c147b1ad4daca05f498350cb079c939c152aec0c6c25efce2e957832ca82a",
+          "name": "latest.yml",
+          "size": 477
+        },
+        {
+          "digest": "sha256:cb49921fca0186b6a632169f2db583c1ad10f456563174631c7f2473447dc175",
+          "name": "TikMnG-8.0.9-Portable.exe",
+          "size": 312015849
+        },
+        {
+          "digest": "sha256:dd0a8f830cbc4a168bac14914a60f0ec9d09aeb10af388d7cfe64a5f9f6e1db8",
+          "name": "TikMnG-Setup-8.0.9.exe",
+          "size": 312194406
+        },
+        {
+          "digest": "sha256:1d7aa5f21147d61fdd3d5d4b4e1f86cc9ea1020644d57690c4ca31d78869effe",
+          "name": "TikMnG-Setup-8.0.9.exe.blockmap",
+          "size": 323353
+        }
+      ],
+      "draft": true,
+      "tag": "v8.0.9"
+    },
+    {
+      "assets": [
+        {
+          "digest": "sha256:3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+          "name": "tiktok-vs-7.0.6.zip",
+          "size": 58407502
+        }
+      ],
+      "draft": true,
+      "tag": "tiktok-vs-7.0.6"
+    },
+    {
+      "assets": [
+        {
+          "digest": "sha256:f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
+          "name": "profile-duel.zip",
+          "size": 208367
+        }
+      ],
+      "draft": true,
+      "tag": "profile-duel-0.5.17"
+    },
+    {
+      "assets": [
+        {
+          "digest": "sha256:703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87",
+          "name": "profile-contest-0.4.3.zip",
+          "size": 47220436
+        }
+      ],
+      "draft": true,
+      "tag": "profile-contest-0.4.3"
+    },
+    {
+      "assets": [
+        {
+          "digest": "sha256:18f8be4a9de665019e031a8161380c99be2b7c9cd1f924b399b3493d167cface",
+          "name": "TikMnG-Korku-Seansi-Mod-0.1.1.zip",
+          "size": 58875104
+        }
+      ],
+      "draft": true,
+      "tag": "korku-seansi-0.1.1"
+    }
+  ],
+  "allDigestsMatch": true
+}

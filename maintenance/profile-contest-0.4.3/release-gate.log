@@ -1,0 +1,12 @@
+Widget browser bundle ready.
+OUTPUT (last 5 lines):
+  ℹ fail 0
+  ℹ cancelled 0
+  ℹ skipped 0
+  ℹ todo 0
+  ℹ duration_ms 705.6235
+Profile Contest 0.4 browser integration passed.
+Portrait pipeline browser regression passed.
+Profile Contest 0.4.2 split browser integration passed.
+Profile Contest 0.4 native open/start/finish/restart passed.
+Profile Contest 0.4 release gate passed.

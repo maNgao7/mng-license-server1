@@ -1,0 +1,19 @@
+{
+  "steamBuild": "27201904",
+  "nativePins": {
+    "LastCallMarket_Data/Managed/LastCall.dll": "417cba59117846add249d67b1354638b0916fd8b52d9f3e8b31d76d19b1bf0f6",
+    "LastCallMarket_Data/Managed/Assembly-CSharp.dll": "0da3fb43a528a28865d343c2aa5d92e5f2d20975e35dde2ca5de35ca106949f4",
+    "UnityPlayer.dll": "3bdc6e4cd1b5eb85e1562b1c6018949145cdedf50cf7aceab0d1518143f9aa7c"
+  },
+  "windowPatch": {
+    "path": "LastCallMarket_Data/globalgamemanagers",
+    "offset": 1815,
+    "before": 0,
+    "after": 1,
+    "originalSha256": "5bb3b8ad0d50c1a5cdb7ef23700e2dc3aca8ea647bbe45b5f1d99bb56d00db9d",
+    "patchedSha256": "c6c4557cf4cd205000366ba168caf23a623973040cb9eac9f54d973e3cf5b382"
+  },
+  "unityPy": "1.25.4",
+  "resizableFieldValidated": true,
+  "steamUnchanged": true
+}

@@ -1,0 +1,10 @@
+✔ same-size content revision refreshes selected portraits and broadcast during a round without resetting gifts or scores (1.728ms)
+✔ mounted picker refreshes only visible people BEFORE selection; chosen B reaches open game and broadcast (2685.1296ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2751.6485

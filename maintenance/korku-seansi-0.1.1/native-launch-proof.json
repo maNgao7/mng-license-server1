@@ -1,0 +1,17 @@
+{
+  "ready": true,
+  "pid": 3220,
+  "steamBuild": "27201904",
+  "packageVersion": "0.1.1",
+  "actions": 12,
+  "exactDefaults": true,
+  "realUserUnchanged": true,
+  "steamUnchanged": true,
+  "productionOwner": true,
+  "game": "D:/TikMnG-Korku-Hotfix-20261207/native-install/game",
+  "data": "D:/TikMnG-Korku-Hotfix-20261207/fresh-appdata/TikMnG/LastCallMarket/v1",
+  "entranceEntered": true,
+  "tourStarted": true,
+  "activeCreatures": 3,
+  "resizable": true
+}
