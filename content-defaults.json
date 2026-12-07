@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120705,
-  "publishedAt": "2026-12-07T16:18:16.650Z",
+  "revision": 2026120801,
+  "publishedAt": "2026-12-07T21:18:46.390334+00:00",
   "games": [
     {
       "id": "korku-seansi",
@@ -27,11 +27,11 @@
       "id": "carrot-planet",
       "title": "Havuç Gezegeni",
       "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
-      "version": "0.1.6",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.6/TikMnG-Havuc-Gezegeni-Mod-0.1.6.zip",
-      "sha256": "823c64c73428a7a92ca44b257e0612de36f802f15817b1d887aab3d2a299f7d5",
-      "bytes": 52101418,
-      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27175814 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "version": "0.1.7",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.7/TikMnG-Havuc-Gezegeni-Mod-0.1.7.zip",
+      "sha256": "ce6dc8e6354a2d1ccc5f3e3c41ad824bf1274e272f885bb8163fc0f3f40c4f9d",
+      "bytes": 52105472,
+      "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27208859 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
       "resources": [
         {
           "title": "Steam · Ücretsiz Carrot Planet Demo indir",
@@ -65,10 +65,10 @@
       "id": "ring",
       "title": "Ring",
       "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
-      "version": "0.1.5",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.5/Ring-Windows-x64.zip",
-      "sha256": "bf880cb33dc02df804a64efced518e2e2233a8c3f98ae43b0ca78873e4b50866",
-      "bytes": 349983341,
+      "version": "0.1.6",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.6/Ring-Windows-x64.zip",
+      "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+      "bytes": 357801640,
       "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
       "resources": [
         {
@@ -2713,10 +2713,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.11",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.11/TikMnG-Setup-8.0.11.exe",
-    "changelog": "Korku Seansı açılışında önceki oturumdan kalan hata kaydı artık dikkate alınmaz. Yayın bağlantısı olmadan oyun açılır; kayıtlı eylemler, sesler ve oyun ayarları korunur.",
-    "bytes": 312194819,
-    "sha256": "9e9c672dd27c41121bfa753d4c06bc78d5f607f644597a3282d5c60c6b57ba98"
+    "version": "8.0.12",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.12/TikMnG-Setup-8.0.12.exe",
+    "changelog": "Ring ve Havuç Gezegeni güncel demo uyumluluğu. Uslu Yaratık indirme adresi ve açık yayının kapalı görünmesi düzeltildi. Kayıtlı eylemler korunur.",
+    "bytes": 312196947,
+    "sha256": "e9e61a23ed0847a699a2c5fe4d62938c425ed3c677a4d2fda9ffef4a12ecda74"
   }
 }

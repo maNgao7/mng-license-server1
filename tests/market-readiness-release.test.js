@@ -4,11 +4,11 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {upgradedBootstrapState} from '../content-bootstrap.js';
 const root=new URL('../',import.meta.url),read=p=>JSON.parse(fs.readFileSync(new URL(p,root),'utf8'));
-const previous=read('content-bootstrap-pre-launcher-8.0.11.json'),current=read('content-defaults.json');
+const previous=read('content-bootstrap-pre-launcher-8.0.11.json'),current=read('content-bootstrap-pre-launcher-8.0.12.json');
 test('8.0.11 updates only Launcher readiness; every game, gift and media descriptor is unchanged',()=>{
  assert.equal(current.revision,2026120705);assert.equal(current.launcher.version,'8.0.11');
  assert.deepEqual(current.games,previous.games);assert.deepEqual(current.media,previous.media);
- assert.deepEqual(current,read('web/content-catalog-7.0.0.json'));
+ assert.deepEqual(read('content-defaults.json'),read('web/content-catalog-7.0.0.json'));
  const proof=read('maintenance/launcher-8.0.11/artifact-proof.json')['TikMnG-Setup-8.0.11.exe'];
  assert.equal(current.launcher.sha256,proof.sha256);assert.equal(current.launcher.bytes,proof.bytes);
  assert.match(current.launcher.downloadUrl,/\/v8\.0\.11\/TikMnG-Setup-8\.0\.11\.exe$/);

@@ -1,0 +1,132 @@
+{
+	"max_speed": [
+		[
+			"Spine",
+			10.5
+		],
+		[
+			"Arms",
+			40.5
+		]
+	],
+	"vel_kv_default": {
+		"base": [
+			1.0,
+			0.8,
+			1.0
+		],
+		"by_bone_category": [
+			[
+				"Neck",
+				{"All": {
+					"speed": 0.1,
+					"kv": 0.1,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Spine",
+				{"All": {
+					"speed": 0.45,
+					"kv": 2.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Legs",
+				{"All": {
+					"speed": 0.3,
+					"kv": 2.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Feet",
+				{"All": {
+					"speed": 0.5,
+					"kv": 0.5,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm1",
+				{"All": {
+					"speed": 0.7,
+					"kv": 0.2,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Arm2",
+				{"All": {
+					"speed": 0.7,
+					"kv": 0.2,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"default": {"All": {
+			"speed": 0.1,
+			"kv": 1.0,
+			"force_range": 1.0
+		}}
+	},
+	"vel_kv_idle": {
+		"base": [
+			1.0,
+			0.8,
+			1.0
+		],
+		"by_bone_category": [
+			[
+				"Neck",
+				{"All": {
+					"speed": 0.4,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Spine",
+				{"All": {
+					"speed": 0.4,
+					"kv": 0.7,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Legs",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm1",
+				{"All": {
+					"speed": 0.1,
+					"kv": 0.1,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Arm2",
+				{"All": {
+					"speed": 0.1,
+					"kv": 0.1,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"default": {"All": {
+			"speed": 1.0,
+			"kv": 1.0,
+			"force_range": 1.0
+		}}
+	}
+}

@@ -1,0 +1,84 @@
+{
+	"interval_vel_kv": {
+	"vel_kv": {
+		"base": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"by_bone_category": [
+			[
+				"Neck",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Spine",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Legs",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm1",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Arm2",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"default": {"All": {
+			"speed": 1.0,
+			"kv": 1.0,
+			"force_range": 1.0
+		}}
+	},
+	"interval_neck":{
+		"speed":[1.0,1.0],
+		"force_range":[1.0,1.0],
+		"kv":[1.0,1.0]
+	},
+	"interval_spine":{
+		"speed":[1.0,0.5],
+		"force_range":[1.0,0.75],
+		"kv":[1.0,0.5]
+	},
+	"interval_arms":{
+		"speed":[1.0,0.5],
+		"force_range":[1.0,0.75],
+		"kv":[1.0,0.5]
+	},
+	"interval_legs":{
+		"speed":[1.0,0.4],
+		"force_range":[1.0,1.0],
+		"kv":[1.0,0.5]
+	},
+	"threshold":0.5
+	}
+
+
+
+}

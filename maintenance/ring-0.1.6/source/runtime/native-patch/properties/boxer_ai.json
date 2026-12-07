@@ -1,0 +1,28 @@
+{
+  "do_nothing_count": [
+    0,
+    0
+  ],
+  "do_nothing_rnd": 0,
+  "sm_punches": 0.04,
+  "bob_weave_roll_rnd": 0.15,
+  "sl_attack": 0.8,
+  "wl_jabs": 0.05,
+  "rnd_one_twos": 0.1,
+  "rnd_others": 0.1,
+  "weave": [
+    -0.7,
+    2
+  ],
+  "combo_pause": 0,
+  "rotate_center_line": 45,
+  "pivot_to_target": {
+    "pivot_duration": [
+      60,
+      100
+    ],
+    "from": 0.4,
+    "to": 0.0,
+    "pivot_type": "Backfoot"
+  }
+}

@@ -1,0 +1,105 @@
+
+{ 
+
+   "scale_pow":1.75,
+   "scale_joint_kv":[400.0,7500.0],
+   "scale_joint_speed": [30.0,28.0],
+   "scale_joint_force_range": 26000.0,
+   "max_joint_speed": 6000.0,
+  "cooldown_min_force":5.0,
+  "enable_collions":true,
+  "cooldown_count":90,
+  "damage_penetration_start_fraction":0.25,
+  "damage_penetration_cutoff_fraction":0.50,
+  "solver":"Newton",
+  "integrator":"Implicit",
+  "margin":0.1,
+  "geom_margin":0.0,
+  "friction_loss":0.4,
+  "armature":0.05,
+  "enable_ccd":false,
+  "ccd_tolerance":0.1,
+  "ccd_iterations":100,
+   "game_iterations":1,
+  "sleep_time": 6,
+  "step_size": 0.0032,
+  "step_size_": 0.0005,
+  "iterations": 300,
+  "ls_iterations": 150,
+  "mem":128,
+  "tolerance": 1e-5,
+  "no_slip_tolerance": 0.002,
+  "no_slip_iterations": 20,
+  "joint_mode": "Position",
+  "max_joint_force":160000,
+  "default_joint_damping": 10.0,
+  "default_joint_stiffness": 10.0,
+  "density": 55.0,
+
+  "spring_damper": {
+    "spring": 60,
+    "damper": 20,
+    "scale": 6.0,
+    "pow_weight": 1.0,
+    "scale_weight":1.5
+  },
+
+  "materials": {
+    "high_friction": {
+      "friction": [1.5, 1.5, 1.0],
+      "solref": [0.002, 1.0],
+      "solimp": [0.95, 0.99, 0.001]
+    },
+
+    "low_friction": {
+      "friction": [0.01, 0.01, 0.01],
+      "solref": [0.002, 1.0],
+      "solimp": [0.95, 0.99, 0.001]
+    },
+
+    "plane": {
+      "friction": [1.5, 1.5, 1.5],
+      "solref": [0.02, 1.0],
+      "solimp": [0.95, 0.99, 0.001]
+    },
+
+    "ring": {
+      "friction": [0.01, 0.01, 0.01],
+      "solref": [0.004, 0.9],
+      "solimp": [0.8, 0.9, 0.001]
+    },
+
+   "default_org": {
+	"friction": [0.01, 0.01, 0.01], 
+	"solref": [0.002, 1.0], 
+	"solimp": [0.8, 0.95, 0.001]
+   },
+    "default": {
+	  "friction": [0.1, 0.1, 0.1], 
+	  "solref": [0.002, 1.2], 
+	  "solimp": [0.10, 0.75, 0.030]
+    },
+"glove": {
+  "friction": [0.15, 0.08, 0.02],
+  "solref": [0.02, 1.0],
+  "solimp": [0.1, 0.80, 0.040]
+},   
+
+   "head": {
+     "friction": [0.1, 0.1, 0.1], 
+        "solref": [0.15, 1.2], 
+        "solimp": [0.10, 0.50, 0.005]
+   },
+
+    "spine": {
+          "friction": [0.1, 0.1, 0.1], 
+	  "solref": [0.15, 1.2], 
+	  "solimp": [0.10, 0.50, 0.005]
+    },
+    "punch_friction": {
+      "friction": [1.2, 0.6, 0.05],
+      "solref": [0.015, 1.0],
+      "solimp": [0.95, 0.99, 0.001]
+    }
+  }
+}

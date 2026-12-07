@@ -1,0 +1,38 @@
+{
+  "launcher": {
+    "version": "8.0.12",
+    "tests": 649,
+    "passed": 649,
+    "failed": 0,
+    "skipped": 0
+  },
+  "server": {
+    "tests": 580,
+    "passed": 574,
+    "failed": 0,
+    "skipped": 6
+  },
+  "carrot": {
+    "version": "0.1.7",
+    "offlineGateSteps": 34,
+    "actualOldSaveMillionRoundReopen": true,
+    "actualFinalPackagedOpening": true,
+    "userBindingsUnchanged": true
+  },
+  "ring": {
+    "version": "0.1.6",
+    "regressionsPassed": 352,
+    "normalMatches": 3,
+    "actualPackagedOpening": true
+  },
+  "uslu": {
+    "version": "0.2.10",
+    "packageUnchanged": true,
+    "actualDownloadInstall": true,
+    "exportedSelfTestAndActions": true,
+    "headlessTeardownWarnings": "8 ObjectDB instances and 4 resources still in use on unchanged existing executable; exit0"
+  },
+  "realTikTokLive": false,
+  "renderDeployed": false,
+  "rollbackCatalog": "content-bootstrap-pre-launcher-8.0.12.json"
+}

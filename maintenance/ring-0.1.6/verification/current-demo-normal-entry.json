@@ -1,0 +1,420 @@
+{
+  "syntheticOnly": true,
+  "version": "0.1.6",
+  "startedAt": "2026-12-07T19:57:39.563Z",
+  "hits": [
+    {
+      "type": "hit",
+      "defender": 0,
+      "damage": 15,
+      "blocked": false,
+      "contact": "body",
+      "simulationMs": 4147.199895232916,
+      "traceId": "qa-1",
+      "at": 21566.7785
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": true,
+      "contact": "guard",
+      "simulationMs": 5804.799853358418,
+      "traceId": "qa-2",
+      "at": 24675.1517
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 6185.599843738601,
+      "traceId": "qa-3",
+      "at": 25389.5188
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 6412.799837999046,
+      "traceId": "qa-3",
+      "at": 25816.0892
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 6639.999832259491,
+      "traceId": "qa-3",
+      "at": 26241.6876
+    },
+    {
+      "type": "hit",
+      "defender": 0,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 11359.999713022262,
+      "traceId": "qa-4",
+      "at": 40626.7754
+    },
+    {
+      "type": "hit",
+      "defender": 0,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 11596.79970704019,
+      "traceId": "qa-5",
+      "at": 41070.8249
+    },
+    {
+      "type": "hit",
+      "defender": 0,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 11823.999701300636,
+      "traceId": "qa-5",
+      "at": 41496.809
+    },
+    {
+      "type": "hit",
+      "defender": 0,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 12051.199695561081,
+      "traceId": "qa-5",
+      "at": 41922.8675
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": true,
+      "contact": "guard",
+      "simulationMs": 16473.59958384186,
+      "traceId": "qa-6",
+      "at": 55763.2149
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": true,
+      "contact": "guard",
+      "simulationMs": 16627.199579961598,
+      "traceId": "qa-7",
+      "at": 56051.4313
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 17065.599568886682,
+      "traceId": "qa-7",
+      "at": 56875.1405
+    },
+    {
+      "type": "hit",
+      "defender": 1,
+      "damage": 25,
+      "blocked": false,
+      "contact": "settled",
+      "simulationMs": 17292.799563147128,
+      "traceId": "qa-7",
+      "at": 57299.2298
+    }
+  ],
+  "starts": [
+    {
+      "type": "punch",
+      "side": 1,
+      "issued": 1,
+      "pending": 0,
+      "simulationMs": 4073.5998970922083,
+      "traceId": "qa-1",
+      "at": 21434.2399
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 1,
+      "pending": 0,
+      "simulationMs": 5743.999854894355,
+      "traceId": "qa-2",
+      "at": 24566.8043
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 2,
+      "pending": 19,
+      "simulationMs": 5971.1998491548,
+      "traceId": "qa-3",
+      "at": 24992.9921
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 3,
+      "pending": 18,
+      "simulationMs": 6198.399843415245,
+      "traceId": "qa-3",
+      "at": 25419.1441
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 4,
+      "pending": 17,
+      "simulationMs": 6425.599837675691,
+      "traceId": "qa-3",
+      "at": 25845.591
+    },
+    {
+      "type": "punch",
+      "side": 1,
+      "issued": 1,
+      "pending": 0,
+      "simulationMs": 11145.599718438461,
+      "traceId": "qa-4",
+      "at": 40230.2386
+    },
+    {
+      "type": "punch",
+      "side": 1,
+      "issued": 2,
+      "pending": 19,
+      "simulationMs": 11382.39971245639,
+      "traceId": "qa-5",
+      "at": 40674.7751
+    },
+    {
+      "type": "punch",
+      "side": 1,
+      "issued": 3,
+      "pending": 18,
+      "simulationMs": 11609.599706716835,
+      "traceId": "qa-5",
+      "at": 41100.3342
+    },
+    {
+      "type": "punch",
+      "side": 1,
+      "issued": 4,
+      "pending": 17,
+      "simulationMs": 11836.79970097728,
+      "traceId": "qa-5",
+      "at": 41526.5069
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 1,
+      "pending": 0,
+      "simulationMs": 16396.79958578199,
+      "traceId": "qa-6",
+      "at": 55625.0101
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 2,
+      "pending": 19,
+      "simulationMs": 16623.999580042437,
+      "traceId": "qa-7",
+      "at": 56051.0004
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 3,
+      "pending": 18,
+      "simulationMs": 16851.199574302882,
+      "traceId": "qa-7",
+      "at": 56477.1089
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "issued": 4,
+      "pending": 17,
+      "simulationMs": 17078.399568563327,
+      "traceId": "qa-7",
+      "at": 56903.1789
+    }
+  ],
+  "requests": [
+    {
+      "type": "punch",
+      "side": 1,
+      "action": "A",
+      "count": 1,
+      "userId": "local-red",
+      "eventId": "likes-50",
+      "source": "like",
+      "damage": 15,
+      "traceId": "qa-1",
+      "at": 21430.4936
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "action": "A",
+      "count": 1,
+      "userId": "local-blue",
+      "eventId": "single-gift-1",
+      "source": "gift",
+      "damage": 25,
+      "traceId": "qa-2",
+      "at": 24560.5326
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "action": "A",
+      "count": 20,
+      "userId": "local-blue",
+      "eventId": "gift-1",
+      "source": "gift",
+      "damage": 25,
+      "traceId": "qa-3",
+      "at": 24683.4484
+    },
+    {
+      "type": "punch",
+      "side": 1,
+      "action": "A",
+      "count": 1,
+      "userId": "local-waiting",
+      "eventId": "single-gift-2",
+      "source": "gift",
+      "damage": 25,
+      "traceId": "qa-4",
+      "at": 40227.2035
+    },
+    {
+      "type": "punch",
+      "side": 1,
+      "action": "A",
+      "count": 20,
+      "userId": "local-waiting",
+      "eventId": "gift-2",
+      "source": "gift",
+      "damage": 25,
+      "traceId": "qa-5",
+      "at": 40669.863
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "action": "A",
+      "count": 1,
+      "userId": "local-next",
+      "eventId": "single-gift-3",
+      "source": "gift",
+      "damage": 25,
+      "traceId": "qa-6",
+      "at": 55565.0407
+    },
+    {
+      "type": "punch",
+      "side": 0,
+      "action": "A",
+      "count": 20,
+      "userId": "local-next",
+      "eventId": "gift-3",
+      "source": "gift",
+      "damage": 25,
+      "traceId": "qa-7",
+      "at": 55808.1053
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "lineup": [
+        true,
+        true
+      ],
+      "health": [
+        1,
+        1
+      ],
+      "waitingForP": true,
+      "giftToPunchMs": 6.360499999998865,
+      "loserFps": 0
+    },
+    {
+      "round": 2,
+      "lineup": [
+        true,
+        true
+      ],
+      "health": [
+        1,
+        1
+      ],
+      "waitingForP": true,
+      "giftToPunchMs": 3.1206999999994878,
+      "loserFps": 0
+    },
+    {
+      "round": 3,
+      "lineup": [
+        true,
+        true
+      ],
+      "health": [
+        1,
+        1
+      ],
+      "waitingForP": true,
+      "giftToPunchMs": 60.01180000000022,
+      "loserFps": 0
+    }
+  ],
+  "files": {
+    "main.cjs": "d50738effe127e494ce952a0d45961dab0158852aa8c1b95750d37ae6d4c9dfe",
+    "preload.cjs": "5c3798b29b379266db4f6c6178f835e9cde8cac8c9c579997c1b86dd5e14625c",
+    "src/audience-queue.cjs": "6e4f6d519b1867da1f1ee5b3ef7b3e850815c5bb8cd8a9009fafa8fcb2a1423b",
+    "tools/spectator-native.js": "cac329988998e56ec5f9fddf57f728f96f6f3649491ffcbf5aa02af5ceed32dd"
+  },
+  "bootstrap": {
+    "source": "D:/SteamLibrary/steamapps/common/OnlineBoxing3DDemo",
+    "file": "D:\\TikMnG-Ring-Hotfix-20261207\\verification\\game-profile-RLrYIV\\native-game\\boxing.exe",
+    "sha256": "9132d5631f59661f8bde912d6b1e5b9788c24fd7031bb1aa81d16b298b293e67"
+  },
+  "motion": {
+    "samples": 378,
+    "exchangeSamples": 68,
+    "fastest": 9.08863086941696,
+    "longestLean": 0,
+    "maxShoeOverHip": -1.745802491914585,
+    "maxShoeLift": 0.3146512860988677,
+    "longestHighStep": 0,
+    "longestWideArm": 0.23039999417960644,
+    "maxArmSpan": 3.6421247164453265,
+    "minHandDepth": -1.753504215602648,
+    "lean95": 23.46295947779904,
+    "maxLean": 37.97772366171764
+  },
+  "frameTiming": {
+    "last": 1796673520095,
+    "count": 1636,
+    "totalMs": 9818,
+    "maximumMs": 7,
+    "over50Ms": 0
+  },
+  "passed": true,
+  "finishedAt": "2026-12-07T19:58:41.700Z"
+}

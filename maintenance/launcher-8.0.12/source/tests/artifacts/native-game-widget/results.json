@@ -1,0 +1,4555 @@
+{
+  "startedAt": "2026-12-05T19:53:11.244Z",
+  "sourceHashes": {
+    "lib/game-widget-host.cjs": "b48e5ea07d9d9b21ae3dfab3351682f5174e2335cf878cbd215017ad233e88be",
+    "lib/game-widget-specs.cjs": "3fccde789e5c5bcdc9b0ca691b0afaab7a4bba3ed08cdf4dbe79ba72f7090037",
+    "lib/native-game-widget.cjs": "8f7345985c131cc9b13e32934bc8717705cea4dd42281755c041fdf7fcc05a59",
+    "lib/widget-changes.cjs": "cc3b12fb7b66e2fd4aa9c2c21bbe87bf814781562fb782382c11cf853a251e34",
+    "lib/widget-delta.cjs": "5b8eef176b35f31361a661ef3bc93315165bb54f2c2b67767632a029edd68cc5",
+    "renderer/widgets/native-game-transport.js": "d538078fbbbb2fe9ed730a8dab4df3c5404a7dec76289b05976eb85a5b4014a5",
+    "renderer/widgets/change-transport.js": "fcd89a30622dc282803a37ce2896c424aedbcf9d661c8de03a3b8918155ac7ab",
+    "renderer/widgets/state-patch.js": "bd16ba21403bf405295009b07e211199f38544d05ff0d717a4c623c1ff6d1257",
+    "renderer/widgets/native/vs.html": "a1f52a7767de5c6890994865501abc22d550443a40b1183ba6e6a219bf5cea95",
+    "renderer/widgets/native/vs-winners.html": "e973de2f45cd53d2fac1791e8fb0df20411b33f56fc61dc447f468c920f1e9f8",
+    "renderer/widgets/native/puanlama.html": "8d9cbb3436f983e3824b78ac80308425239587ccb43f1279fa55152b98e052b0",
+    "renderer/widgets/native/puanlama-leaderboard.html": "359d750c543a221774ca909ae5fcce44d17f0df49a4447cbc6c5bca21dc1acdd"
+  },
+  "cases": [
+    {
+      "name": "aliases",
+      "checks": [
+        "24 document/alias/prefix combinations; shared host connection; channel/key and patch negotiation"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "vs",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=carol&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "1f93bf1e1107c71b513e0bb2df4f23a5"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-4253612a7a3cf454d3c32b3ea8773e6a8f95e0da6a178aac3a8c28cdc933f9bb.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-2bb64fdc145b6bb5033beb4778b55615871cae31364462f68f513a063e16fddf.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-7a58b09132420dcd0ec21a0210344493f36569d7955c8f6af2627cb7f8026db6.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-185a8b1e07387103a6d135d76ba358bf6030ff703180f76f509194875f946b83.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-259b238e0006dc49f50d74bd5abd21a7a99c7e357a86fa580bd73a2d841bff37.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-677950561efdc0bdbc9ed0a998949a2d840d067b1f0f165819785886272251f0.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-7a8fbf650386a6c94f11fb8201b79b4193f0b0663836787ab5f3de5d80a1ad94.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-06fe4b9a00339797df6d5950996ed783d0018fe427626a87d24429ff3fb4cc30.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-81704bf8c1f41c378df2df0d3162d98cefee26d9563952e0ed35f5488912c13e.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-d67b67b2a9eb9fc71817998c11179807aa8a368285dde568676a7efcc7d03366.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-4803d09651d9d3727a9079467ed41ae07e3d56bd24b63dc3c5c7604a0852f0fc.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-962fb7d730a73a00ff18f6d587a301e579b40e55675ebbcec64fcc74c971151f.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-924eccd0171fcaabd91a188259ab6402f45ea1bfce1500e24d07f917e9a54bb0.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-e3a68f183ed41711f224a7c63e4edd87170fbcc84b4d1b5bac690f542c6f3032.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e3cdac52a351f9911a539a7146b9851e",
+            "base": "439e3de469791a55f01f2dabde9d023b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "0650413dcceb98483e3fde1b21184cae",
+            "base": "a023e7eb5fe83aedc475b64c90988f6e"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-33130196b0c76b7b8e26fc84d8c22e397a3a4c8a496bc003426190ac217a5e71.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "19fe1c8385e8123c28f63b2734c28998",
+            "base": "e55632b8ee0f45679905688cfccce4b6"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-24284605b5c741d52424e7ff0f0f4066233e05f3376287a50ca177721ec35974.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-da2fd33e47e55f5dff2c200be3a1a9327f52fe293435e6b67c6bf3e9808b7db2.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b64b0b23d3cae13b6a009bcaa9178491",
+            "base": "1b57615ad4e929a66e6b16932103c946"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-4253612a7a3cf454d3c32b3ea8773e6a8f95e0da6a178aac3a8c28cdc933f9bb.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-2bb64fdc145b6bb5033beb4778b55615871cae31364462f68f513a063e16fddf.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-7a58b09132420dcd0ec21a0210344493f36569d7955c8f6af2627cb7f8026db6.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-677950561efdc0bdbc9ed0a998949a2d840d067b1f0f165819785886272251f0.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-7a8fbf650386a6c94f11fb8201b79b4193f0b0663836787ab5f3de5d80a1ad94.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-81704bf8c1f41c378df2df0d3162d98cefee26d9563952e0ed35f5488912c13e.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-185a8b1e07387103a6d135d76ba358bf6030ff703180f76f509194875f946b83.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-259b238e0006dc49f50d74bd5abd21a7a99c7e357a86fa580bd73a2d841bff37.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-06fe4b9a00339797df6d5950996ed783d0018fe427626a87d24429ff3fb4cc30.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-d67b67b2a9eb9fc71817998c11179807aa8a368285dde568676a7efcc7d03366.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-4803d09651d9d3727a9079467ed41ae07e3d56bd24b63dc3c5c7604a0852f0fc.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-962fb7d730a73a00ff18f6d587a301e579b40e55675ebbcec64fcc74c971151f.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-924eccd0171fcaabd91a188259ab6402f45ea1bfce1500e24d07f917e9a54bb0.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-e3a68f183ed41711f224a7c63e4edd87170fbcc84b4d1b5bac690f542c6f3032.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e3cdac52a351f9911a539a7146b9851e",
+            "base": "439e3de469791a55f01f2dabde9d023b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-33130196b0c76b7b8e26fc84d8c22e397a3a4c8a496bc003426190ac217a5e71.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "19fe1c8385e8123c28f63b2734c28998",
+            "base": "e55632b8ee0f45679905688cfccce4b6"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-24284605b5c741d52424e7ff0f0f4066233e05f3376287a50ca177721ec35974.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-da2fd33e47e55f5dff2c200be3a1a9327f52fe293435e6b67c6bf3e9808b7db2.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b64b0b23d3cae13b6a009bcaa9178491",
+            "base": "1b57615ad4e929a66e6b16932103c946"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-4253612a7a3cf454d3c32b3ea8773e6a8f95e0da6a178aac3a8c28cdc933f9bb.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-2bb64fdc145b6bb5033beb4778b55615871cae31364462f68f513a063e16fddf.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-7a58b09132420dcd0ec21a0210344493f36569d7955c8f6af2627cb7f8026db6.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-259b238e0006dc49f50d74bd5abd21a7a99c7e357a86fa580bd73a2d841bff37.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-185a8b1e07387103a6d135d76ba358bf6030ff703180f76f509194875f946b83.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-677950561efdc0bdbc9ed0a998949a2d840d067b1f0f165819785886272251f0.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-7a8fbf650386a6c94f11fb8201b79b4193f0b0663836787ab5f3de5d80a1ad94.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-06fe4b9a00339797df6d5950996ed783d0018fe427626a87d24429ff3fb4cc30.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-81704bf8c1f41c378df2df0d3162d98cefee26d9563952e0ed35f5488912c13e.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-d67b67b2a9eb9fc71817998c11179807aa8a368285dde568676a7efcc7d03366.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-4803d09651d9d3727a9079467ed41ae07e3d56bd24b63dc3c5c7604a0852f0fc.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-962fb7d730a73a00ff18f6d587a301e579b40e55675ebbcec64fcc74c971151f.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-924eccd0171fcaabd91a188259ab6402f45ea1bfce1500e24d07f917e9a54bb0.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-e3a68f183ed41711f224a7c63e4edd87170fbcc84b4d1b5bac690f542c6f3032.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "key": "native-browser-local-key",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e3cdac52a351f9911a539a7146b9851e",
+            "base": "439e3de469791a55f01f2dabde9d023b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-33130196b0c76b7b8e26fc84d8c22e397a3a4c8a496bc003426190ac217a5e71.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "19fe1c8385e8123c28f63b2734c28998",
+            "base": "e55632b8ee0f45679905688cfccce4b6"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture",
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-24284605b5c741d52424e7ff0f0f4066233e05f3376287a50ca177721ec35974.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/widget/gift-assets/gameavatar-da2fd33e47e55f5dff2c200be3a1a9327f52fe293435e6b67c6bf3e9808b7db2.png",
+          "query": {
+            "key": "native-browser-local-key"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "key": "native-browser-local-key",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b64b0b23d3cae13b6a009bcaa9178491",
+            "base": "1b57615ad4e929a66e6b16932103c946"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4253612a7a3cf454d3c32b3ea8773e6a8f95e0da6a178aac3a8c28cdc933f9bb.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2bb64fdc145b6bb5033beb4778b55615871cae31364462f68f513a063e16fddf.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7a58b09132420dcd0ec21a0210344493f36569d7955c8f6af2627cb7f8026db6.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-185a8b1e07387103a6d135d76ba358bf6030ff703180f76f509194875f946b83.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-259b238e0006dc49f50d74bd5abd21a7a99c7e357a86fa580bd73a2d841bff37.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-677950561efdc0bdbc9ed0a998949a2d840d067b1f0f165819785886272251f0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7a8fbf650386a6c94f11fb8201b79b4193f0b0663836787ab5f3de5d80a1ad94.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d67b67b2a9eb9fc71817998c11179807aa8a368285dde568676a7efcc7d03366.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-06fe4b9a00339797df6d5950996ed783d0018fe427626a87d24429ff3fb4cc30.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-81704bf8c1f41c378df2df0d3162d98cefee26d9563952e0ed35f5488912c13e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4803d09651d9d3727a9079467ed41ae07e3d56bd24b63dc3c5c7604a0852f0fc.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-962fb7d730a73a00ff18f6d587a301e579b40e55675ebbcec64fcc74c971151f.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-924eccd0171fcaabd91a188259ab6402f45ea1bfce1500e24d07f917e9a54bb0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-e3a68f183ed41711f224a7c63e4edd87170fbcc84b4d1b5bac690f542c6f3032.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e3cdac52a351f9911a539a7146b9851e",
+            "base": "439e3de469791a55f01f2dabde9d023b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-33130196b0c76b7b8e26fc84d8c22e397a3a4c8a496bc003426190ac217a5e71.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "19fe1c8385e8123c28f63b2734c28998",
+            "base": "e55632b8ee0f45679905688cfccce4b6"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-24284605b5c741d52424e7ff0f0f4066233e05f3376287a50ca177721ec35974.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-da2fd33e47e55f5dff2c200be3a1a9327f52fe293435e6b67c6bf3e9808b7db2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b64b0b23d3cae13b6a009bcaa9178491",
+            "base": "1b57615ad4e929a66e6b16932103c946"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4253612a7a3cf454d3c32b3ea8773e6a8f95e0da6a178aac3a8c28cdc933f9bb.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2bb64fdc145b6bb5033beb4778b55615871cae31364462f68f513a063e16fddf.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7a58b09132420dcd0ec21a0210344493f36569d7955c8f6af2627cb7f8026db6.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-185a8b1e07387103a6d135d76ba358bf6030ff703180f76f509194875f946b83.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7a8fbf650386a6c94f11fb8201b79b4193f0b0663836787ab5f3de5d80a1ad94.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-259b238e0006dc49f50d74bd5abd21a7a99c7e357a86fa580bd73a2d841bff37.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-677950561efdc0bdbc9ed0a998949a2d840d067b1f0f165819785886272251f0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-06fe4b9a00339797df6d5950996ed783d0018fe427626a87d24429ff3fb4cc30.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-81704bf8c1f41c378df2df0d3162d98cefee26d9563952e0ed35f5488912c13e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d67b67b2a9eb9fc71817998c11179807aa8a368285dde568676a7efcc7d03366.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4803d09651d9d3727a9079467ed41ae07e3d56bd24b63dc3c5c7604a0852f0fc.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-962fb7d730a73a00ff18f6d587a301e579b40e55675ebbcec64fcc74c971151f.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-924eccd0171fcaabd91a188259ab6402f45ea1bfce1500e24d07f917e9a54bb0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-e3a68f183ed41711f224a7c63e4edd87170fbcc84b4d1b5bac690f542c6f3032.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e3cdac52a351f9911a539a7146b9851e",
+            "base": "439e3de469791a55f01f2dabde9d023b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-33130196b0c76b7b8e26fc84d8c22e397a3a4c8a496bc003426190ac217a5e71.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "19fe1c8385e8123c28f63b2734c28998",
+            "base": "e55632b8ee0f45679905688cfccce4b6"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-24284605b5c741d52424e7ff0f0f4066233e05f3376287a50ca177721ec35974.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-da2fd33e47e55f5dff2c200be3a1a9327f52fe293435e6b67c6bf3e9808b7db2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b64b0b23d3cae13b6a009bcaa9178491",
+            "base": "1b57615ad4e929a66e6b16932103c946"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4253612a7a3cf454d3c32b3ea8773e6a8f95e0da6a178aac3a8c28cdc933f9bb.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2bb64fdc145b6bb5033beb4778b55615871cae31364462f68f513a063e16fddf.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7a58b09132420dcd0ec21a0210344493f36569d7955c8f6af2627cb7f8026db6.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-185a8b1e07387103a6d135d76ba358bf6030ff703180f76f509194875f946b83.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-259b238e0006dc49f50d74bd5abd21a7a99c7e357a86fa580bd73a2d841bff37.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-677950561efdc0bdbc9ed0a998949a2d840d067b1f0f165819785886272251f0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7a8fbf650386a6c94f11fb8201b79b4193f0b0663836787ab5f3de5d80a1ad94.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-06fe4b9a00339797df6d5950996ed783d0018fe427626a87d24429ff3fb4cc30.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-81704bf8c1f41c378df2df0d3162d98cefee26d9563952e0ed35f5488912c13e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d67b67b2a9eb9fc71817998c11179807aa8a368285dde568676a7efcc7d03366.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4803d09651d9d3727a9079467ed41ae07e3d56bd24b63dc3c5c7604a0852f0fc.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-962fb7d730a73a00ff18f6d587a301e579b40e55675ebbcec64fcc74c971151f.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-924eccd0171fcaabd91a188259ab6402f45ea1bfce1500e24d07f917e9a54bb0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-e3a68f183ed41711f224a7c63e4edd87170fbcc84b4d1b5bac690f542c6f3032.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "761a1197238197f5b70615d0ddb34b75",
+            "base": "f1504d1d01e9a5b10d80ca2def3dad7b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e3cdac52a351f9911a539a7146b9851e",
+            "base": "439e3de469791a55f01f2dabde9d023b"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-33130196b0c76b7b8e26fc84d8c22e397a3a4c8a496bc003426190ac217a5e71.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "19fe1c8385e8123c28f63b2734c28998",
+            "base": "e55632b8ee0f45679905688cfccce4b6"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-24284605b5c741d52424e7ff0f0f4066233e05f3376287a50ca177721ec35974.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-da2fd33e47e55f5dff2c200be3a1a9327f52fe293435e6b67c6bf3e9808b7db2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b64b0b23d3cae13b6a009bcaa9178491",
+            "base": "1b57615ad4e929a66e6b16932103c946"
+          },
+          "method": "GET"
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    },
+    {
+      "name": "vs-lifecycle",
+      "checks": [
+        "decoded portraits/12 default icons/custom icon/video; FPS/timer; 204 dedup; winner expiry; reset"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "vs",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/backgrounds/fixture.mp4",
+          "method": "GET",
+          "range": "bytes=0-"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/custom.png",
+          "method": "GET"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "1f93bf1e1107c71b513e0bb2df4f23a5"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ba300ecfc22cd1ed802605ec0a83082b640dc1722cf546fa9cd85c85f3f64dc8.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-33d760c15f9d49a1419c8e5275b444aa9cd6055782d7cfe5414845684ad80583.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-12e992326161164610b5d88538aab142ea67b4f1ae2248c78716f59b16388158.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-b27ad04d523e88599d6ae245c28a83c6807f1fff9838be7184675973b88b2318.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-fdb2b5fc9d084215a0129a355b0b898107d43575428a129da76f4317be8a9e3f.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-bdc655065debc1581f5e389e56c3773c80379dfcd0607bfdf699b740a3bbe966.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-79e297b65b2263515cfbde8d0e4b6f6ab2c2f6f4c1f5214fff93dd2341e0bbfc.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-5b1d06ea4123ddfe6e7539aff2f85cb4c34d9872358fddd4a53866a296e0850e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-f91fbe57da27a346ff61e4f89b44374c22cfccf6a7872d991798225d3aa8f61d.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-98a924128dce0f50b8b09569a1edb1da7c8a6a52fcc5db34793946a18f2e5e3e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-b8610ccaeca3fb05a13612baba7e8fe324337c0638226dbfa51a89d1f7d0983f.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-07ec11a6c3da4a292bba137235a98c7ed39f356c738efa747e0999567c4b77d9.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-bcca49187b4531cb94330e0b4680bd171cf9b49ecd25dc69f20d479318be48cd.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-c51f58df96be49eb97d316cc60ef9826061c44f1009c528f5ca99a4c9099d556.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "c0c54c8f6d48e43c17331786df970cbf",
+            "base": "0f31220e0bd8c1692a420bc280689d4c"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/715a186bf0ca256e330354505ddaaab66e42adbc82af1304d9a6ffe9276d2192.mp4",
+          "query": {},
+          "method": "GET",
+          "status": 206
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-03aaebe10ded9c976a25839f9290deb4672b4a146e8748e11b0de75d119b9304.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "18243778c184d5d1e19e62c42d973f61",
+            "base": "ebb14a20fce2e8dcc8df911ffe05dd1c"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "eee18ac6bbea9aedc91b66a70407d72d",
+            "base": "18c00b60860181d7fc7538a5e0a06004"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ad6e7162fb84b9b927cb73d6e9095027",
+            "base": "f277f27293858b3db7286b3d1504dcc4"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "238f6ba6fbc53822050392e3f895e7f1",
+            "base": "ad277dd1d27c7104004086292ecad090"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "winners",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "winners",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "b41a3af1841f7bd6d011d3ff5f19accb",
+            "base": "9fa1e9a6c7e16c34afde241448157db5"
+          },
+          "method": "GET"
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [
+        {
+          "url": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=vs&mode=vs&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "@alice\n0 FPS\nKALAN SURE\n1:00\nVS\n@bob\n0 FPS\n42 FPS\n5 FPS\n20 FPS\n100 FPS\n500 FPS\n1.000 FPS\n1 FPS\n5 FPS\n20 FPS\n100 FPS\n500 FPS\n1.000 FPS",
+          "diagnostics": {
+            "messages": {
+              "battleState": 3,
+              "timerState": 3,
+              "giftSlots": 2
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": [
+            {
+              "id": "leftAvatar",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ba300ecfc22cd1ed802605ec0a83082b640dc1722cf546fa9cd85c85f3f64dc8.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "rightAvatar",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-33d760c15f9d49a1419c8e5275b444aa9cd6055782d7cfe5414845684ad80583.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-03aaebe10ded9c976a25839f9290deb4672b4a146e8748e11b0de75d119b9304.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-b27ad04d523e88599d6ae245c28a83c6807f1fff9838be7184675973b88b2318.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-fdb2b5fc9d084215a0129a355b0b898107d43575428a129da76f4317be8a9e3f.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-bdc655065debc1581f5e389e56c3773c80379dfcd0607bfdf699b740a3bbe966.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-79e297b65b2263515cfbde8d0e4b6f6ab2c2f6f4c1f5214fff93dd2341e0bbfc.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-5b1d06ea4123ddfe6e7539aff2f85cb4c34d9872358fddd4a53866a296e0850e.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-f91fbe57da27a346ff61e4f89b44374c22cfccf6a7872d991798225d3aa8f61d.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-98a924128dce0f50b8b09569a1edb1da7c8a6a52fcc5db34793946a18f2e5e3e.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-b8610ccaeca3fb05a13612baba7e8fe324337c0638226dbfa51a89d1f7d0983f.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-07ec11a6c3da4a292bba137235a98c7ed39f356c738efa747e0999567c4b77d9.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-bcca49187b4531cb94330e0b4680bd171cf9b49ecd25dc69f20d479318be48cd.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-c51f58df96be49eb97d316cc60ef9826061c44f1009c528f5ca99a4c9099d556.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "winnerAvatar",
+              "src": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ba300ecfc22cd1ed802605ec0a83082b640dc1722cf546fa9cd85c85f3f64dc8.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            }
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:54910/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=vs&mode=winners&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "🏆 KAZANANLAR\nHenüz tamamlanan tur yok.",
+          "diagnostics": {
+            "messages": {
+              "battleState": 1,
+              "timerState": 1,
+              "giftSlots": 1
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": []
+        }
+      ],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    },
+    {
+      "name": "portrait-upgrade",
+      "checks": [
+        "same uniqueId, changed portrait URL, successful 128px decode with state intact in both games"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "vs",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=alice&quality=high",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/api/image?user=alice&quality=high",
+          "method": "GET"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "1f93bf1e1107c71b513e0bb2df4f23a5"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2a5998a1bfb26d858c363f17493cdade9b30ecf9ebb19a5d0d2551f3076a3954.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2c1b0fe331af3c0595e9f6d92c9d4c1fe87b58db478cff6b4f25141769d5c1bd.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-f6bfe0bb4bc5e723aea93293e8a5fa96945f7b5af41a89e282c839faa5d52cd9.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2881d1ab31ad78fbe1cd3cfdd24e25559e91034084d8c4c0056ea33841a7a50a.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-08bf8605912603ff21e970951341e7291a3934cfa3912ce525bddd4e3c695be8.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ebc74499b48b7aa677e3213f702db4dd634bb2540f46a8cc264bf4e77c17aa0b.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-cc7ff1b9175969f659183b14d89d342afdd30de1cf7fdd84af5aeef4284a82de.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-db66557ab51aeae190115bd60658f78e496ca9722e9b272e8f81457344e808cf.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d5bf01a7968e6fcc2fb71c8eaf71f5f4746463f4c95d3ea525c7c59f2dc040ce.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-44a91e521fc7a1dba7f83c2c69745b482f0a4cc1b4ac7e6516eae688847e386d.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-08d2f25f5faa508b8d0a9e289e21cfb8d6d145ee69c5d903ad71b23e2507ee22.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-58aa66e6fa65e2a929133667ae3b425708594e7ea4c930f36ba26c782bde9674.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-46d738c867ce0af27e74b035d74a7ad0eb1381e3b2b9ff73c9552acca9abf70f.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-057163c00e0abf87b88a27b307ddeb7aa585c2fff60989fe0b10491bac15e17b.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e4cf52872bc9c75f468bfb4d304d567c",
+            "base": "be90e220cda48bac5b09f1fc998262a2"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "0650413dcceb98483e3fde1b21184cae",
+            "base": "a023e7eb5fe83aedc475b64c90988f6e"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-dd6648af2f0449eb2389b94616d499f0bb995270e80c88f197455ab37f713994.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8a2887fe70c0939cdc2253121831fe17",
+            "base": "5b154483995e32751f67f5d784955a80"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-775df130d31710bb439c176c589a89b87b0d0a747d7057b4dbe9f75cf6bf978a.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-fecdafb4b429073ea69343d666e5ea84745f506f208bc7d98bd729dada91a7a2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "ebf9a5f798e078eb2dd101985ebf5dad",
+            "base": "a78775545d2b254923da58ac6da11278"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "1fc902be3c90ff1a5d97fa6a390c9372",
+            "base": "aa4d2c1c437ae79068c8aa8e3a850cf7"
+          },
+          "method": "GET"
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [
+        {
+          "url": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=vs&mode=vs&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "@alice\n17 FPS\nKALAN SURE\n0:12\nVS\n@bob\n9 FPS\n1 FPS\n5 FPS\n20 FPS\n100 FPS\n500 FPS\n1.000 FPS\n1 FPS\n5 FPS\n20 FPS\n100 FPS\n500 FPS\n1.000 FPS",
+          "diagnostics": {
+            "messages": {
+              "battleState": 2,
+              "timerState": 1,
+              "giftSlots": 1
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": [
+            {
+              "id": "leftAvatar",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-fecdafb4b429073ea69343d666e5ea84745f506f208bc7d98bd729dada91a7a2.png",
+              "width": 128,
+              "height": 128,
+              "complete": true
+            },
+            {
+              "id": "rightAvatar",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2c1b0fe331af3c0595e9f6d92c9d4c1fe87b58db478cff6b4f25141769d5c1bd.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-f6bfe0bb4bc5e723aea93293e8a5fa96945f7b5af41a89e282c839faa5d52cd9.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-2881d1ab31ad78fbe1cd3cfdd24e25559e91034084d8c4c0056ea33841a7a50a.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-08bf8605912603ff21e970951341e7291a3934cfa3912ce525bddd4e3c695be8.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ebc74499b48b7aa677e3213f702db4dd634bb2540f46a8cc264bf4e77c17aa0b.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-cc7ff1b9175969f659183b14d89d342afdd30de1cf7fdd84af5aeef4284a82de.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-db66557ab51aeae190115bd60658f78e496ca9722e9b272e8f81457344e808cf.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d5bf01a7968e6fcc2fb71c8eaf71f5f4746463f4c95d3ea525c7c59f2dc040ce.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-44a91e521fc7a1dba7f83c2c69745b482f0a4cc1b4ac7e6516eae688847e386d.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-08d2f25f5faa508b8d0a9e289e21cfb8d6d145ee69c5d903ad71b23e2507ee22.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-58aa66e6fa65e2a929133667ae3b425708594e7ea4c930f36ba26c782bde9674.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-46d738c867ce0af27e74b035d74a7ad0eb1381e3b2b9ff73c9552acca9abf70f.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-057163c00e0abf87b88a27b307ddeb7aa585c2fff60989fe0b10491bac15e17b.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "winnerAvatar",
+              "src": "",
+              "width": 0,
+              "height": 0,
+              "complete": true
+            }
+          ]
+        },
+        {
+          "url": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=puanlama&mode=profile&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "@alice\n★\n9.0\n/ 10\n⏱️\nKALAN SÜRE:\n12s\n👥 2 Oy",
+          "diagnostics": {
+            "messages": {
+              "puanlamaState": 2,
+              "giftState": 1,
+              "battleState": 1
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": [
+            {
+              "id": "profileAvatar",
+              "src": "http://127.0.0.1:62348/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-775df130d31710bb439c176c589a89b87b0d0a747d7057b4dbe9f75cf6bf978a.png",
+              "width": 128,
+              "height": 128,
+              "complete": true
+            }
+          ]
+        }
+      ],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    },
+    {
+      "name": "portrait-transient",
+      "checks": [
+        "visible fallback on upstream 503; successful same-identity portrait retry on the next state"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=alice&quality=high&revision=transient",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=alice&quality=high&revision=transient",
+          "method": "GET"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "profile",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "0650413dcceb98483e3fde1b21184cae",
+            "base": "a023e7eb5fe83aedc475b64c90988f6e"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-cb6ac6d333f423c1abb5f815447c92b7fdc723273a66862ac755832adbe6f4f2.png",
+          "query": {},
+          "method": "GET",
+          "status": 502
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "87a2461f5b7408455b2dec60817d722e",
+            "base": "ed17ec918d7e99d5bfd788ce04792427"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "profile",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "8e02b2d45094ab53bb677b4ae2759367",
+            "base": "49ba043d5f774d04a901e3e6db47f23c"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-cb6ac6d333f423c1abb5f815447c92b7fdc723273a66862ac755832adbe6f4f2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [
+        {
+          "url": "http://127.0.0.1:61035/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=puanlama&mode=profile&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "@alice\n★\n9.0\n/ 10\n⏱️\nKALAN SÜRE:\n11s\n👥 2 Oy",
+          "diagnostics": {
+            "messages": {
+              "puanlamaState": 2,
+              "giftState": 1,
+              "battleState": 1
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": [
+            {
+              "id": "profileAvatar",
+              "src": "http://127.0.0.1:61035/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-cb6ac6d333f423c1abb5f815447c92b7fdc723273a66862ac755832adbe6f4f2.png",
+              "width": 128,
+              "height": 128,
+              "complete": true
+            }
+          ]
+        }
+      ],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    },
+    {
+      "name": "gift-leaderboard",
+      "checks": [
+        "native ranking DOM, sorted coin totals, decoded upgraded images, no duplicate rows, empty reset"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=carol&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=carol&quality=high",
+          "method": "GET"
+        },
+        {
+          "game": "puanlama",
+          "path": "/api/image?user=bob&quality=high",
+          "method": "GET"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "e15912cd0e83ec98e9d1fdcfb06bd455",
+            "base": "5a279667417b9208d3a23878da0b7ade"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d6adbdc6cd6374eb0f1f5f949975176fe0645870b205bd0bc271bc85e4bf5c07.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-599711cb257c4c6dd2e127339d315458f38331014b3ed25d7b1df7b8f95831e9.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "89d2da627ac9ac70f78b2e2bfc856009",
+            "base": "6480a9f6eff9a88bd0e95ee753a17ca8"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-21b32abfd084d146d78edaa64daa1c1880938150c505ae57e9bdb720d2269ac9.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-7951981ac8cb7adaa9fcba66470e8aa5a7bc6696f9312f7053478ce184c25928.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "c693f402e373405d62adefcc36669050",
+            "base": "2ba508ab090390edf31336b451d82cb8"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "c693f402e373405d62adefcc36669050",
+            "base": "2ba508ab090390edf31336b451d82cb8"
+          },
+          "method": "GET",
+          "status": 204
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "c693f402e373405d62adefcc36669050",
+            "base": "2ba508ab090390edf31336b451d82cb8"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "puanlama",
+            "mode": "leaderboard",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "43d71273ec46a8d166efb8d1d812da3d",
+            "base": "fc7142363fff1bc35e9fd8a79a232a18"
+          },
+          "method": "GET"
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [
+        {
+          "url": "http://127.0.0.1:59867/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=puanlama&mode=leaderboard&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "🏆\nEN ÇOK COİN ATANLAR\nCANLI\nHenüz hediye gönderilmedi.\nCanlı yayındaki hediyeler burada listelenir.",
+          "diagnostics": {
+            "messages": {
+              "puanlamaState": 1,
+              "giftState": 3,
+              "battleState": 1
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": []
+        }
+      ],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    },
+    {
+      "name": "offline-cleanup",
+      "checks": [
+        "first HTTP 503 retained, repeated failure hidden, HTTP and upstream WS recovery, offline hidden, old portrait revoked, wrong scope hidden"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "vs",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1000.png",
+          "method": "GET"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "1f93bf1e1107c71b513e0bb2df4f23a5"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-71f48e27b7d9f0410110c3b0d274238876c09afe2625ed35e8862adbfee68de0.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-1fe68c37f8cb75494e9b223bcb3f43267a4e3b992ff7edc700a54fc6308b5e8b.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-16a12fe15e105412961534a9a7bdce87e9a20c0a5d848bf79b0ec962e3c36a18.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4e8938544753238b7fbb1845b8ab0921795cf93acf01af3ef46612223a7fac68.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-9aadb0577d478429105e63bf9628e595d9ee6c8f4506e975db63ccc5e3046553.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-10b037b705dd947e65ab21fbbe7b166da0331bceaf90148739105d80dfa41d79.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-878b6e54f7163a6cc6f8da87f77f181685282e0c39168a60899cdf4fc8d1875b.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-733bfca130dd5e22709d09400e09e12824b7080664e39acb6ef8725322ca534c.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0a10a09669cc53554a553479c953a5c331ac09ca0e1053a7ee88d4070af995a5.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-be70792928dcb5ead7afcc5ae41c601c557f87bc356033d28db97bff55e47c46.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ff297dd0fce2bc71ca7cd74bb28a1c0f5ef8707e74cf455cfaf80b7a891c89cd.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-e3ea595fea806383775200850ec84b6b79fd066f1e84738160559138ae6370e8.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-6fc9df08dfb707758ce5a73228a402c72ef0e0653ad5522fea454091a3d2252e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-8ce998f275cd73687667117829b5aacf7fa082072eb6c1ae079187cb3d55806e.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "9ba164efaadbba6a9ac149c90f8b9a28",
+            "base": "40ffbd839b4ee38a16d71809f1fb2691"
+          },
+          "method": "GET",
+          "status": 503,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 503,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "9ba164efaadbba6a9ac149c90f8b9a28",
+            "base": "40ffbd839b4ee38a16d71809f1fb2691"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "279d6006d0317ee85966e7b66d1e518b"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "12f64697bce47098288e10d2be86327a",
+            "base": "4f77be796886ea7632dfc4a8395499d9"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "1f93bf1e1107c71b513e0bb2df4f23a5"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-71f48e27b7d9f0410110c3b0d274238876c09afe2625ed35e8862adbfee68de0.png",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 404
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/overlay",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "other_channel"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "other_channel",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [
+        {
+          "url": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=vs&mode=vs&channel=native_browser_fixture",
+          "visibility": "hidden",
+          "text": "",
+          "diagnostics": {
+            "messages": {
+              "battleState": 3,
+              "timerState": 3,
+              "giftSlots": 3
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": [
+            {
+              "id": "leftAvatar",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-71f48e27b7d9f0410110c3b0d274238876c09afe2625ed35e8862adbfee68de0.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "rightAvatar",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-1fe68c37f8cb75494e9b223bcb3f43267a4e3b992ff7edc700a54fc6308b5e8b.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-16a12fe15e105412961534a9a7bdce87e9a20c0a5d848bf79b0ec962e3c36a18.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-4e8938544753238b7fbb1845b8ab0921795cf93acf01af3ef46612223a7fac68.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-9aadb0577d478429105e63bf9628e595d9ee6c8f4506e975db63ccc5e3046553.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-10b037b705dd947e65ab21fbbe7b166da0331bceaf90148739105d80dfa41d79.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-878b6e54f7163a6cc6f8da87f77f181685282e0c39168a60899cdf4fc8d1875b.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-733bfca130dd5e22709d09400e09e12824b7080664e39acb6ef8725322ca534c.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0a10a09669cc53554a553479c953a5c331ac09ca0e1053a7ee88d4070af995a5.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-be70792928dcb5ead7afcc5ae41c601c557f87bc356033d28db97bff55e47c46.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-ff297dd0fce2bc71ca7cd74bb28a1c0f5ef8707e74cf455cfaf80b7a891c89cd.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-e3ea595fea806383775200850ec84b6b79fd066f1e84738160559138ae6370e8.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-6fc9df08dfb707758ce5a73228a402c72ef0e0653ad5522fea454091a3d2252e.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:64826/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-8ce998f275cd73687667117829b5aacf7fa082072eb6c1ae079187cb3d55806e.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "winnerAvatar",
+              "src": "",
+              "width": 0,
+              "height": 0,
+              "complete": true
+            }
+          ]
+        }
+      ],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    },
+    {
+      "name": "video-scope",
+      "checks": [
+        "64px decoded native background, HEAD, partial bytes, range errors, path whitelist, wrong scope/channel switch/restart revocation"
+      ],
+      "upstreamRequests": [
+        {
+          "game": "vs",
+          "path": "/api/image?user=alice&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/api/image?user=bob&quality=low",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/left-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-5.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-20.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-100.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-500.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/gifts/right-1000.png",
+          "method": "GET"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/backgrounds/fixture.mp4",
+          "method": "GET",
+          "range": "bytes=0-"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/backgrounds/fixture.mp4",
+          "method": "HEAD"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/backgrounds/fixture.mp4",
+          "method": "GET",
+          "range": "bytes=0-31"
+        },
+        {
+          "game": "vs",
+          "path": "/assets/backgrounds/fixture.mp4",
+          "method": "GET",
+          "range": "bytes=9999999-"
+        }
+      ],
+      "requests": [
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html",
+          "query": {
+            "type": "game",
+            "game": "vs",
+            "mode": "vs",
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "5464a4a2c77a508e815ec4fefac5fd75",
+            "base": "1f93bf1e1107c71b513e0bb2df4f23a5"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": false
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-70456dc7efa2b354a993b4a6888213dd6a272a7f23e73a6fd21a16f71ba5f212.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0a4d67e4452d225aa6cbb38ba0cac2c78d124b5dfa3a66f9011c475a1e8f6779.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-880ba78f1fd2ac51ba7f85b4463511ec2d5a8a8432b0b7327399eef393e1f3b2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-59fc0ac2bdbecc84584771e5eacbfc0841f921d7bf138bb72628d4a582691f22.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-3264f302209a5d7e8e7ecff61e01b38cb1ab9130d26c79b9493367834e84f324.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d523fcacd8a2f965654d5f656a7bf57bb0f401657d8c848c1c937c87549186a5.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-3b9794689b331e89b861938dd33658b11aeb48ce44399018933c5296464634c2.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-3fd5ee9b0eef1f29cea1ec211454f2817bb3857ba142083e286f2241c8dc5292.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-41db61451a5562fd055078281c3efeeed459b612761367f401622347a59a2861.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d71122445d864e4e4c31b52a31cc829a983b497d2a6fc6421f5247bcfe28ef30.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0d46601205be1fc8256b891bb990a67558422030b0a7f1b3442aa755354f194d.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-c3d60fc946d34630fbf369378204337581e71257c892a37594b002ff7d46df8d.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-b07edba37094ff392a51988a0fa17f8385f90e6e35c860d856ea86768d082356.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0135b8ff9036d6e83e0f6def8f08675de06e615ea3e1dae8ec60b8d204270438.png",
+          "query": {},
+          "method": "GET",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "623a72b1184d075b16149b332f7f2d50",
+            "base": "383d2609943c16b999d9d20992fdc99a"
+          },
+          "method": "GET",
+          "status": 200,
+          "patch": true
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {},
+          "method": "GET",
+          "status": 206
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "HEAD",
+          "status": 200
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 206
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 416
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 416
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "wrong_channel"
+          },
+          "method": "GET",
+          "status": 404
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/api/widget/state",
+          "query": {
+            "channel": "native_browser_fixture",
+            "game": "vs",
+            "mode": "vs",
+            "type": "game",
+            "transport": "changes",
+            "patch": "1",
+            "after": "4401b6fa8e9f0775dc1f17300c6174e2",
+            "base": "0bb05bf7e5a0c6488d9b614fe474fc1d"
+          },
+          "method": "GET"
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 404
+        },
+        {
+          "path": "/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/game-assets/56252d681a639d2ca772f5b2df4d4e5b08ecf99dfdf1065056c01454d4e66d7b.mp4",
+          "query": {
+            "channel": "native_browser_fixture"
+          },
+          "method": "GET",
+          "status": 404
+        }
+      ],
+      "pageErrors": [],
+      "externalRequests": [],
+      "finalPages": [
+        {
+          "url": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget-overlay.html?type=game&game=vs&mode=vs&channel=native_browser_fixture",
+          "visibility": "visible",
+          "text": "@alice\n17 FPS\nKALAN SURE\n0:12\nVS\n@bob\n9 FPS\n1 FPS\n5 FPS\n20 FPS\n100 FPS\n500 FPS\n1.000 FPS\n1 FPS\n5 FPS\n20 FPS\n100 FPS\n500 FPS\n1.000 FPS",
+          "diagnostics": {
+            "messages": {
+              "battleState": 2,
+              "timerState": 1,
+              "giftSlots": 1
+            },
+            "snapshots": 0,
+            "websockets": 0
+          },
+          "images": [
+            {
+              "id": "leftAvatar",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-70456dc7efa2b354a993b4a6888213dd6a272a7f23e73a6fd21a16f71ba5f212.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "rightAvatar",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0a4d67e4452d225aa6cbb38ba0cac2c78d124b5dfa3a66f9011c475a1e8f6779.png",
+              "width": 32,
+              "height": 32,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-880ba78f1fd2ac51ba7f85b4463511ec2d5a8a8432b0b7327399eef393e1f3b2.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-59fc0ac2bdbecc84584771e5eacbfc0841f921d7bf138bb72628d4a582691f22.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-3264f302209a5d7e8e7ecff61e01b38cb1ab9130d26c79b9493367834e84f324.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d523fcacd8a2f965654d5f656a7bf57bb0f401657d8c848c1c937c87549186a5.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-3b9794689b331e89b861938dd33658b11aeb48ce44399018933c5296464634c2.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-3fd5ee9b0eef1f29cea1ec211454f2817bb3857ba142083e286f2241c8dc5292.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-41db61451a5562fd055078281c3efeeed459b612761367f401622347a59a2861.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-d71122445d864e4e4c31b52a31cc829a983b497d2a6fc6421f5247bcfe28ef30.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0d46601205be1fc8256b891bb990a67558422030b0a7f1b3442aa755354f194d.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-c3d60fc946d34630fbf369378204337581e71257c892a37594b002ff7d46df8d.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-b07edba37094ff392a51988a0fa17f8385f90e6e35c860d856ea86768d082356.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "",
+              "src": "http://127.0.0.1:49315/overlays/nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn/widget/gift-assets/gameavatar-0135b8ff9036d6e83e0f6def8f08675de06e615ea3e1dae8ec60b8d204270438.png",
+              "width": 24,
+              "height": 24,
+              "complete": true
+            },
+            {
+              "id": "winnerAvatar",
+              "src": "",
+              "width": 0,
+              "height": 0,
+              "complete": true
+            }
+          ]
+        }
+      ],
+      "cleanup": {
+        "closed": true,
+        "pending": 0,
+        "pages": 0,
+        "upstreamClients": 0
+      }
+    }
+  ],
+  "scope": "Local synthetic HTTP/WS upstream + actual createGameWidgetHost + actual change/patch transport + Chrome; no live account or installed app.",
+  "browser": "158.0.8127.108",
+  "finishedAt": "2026-12-05T19:53:26.677Z",
+  "sourceHashesAfter": {
+    "lib/game-widget-host.cjs": "b48e5ea07d9d9b21ae3dfab3351682f5174e2335cf878cbd215017ad233e88be",
+    "lib/game-widget-specs.cjs": "3fccde789e5c5bcdc9b0ca691b0afaab7a4bba3ed08cdf4dbe79ba72f7090037",
+    "lib/native-game-widget.cjs": "8f7345985c131cc9b13e32934bc8717705cea4dd42281755c041fdf7fcc05a59",
+    "lib/widget-changes.cjs": "cc3b12fb7b66e2fd4aa9c2c21bbe87bf814781562fb782382c11cf853a251e34",
+    "lib/widget-delta.cjs": "5b8eef176b35f31361a661ef3bc93315165bb54f2c2b67767632a029edd68cc5",
+    "renderer/widgets/native-game-transport.js": "d538078fbbbb2fe9ed730a8dab4df3c5404a7dec76289b05976eb85a5b4014a5",
+    "renderer/widgets/change-transport.js": "fcd89a30622dc282803a37ce2896c424aedbcf9d661c8de03a3b8918155ac7ab",
+    "renderer/widgets/state-patch.js": "bd16ba21403bf405295009b07e211199f38544d05ff0d717a4c623c1ff6d1257",
+    "renderer/widgets/native/vs.html": "a1f52a7767de5c6890994865501abc22d550443a40b1183ba6e6a219bf5cea95",
+    "renderer/widgets/native/vs-winners.html": "e973de2f45cd53d2fac1791e8fb0df20411b33f56fc61dc447f468c920f1e9f8",
+    "renderer/widgets/native/puanlama.html": "8d9cbb3436f983e3824b78ac80308425239587ccb43f1279fa55152b98e052b0",
+    "renderer/widgets/native/puanlama-leaderboard.html": "359d750c543a221774ca909ae5fcce44d17f0df49a4447cbc6c5bca21dc1acdd"
+  },
+  "sourcesStable": true
+}

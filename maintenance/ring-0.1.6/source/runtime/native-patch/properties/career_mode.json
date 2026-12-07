@@ -1,0 +1,39 @@
+{
+	"scale_body_types":0.001,
+	"body_configs": [
+		{
+			"name":"average",
+			"enabled":true,
+			"leg_width_bias":[0.2,0.3],
+			"leg_height_bias":[0.1,0.2],
+			"body_width_bias":[0.1,0.2],
+			"body_height_bias":[0.1,0.2],
+			"arm_length_bias":[0.2,0.6],
+			"arm_width_bias":[0.5,0.6]
+
+		},
+		{
+			"name":"tall",
+			"enabled":true,
+			"body_height_bias":[0.4,0.6],
+			"leg_height_bias":[0.4,0.6],
+			"arm_length_bias":[0.4,0.6],
+			"leg_width_bias":[0.3,0.4],
+			"body_width_bias":[0.1,0.2],
+			"arm_width_bias":[0.6,0.6]
+
+		},
+		{
+			"name":"short",
+			"enabled":false,
+			"leg_width_bias":[0.5,0.6],
+			"body_width_bias":[0.4,0.5],
+			"arm_width_bias":[0.6,0.8],
+			"body_height_bias":[0.1,0.2],
+			"leg_height_bias":[0.1,0.2],
+			"arm_length_bias":[0.1,0.5]
+		}
+
+	]
+	
+}

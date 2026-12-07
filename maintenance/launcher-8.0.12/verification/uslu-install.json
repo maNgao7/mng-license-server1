@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-07T20:15:53.271Z",
+  "passed": true,
+  "scope": "real unchanged 0.2.10 ZIP through new Launcher game library; loopback transfer uses same catalog hash",
+  "version": "0.2.10",
+  "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+  "bytes": 133790898,
+  "directory": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\uslu-download-audit-20261207\\install-library\\.game-library\\rezervuar-01\\versions\\bdd8a91b-127c-4c3e-90e9-e1c5b0a077e0",
+  "userDataTouched": false,
+  "gameLaunched": false
+}

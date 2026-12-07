@@ -75,3 +75,7 @@ maintenance/launcher-8.0.9/** -text -whitespace
 maintenance/launcher-8.0.10/** -text -whitespace
 maintenance/korku-seansi-0.1.2/** -text -whitespace
 maintenance/launcher-8.0.11/** -text -whitespace
+
+maintenance/launcher-8.0.12/** -text -whitespace
+maintenance/carrot-planet-0.1.7/** -text -whitespace
+maintenance/ring-0.1.6/** -text -whitespace

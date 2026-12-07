@@ -1,0 +1,175 @@
+{
+
+"values": {
+  "quats":{
+
+  },
+  "scalars":{
+	  "default":{
+		  "Float":1.0
+	  }
+
+   },
+   "vec3s": {
+		"l_leg_1":{
+			  "Vec3":[1.0,1.0,1.0]
+		  },
+	 	 "r_leg_1":{
+			  "Vec3":[1.0,1.0,1.0]
+		  },
+
+		  "l_leg_2":{
+			  "Vec3":[0.1,0.0001,1.00]
+		  },
+		  "r_leg_2":{
+			  "Vec3":[0.1,0.0001,1.00]
+		  }
+
+
+   },
+  "vec2s": {
+		 "shoulder":{
+			  "Vec2":[1.0,1.0]
+		  },
+		 "neck":{
+			  "Vec2":[0.5,0.25]
+		  },
+		 "arms":{
+			  "Vec2":[1.0,0.2]
+		  }, 
+		"spine":{
+			  "Vec2":[2.0,2.0]
+		  }
+
+
+
+
+	
+   },
+"spring_damper": {
+   "spine_0":{
+	     "FromArrays": [
+			  [1.0,0.01,0.5],
+			  [1.0,0.01,0.5],
+			  [1.0,0.01,0.5]
+	     ]},
+
+   "spine":{
+	     "FromArrays": [
+			  [1.5,1.5,0.2],
+			  [1.5,1.5,0.2],
+			  [1.5,1.5,0.2]
+	     ]
+     }
+
+
+  }
+},
+
+"settings":{
+		 "scale_all": {
+			  "Float":1.0 
+		  },
+
+		  "global_bone_scale": {
+			  "Vec3": {"Vec3":[1.0,1.0,1.0]} 
+		  },
+		  
+		  "bone_configs":{
+			  "default": {
+				  "ScalarKey":"default"
+			  },
+			  "shoulder": {
+				  "Vec2Key":"shoulder"
+			  },
+			 "arms_1": {
+				  "Vec2Key":"arms"
+			  },
+			  "arms_2": {
+				  "Vec2Key":"arms"
+			  },
+
+			  "l_leg_1": {
+				  "Vec3Key":"l_leg_1"
+			  }, 
+			  "r_leg_1": {
+				  "Vec3Key":"r_leg_1"
+			  }, 
+			  "l_leg_2": {
+				  "Vec3Key":"l_leg_2"
+			  }, 
+
+			  "r_leg_2": {
+				  "Vec3Key":"r_leg_2"
+			  }, 
+			  
+			  "neck": {
+				  "Vec2Key":"neck"
+			  },
+			  "spine_0": {
+				  "SpringDamperKey":"spine_0"
+			  },
+			  "spine": {
+				  "Vec2Key":"spine"
+			  }
+
+
+		  },
+		  "for_bones":{
+
+			  "LLeg1":"l_leg_1",
+			  "RLeg1":"r_leg_1",
+			  "RLeg2":"r_leg_2",
+			  "LLeg2":"l_leg_2"
+
+		  },
+		  "for_bone_types":{
+				  "Arm1":"arms_1",
+				  "Arm2":"arms_2",
+				  "Spine0":"spine_0"
+		  },
+		  "for_bone_categories":{
+			  "Neck":"neck",
+			  "Spine":"spine"
+		  },
+		  "default":"default"
+	 },
+
+"variations": {
+       "enabled":false,
+       "variations": {
+	"select_by": {
+		"gamecount_modulus": {
+			"ModulusSize":{
+				"GameCountWhenMoveSelected":"FallFromHeadPunch"
+			}
+		},
+		"always":"Always"
+		
+	},
+	"variation_list":  [
+
+
+		["gamecount_modulus",[
+			{"Vec2":["arms",{"Vec2":[0.5,0.5]}]}
+		]],
+		["gamecount_modulus",[
+			{"Vec2":["arms",{"Vec2":[0.01,0.01]}]}
+		]],
+		["gamecount_modulus",[
+			{"Vec2":["leg_1_lol",{"Vec2":[6.0,4.0]}]}
+		]],
+		["gamecount_modulus",[
+			{"Vec2":["leg_2_lol",{"Vec2":[0.1,0.01]}]}
+		]]
+
+
+		
+
+
+	
+	]
+       }
+	
+}
+}

@@ -1,0 +1,32 @@
+{
+    "rnd_side_moves": 0.01,
+    "victory": [60,150],                      
+    "follow_lateral_target_duration": [60,120],
+    "follow_lateral_target_from_to": [0.1,0.1],
+    "pivot": {
+             "pivot_duration": [70.0, 120.0],
+             "from": 2.0,
+             "to": 0.1,
+             "pivot_type": "Backfoot"
+    },
+    "follow_target_walk_forward": [20,35],
+    "follow_target_walk_back": [25,35],
+
+    "follow_target_do_nothing": 20,
+    "follow_lateral": {
+	    "walk_duration":[50,100],
+	    "from_to":[0.05,0.05]
+    },
+    "follow_lateral_center_line_rotate": 10,
+    "combo_attack_rnd": 0.1,
+    "combo_size": [8,12],
+    "combo_pause": 20,
+    "after_attack_bob_weave": 0.5,
+    "bob_weave_roll": [0.8,0.8],
+    "jabs_rnd":0.1,
+    "weave_away": [-0.3,1.0],
+    "weave_toward": [0.3,1.0],
+    "weave_interval": 400,
+    "jab_freq":0.02,
+    "punch_rnd": 0.01
+}

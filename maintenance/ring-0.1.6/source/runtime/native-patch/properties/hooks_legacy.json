@@ -1,0 +1,26 @@
+{
+	"twist_lowest_projection":1.0,
+	"hips_spine_not_walking":30,
+	"hips_spine_walking":30.0,
+	"min_spine_rotation":7.5,
+	"spine_3_rotation":7.5,
+	"base_spring_damper":[1.0,1.2,1.0],
+	"over_after_iterations":200000,
+	"damping_when_over":15,
+	"spring_damper_arms_1": 1.0,
+	"spring_damper_arms_2": 1.0,
+	"spring_damper_spine": [1.0,1.0],
+	"spring_damper_legs": 1.0,
+	"spring_damper_neck": 1.0,
+	"arm_1_twist_limit":[-65.0,65.0],
+	"plane_start":85.0,
+	"plane_end":85.0,
+	"cubic_compress":1.6,
+        "loadup_settings": {
+	    "max_allowed_angle": 60.0,
+	    "target_swing_1": 40,
+	    "target_angle": 60,
+	    "spring_damper":[1.0,0.2,1.0]
+	}
+
+}

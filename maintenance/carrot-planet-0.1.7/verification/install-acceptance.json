@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-07T21:13:05.870Z",
+  "passed": true,
+  "scope": "real old-to-new ZIP install and hash-verified Steam base refresh through Launcher8.0.12 game library",
+  "oldVersion": "0.1.6",
+  "version": "0.1.7",
+  "launcher": "8.0.12",
+  "steamBuild": "27208859",
+  "oldLauncherRejectsUnknownBuild": true,
+  "controlPreserved": true,
+  "savesPreserved": true,
+  "cachedLaunchReused": true,
+  "originalSteamFilesUnchanged": 45,
+  "preparedGame": "D:\\TikMnG-Compatibility-Hotfix-20261207\\acceptance\\carrot-install-v3\\library\\.game-library\\carrot-planet\\versions\\27c3f524-e9ba-4528-8298-c5d868f4f9e6\\game",
+  "installedPackage": "D:\\TikMnG-Compatibility-Hotfix-20261207\\acceptance\\carrot-install-v3\\library\\.game-library\\carrot-planet\\versions\\27c3f524-e9ba-4528-8298-c5d868f4f9e6"
+}

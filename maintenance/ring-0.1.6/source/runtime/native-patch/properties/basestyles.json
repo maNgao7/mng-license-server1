@@ -1,0 +1,3175 @@
+{
+  "styles": [
+    {
+      "id": "791ae954_c697_42c4_a1a8_76fe368670e3",
+      "name": "Classic",
+      "relative_bob_weave": true,
+      "jab": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.15,
+            "spine_rotation": 0.2,
+            "hips_rotation": 0.25
+          }
+        },
+        "wide_start": 0.3,
+        "wide_end": 0.3
+      },
+      "cross": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 1.0,
+            "right": 1.0,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.6
+          },
+          "hips": {
+            "min_spine_rotation": 0.15,
+            "spine_rotation": 0.2,
+            "hips_rotation": 0.25
+          }
+        },
+        "wide_start": 0.3,
+        "wide_end": 0.3
+      },
+      "left_hook": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.5,
+            "spine_rotation": 0.5,
+            "hips_rotation": 0.5
+          }
+        },
+        "wide_start": 0.5,
+        "wide_end": 0.5
+      },
+      "right_hook": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.5,
+            "spine_rotation": 1.0,
+            "hips_rotation": 1.0
+          }
+        },
+        "wide_start": 0.5,
+        "wide_end": 0.5
+      },
+      "left_uppercut": {
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 0.5,
+          "right": 0.5,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.4
+        },
+        "crouch": {
+          "pct": 0.0
+        },
+        "hips": {
+          "min_spine_rotation": 0.5,
+          "spine_rotation": 0.5,
+          "hips_rotation": 1.0
+        }
+      },
+      "right_uppercut": {
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 0.5,
+          "right": 0.5,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.4
+        },
+        "crouch": {
+          "pct": 0.0
+        },
+        "hips": {
+          "min_spine_rotation": 0.5,
+          "spine_rotation": 0.5,
+          "hips_rotation": 1.0
+        }
+      },
+      "normal_stance": {
+        "arms_style_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "coverup_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "coverup_hooks_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "block_low_id": "85240cad_70d6_4d11_b62f_b9d94579dbd9",
+        "tilt": {
+          "forward": 0.85,
+          "back": 1.0,
+          "left": 1.0,
+          "right": 1.0,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.0,
+          "right_leg_bob": 0.0,
+          "front_bob": 0.0
+        },
+        "turn": {
+          "turn_when_weaving_left": 0.75,
+          "turn_when_weaving_right": -0.5
+        },
+        "legs": {
+          "facing": {
+            "squared_config": {
+              "squared": 0.2,
+              "wide": 0.3,
+              "twist_r_leg": 0.0,
+              "twist_l_leg": 0.0
+            },
+            "bladed_config": {
+              "bladed": 0.5,
+              "twist_left_leg": 0.5,
+              "twist_right_leg": 0.5
+            },
+            "legs_stance_stype": "Squared",
+            "crouch_style_type": "Casual",
+            "bend_l_leg": 0.45,
+            "bend_r_leg": 0.45
+          }
+        },
+        "spine": {
+          "tilt_dir": [
+            0,
+            0
+          ],
+          "spine_turn": {
+            "turn_left": true,
+            "scale_bones": {
+              "spine_0": 0.2,
+              "spine_1": 0.22,
+              "spine_2": 0.25,
+              "spine_3": 0.26
+            }
+          },
+          "crouch": {
+            "pct": 0
+          },
+          "neck_style": {
+            "turn": 0.7,
+            "up": 0
+          },
+          "tilt_desc": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 1.0,
+            "right": 1.0,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          }
+        },
+        "arm_styles": {
+          "arm_configs": [
+            {
+              "id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+              "name": "Cover up #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.6
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.52
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.61
+                  ]
+                },
+                "left_forearm": 0.6,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.65
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.43
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "e2bef009_6ead_470d_a1e2_b8a3be7ca11e",
+              "name": "Cover up #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.33
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    1.0
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.45
+                  ]
+                },
+                "left_forearm": 0.6,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.72
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    1.0
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.45
+                  ]
+                },
+                "right_forearm": 0.57,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "66fe0627_7405_45db_9656_d3429eec7bab",
+              "name": "Cover up #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.8
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.95,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.68
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.93,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "85240cad_70d6_4d11_b62f_b9d94579dbd9",
+              "name": "Cover up #4",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.3
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.1
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.87
+                  ]
+                },
+                "left_forearm": 0.57,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.100000024
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.76
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "94e3130c_47f4_44e8_8cfb_e8681a42ab03",
+              "name": "Cover up #5",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "4300b71d_e0bb_458d_8904_efe6a6d866f3",
+              "name": "Cross guard #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "73f35c28_7308_4af6_bc6f_06f740fb6288",
+              "name": "Cross guard #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "4b9fb115_2353_4f7f_88e8_87563ea7d230",
+              "name": "Cross guard #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "69ffdb1a_d928_4df1_9720_4a4d6b646942",
+              "name": "Cross guard #4",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "c35c3f33_2482_4658_be5d_24b7de33e517",
+              "name": "Philly shell #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.63
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.42
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.6
+                  ]
+                },
+                "left_forearm": 0.5,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.6
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    1.0
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.53
+                  ]
+                },
+                "right_forearm": 0.83,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "8cc2983e_c29f_49ce_a4cf_86700e8773df",
+              "name": "Philly shell #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "abddcb71_38e5_4310_86cf_d1c80e82a152",
+              "name": "Philly shell #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "49a36f35_adb5_4bcf_b74b_bcf5a085c1d6",
+              "name": "Philly shell southpaw #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "0a2e1179_0e76_4018_9519_0f0603565aab",
+              "name": "Philly shell southpaw #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "dea74a7d_9a5e_47b9_a5e0_67af5b182f18",
+              "name": "Philly shell southpaw #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b843553c_5e49_47cc_a044_976fd23de05a",
+      "name": "Philly Shell",
+      "relative_bob_weave": true,
+      "jab": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.15,
+            "spine_rotation": 0.2,
+            "hips_rotation": 0.25
+          }
+        },
+        "wide_start": 0.3,
+        "wide_end": 0.3
+      },
+      "cross": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 1.0,
+            "right": 1.0,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.6
+          },
+          "hips": {
+            "min_spine_rotation": 0.15,
+            "spine_rotation": 0.2,
+            "hips_rotation": 0.25
+          }
+        },
+        "wide_start": 0.3,
+        "wide_end": 0.3
+      },
+      "left_hook": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.5,
+            "spine_rotation": 0.5,
+            "hips_rotation": 0.5
+          }
+        },
+        "wide_start": 0.5,
+        "wide_end": 0.5
+      },
+      "right_hook": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.5,
+            "spine_rotation": 1.0,
+            "hips_rotation": 1.0
+          }
+        },
+        "wide_start": 0.5,
+        "wide_end": 0.5
+      },
+      "left_uppercut": {
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 0.5,
+          "right": 0.5,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.4
+        },
+        "crouch": {
+          "pct": 0.0
+        },
+        "hips": {
+          "min_spine_rotation": 0.5,
+          "spine_rotation": 0.5,
+          "hips_rotation": 1.0
+        }
+      },
+      "right_uppercut": {
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 0.5,
+          "right": 0.5,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.4
+        },
+        "crouch": {
+          "pct": 0.0
+        },
+        "hips": {
+          "min_spine_rotation": 0.5,
+          "spine_rotation": 0.5,
+          "hips_rotation": 1.0
+        }
+      },
+      "normal_stance": {
+        "arms_style_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "coverup_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "coverup_hooks_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "block_low_id": "85240cad_70d6_4d11_b62f_b9d94579dbd9",
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 1.0,
+          "right": 1.0,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.2,
+          "add_to_bob_when_weaving_right": 0.22,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.47
+        },
+        "turn": {
+          "turn_when_weaving_left": 0.75,
+          "turn_when_weaving_right": -0.75
+        },
+        "legs": {
+          "facing": {
+            "squared_config": {
+              "squared": 0.25,
+              "wide": 0.3,
+              "twist_r_leg": 0.0,
+              "twist_l_leg": 0.0
+            },
+            "bladed_config": {
+              "bladed": 0.5,
+              "twist_left_leg": 0.5,
+              "twist_right_leg": 0.5
+            },
+            "legs_stance_stype": "Squared",
+            "crouch_style_type": "Casual",
+            "bend_l_leg": 0.45,
+            "bend_r_leg": 0.45
+          }
+        },
+        "spine": {
+          "tilt_dir": [
+            0,
+            0
+          ],
+          "spine_turn": {
+            "turn_left": true,
+            "scale_bones": {
+              "spine_0": 0.2,
+              "spine_1": 0.22,
+              "spine_2": 0.25,
+              "spine_3": 0.26
+            }
+          },
+          "crouch": {
+            "pct": 0
+          },
+          "neck_style": {
+            "turn": 0.7,
+            "up": 0
+          },
+          "tilt_desc": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 1.0,
+            "right": 1.0,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          }
+        },
+        "arm_styles": {
+          "arm_configs": [
+            {
+              "id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+              "name": "Cover up #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.43
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.47
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.61
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.65
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.43
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "e2bef009_6ead_470d_a1e2_b8a3be7ca11e",
+              "name": "Cover up #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.33
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    1.0
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.45
+                  ]
+                },
+                "left_forearm": 0.6,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.72
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    1.0
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.45
+                  ]
+                },
+                "right_forearm": 0.57,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "66fe0627_7405_45db_9656_d3429eec7bab",
+              "name": "Cover up #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.8
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.95,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.68
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.93,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "85240cad_70d6_4d11_b62f_b9d94579dbd9",
+              "name": "Cover up #4",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.3
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.1
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.87
+                  ]
+                },
+                "left_forearm": 0.57,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.100000024
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.76
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "94e3130c_47f4_44e8_8cfb_e8681a42ab03",
+              "name": "Cover up #5",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "4300b71d_e0bb_458d_8904_efe6a6d866f3",
+              "name": "Cross guard #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "73f35c28_7308_4af6_bc6f_06f740fb6288",
+              "name": "Cross guard #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "4b9fb115_2353_4f7f_88e8_87563ea7d230",
+              "name": "Cross guard #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "69ffdb1a_d928_4df1_9720_4a4d6b646942",
+              "name": "Cross guard #4",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "c35c3f33_2482_4658_be5d_24b7de33e517",
+              "name": "Philly shell #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.6
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.42
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.6
+                  ]
+                },
+                "left_forearm": 0.5,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.6
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    1.0
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.53
+                  ]
+                },
+                "right_forearm": 0.83,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "8cc2983e_c29f_49ce_a4cf_86700e8773df",
+              "name": "Philly shell #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "abddcb71_38e5_4310_86cf_d1c80e82a152",
+              "name": "Philly shell #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "49a36f35_adb5_4bcf_b74b_bcf5a085c1d6",
+              "name": "Philly shell southpaw #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "0a2e1179_0e76_4018_9519_0f0603565aab",
+              "name": "Philly shell southpaw #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "dea74a7d_9a5e_47b9_a5e0_67af5b182f18",
+              "name": "Philly shell southpaw #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "b1a205c3_088a_4583_8f3d_70bd8d48a07b",
+      "name": "Peek A Boo",
+      "relative_bob_weave": true,
+      "jab": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.15,
+            "spine_rotation": 0.2,
+            "hips_rotation": 0.25
+          }
+        },
+        "wide_start": 0.31,
+        "wide_end": 0.31
+      },
+      "cross": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 1.0,
+            "right": 1.0,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.6
+          },
+          "hips": {
+            "min_spine_rotation": 0.15,
+            "spine_rotation": 0.2,
+            "hips_rotation": 0.25
+          }
+        },
+        "wide_start": 0.31,
+        "wide_end": 0.31
+      },
+      "left_hook": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.5,
+            "right_leg_bob": 0.5,
+            "front_bob": 0.48
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.5,
+            "spine_rotation": 0.5,
+            "hips_rotation": 0.5
+          }
+        },
+        "wide_start": 0.5,
+        "wide_end": 0.5
+      },
+      "right_hook": {
+        "base_style": {
+          "tilt": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 0.5,
+            "right": 0.5,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.5,
+            "right_leg_bob": 0.5,
+            "front_bob": 0.4
+          },
+          "crouch": {
+            "pct": 0.0
+          },
+          "hips": {
+            "min_spine_rotation": 0.5,
+            "spine_rotation": 1.0,
+            "hips_rotation": 1.0
+          }
+        },
+        "wide_start": 0.5,
+        "wide_end": 0.5
+      },
+      "left_uppercut": {
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 0.5,
+          "right": 0.5,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.4
+        },
+        "crouch": {
+          "pct": 0.0
+        },
+        "hips": {
+          "min_spine_rotation": 0.5,
+          "spine_rotation": 0.5,
+          "hips_rotation": 1.0
+        }
+      },
+      "right_uppercut": {
+        "tilt": {
+          "forward": 1.0,
+          "back": 1.0,
+          "left": 0.5,
+          "right": 0.5,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.0,
+          "add_to_bob_when_weaving_right": 0.0,
+          "left_leg_bob": 0.4,
+          "right_leg_bob": 0.4,
+          "front_bob": 0.4
+        },
+        "crouch": {
+          "pct": 0.0
+        },
+        "hips": {
+          "min_spine_rotation": 0.5,
+          "spine_rotation": 0.5,
+          "hips_rotation": 1.0
+        }
+      },
+      "normal_stance": {
+        "arms_style_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "coverup_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "coverup_hooks_id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+        "block_low_id": "85240cad_70d6_4d11_b62f_b9d94579dbd9",
+        "tilt": {
+          "forward": 0.85,
+          "back": 1.0,
+          "left": 1.0,
+          "right": 1.0,
+          "relative_to_opponent": true,
+          "add_to_bob_when_weaving_left": 0.2,
+          "add_to_bob_when_weaving_right": 0.11,
+          "left_leg_bob": 0.56,
+          "right_leg_bob": 0.6,
+          "front_bob": 0.47
+        },
+        "turn": {
+          "turn_when_weaving_left": 0.5,
+          "turn_when_weaving_right": -0.5
+        },
+        "legs": {
+          "facing": {
+            "squared_config": {
+              "squared": 0.27,
+              "wide": 0.31,
+              "twist_r_leg": 0.0,
+              "twist_l_leg": 0.0
+            },
+            "bladed_config": {
+              "bladed": 0.5,
+              "twist_left_leg": 0.5,
+              "twist_right_leg": 0.5
+            },
+            "legs_stance_stype": "Squared",
+            "crouch_style_type": "Casual",
+            "bend_l_leg": 0.3,
+            "bend_r_leg": 0.28
+          }
+        },
+        "spine": {
+          "tilt_dir": [
+            0,
+            0
+          ],
+          "spine_turn": {
+            "turn_left": true,
+            "scale_bones": {
+              "spine_0": 0.15,
+              "spine_1": 0.12,
+              "spine_2": 0.1,
+              "spine_3": 0.16
+            }
+          },
+          "crouch": {
+            "pct": 0
+          },
+          "neck_style": {
+            "turn": 0.7,
+            "up": 0
+          },
+          "tilt_desc": {
+            "forward": 1.0,
+            "back": 1.0,
+            "left": 1.0,
+            "right": 1.0,
+            "relative_to_opponent": true,
+            "add_to_bob_when_weaving_left": 0.0,
+            "add_to_bob_when_weaving_right": 0.0,
+            "left_leg_bob": 0.4,
+            "right_leg_bob": 0.4,
+            "front_bob": 0.4
+          }
+        },
+        "arm_styles": {
+          "arm_configs": [
+            {
+              "id": "73175b18_8397_453e_adb2_c6a7fe15e611",
+              "name": "Cover up #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.43
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.47
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.61
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.65
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.43
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "e2bef009_6ead_470d_a1e2_b8a3be7ca11e",
+              "name": "Cover up #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.33
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    1.0
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.45
+                  ]
+                },
+                "left_forearm": 0.6,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.72
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    1.0
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.45
+                  ]
+                },
+                "right_forearm": 0.57,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "66fe0627_7405_45db_9656_d3429eec7bab",
+              "name": "Cover up #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.8
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.95,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.68
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.93,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "85240cad_70d6_4d11_b62f_b9d94579dbd9",
+              "name": "Cover up #4",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.3
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.1
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.87
+                  ]
+                },
+                "left_forearm": 0.57,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.100000024
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.76
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "94e3130c_47f4_44e8_8cfb_e8681a42ab03",
+              "name": "Cover up #5",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    -45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -80.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "4300b71d_e0bb_458d_8904_efe6a6d866f3",
+              "name": "Cross guard #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "73f35c28_7308_4af6_bc6f_06f740fb6288",
+              "name": "Cross guard #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "4b9fb115_2353_4f7f_88e8_87563ea7d230",
+              "name": "Cross guard #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "69ffdb1a_d928_4df1_9720_4a4d6b646942",
+              "name": "Cross guard #4",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.75,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    30.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.75,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "c35c3f33_2482_4658_be5d_24b7de33e517",
+              "name": "Philly shell #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "8cc2983e_c29f_49ce_a4cf_86700e8773df",
+              "name": "Philly shell #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "abddcb71_38e5_4310_86cf_d1c80e82a152",
+              "name": "Philly shell #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -82.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    -45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -15.0,
+                    25.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "49a36f35_adb5_4bcf_b74b_bcf5a085c1d6",
+              "name": "Philly shell southpaw #1",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "0a2e1179_0e76_4018_9519_0f0603565aab",
+              "name": "Philly shell southpaw #2",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            },
+            {
+              "id": "dea74a7d_9a5e_47b9_a5e0_67af5b182f18",
+              "name": "Philly shell southpaw #3",
+              "l_arm_1_power": 1.0,
+              "l_arm_2_power": 1.0,
+              "r_arm_1_power": 1.0,
+              "r_arm_2_power": 1.0,
+              "arm_ranges": {
+                "left_axis_1": {
+                  "RangeAround": [
+                    -90.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_2": {
+                  "RangeAround": [
+                    0.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_axis_3": {
+                  "RangeAround": [
+                    -88.0,
+                    45.0,
+                    0.5
+                  ]
+                },
+                "left_forearm": 0.8,
+                "right_axis_1": {
+                  "RangeAround": [
+                    90.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_2": {
+                  "RangeAround": [
+                    45.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_axis_3": {
+                  "RangeAround": [
+                    15.0,
+                    60.0,
+                    0.5
+                  ]
+                },
+                "right_forearm": 0.8,
+                "euler_root": "YZX"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+	"hold_fall": 500.0,
+	"spring_damper": {
+		"base": [
+			0.3,
+			0.1,
+			0.12
+		],
+		"by_bone_category": [
+			[
+				"Arms",
+				[
+					0.01,
+					0.01
+				]
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm2",
+				[
+					0.01,
+					0.01
+				]
+			]
+		],
+		"by_bone": []
+	},
+	"vel_kv": {
+		"base": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"by_bone_category": [
+			[
+				"Spine",
+				{"All": {
+					"speed": 0.1,
+					"kv": 0.6,
+					"force_range": 0.025
+				}}
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm1",
+				{"All": {
+					"speed": 0.4,
+					"kv": 0.2,
+					"force_range": 0.004
+				}}
+			],
+			[
+				"Arm2",
+				{"All": {
+					"speed": 0.2,
+					"kv": 0.2,
+					"force_range": 0.002
+				}}
+			]
+		],
+		"default": {"All": {
+			"speed": 0.2,
+			"kv": 0.2,
+			"force_range": 0.01
+		}}
+	}
+}

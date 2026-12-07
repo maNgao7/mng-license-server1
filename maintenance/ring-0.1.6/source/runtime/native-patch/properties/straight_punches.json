@@ -1,0 +1,94 @@
+{
+  "extra_turn": 0,
+  "speed": 15.0,
+  "max_speed": [
+    [
+      "Spine",
+      25.4
+    ],
+    [
+      "Arms",
+      60
+    ]
+  ],
+  "base_spring_damper": [
+    1.25,
+    0.1,
+    1.25
+  ],
+  "over_after_iterations": 4000,
+  "damping_when_over": 1,
+  "spring_damper_loadup": [
+    1.0,
+    1.0
+  ],
+  "use_loadup": false,
+  "loadup": {
+    "target_angle": -10,
+    "spine_rotation": 40.0
+  },
+  "pr_add_dec": [
+    0.05,
+    0.03
+  ],
+  "vel_kv": {
+    "base": [
+      3.0,
+      1.0,
+      1.0
+    ],
+    "by_bone_category": [
+      [
+        "Spine",
+        {
+          "All": {
+            "speed": 0.5,
+            "kv": 1.0,
+            "force_range": 1.0
+          }
+        }
+      ]
+    ],
+    "by_bone_type": [
+      [
+        "Arm1",
+        {
+          "Three": [
+            {
+              "speed": 1.0,
+              "kv": 1.0,
+              "force_range": 1.0
+            },
+            {
+              "speed": 1.0,
+              "kv": 1.0,
+              "force_range": 1.0
+            },
+            {
+              "speed": 1.0,
+              "kv": 1.0,
+              "force_range": 1.0
+            }
+          ]
+        }
+      ],
+      [
+        "Arm2",
+        {
+          "All": {
+            "speed": 3.0,
+            "kv": 0.75,
+            "force_range": 1.0
+          }
+        }
+      ]
+    ],
+    "_default": {
+      "All": {
+        "speed": 1.0,
+        "kv": 4.0,
+        "force_range": 1.0
+      }
+    }
+  }
+}

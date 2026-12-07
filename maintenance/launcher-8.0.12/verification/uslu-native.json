@@ -1,0 +1,10 @@
+{
+  "code": 0,
+  "signal": null,
+  "pid": 25788,
+  "elapsedMs": 4585,
+  "output": "ry\r\nREZERVUAR_ROCK_GUIDANCE_OK: 16 moving/occluded/lag cases, forward impulse, multi-hit and clean restart\r\nREZERVUAR_EFFECT_AUDIO_OK: eight clips, restart cue, two flickers, full outage and one restore cue\r\nREZERVUAR_LIGHTING_OK: permanent outage, flicker, floor lighting and water reflection\r\nREZERVUAR_NEW_GIFTS_OK: two dry transports, finish teleport and interrupt, blackout, 100-second jail, replay, physical cage and release\r\nREZERVUAR_ACTIONS_OK: 1000 percent, TAB, gift replay, fog and speed expiry, summon, physical rock knockback, restart, death gain\r\nREZERVUAR_TEST_OK: collision, splash, pursuit, escape, checkpoint, catch, exit, restart\r\nWARNING: 8 ObjectDB instances were leaked at exit (run with `--verbose` for details).\r\n   at: cleanup (core/object/object.cpp:2536)\r\nERROR: 4 resources still in use at exit (run with --verbose for details).\r\n   at: clear (core/io/resource.cpp:822)\r\n",
+  "actualInstalledExecutable": true,
+  "synthetic": true,
+  "realLive": false
+}

@@ -1,0 +1,28 @@
+{
+	"delay":0,
+	"add_x":[10.0,10.0],
+	"spring_damper_1": {
+		"base":[1,1,1.0],
+		"by_bone_category":[
+			["Spine",[0.2,0.0005]],
+			["Neck",[0.01,0.001]],
+			["Feet",[0.2,0.2]]
+		],
+		"by_bone_type":[
+			["Arm1",[0.02,0.002]],
+			["Arm2",[0.02,0.002]],
+			["Leg1",[0.01,0.0001]],
+			["Leg2",[0.001,0.0001]]
+
+
+		],
+		"by_bone":[]
+	},
+	"spring_damper_2": {
+		"base":[1,1,1],
+		"by_bone_category":[],
+		"by_bone_type":[],
+		"by_bone":[]
+	}
+
+}

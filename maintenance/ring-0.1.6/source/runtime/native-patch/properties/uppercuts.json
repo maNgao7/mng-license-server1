@@ -1,0 +1,70 @@
+{
+	"speed":30.0,
+	"max_speed":[
+		 ["Spine",20.5]
+	],
+	"progress_pow":1.0,
+	"base_spring_damper":[1.0,0.05,1.0],
+	"spine_damper":1.3,
+	"scale_spring_damper_shoulder":1.0,
+	"shoulder_spring_damper_axes": [0.1,1.0,1.0],
+	"scale_spring_damper_arm_2": [1.0,1.0],
+	"loadup": {
+		"target_angle":0.0,
+		"spine_rotation":40.0
+	 },
+	"arm_2_start":120,
+       "y_1_angle": -60.0,
+       "z_1_angle": 60.0,
+       "x_1_angle": 45,
+       "y_2_angle": 30.0,
+       "z_2_angle": [-20.0,30.0],
+       "x_2_angle": -60.0,
+       "use_loadup":false,
+	"pr_add_dec":[0.05,0.03],
+	"vel_kv": {
+		"base": [
+			1.0,
+			1.5,
+			1.0
+		],
+		"by_bone_category": [
+			[
+				"Spine",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm1",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			],
+			[
+				"Arm2",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"_default": {"All": {
+			"speed": 1.0,
+			"kv": 1.0,
+			"force_range": 1.0
+		}}
+	}
+
+}
+
+
+
+

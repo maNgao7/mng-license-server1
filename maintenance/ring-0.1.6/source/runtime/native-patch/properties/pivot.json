@@ -1,0 +1,27 @@
+{
+	"balance_keeper_force": 1.0,
+	"balance_keeper_rotation": 5.0,
+	"balance_keeper_vel_fac": 1.0,
+	"spring_damper": [
+		1.0,
+		0.18,
+		1.0
+	],
+	"force_modifier": -7000.0,
+	"turn": 85.0,
+	"small_step": 15,
+	"large_step": 30,
+	"select_node_0_angle": 120.0,
+	"vel_kv": {
+		"base": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"default": {"All": {
+			"speed": 0.6,
+			"kv": 1.0,
+			"force_range": 1.0
+		}}
+	}
+}

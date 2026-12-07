@@ -1,0 +1,31 @@
+{
+  "sourcePolicy": "Narrow unchanged copies; installed packages resolved read-only; no credentials copied",
+  "files": [
+    {
+      "source": "work/ring-release-7038/launcher/lib/game-live-client.cjs",
+      "sha256": "0af5a723419cd7ef30e8918755425a693f36c0654228d975dd07a79c2e41d046",
+      "copy": "runtime/game-live-client.cjs"
+    },
+    {
+      "source": "work/ring-release-7038/game/Ring/resources/app/src/gift-normalizer.cjs",
+      "sha256": "6e8d9a8ad50ae49403d670aa6655ca2d84e3a891955560a6a20d10bc12125999",
+      "copy": "runtime/gift-normalizer.cjs"
+    },
+    {
+      "source": "work/ring-release-7038/game/Ring/resources/app/runtime/shared/vendor/live-session.cjs",
+      "sha256": "69418bab078e829f6be88db4e0f3fc1f2e46d6a5b40f923a6754f268a1103252",
+      "copy": "runtime/live-session.cjs"
+    },
+    {
+      "source": "work/ring-release-7038/game/Ring/resources/app/runtime/shared/lib/owner.cjs",
+      "sha256": "a4ac36fa31b0fcefa9e1a59a00b365f3555d93794ee109a77daa17e8bf8d67d1",
+      "copy": "runtime/owner.cjs"
+    },
+    {
+      "source": "work/ring-release-7038/game/Ring/resources/app/runtime/shared/vendor/pk-profiles.cjs",
+      "sha256": "3d87facb02db3c9e7be56ff95e3650d1f14282a4bae132db41d0872094f5c156",
+      "copy": "runtime/pk-profiles.cjs"
+    }
+  ],
+  "schemaVersion": 1
+}

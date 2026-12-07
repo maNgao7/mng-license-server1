@@ -1,0 +1,17 @@
+{
+  "startedAt": "2026-12-07T20:03:53.903Z",
+  "liveTest": false,
+  "progress": [
+    "game-ready",
+    "ready"
+  ],
+  "ownerCreations": 1,
+  "ownerClosures": 1,
+  "liveConnectRequests": 0,
+  "steamBuild": "27136968",
+  "resolvedSource": "D:\\SteamLibrary\\steamapps\\common\\OnlineBoxing3DDemo",
+  "nativeSha256": "9132d5631f59661f8bde912d6b1e5b9788c24fd7031bb1aa81d16b298b293e67",
+  "nativePath": "D:\\TikMnG-Ring-Hotfix-20261207\\verification\\launcher-8.0.12-profile\\native-game\\boxing.exe",
+  "passed": true,
+  "finishedAt": "2026-12-07T20:04:05.203Z"
+}

@@ -1,0 +1,13 @@
+{
+	"Head": "HeadDamage",
+	"Spine0": {
+		"BodyDamage": 0.1
+	},
+	"Spine1": {
+		"BodyDamage": 1.0
+	},
+	"Spine2": {
+		"BodyDamage": 0.1
+	}
+
+}

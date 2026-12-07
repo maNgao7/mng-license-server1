@@ -1,0 +1,51 @@
+{
+   
+  "body_punch_collision": {
+    "friction": [0.15, 0.08, 0.02],
+    "solref": [0.005, 1.0],
+    "solimp": [0.8, 0.98, 0.015]
+  },
+
+  "head_punch_material": {
+    "friction": [0.15, 0.08, 0.02],
+    "solref": [0.004, 1.0],
+    "solimp": [0.8, 0.98, 0.015]
+  },
+
+  "default_body_contact": {
+    "friction": [0.15, 0.08, 0.02],
+    "solref": [0.001, 1.0],
+    "solimp": [0.8, 0.98, 0.015]
+  },
+ "plane": {
+      "friction": [1.5, 1.5, 1.5],
+      "solref": [0.06, 1.0],
+      "solimp": [0.5, 0.99, 0.001]
+    },
+
+
+    "low_friction": {
+      "friction": [0.04, 0.04, 0.04],
+      "solref": [0.01, 1.0],
+      "solimp": [0.95, 0.99, 0.001]
+    },
+
+    "high_friction": {
+      "friction": [2.5, 2.5, 1.0],
+      "solref": [0.01, 1.0],
+      "solimp": [0.95, 0.99, 0.001]
+    },
+ "medium_friction": {
+      "friction": [0.2, 0.2, 0.2],
+      "solref": [0.01, 1.0],
+      "solimp": [0.5, 0.99, 0.001]
+    },
+
+    "ring": {
+      "friction": [0.01, 0.01, 0.01],
+      "solref": [0.004, 0.9],
+      "solimp": [0.8, 0.9, 0.001]
+    }
+
+
+}

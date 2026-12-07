@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "checks": 59,
+  "scope": "read-only on-disk metadata/ABI; no native hook execution",
+  "sourceHash": "a01717b220274982b464c39756f9ccff27df0bb711bdf45dcd0ec0dabc46e860",
+  "hashes": {
+    "D:\\SteamLibrary\\steamapps\\common\\Carrot Planet Demo\\GameAssembly.dll": "af2e69b606b010724106c1b19f5b53c2f3e195ef781b1821bfab61a3a0c35050",
+    "D:\\SteamLibrary\\steamapps\\common\\Carrot Planet Demo\\Game_Data\\il2cpp_data\\Metadata\\global-metadata.dat": "a0ce0fdbba3bbcf7b9cacafc02142f7f3f915a8fb2f9d06dc008f37cdf6ce7a4"
+  },
+  "enum": {
+    "Paws": 0,
+    "Fork": 1,
+    "Vacuum": 2,
+    "Launcher": 3,
+    "Strike": 4,
+    "Hoe": 5,
+    "Screwdriver": 6,
+    "Seeds": 7,
+    "GrowStrike": 8,
+    "Flamer": 9,
+    "Phone": 10,
+    "Hose": 11
+  },
+  "hooks": [
+    {
+      "type": "CarrotPlanet.PlayerTools",
+      "method": "Update",
+      "rva": "0x3e1af0",
+      "parameters": []
+    },
+    {
+      "type": "CarrotPlanet.ViewModel",
+      "method": "LateUpdate",
+      "rva": "0x4195f0",
+      "parameters": []
+    },
+    {
+      "type": "CarrotPlanet.ToolHold",
+      "method": "LateUpdate",
+      "rva": "0x3f71e0",
+      "parameters": []
+    },
+    {
+      "type": "CarrotPlanet.Net.NetPlayer",
+      "method": "RpcLogic___CmdRake___2644746512",
+      "rva": "0x887d40",
+      "parameters": [
+        "UnityEngine.Vector3",
+        "UnityEngine.Vector3",
+        "UnityEngine.Vector3",
+        "UnityEngine.Vector3",
+        "bool"
+      ]
+    },
+    {
+      "type": "CarrotPlanet.Net.NetPlayer",
+      "method": "RpcLogic___CmdVacuum___828333146",
+      "rva": "0x889bc0",
+      "parameters": [
+        "UnityEngine.Vector3",
+        "float",
+        "bool"
+      ]
+    },
+    {
+      "type": "CarrotPlanet.Net.NetContent",
+      "method": "LauncherBlast",
+      "rva": "0x7ff6f0",
+      "parameters": [
+        "UnityEngine.Vector3",
+        "CarrotPlanet.Net.NetPlayer",
+        "bool",
+        "bool"
+      ]
+    }
+  ],
+  "inventory": {
+    "_grown": {
+      "type": "System.Int32[]",
+      "offset": 120
+    },
+    "_planted": {
+      "type": "System.Int32[]",
+      "offset": 128
+    }
+  },
+  "unverified": [
+    "Dobby installation in a running game",
+    "Actual model rendering and crop removal",
+    "Main-owned normal game/LIVE acceptance"
+  ]
+}

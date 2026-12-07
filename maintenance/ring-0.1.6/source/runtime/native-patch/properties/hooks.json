@@ -1,0 +1,90 @@
+{
+
+	"turn_back_1":60.0,
+	"scale_bob_weave":[0.5,0.8],
+	"add_bob_weave":0.4,
+	"add_y":-12.5,
+
+	"body_punch_speed":20.0,
+	"head_punch_speed":30.0,
+	"max_speed":[
+		 ["Spine",25.4]
+	],
+	"base_spring_damper": [
+		1.5,
+		0.05,
+		1.0
+	],
+	"spine_damping": 1.0,
+	"arm_2_damping": 0.6,
+	"loadup": {
+		"target_angle": 20.0,
+		"spine_rotation": 40.0
+	},
+	"use_loadup": false,
+	"punch_progression_pi": 0.5,
+	"punch_progression_pow": 0.75,
+	"punch_progression_range": [
+		2.0,
+		1.0
+	],
+	"pr_add_dec": [
+		0.05,
+		0.03
+	],
+	"vel_kv": {
+		"base": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"by_bone_category": [
+			[
+				"Spine",
+				{"All": {
+					"speed": 1.0,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"by_bone_type": [
+			[
+				"Arm1",
+				{
+					"Three": [
+						{
+							"speed": 1.0,
+							"kv": 1.0,
+							"force_range": 1.0
+						},
+						{
+							"speed": 2.0,
+							"kv": 2.0,
+							"force_range": 1.0
+						},
+						{
+							"speed":1.0,
+							"kv": 1.0,
+							"force_range": 1.0
+						}
+					]
+				}
+			],
+			[
+				"Arm2",
+				{"All": {
+					"speed": 2.0,
+					"kv": 2.0,
+					"force_range": 1.0
+				}}
+			]
+		],
+		"_default": {"All": {
+			"speed": 1.0,
+			"kv": 1.0,
+			"force_range": 1.0
+		}}
+	}
+
+}

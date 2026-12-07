@@ -1,0 +1,10 @@
+{
+	"punch_cooldown":-0.01,
+	"punch_activation":0.1,
+	"scale":0.00000060,
+	"pow":2.0,
+	"force":[1.0,0.0,0.0],
+	"head_sound_norm":40,
+	"body_sound_norm":40,
+	"block_sound_norm":40
+}

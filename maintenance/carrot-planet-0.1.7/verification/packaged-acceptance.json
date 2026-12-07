@@ -1,0 +1,22 @@
+{
+  "at": "2026-12-07T21:18:57.951Z",
+  "passed": true,
+  "scope": "real final Launcher8.0.12 executable opens final0.1.7 mod and resumes old save; synthetic pending gift; disconnected LIVE",
+  "launcher": "8.0.12",
+  "game": "0.1.7",
+  "steamBuild": "27208859",
+  "pending": 2000,
+  "portraitShown": false,
+  "wins": 2,
+  "toolTier": 5,
+  "settingsUnchanged": true,
+  "actualOfflineStatus": "disconnected",
+  "realTikTokLive": false,
+  "visualChecked": true,
+  "visualObservations": [
+    "Saved gift rows and amounts visible in B panel",
+    "1,000,000 real remaining carrots",
+    "W2/10 and 2,000 pending carrots shown",
+    "Tool tier 6/12 matches saved vacuum III"
+  ]
+}

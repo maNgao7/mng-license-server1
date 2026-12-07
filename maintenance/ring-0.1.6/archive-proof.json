@@ -1,0 +1,14 @@
+{
+  "game": "ring",
+  "version": "0.1.6",
+  "file": "Ring-Windows-x64.zip",
+  "bytes": 357801640,
+  "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+  "requiresSteamApp": "4793540",
+  "tutorial": "https://www.youtube.com/watch?v=Il6t2jrBy1c",
+  "published": false,
+  "currentDemoBuild": "27136968",
+  "requiresLauncherSourceHashAllowlistUpdate": true,
+  "validatedLauncherCandidate": "8.0.12",
+  "localNativeGatePassed": true
+}

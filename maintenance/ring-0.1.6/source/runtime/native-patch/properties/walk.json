@@ -1,0 +1,74 @@
+{
+	"walk_1_finished_angle": 76.0,
+	"slerp_to_style": 1.0,
+	"number_of_axes": 60,
+	"step_2_size": 0.2,
+	"min_walk_forward_distance": 5.5,
+	"balance_keeper_force": 1.0,
+	"balance_keeper_rotation": 2.5,
+	"balance_keeper_vel_fac": 1.0,
+	"step_size": 50.0,
+	"finished_dot": 0.999,
+	"add_to_leg_2_x": 0.0,
+	"foot_force_high": -2000,
+	"foot_force_low": -800,
+	"squared_stance_max_angle": 20.0,
+	"lerp_follow": 0.0,
+	"spring_damper": [
+		1.0,
+		0.2,
+		1.0
+	],
+	"spring_damper_feet": [
+		1.0,
+		0.1,
+		1.0
+	],
+	"lead_leg_step_size": 0.3,
+	"rear_leg_step_size": 1.3,
+	"finished_scaler_1": 0.8,
+	"finished_scaler_2": 1.4,
+	"min_finished_angle": 20,
+	"pose_0_finished_angle": 30,
+	"pose_0_max_count": 60,
+	"pose_1_max_count": 60,
+	"pose_0_spring_damper": {
+		"base": [
+			1,
+			0.05,
+			1
+		]
+	},
+	"select_node_0_angle": 65.0,
+	"_cache_time": 0,
+	"_lerp": 1.0,
+	"_lerp_pow": 2.0,
+	"rotate_root": 0,
+	"dot_limit": 0.8,
+	"cache_time": 200,
+	"rotate_center_line": 0,
+	"vel_kv": {
+		"base": [
+			1,
+			1.0,
+			1.0
+		],
+		"by_bone_category": [
+	[
+				"Feet",
+				{"All": {
+					"speed": 0.1,
+					"kv": 1.0,
+					"force_range": 1.0
+				}}
+			]
+
+		],
+		
+		"default": {"All": {
+			"speed": 0.6,
+			"kv": 1.5,
+			"force_range": 1.0
+		}}
+	}
+}

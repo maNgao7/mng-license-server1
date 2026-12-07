@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "startedAt": "2026-12-07T21:06:29.017Z",
+  "synthetic": true,
+  "realLive": false,
+  "externalNetworkCalls": 0,
+  "cases": [
+    {
+      "id": "installed-sdk-mutable-cache",
+      "passed": true,
+      "probes": 2,
+      "explicitAndDefaultRoomIdVerified": true,
+      "observation": "Actual fetchRoomInfo replaces _roomInfo and returns the full data.status/data.id_str response."
+    },
+    {
+      "id": "wrapper-negative-control-4",
+      "passed": true,
+      "previous": {
+        "status": "disconnected",
+        "probes": 0
+      },
+      "current": {
+        "status": "connected",
+        "probes": 1,
+        "factories": 1
+      }
+    },
+    {
+      "id": "wrapper-negative-control-\"4\"",
+      "passed": true,
+      "previous": {
+        "status": "disconnected",
+        "probes": 0
+      },
+      "current": {
+        "status": "connected",
+        "probes": 1,
+        "factories": 1
+      }
+    },
+    {
+      "id": "actual-sdk-connect-2",
+      "passed": true,
+      "initialStatus": 2,
+      "status": "connected",
+      "reason": "connected",
+      "roomId": "7560000000000000001",
+      "roomQueries": 2,
+      "signingFixtures": 1,
+      "socketFixtures": 1,
+      "factories": 1,
+      "wrapperFreshQueryReached": true,
+      "observation": "Real SDK connect succeeds; the wrapper then performs a second positive room query."
+    },
+    {
+      "id": "actual-sdk-connect-\"4\"",
+      "passed": true,
+      "initialStatus": "4",
+      "status": "connected",
+      "reason": "connected",
+      "roomId": "7560000000000000001",
+      "roomQueries": 2,
+      "signingFixtures": 1,
+      "socketFixtures": 1,
+      "factories": 1,
+      "wrapperFreshQueryReached": true,
+      "observation": "Real SDK connect succeeds; the wrapper then performs a second positive room query."
+    },
+    {
+      "id": "actual-sdk-connect-4",
+      "passed": true,
+      "initialStatus": 4,
+      "status": "disconnected",
+      "reason": "offline",
+      "roomId": "",
+      "roomQueries": 1,
+      "signingFixtures": 0,
+      "socketFixtures": 0,
+      "factories": 1,
+      "wrapperFreshQueryReached": false,
+      "observation": "Numeric 4 throws UserOfflineError inside SDK connect; the wrapper cannot perform its second query."
+    },
+    {
+      "id": "current-launcher-loopback-stale-4",
+      "passed": true,
+      "contractMet": false,
+      "expected": "connected after fresh status 2",
+      "actual": "error",
+      "reason": "connection",
+      "ownerStatus": "waiting",
+      "ownerReason": "offline",
+      "message": "TikTok yayınına bağlanılamadı. 3 saniye sonra yeniden denenecek.",
+      "roomQueries": 0,
+      "ownerFactories": 1,
+      "independentFactories": 0,
+      "observation": "Current Launcher owner short-circuits from cached 4; the broker rejects attach and Carrot cannot connect, without opening another LIVE."
+    },
+    {
+      "id": "current-launcher-loopback-stale-\"4\"",
+      "passed": true,
+      "contractMet": false,
+      "expected": "connected after fresh status 2",
+      "actual": "error",
+      "reason": "connection",
+      "ownerStatus": "waiting",
+      "ownerReason": "offline",
+      "message": "TikTok yayınına bağlanılamadı. 2 saniye sonra yeniden denenecek.",
+      "roomQueries": 0,
+      "ownerFactories": 1,
+      "independentFactories": 0,
+      "observation": "Current Launcher owner short-circuits from cached 4; the broker rejects attach and Carrot cannot connect, without opening another LIVE."
+    }
+  ],
+  "findings": [
+    {
+      "id": "launcher-stale-cache",
+      "severity": "high",
+      "path": "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\live-session.cjs",
+      "line": 137,
+      "detail": "Shared Launcher path still short-circuits cached 4 before fetchRoomInfo. Both numeric/string cases reproduced through the real loopback broker.",
+      "ownerEntryRemedy": false,
+      "scope": "Production Launcher lib is outside this verification assignment; no edits made."
+    }
+  ],
+  "sdk": {
+    "entry": "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\node_modules\\tiktok-live-connector\\dist\\index.js",
+    "version": "2.4.4",
+    "packageVersion": "2.4.4"
+  },
+  "limitations": [
+    "Numeric SDK status 4 rejects before wrapper fresh query. This is confirmed installed-SDK behavior, not proof the SDK first response is stale in a real broadcast.",
+    "No current account supplied; real LIVE, gift/chat/profile delivery and visible in-game B state remain unverified."
+  ],
+  "finishedAt": "2026-12-07T21:06:29.265Z",
+  "status": "finding-reproduced"
+}

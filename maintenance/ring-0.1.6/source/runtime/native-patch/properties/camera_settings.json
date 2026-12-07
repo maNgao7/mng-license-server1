@@ -1,0 +1,35 @@
+{
+	"broadcast": {
+		"add_to_y_from": 4.0,
+		"add_to_y_at": 4.0,
+		"move_back_when_distance": 0.6,
+		"move_back_when_distance_scale": 1.5,
+		"look_between": [
+			"SkeletonRoot",
+			"SkeletonRoot"
+		],
+		"change_every": 5000,
+		"from_corner_config": {
+			"fov": {
+				"Float": 32.0
+			},
+			"aperture_f_stops": {
+				"Float": 0.3
+			},
+			"max_circle_of_confusion_diameter": {
+				"Float": 800
+			}
+		},
+		"from_ropes_config": {
+			"fov": {
+				"Float": 6.0
+			},
+			"aperture_f_stops": {
+				"Float": 0.6
+			},
+			"max_circle_of_confusion_diameter": {
+				"Float": 800.0
+			}
+		}
+	}
+}

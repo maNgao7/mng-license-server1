@@ -1,0 +1,53 @@
+{
+"values": {
+   "vec2s": {
+	  "spine":{
+		  "Vec2":[4.0,4.0]
+	 
+	  },
+	  "arms":{
+		  "Vec2":[0.01,0.01]
+	  },
+
+  	 "default":{
+		  "Vec2":[0.2,0.1]
+	  }
+
+
+   }
+  
+},
+"settings":{
+  "scale_all": {
+			  "Float":0.5
+		  },
+
+  "global_bone_scale": {
+	  "Vec3": {"Vec3":[1.0,1.0,1.0]} 
+  },
+  "bone_configs":{
+
+	  "default": {
+		  "Vec2Key":"default"
+	  },
+	  "spine": {
+		  "Vec2Key":"spine"
+	  },
+
+	  "arms": {
+		  "Vec2Key":"arms"
+	  }
+  },
+  "for_bones":{
+
+  },
+  "for_bone_types":{
+  },
+  "for_bone_categories":{
+      "Spine":"spine",
+      "Arms":"arms"
+  },
+  "default":"default"
+ 
+ }
+}

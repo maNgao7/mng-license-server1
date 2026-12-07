@@ -1,0 +1,122 @@
+{
+	"_how_fast_the_stun_effect_increases": "",
+	"stun_counter_inc": 2.0,
+	"how_fast_the_stun_effect_wears_off": "",
+	"stun_counter_dec": -0.8,
+	"stun_counter_max_value": 100,
+	"interval_vel_kv": {
+		"interval_neck": {
+			"speed": [
+				1.0,
+				0.3
+			],
+			"force_range": [
+				1.0,
+				0.3
+			],
+			"kv": [
+				0.3,
+				0.0
+			]
+		},
+		"interval_spine": {
+			"speed": [
+				1.0,
+				0.5
+			],
+			"force_range": [
+				1.0,
+				0.3
+			],
+			"kv": [
+				1.0,
+				0.6
+			]
+		},
+		"interval_arms": {
+			"speed": [
+				1.0,
+				0.6
+			],
+			"force_range": [
+				1.0,
+				0.6
+			],
+			"kv": [
+				1.0,
+				0.5
+			]
+		},
+		"interval_legs": {
+			"speed": [
+				1.0,
+				0.6
+			],
+			"force_range": [
+				1.0,
+				0.4
+			],
+			"kv": [
+				1.0,
+				0.6
+			]
+		},
+		"threshold": 0.4,
+		"vel_kv": {
+			"base": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"by_bone_category": [
+				[
+					"Neck",
+					{"All": {
+						"speed": 0.4,
+						"kv": 1.0,
+						"force_range": 0.2
+					}}
+				],
+				[
+					"Spine",
+					{"All": {
+						"speed": 0.4,
+						"kv": 1.0,
+						"force_range": 1.0
+					}}
+				],
+				[
+					"Legs",
+					{"All": {
+						"speed": 0.4,
+						"kv": 1.0,
+						"force_range": 1.0
+					}}
+				]
+			],
+			"by_bone_type": [
+				[
+					"Arm1",
+					{"All": {
+						"speed": 0.5,
+						"kv": 0.2,
+						"force_range": 0.2
+					}}
+				],
+				[
+					"Arm2",
+					{"All": {
+						"speed": 0.5,
+						"kv": 0.2,
+						"force_range": 0.2
+					}}
+				]
+			],
+			"default": {"All": {
+				"speed": 1.0,
+				"kv": 1.0,
+				"force_range": 1.0
+			}}
+		}
+	}
+}

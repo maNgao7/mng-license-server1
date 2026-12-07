@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "finishedAt": "2026-12-07T21:08:37.551961+00:00",
+  "status": "wrapper-and-launcher-owner-patch-verified-synthetic",
+  "synthetic": true,
+  "realLive": false,
+  "published": false,
+  "handoffFiles": [
+    {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\bridge\\lib\\live.cjs",
+      "sha256": "ef93cd8d0f5a2e85f2e65ee7c5095b15f3d76dbd550be1517d218220b8bfaec4",
+      "ownership": "Pre-existing previous-agent work; unchanged in this verification"
+    },
+    {
+      "path": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\live-offline-status-check.cjs",
+      "sha256": "a06373436eae47072db89be2df9a5813e6f7e2cab5e9cc198d8ed7f38ba7a3fe",
+      "ownership": "Pre-existing previous-agent work; unchanged in this verification"
+    }
+  ],
+  "ownerEntry": {
+    "path": "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\carrot-owner-entry.cjs",
+    "sha256": "eff20eaf1cf46d3660ccc9eb76afd1268cf3cbd7585f0d3c7be448822d3fb441",
+    "changed": false,
+    "copyRequiredForThisPatch": false
+  },
+  "changesThisAgent": {
+    "productionFiles": [],
+    "testSourceFiles": [],
+    "createdOrUpdatedOnly": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-017-hotfix\\live-audit",
+    "filesChangedSinceAuditSnapshot": [
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\release-gate.ps1",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\Bootstrap.cs",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeRuntime.cs",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\WorldSetup.cs"
+    ],
+    "filesAfter": {
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\bridge\\lib\\live.cjs": "ef93cd8d0f5a2e85f2e65ee7c5095b15f3d76dbd550be1517d218220b8bfaec4",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\live-chat-check.cjs": "661a8f72d980833552b5b2ef661da2f501bcbf3721e283f1467fe3183b379ed3",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\live-offline-status-check.cjs": "a06373436eae47072db89be2df9a5813e6f7e2cab5e9cc198d8ed7f38ba7a3fe",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\native-live-status-check.cjs": "7d5745b2cd3180b26aed8605c3956c6be2df129c4585e765874b98fe7bfa407a",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\repeat-delivery-check.cjs": "b9f9b1f359b61212b1a0f4eb5e8abd504e3b00128dadf2be73ab8022c53c18b0",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\shared-live-restart-check.cjs": "dd7ab452f442b6503ddf0a9b9fa6f275568224828d9304339003438a89d92263",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\desktop.cjs": "45f07c7f3452cab05f9134ed3dbc8d6b2faec0a93c59a159ea0d1b7ece33d20b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\bridge\\lib\\actions.cjs": "bf7eb402957644aa6b1063e5016cd479d164d4bb55594da58a6e61a37246cf4a",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\bridge\\runtime\\live-session.cjs": "8427a375fc32d96261110e132f918e6f11f5016c1be4e823ddcba2a7bd88a49d",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\desktop-headless-check.cjs": "a79119d18f9ef84b89132adba381bc0ccc374916236aed42ebee1cdb9cca11f0",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\engagement-cardinality-check.cjs": "1d012d629b331ca73597ebae2fdfb3b7e5a7cd6a4e81a3975c070effbb1f5744",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\release-gate.ps1": "d9edb4df5df67092dbe4b5ece7b80d494a2e41d119942ae24fcd3ce9c18f2ab8",
+      "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\carrot-owner-entry.cjs": "eff20eaf1cf46d3660ccc9eb76afd1268cf3cbd7585f0d3c7be448822d3fb441",
+      "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\live-session.cjs": "4a2ee76e9791deba870f4a148982f57bf8e8ff77812eb8512e82a8b3bb2efdb9",
+      "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\carrot-package.cjs": "9e65ba7d772153987d22319c1091a08cb2f1871a9ccb47b096b736b03cb09051",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\ActionToast.cs": "e7debc44c84dc2e72c804264fd0d7bf976a0e2f18f9ce6c6af4213a65a3970d1",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\Bootstrap.cs": "c45d174167d5372e8de252c96b3d6b8afd113ddc4b853c22b2852ee459e96353",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\CameraZoomRules.cs": "40f94012f2d1d94ab2e45674d691a71ce510e55ec78d6c04c8869add787a5f1c",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\CarrotGuideRules.cs": "3ee6c708c8f8abe689fb7fa56e71281db7db5dbd34c352bce46a311fa0f9359a",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\CarrotMapGlow.cs": "33236c2a537dc502ca4ea5680aa975538e25ef2b8ebb46e9bfb6eae066a66ff2",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\CharacterCreationPrompt.cs": "c42364761ebbed77aa8e6b1b30d5e7523be6e76352e4d619c2b07159b1737377",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\CheckpointFingerprint.cs": "af0588e38e616227f15a8f8d7f285a076af1cb436ff71cf43da30620828deb92",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\FartRules.cs": "7f2ba5f0bd0f837ff197cfc6791780dd530e9c78f533d818542b33625ea9967f",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\FreshStartStorage.cs": "3d103410db5e29ddecb05704978fd5b73c8b6631cc149dce576c132d21f55638",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\GameCheckpoint.cs": "dcdc2d8573093df37fe493fbf27d42997506fc29373d41e2130aebafa963e7d7",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\GameControl.cs": "61ea206343bf411279ad735f217f3da92dfe84e3117aa510f9d3c4b1219b1d09",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\HandHarvestIndicator.cs": "2816c756d7069e6204ddf0e997d35f0e1228eee59ac61d6adfa3f4be7cc69053",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\HarvestArea.cs": "628b9a6cca2416693107f1cabdc3627d06c78a2e52e03386ef65f04daa66629b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\HelperPortraits.cs": "45c51984d8d3dbd4cd3fd33c934f3bfca5c5c73fc9f31e9c95234c76b8f4509b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\HudInset.cs": "e9ec326102d802e0ef2dcab184c82b7456ebb2a173d6e05ac214148bd18bf815",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\ModRules.cs": "b47ec68722cda898127337ce15422be1ca39a9376cdef2df4ef2d10b2ec970a8",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeCarrotGuide.cs": "aba4a404e5baca506dfeaf289af6a133d58106efbd35c4b240d859d9f927f19b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeCreatures.cs": "a98592a605e3a25cdafb709fbc297e4b7658cff36a328e6df75135415d6583d5",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeEconomy.cs": "1685ee9a5ca9352dca15204181a8fb580a85732fc9b28ad655879eee6eba5263",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeExit.cs": "46a8e6fb7c7f2e8aad99623bbc4484e565a726f60166e45a95b95f9e8bab9c88",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeFart.cs": "cf3f50c5518ddd8d4b596778bcd9c882d851b9ed571e6246c9b414b9de9b3547",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeFartAudio.cs": "6a92ef7e7f39ee4f0f20a203c77438578525a87a5d8d1eea4d200b72d4a81aab",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeFieldCleanup.cs": "68d07116ebf2f0621128ba5c0ce2a4d7d5d6126201c48595cb583f428e43ee18",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeGameStart.cs": "2faf78b17fb5cac64c9d6fcef8ec067f93c341494a04374da41a535db9bd9f49",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeHandHarvest.cs": "ba180823f2e79e05db37cf033e910fc1cdbefb84a485d8a1bf322ff71f1d8e13",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeHarvestAim.cs": "63c138f3951e831d795ef29112fa9122936fcbccedb66bf013f18538804460fd",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeHelpers.cs": "bd1a920014837b4712912da13db73bf7ae782be24455a4b3d53697bc75197265",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeHubBrand.cs": "9c3e58039311eaaa82a065fe178469c950e41e2c11775f5403fc8228140859a3",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeImages.cs": "4fb1b4445a33c90dd36c3429dc82065d4fa8ffe7f971d2a924f3a38c6bafb75c",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeMenu.cs": "9bd49e6f979df321c128e6ff61e6bb3ee8a91b012751f8a1e818011ab0167013",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeMovement.cs": "6496c7047dd7edcf05805d994806c866b32922db97c4a1c4028a83c2ee125fda",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativePauseUi.cs": "fcb566f63dd9b779392d75054aa0b6729840323decc49c8d8807e4b499a8f6c2",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativePreviewIsolation.cs": "6b92236e56f1649065b108a7ca770bc92b9ccaa449b02fbac81713fbdf70cb02",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativePrison.cs": "ce5cc77462ef00e1a2485a4c934b2bb8281c6111ac998b33e3637517c40311d4",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeReactions.cs": "09fcddf09ed673f6feba93e23cdfef255c252acfdef7c7d295bb69c33fa41223",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeRoundMode.cs": "d29b1a39ece94d3cdc6b34b4c11e5bc96051183327a69a6281b6e2c4f978bb1b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeRoundReset.cs": "c247fb608ee3ef465eb88b25bc0673dcd1e2d0c5a9028f15183a77d49cce2305",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeRuntime.cs": "57ffa556550b4aee9f22928866c934b04f299c921ff4fa4b787ab612f100b8c6",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeSectorCleanup.cs": "23f6a03a0520a57b1b31c72be34ba691d8caef06930ce29889d9ed3cf146801f",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeSpecialHarvest.cs": "99a48330fdfc5686478505e39cedd82139099c414cc2a90f95f24767048e38fe",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeToolProgression.cs": "a01717b220274982b464c39756f9ccff27df0bb711bdf45dcd0ec0dabc46e860",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeToolUi.cs": "2e229db5476b6c57ad96695a3df73335605fcd9a902be0a3e512adb9a47d44df",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeUi.cs": "c75718c5eb4fac19cd430449ed446503d29f3eb41e5e61e9f3da737776e4789e",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeViewerRabbits.cs": "af2dc55651d4aef1fb52bee1f37dcfc92fb8525b619a23569555af737911c267",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NearbyPlanting.cs": "893dceb9d293221c5f17d7e1f7d5844940ae92432bc78cd30a6f922f358361bc",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NearbyRemoval.cs": "6d69db25bb306bcb2a46c885cd9aa19189c10ed908edb01d670e7ea2f18e2d94",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NoticeIdentity.cs": "d22d61fd7c3f260ed1b883bbe34cba2eb391270b091ef8d7d4c7635ec2fcb6c2",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\PendingPlantFlow.cs": "1855e57d54c84831a42a7c0a32e7fae736655b337953312ac9b466ed2ced5e1c",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\PendingPlantUi.cs": "a9e1454c23e01eb452092817a79f94e89da5f676224d0f1e0071c43d1c8f19a7",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\PlanetPlanting.cs": "ae8c42e00c839d9169e325e2053445e65739983a214fb8d701287f02b43f3adc",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\PlantingOrder.cs": "0dbfa02a231f2e60db7fe832a471a50e74ca789d3d6e49c674540395e780f1bc",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\PrisonLatch.cs": "51cad7c95634bb970ce59de4ccebaf30b603b1e7237c330a806e796ba3402214",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\PrisonRules.cs": "f8774fc6291f84ef33a84698099a91f76f463cd86b1c967ed26b0d5295da5a5b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\RoundCountdown.cs": "da495186468212da721768e5e5873219bd9638d5c06cba3030884a8420f0698b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\RoundFinish.cs": "e7cfa7a518546763f68ac744c3d44ca0125d4d12f99113acbe6d86440cef0377",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\RoundPresentation.cs": "4aff84b211177ae95d9628fe7b1fffff1f614e32255d75520b5e00ad650a9b5b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\RoundProgress.cs": "842a27a6413c32545627fb5bb054b904a4ba561d5f0fcda39b2b6c6b5d0b1993",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\RoundSettings.cs": "4238293edfe470a1dea50661afad847a5dbe834c5a2532e1b7fed9c0e9ad32d6",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\RuntimeStartup.cs": "bd52f3f17bbf5c0a48186953df751a41823c6147164edb49f581ad70d51729c4",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\SelectedFartSound.cs": "7320b3f7544407b414cd509a5aae3557adc9c12c341dee267fe7cea988ec7a14",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\TimedHelpers.cs": "a2c5f30e6ed34121c1c71c0181ec899cfe7397658c24d271446f85835a7e9bdd",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\TitleBrand.cs": "07ed5aeeef4795ffe2775dc1eae47c5d265e6ad2cdf8a2c16c77ec5aa34c3bf0",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\ToastFlow.cs": "50025caaa7ab257a53b23f528c1db5a822473ada8a7452418e567c75e03cd092",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\ToolProgression.cs": "a62ef459e838d28be092d5ad08a334c9c249e1e78dd3c468a9c346aa5f746140",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\ViewerRabbitRules.cs": "aa61ac360008d6e7d2ff6270b82502c03d0d725c1a3fd6d662c863a99412e457",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\WorkJournal.cs": "65bbde99f3a9cbd708267b7a3562e8341172ad3f2bc284e3412e4cf5bf1f3b7b",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\WorldSetup.cs": "4bb4188ef2619be87aaea7e46b0bd11d9479c9d8acf4070a14ce7bc1ff4ec498"
+    },
+    "sourceAndTestsUnchanged": false,
+    "ownedJSUnchangedSinceBeforeTests": true,
+    "concurrentExternalChanges": [
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\tests\\release-gate.ps1",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\Bootstrap.cs",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\NativeRuntime.cs",
+      "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\apps\\carrot-planet\\WorldSetup.cs"
+    ],
+    "concurrentChangeNote": "Main owns native work. The audit agent edited none of these files; protected native sources and root release-gate.ps1 changed externally during verification. Owned LIVE JS and test inputs remain hash-identical from before the passing checks through handoff."
+  },
+  "diff": {
+    "path": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-017-hotfix\\live-audit\\packaged-016-live.diff",
+    "baselineVerified": {
+      "packageVersion": "0.1.6",
+      "manifestFile": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-016-hotfix\\release\\package-0.1.6\\manifest.json",
+      "archive": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-016-hotfix\\release\\TikMnG-Havuc-Gezegeni-Mod-0.1.6.zip",
+      "archiveSha256": "823c64c73428a7a92ca44b257e0612de36f802f15817b1d887aab3d2a299f7d5",
+      "liveManifestSha256": "20217e0b955b6f0dce22c68e646b84bb5c2a6ff1967429e871c165e0f50e2e53",
+      "extractedLiveSha256": "20217e0b955b6f0dce22c68e646b84bb5c2a6ff1967429e871c165e0f50e2e53",
+      "zipLiveSha256": "20217e0b955b6f0dce22c68e646b84bb5c2a6ff1967429e871c165e0f50e2e53",
+      "manifestAndZipMatch": true
+    },
+    "summary": [
+      "Connected shared-owner isLive:false without explicit offline/end reason now reports unverified/error, rather than falsely offline.",
+      "With fetchRoomInfo available, fresh matching-room status overrides cached numeric/string 4.",
+      "Room identity mismatch is rejected before classifying status 4.",
+      "No actions, settings, receipt, queue or runtime module edits in this audit."
+    ]
+  },
+  "checks": {
+    "syntaxExitCode": 0,
+    "carrot": {
+      "tests": 55,
+      "pass": 55,
+      "fail": 0,
+      "skipped": 0,
+      "exitCode": 0,
+      "includes": [
+        "live-offline-status",
+        "native-live-status",
+        "live-chat",
+        "shared-live-restart",
+        "desktop-headless",
+        "repeat-delivery",
+        "engagement-cardinality"
+      ]
+    },
+    "launcher": {
+      "tests": 23,
+      "pass": 23,
+      "fail": 0,
+      "skipped": 0,
+      "exitCode": 0
+    },
+    "installedSDK": {
+      "version": "2.4.4",
+      "cacheRefreshPassed": true,
+      "oldPackagedNegativeControl": "cached 4 / string 4 => disconnected with 0 fresh calls",
+      "patchedPositiveControl": "same fixtures => connected, 1 fresh call, 1 factory",
+      "probeStatus": "finding-reproduced",
+      "probeExitCode": 1,
+      "exitInterpretation": "Diagnostic command intentionally returns 1 because a required shared-owner contract fails; completed probes are not a full fix pass.",
+      "evidence": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-017-hotfix\\live-audit\\sdk-owner-proof.json"
+    }
+  },
+  "findings": [
+    {
+      "id": "launcher-stale-cache",
+      "severity": "high",
+      "path": "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\live-session.cjs",
+      "line": 137,
+      "detail": "Shared Launcher path still short-circuits cached 4 before fetchRoomInfo. Both numeric/string cases reproduced through the real loopback broker.",
+      "ownerEntryRemedy": false,
+      "scope": "Production Launcher lib is outside this verification assignment; no edits made.",
+      "resolved": true,
+      "resolutionEvidence": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-017-hotfix\\live-audit\\launcher-owner-patch\\result.json"
+    }
+  ],
+  "openVerification": [
+    "Main rebuild/package and final release acceptance use the new owner source hash.",
+    "No current @ supplied: real LIVE, real gift/profile delivery and visible game status unverified.",
+    "Installed SDK numeric 4 may reject inside connect before post-connect verification. That SDK behavior was confirmed in the preceding audit; changing it is outside this cached-owner patch."
+  ],
+  "nativeAcceptance": {
+    "source": "User/Main report during audit, not independently rerun here",
+    "status": "Actual 0.1.7 full 1M round + save/reopen passed; EnsureMounds/EnsureWild empty collections and new scenery/17k HP255 handled by Main.",
+    "nativeEditsByThisAgent": false
+  },
+  "commandsResults": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-017-hotfix\\live-audit\\commands-results.json",
+  "releaseGateEvidence": {
+    "report": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-planet-preview-0.1.0\\qa\\rules-results.json",
+    "status": "failed",
+    "exitCode": 1,
+    "startedAt": "2026-12-07T21:06:19.0814335Z",
+    "finishedAt": "2026-12-07T21:06:40.5577503Z",
+    "steps": 33,
+    "skipped": [],
+    "changedSinceGate": [],
+    "error": null,
+    "failedSteps": [],
+    "rerunByThisAudit": false
+  },
+  "packageOrLauncherBuildEdits": false,
+  "network": "Installed SDK route fixtures and disposable 127.0.0.1 broker only. No real LIVE account provided.",
+  "launcherOwnerFollowup": "C:\\Users\\User\\Documents\\Codex\\2026-09-29\\imdi-bizim-bir-projemiz-vard-bir-2\\outputs\\carrot-017-hotfix\\live-audit\\launcher-owner-patch\\result.json",
+  "currentHandoffFiles": [
+    {
+      "path": "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\lib\\live-session.cjs",
+      "sha256": "148f5dc5d8ad2820fffcbfbbd66162acd0da89025ffbe4f2b6a53c8ccb6d6adf",
+      "beforeSha256": "4a2ee76e9791deba870f4a148982f57bf8e8ff77812eb8512e82a8b3bb2efdb9"
+    },
+    {
+      "path": "D:\\TikMnG-Compatibility-Hotfix-20261207\\launcher\\source\\tests\\live-offline-status.test.cjs",
+      "sha256": "c82a977c2aa71a2d635e01710eb18671f82dbf3a099c35a1589b0f66d79a8fc7",
+      "beforeSha256": "c9698bea0598e27311c87c661cde91ffe55be116b1f32b53ce37640fb24fe73e"
+    }
+  ],
+  "historicalReleaseGateNote": "Earlier gate observation is retained as historical evidence. Main owns subsequent native/package acceptance and final rebuild; this worker ran no broad gate."
+}

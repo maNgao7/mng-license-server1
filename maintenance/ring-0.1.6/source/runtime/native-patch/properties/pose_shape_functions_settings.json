@@ -1,0 +1,5 @@
+{
+ "cubic_compress_punch_loadup":1.0,
+ "default_momentum_normalize": 100,
+ "default_momentum_pow": 3
+}

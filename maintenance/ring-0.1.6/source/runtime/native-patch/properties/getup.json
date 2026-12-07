@@ -1,0 +1,37 @@
+{
+	"rise_root_force": 40.0,
+	"rise_foot_force": 100.0,
+	"node_time_base": 100,
+	"node_time_front_0": 150,
+	"node_time_front_1": 150,
+	"node_time_front_2": 150,
+	"node_time_back_0": 150,
+	"node_time_rise": 1000,
+	"facing_dot_limit": 0.0,
+	"complete_angle": 30.0,
+	"complete_distance": 0.75,
+	"node_0_angle": 15.0,
+	"balance_keeper": [
+		1.0,
+		1.0
+	],
+	"crawl_forward_distance_to_rope": 2.5,
+	"vel_kv": {
+		"base": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"default": {"All": {
+			"speed": 0.15,
+			"kv": 2.0,
+			"force_range": 1.0
+		}}
+	},
+	"min_selected":500,
+	"checks":[
+		["LFoot1",40],
+		["SkeletonRoot",40],
+		["LLeg1",55]
+	]
+}

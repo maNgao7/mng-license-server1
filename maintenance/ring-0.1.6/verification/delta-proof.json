@@ -1,0 +1,10 @@
+{
+  "sourceSha256": "dc29a02700696635ad5aea932f9997d45aab3537a568660d09749ad508be4d96",
+  "targetSha256": "9132d5631f59661f8bde912d6b1e5b9788c24fd7031bb1aa81d16b298b293e67",
+  "deltaSha256": "58f9e691740f0f58a4f62d9d56a160df817b7149dd7bb3fd78d7d68c98a1e1f9",
+  "deltaBytes": 7846615,
+  "roundTripVerified": true,
+  "nativeCodeChanged": false,
+  "nativeOffsetsChanged": false,
+  "steamRedistributed": false
+}

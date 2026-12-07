@@ -1,0 +1,23 @@
+{
+  "steamFilesChecked": 547,
+  "steamUnchanged": true,
+  "archiveChangedEntries": [
+    ".tikmng-package.json",
+    "resources/app/package.json",
+    "resources/app/runtime/native-patch/manifest.json"
+  ],
+  "archiveAddedEntries": [
+    "resources/app/runtime/native-patch/native-compatibility-27136968.delta"
+  ],
+  "archiveRemovedEntries": [],
+  "unchangedExistingArchiveEntries": 5709,
+  "archiveCrcValid": true,
+  "archiveSha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+  "archiveBytes": 357801640,
+  "nativeOrUserFilesInArchive": false,
+  "preparedPatchFilesChecked": 91,
+  "preparedPatchMismatches": [],
+  "nativeCodePinUnchanged": true,
+  "normalEntryPassed": true,
+  "normalEntryRounds": 3
+}

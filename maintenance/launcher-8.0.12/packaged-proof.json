@@ -1,0 +1,55 @@
+{
+  "sourceBytesMatch": true,
+  "files": {
+    "main.js": {
+      "sha256": "c123b8448dc722e15f4fb1f681aeb7cda22cf32e9ef194af7e79d472427ead0e",
+      "sourceBytesMatch": true
+    },
+    "lib/live-session.cjs": {
+      "sha256": "148f5dc5d8ad2820fffcbfbbd66162acd0da89025ffbe4f2b6a53c8ccb6d6adf",
+      "sourceBytesMatch": true
+    },
+    "lib/carrot-package.cjs": {
+      "sha256": "9e65ba7d772153987d22319c1091a08cb2f1871a9ccb47b096b736b03cb09051",
+      "sourceBytesMatch": true
+    },
+    "lib/ring-package.cjs": {
+      "sha256": "847c71e1c7ebd27885b13cf84ff531fec7449e9a1c9d5f5b91e2a1ac3e35b06e",
+      "sourceBytesMatch": true
+    },
+    "lib/platform.cjs": {
+      "sha256": "3860f321c9b12ed44ea2b8697276dfbec08c124693aee47517f2a4a7cf3407a0",
+      "sourceBytesMatch": true
+    },
+    "lib/market-package.cjs": {
+      "sha256": "cd23b00d172d95d649859e6da3390edbb57eaa9deb077ff2d10ae5142b0c6a9b",
+      "sourceBytesMatch": true
+    },
+    "lib/market-policy.json": {
+      "sha256": "666da0c3277bfb6ba8d76344f7efd02ea46e4319d78ecab85626a443e0167ba9",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-portraits.cjs": {
+      "sha256": "cc82908d1267db26989395adc371507cb773f7de61a1bd4133e5028b74454395",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-engine.cjs": {
+      "sha256": "2483b275f9bc568599e850b505d587dd60c69bac13c441c0fc436a78f2b0170f",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-identity.cjs": {
+      "sha256": "ef6033de7655bc0813f0cc0456262c45f64d0f6641a2ef259f23c6bfd4bd741e",
+      "sourceBytesMatch": true
+    },
+    "lib/published-games.json": {
+      "sha256": "f4b1f012b05068db09c7182832eaa9f0b73c1dfe439a1382840cbeb571e0b88c",
+      "sourceBytesMatch": true
+    },
+    "lib/catalog-defaults.json": {
+      "sha256": "c89b597704501476a14300f8f38420fce4f397490408acf3a6b429e722b3ba63",
+      "sourceBytesMatch": true
+    }
+  },
+  "giftGuideSha256": "fe83bed155c1e38167c80771c75f08ffa3a39268fb15601b4143c62407f1e550",
+  "electronVersion": "31.7.7"
+}

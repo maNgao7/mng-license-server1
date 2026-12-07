@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "recordedAt": "2026-12-07T19:58:33.947Z",
+  "scope": "Uslu Yaratik 404 audit and isolated local correction only",
+  "roots": {
+    "workspaceOutput": "C:/Users/User/Documents/Codex/2026-09-29/imdi-bizim-bir-projemiz-vard-bir-2/outputs/uslu-download-audit-20261207",
+    "currentLauncher": "D:/TikMnG-Offline-Hotfix-20261207/launcher/source",
+    "releaseHistory": "D:/TikMnG-Korku-Release-20261207/repository",
+    "nativeOriginal": "D:/TikMnG/Uslu-Yaratik-Resmi-Yayin"
+  },
+  "finding": {
+    "severity": "P1",
+    "sourceFile": "lib/platform.cjs",
+    "line": 77,
+    "registryFile": "lib/published-games.json",
+    "registryLine": 115,
+    "gameId": "rezervuar-01",
+    "registryHasTopLevelVersion": false,
+    "registryDefinitionVersion": "0.2.9",
+    "cause": "8.0.10/8.0.11 treats a metadata-only registry entry as a pinned package. semver.valid(released.version) is null, so the valid remote or bundled 0.2.10 descriptor is discarded. packageFor then constructs the legacy server endpoint using definition.paketSurumu 0.2.9.",
+    "actual404URL": "https://mng-license-server1.onrender.com/download/game/rezervuar-01.zip",
+    "rendererEvidence": "renderer/workspace.js:415 displays availableVersion from game-library.cjs:271",
+    "introducedCommit": "207692b844f47251d77485d7714073b11fb7e3e4"
+  },
+  "publicObservations": {
+    "catalog": {
+      "url": "https://mng-license-server1.onrender.com/api/content/catalog",
+      "status": 200,
+      "revision": 2026120705,
+      "publishedAt": "2026-12-07T16:18:16.65Z",
+      "cacheControl": "no-store",
+      "capabilitiesChecked": [
+        "no capability header",
+        "X-TikMnG-Content: shared-runtime-v2"
+      ],
+      "usluVersion": "0.2.10"
+    },
+    "oldOriginal": {
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.21/uslu-yaratik.zip",
+      "headStatus": 200,
+      "rangeStatus": 206,
+      "range": "bytes 0-3/133789993",
+      "zipPrefix": "504b0304",
+      "bytes": 133789993,
+      "sha256": "a5d3b0590f714b1cb67c5c849ac2ef5ac9db9bd5fe7109bf2da65c70995a56cf",
+      "assetId": 738845223,
+      "localOriginalHashMatches": true,
+      "apiURL": "https://api.github.com/repos/maNgao7/mng-license-server1/releases/tags/v7.0.21"
+    },
+    "nonOriginalMissingTag": {
+      "apiURL": "https://api.github.com/repos/maNgao7/mng-license-server1/releases/tags/uslu-yaratik-0.2.9",
+      "status": 404,
+      "note": "This is not the historical 0.2.9 release URL; do not create a guessed alias."
+    },
+    "current": {
+      "version": "0.2.10",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/uslu-yaratik-0.2.10/uslu-yaratik.zip",
+      "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+      "bytes": 133790898,
+      "headStatus": 200,
+      "rangeStatus": 206,
+      "range": "bytes 0-3/133790898",
+      "zipPrefix": "504b0304",
+      "releaseId": 447557286,
+      "assetId": 756288455,
+      "draft": false,
+      "prerelease": false,
+      "immutable": false,
+      "apiURL": "https://api.github.com/repos/maNgao7/mng-license-server1/releases/tags/uslu-yaratik-0.2.10"
+    },
+    "legacyFallback": {
+      "url": "https://mng-license-server1.onrender.com/download/game/rezervuar-01.zip",
+      "headStatus": 404,
+      "rangeGetStatus": 404,
+      "curlFailExit": 22
+    }
+  },
+  "clientEvidence": [
+    {
+      "versions": [
+        "8.0.5",
+        "8.0.9"
+      ],
+      "ownLoader": true,
+      "selectedVersion": "0.2.10",
+      "result": "correct GitHub URL"
+    },
+    {
+      "versions": [
+        "8.0.10",
+        "8.0.11"
+      ],
+      "ownLoader": true,
+      "remoteAccepted": true,
+      "selectedVersion": "0.2.9",
+      "result": "legacy server fallback 404"
+    },
+    {
+      "versions": [
+        "7.0.25",
+        "7.0.28"
+      ],
+      "ownLoader": false,
+      "selectedVersion": "0.2.10",
+      "result": "historical resolver only; current loader used because historical loader file absent"
+    }
+  ],
+  "recommendation": {
+    "primary": "Use the one-line resolver correction for the next authorized Launcher code release. Existing server catalog and game asset are already correct; do not republish game bytes or increment game version.",
+    "alias": "No missing GitHub alias needs restoration. If an emergency server-only bridge is later authorized, existing GAME_DOWNLOAD_REZERVUAR_01_URL could point only to the proven original v7.0.21 0.2.9 bytes. It would restore old-package download, not 0.2.10 update selection; no such change was made.",
+    "launcherReleasePolicy": "A real resolver code correction can justify a Launcher release; game/catalog-only freshness does not."
+  },
+  "mutations": {
+    "location": "owned output directory only",
+    "github": false,
+    "render": false,
+    "sharedRepository": false,
+    "userSavedData": false,
+    "sharedSourceHashUnchanged": true
+  },
+  "openVerification": [
+    "Actual screenshot client version and request trace were not directly captured; the exact source path is reproduced locally.",
+    "No packaged executable was built or installed. Final release version, installer/portable/update metadata and packaged smoke test are pending.",
+    "Real Uslu Yaratik launch, wait/start/finish/clean round and live TikTok gift test were not run.",
+    "One existing gate test for an extracted Carrot mod package was skipped because TIKMNG_CARROT_TEST_PACKAGE was not configured; owned by the main Carrot task."
+  ]
+}

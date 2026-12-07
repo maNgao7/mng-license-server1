@@ -1,0 +1,99 @@
+{
+  "at": "2026-12-07T21:04:24.147Z",
+  "steamBuild": "27208859",
+  "steamBuildId": "27208859",
+  "gameAssemblySha256": "af2e69b606b010724106c1b19f5b53c2f3e195ef781b1821bfab61a3a0c35050",
+  "metadataSha256": "a0ce0fdbba3bbcf7b9cacafc02142f7f3f915a8fb2f9d06dc008f37cdf6ce7a4",
+  "scope": "real new Steam native game, isolated 0.1.5 QA-save clone; controlled local events, not TikTok LIVE",
+  "steps": [
+    {
+      "name": "new-build-opening-title-and-wait",
+      "passed": true
+    },
+    {
+      "name": "previous-0.1.5-save-pending-tier-and-bindings-preserved",
+      "passed": true,
+      "grown": 1000000,
+      "pending": 100000,
+      "tier": 5,
+      "wins": 1
+    },
+    {
+      "name": "pending-plant-and-collect-drain",
+      "passed": true,
+      "elapsedMs": 6486,
+      "grown": 1000000
+    },
+    {
+      "name": "same-gift-replay-produces-no-second-action",
+      "passed": true,
+      "bank": 1493221
+    },
+    {
+      "name": "global-replant-native-counter",
+      "passed": true,
+      "added": 500
+    },
+    {
+      "name": "all-twelve-tool-tiers",
+      "passed": true
+    },
+    {
+      "name": "real-native-tool-harvest-5",
+      "passed": true,
+      "harvested": 256,
+      "radius": 10.4
+    },
+    {
+      "name": "real-native-tool-harvest-8",
+      "passed": true,
+      "harvested": 1298,
+      "radius": 15.599999
+    },
+    {
+      "name": "real-native-tool-harvest-11",
+      "passed": true,
+      "harvested": 1582,
+      "radius": 20.279999
+    },
+    {
+      "name": "native-helper-start-and-expiry",
+      "passed": true
+    },
+    {
+      "name": "cage-and-release",
+      "passed": true
+    },
+    {
+      "name": "fart_small",
+      "passed": true,
+      "height": 25.000046
+    },
+    {
+      "name": "fart_big",
+      "passed": true,
+      "height": 100.000015
+    },
+    {
+      "name": "complete-million-countdown-win-clean-round",
+      "passed": true,
+      "elapsedMs": 51190,
+      "wins": 2
+    },
+    {
+      "name": "normal-native-save-close",
+      "passed": true
+    },
+    {
+      "name": "native-reopen-exact-work-settings-and-tier",
+      "passed": true,
+      "pending": 1000,
+      "tier": 5,
+      "wins": 2
+    }
+  ],
+  "realTikTokLive": false,
+  "status": "passed",
+  "settingsUnchanged": true,
+  "originalSteamReadOnly": true
+}
