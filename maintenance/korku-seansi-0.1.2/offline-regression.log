@@ -1,0 +1,14 @@
+✔ saved 12-action account opens offline without LIVE; launch selection="@saved.owner" (151.5815ms)
+✔ saved 12-action account opens offline without LIVE; launch selection="" (140.0485ms)
+✔ explicit B connect offline stays game-ready; explicit retry connects once and replays zero requests (670.1302ms)
+✔ explicit B connect network stays game-ready; explicit retry connects once and replays zero requests (667.8837ms)
+✔ corrupt user settings still fail visibly and remain untouched; no native spawn or LIVE (48.4398ms)
+✔ durable bridge faults still reach the owner heartbeat and reject launch readiness (595.989ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2334.5869

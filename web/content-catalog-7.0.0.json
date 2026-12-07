@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120703,
-  "publishedAt": "2026-12-07T15:14:47.049Z",
+  "revision": 2026120704,
+  "publishedAt": "2026-12-07T15:55:15.947Z",
   "games": [
     {
       "id": "korku-seansi",
       "title": "Korku Seansı",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "resources": [
         {
@@ -19,9 +19,9 @@
         }
       ],
       "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.1/TikMnG-Korku-Seansi-Mod-0.1.1.zip",
-      "sha256": "18f8be4a9de665019e031a8161380c99be2b7c9cd1f924b399b3493d167cface",
-      "bytes": 58875104
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.2/TikMnG-Korku-Seansi-Mod-0.1.2.zip",
+      "sha256": "713cfcc1a962ccb37cdfa19af958e2979d0adcf92ce26b46479cb1fe2c99b79b",
+      "bytes": 58522801
     },
     {
       "id": "carrot-planet",
@@ -2713,10 +2713,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.9",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.9/TikMnG-Setup-8.0.9.exe",
+    "version": "8.0.10",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.10/TikMnG-Setup-8.0.10.exe",
     "changelog": "Korku Seansı güncel Steam demosuyla açılır. Profil seçme ekranlarında yeni fotoğraflar yenilenir. Teke Tek gerçekçi aslanlar ve TikTok VS Profil arka plan/boş profil seçimi düzeltmeleri.",
-    "bytes": 312194406,
-    "sha256": "dd0a8f830cbc4a168bac14914a60f0ec9d09aeb10af388d7cfe64a5f9f6e1db8"
+    "bytes": 312194505,
+    "sha256": "a6f6814f420e6187d3501787ed22be02c91c7821bcf2fb66772ebcc84fd382ee"
   }
 }

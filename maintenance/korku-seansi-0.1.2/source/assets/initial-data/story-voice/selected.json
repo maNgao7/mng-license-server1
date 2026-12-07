@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "voiceId": "01-genc-nefesli-korkmus",
+  "volumePercent": 100,
+  "clips": {
+    "monster": "monster.wav",
+    "discovery": "discovery.wav",
+    "five_minutes": "five_minutes.wav",
+    "gift_stop": "gift_stop.wav",
+    "gift_why": "gift_why.wav",
+    "idle": "idle.wav",
+    "death": "death.wav",
+    "entry": "entry.wav",
+    "close_call": "close_call.wav",
+    "quiet": "quiet.wav",
+    "gift_leave": "gift_leave.wav",
+    "thirty_seconds": "thirty_seconds.wav",
+    "gift_help": "gift_help.wav",
+    "first_catch": "first_catch.wav"
+  }
+}

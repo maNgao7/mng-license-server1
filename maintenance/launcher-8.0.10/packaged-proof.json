@@ -1,0 +1,43 @@
+{
+  "sourceBytesMatch": true,
+  "files": {
+    "main.js": {
+      "sha256": "c123b8448dc722e15f4fb1f681aeb7cda22cf32e9ef194af7e79d472427ead0e",
+      "sourceBytesMatch": true
+    },
+    "lib/platform.cjs": {
+      "sha256": "50cbae3399d8bf86b0a810d6829a9c9fb80b6e68b3b0a7a0e72f2e9f1b7c8b57",
+      "sourceBytesMatch": true
+    },
+    "lib/market-package.cjs": {
+      "sha256": "762e8768668ea9caf16bfe2a00f56d5a12c0465901400f41dafbe142a5a26455",
+      "sourceBytesMatch": true
+    },
+    "lib/market-policy.json": {
+      "sha256": "666da0c3277bfb6ba8d76344f7efd02ea46e4319d78ecab85626a443e0167ba9",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-portraits.cjs": {
+      "sha256": "cc82908d1267db26989395adc371507cb773f7de61a1bd4133e5028b74454395",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-engine.cjs": {
+      "sha256": "2483b275f9bc568599e850b505d587dd60c69bac13c441c0fc436a78f2b0170f",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-identity.cjs": {
+      "sha256": "ef6033de7655bc0813f0cc0456262c45f64d0f6641a2ef259f23c6bfd4bd741e",
+      "sourceBytesMatch": true
+    },
+    "lib/published-games.json": {
+      "sha256": "80a348c2d2dc33d658a139f1658ae1a2e24b0e5159f5524f4e2154adea110824",
+      "sourceBytesMatch": true
+    },
+    "lib/catalog-defaults.json": {
+      "sha256": "ccc061a0a9f0adce8ad41c248304e5b60cb45313d61d96f6721c2faa2480b895",
+      "sourceBytesMatch": true
+    }
+  },
+  "giftGuideSha256": "fe83bed155c1e38167c80771c75f08ffa3a39268fb15601b4143c62407f1e550",
+  "electronVersion": "31.7.7"
+}
