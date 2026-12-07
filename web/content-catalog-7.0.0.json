@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120704,
-  "publishedAt": "2026-12-07T15:55:15.947Z",
+  "revision": 2026120705,
+  "publishedAt": "2026-12-07T16:18:16.650Z",
   "games": [
     {
       "id": "korku-seansi",
@@ -2713,10 +2713,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.10",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.10/TikMnG-Setup-8.0.10.exe",
-    "changelog": "Korku Seansı güncel Steam demosuyla açılır. Profil seçme ekranlarında yeni fotoğraflar yenilenir. Teke Tek gerçekçi aslanlar ve TikTok VS Profil arka plan/boş profil seçimi düzeltmeleri.",
-    "bytes": 312194505,
-    "sha256": "a6f6814f420e6187d3501787ed22be02c91c7821bcf2fb66772ebcc84fd382ee"
+    "version": "8.0.11",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.11/TikMnG-Setup-8.0.11.exe",
+    "changelog": "Korku Seansı açılışında önceki oturumdan kalan hata kaydı artık dikkate alınmaz. Yayın bağlantısı olmadan oyun açılır; kayıtlı eylemler, sesler ve oyun ayarları korunur.",
+    "bytes": 312194819,
+    "sha256": "9e9c672dd27c41121bfa753d4c06bc78d5f607f644597a3282d5c60c6b57ba98"
   }
 }

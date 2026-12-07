@@ -1,0 +1,13 @@
+✔ readiness ignores old failed launch and accepts the current owner (120.1811ms)
+✔ readiness ignores different owner and accepts the current owner (107.4177ms)
+✔ readiness ignores future timestamp and accepts the current owner (109.9369ms)
+✔ a fresh durable error from the current owner still fails visibly (2.705ms)
+✔ a stale successful heartbeat cannot adopt the current game (118.2957ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 522.122

@@ -5,12 +5,12 @@ import os from 'node:os';
 import path from 'node:path';
 import {registerContentRoutes} from '../content-management.js';
 const root=new URL('../',import.meta.url),read=p=>JSON.parse(fs.readFileSync(new URL(p,root),'utf8'));
-const previous=read('content-bootstrap-pre-launcher-8.0.10.json'),current=read('content-defaults.json');
+const previous=read('content-bootstrap-pre-launcher-8.0.10.json'),current=read('content-bootstrap-pre-launcher-8.0.11.json'),latest=read('content-defaults.json');
 test('offline delivery hotfix retains every profile package, media and twelve action defaults',()=>{
  assert.equal(current.revision,2026120704);assert.equal(current.launcher.version,'8.0.10');
  assert.deepEqual(current.media,previous.media);
  for(const game of previous.games)if(game.id!=='korku-seansi')assert.deepEqual(current.games.find(g=>g.id===game.id),game);
- assert.deepEqual(current,read('web/content-catalog-7.0.0.json'));
+ assert.deepEqual(latest,read('web/content-catalog-7.0.0.json'));
  const proof=read('maintenance/korku-seansi-0.1.2/archive-proof.json'),game=current.games.find(g=>g.id==='korku-seansi');
  assert.equal(game.version,'0.1.2');assert.equal(game.sha256,proof.sha256);assert.equal(game.bytes,proof.bytes);assert.equal(proof.steamBinariesShipped,false);
  const old=read('maintenance/korku-seansi-0.1.1/package-manifest.json'),next=read('maintenance/korku-seansi-0.1.2/package-manifest.json');
@@ -25,6 +25,6 @@ test('previous deployed catalog upgrades once while administrator changes remain
  t.after(()=>{assert.equal(path.dirname(dir),path.resolve(os.tmpdir()));assert.ok(path.basename(dir).startsWith('tikmng-offline-delivery-'));fs.rmSync(dir,{recursive:true,force:true});});
  const start=async()=>{const routes=new Map();registerContentRoutes({get:(p,...h)=>routes.set(p,h.at(-1)),post(){},put(){},use(){}},{dataDir:dir,adminKontrol(){}});let value;const res={set(){return this},type(){return this},send(v){value=JSON.parse(v);return this},json(v){value=v;return this}};await routes.get('/api/content/catalog')({get:()=>undefined},res);return value;};
  const state={draft:structuredClone(previous),published:structuredClone(previous)};fs.writeFileSync(file,JSON.stringify(state));
- assert.deepEqual(await start(),current);const saved=fs.readFileSync(file);assert.deepEqual(await start(),current);assert.deepEqual(fs.readFileSync(file),saved);
+ assert.deepEqual(await start(),latest);const saved=fs.readFileSync(file);assert.deepEqual(await start(),latest);assert.deepEqual(fs.readFileSync(file),saved);
  state.draft.games[0].description='Yönetici tercihi';fs.writeFileSync(file,JSON.stringify(state));await start();assert.deepEqual(JSON.parse(fs.readFileSync(file)),state);
 });

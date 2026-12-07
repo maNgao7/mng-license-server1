@@ -1,0 +1,56 @@
+✖ readiness ignores old failed launch and accepts the current owner (5.9687ms)
+✖ readiness ignores different owner and accepts the current owner (4.5148ms)
+✖ readiness ignores future timestamp and accepts the current owner (2.9813ms)
+✔ a fresh durable error from the current owner still fails visibly (2.7004ms)
+✖ a stale successful heartbeat cannot adopt the current game (5.6745ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 1
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 81.1003
+
+✖ failing tests:
+
+test at tests\market-readiness.test.cjs:13:82
+✖ readiness ignores old failed launch and accepts the current owner (5.9687ms)
+  Error: Market bridge: TikTok yayınına bağlanılamadı. 2 saniye sonra yeniden denenecek.
+      at waitForReady (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\lib\market-package.cjs:443:40)
+      at async TestContext.<anonymous> (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\tests\market-readiness.test.cjs:20:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
+
+test at tests\market-readiness.test.cjs:13:82
+✖ readiness ignores different owner and accepts the current owner (4.5148ms)
+  Error: Market bridge: TikTok yayınına bağlanılamadı. 2 saniye sonra yeniden denenecek.
+      at waitForReady (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\lib\market-package.cjs:443:40)
+      at async TestContext.<anonymous> (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\tests\market-readiness.test.cjs:20:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+
+test at tests\market-readiness.test.cjs:13:82
+✖ readiness ignores future timestamp and accepts the current owner (2.9813ms)
+  Error: Market bridge: TikTok yayınına bağlanılamadı. 2 saniye sonra yeniden denenecek.
+      at waitForReady (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\lib\market-package.cjs:443:40)
+      at async TestContext.<anonymous> (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\tests\market-readiness.test.cjs:20:15)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7)
+
+test at tests\market-readiness.test.cjs:26:1
+✖ a stale successful heartbeat cannot adopt the current game (5.6745ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(Date.now()-started>=25)
+  
+      at TestContext.<anonymous> (D:\TikMnG-Offline-Hotfix-20261207\launcher\source\tests\market-readiness.test.cjs:29:65)
+      at async Test.run (node:internal/test_runner/test:1404:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
