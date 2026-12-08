@@ -1,0 +1,21 @@
+{
+  "tests": [
+    {
+      "game": "carrot-planet",
+      "steamSource": "unavailable-to-launcher",
+      "preservedBase": true,
+      "copiedBytes": 0,
+      "ready": true,
+      "ms": 8767
+    },
+    {
+      "game": "korku-seansi",
+      "steamSource": "unavailable-to-launcher",
+      "preservedBase": true,
+      "copiedBytes": 0,
+      "ready": true,
+      "ms": 11351
+    }
+  ],
+  "scope": "Real game startup from verified private copies while the launcher was given no Steam demo source."
+}

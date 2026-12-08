@@ -1,0 +1,11 @@
+{
+  "launcher": {
+    "passed": 684,
+    "failed": 0
+  },
+  "desktopPostVS": {
+    "passed": 77,
+    "failed": 0
+  },
+  "realLiveConnectionVerified": false
+}
