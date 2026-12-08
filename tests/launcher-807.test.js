@@ -16,7 +16,7 @@ test('8.0.7 updates only launcher delivery, preserving all games and media',()=>
  for(const file of ['main.js','preload.js','lib/platform.cjs','lib/published-games.json','lib/catalog-defaults.json','lib/carrot-native-compatibility.json','lib/shared-live-connection.cjs','renderer/workspace.js'])assert.equal(sha(next+file),sha(old+file),file);
  assert.notEqual(sha(next+'lib/game-announcements.cjs'),sha(old+'lib/game-announcements.cjs'));
  const evidence=read('maintenance/launcher-8.0.7/release-verification.json');assert.equal(evidence.asar.sourceBytesMatch,true);assert.equal(evidence.packageVerificationExitCode,0);assert.equal(evidence.asar.bundledBehavior,'one latest game; dismissed backlog cannot replay');
- assert.match(fs.readFileSync(new URL('../server.js',import.meta.url),'utf8'),/EN_GUNCEL_SURUM = "8\.0\.16"/);
+ assert.match(fs.readFileSync(new URL('../server.js',import.meta.url),'utf8'),/EN_GUNCEL_SURUM = "8\.0\.17"/);
 });
 test('8.0.6 released state migrates once, retaining administrator edits',()=>{
  const state={draft:structuredClone(before),published:structuredClone(before)};

@@ -1,0 +1,26 @@
+{
+  "launcher": {
+    "passed": 690,
+    "failed": 0
+  },
+  "desktopPostVS": {
+    "passed": 77,
+    "failed": 0,
+    "localPreviewOnly": true
+  },
+  "serverReleaseGatePassed": true,
+  "realLiveConnectionVerified": true,
+  "realEventDeliveryVerified": false,
+  "provider": {
+    "anonymous": true,
+    "dailyLimit": 100,
+    "remainingBeforeLiveTest": 100
+  },
+  "initialIncident": {
+    "providerHttpStatus": 429,
+    "stage": "signing",
+    "dailyRemaining": 0,
+    "providerResetAt": "2026-12-08T19:07:04.949Z",
+    "symptom": "A temporary HTTP room check failure could retire an otherwise healthy WebSocket."
+  }
+}

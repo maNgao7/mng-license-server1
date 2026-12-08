@@ -202,8 +202,8 @@ test('server advertises the current launcher release and the stable website down
     const f = await fixture(t);
     const response = await f.request('/api/version', 'GET', undefined, false);
     assert.equal(response.status, 200);
-    assert.equal(response.data.latestVersion, '8.0.16');
-    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.16/TikMnG-Setup-8.0.16.exe');
+    assert.equal(response.data.latestVersion, '8.0.17');
+    assert.equal(response.data.downloadUrl, 'https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.17/TikMnG-Setup-8.0.17.exe');
     assert.equal(response.data.webUrl, 'https://tikmng.com/download/setup');
 });
 
