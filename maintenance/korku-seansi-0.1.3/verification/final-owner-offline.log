@@ -1,0 +1,28 @@
+✔ saved 12-action account opens offline without LIVE; launch selection="@saved.owner" (178.8486ms)
+✔ saved 12-action account opens offline without LIVE; launch selection="" (171.131ms)
+✔ explicit B connect offline stays game-ready; explicit retry connects once and replays zero requests (706.9584ms)
+✔ explicit B connect network stays game-ready; explicit retry connects once and replays zero requests (700.8086ms)
+✔ corrupt user settings still fail visibly and remain untouched; no native spawn or LIVE (57.595ms)
+✔ durable bridge faults still reach the owner heartbeat and reject launch readiness (592.903ms)
+✔ original shared adapter reproduces a gift before the connect response (172.3033ms)
+✔ owner adapter preserves a gift before the connect response (140.5609ms)
+✔ a fresh early gift waits for this Unity launch epoch instead of becoming unknown stale backlog (562.204ms)
+✔ actual owner loopback: duplicate once, distinct second once, growing combo only new units, bindings intact (254.1048ms)
+✔ pending commands and normalization survive owner restart/reconnect with original enqueue epoch (273.9056ms)
+✔ automatic transport reconnect keeps queued work and replays cannot earn twice (1842.5579ms)
+✔ pending journal write failure is visible, kept in memory, committed before reconnect and never duplicated (203.0246ms)
+✔ inbox failure after dispatch intent stays an explicit ambiguity, never silent success or unsafe replay (100.6414ms)
+✔ continuity-off cancellation is terminal; a genuinely new gift uses the new epoch (172.4225ms)
+Market owner heartbeat: heartbeat disk full
+✔ transient LIVE failure remains retryable and is not a fatal owner startup error (545.7286ms)
+✔ heartbeat disk errors retry without crashing the owner or discarding its bridge (548.6506ms)
+Market owner bridge: status disk locked
+✔ a status write failure while reporting a tick error cannot escape the owner timer (640.9832ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5518.1099

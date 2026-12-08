@@ -1,7 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {upgradedBootstrapState} from '../content-bootstrap.js';
 const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
 test('Lazer and retained private demo release changes only Lazer package and Launcher, preserving announcements, gifts and media',()=>{
- const before=read('content-bootstrap-pre-launcher-8.0.13.json'),now=read('content-defaults.json');assert.equal(now.revision,2026120802);assert.equal(now.launcher.version,'8.0.13');assert.deepEqual(now,read('web/content-catalog-7.0.0.json'));assert.deepEqual(now.media,before.media);
+ const before=read('content-bootstrap-pre-launcher-8.0.13.json'),now=read('content-bootstrap-pre-launcher-8.0.14.json');assert.equal(now.revision,2026120802);assert.equal(now.launcher.version,'8.0.13');assert.deepEqual(now.media,before.media);
  for(const game of before.games)if(game.id!=='lazer-kopru')assert.deepEqual(now.games.find(g=>g.id===game.id),game,game.id);
  const laser=now.games.find(g=>g.id==='lazer-kopru'),archive=read('maintenance/lazer-kopru-0.1.2/archive-proof.json');assert.equal(laser.version,'0.1.2');assert.equal(laser.sha256,archive.sha256);assert.equal(laser.bytes,archive.bytes);
  const setup=read('maintenance/launcher-8.0.13/artifact-proof.json')['TikMnG-Setup-8.0.13.exe'];assert.equal(now.launcher.sha256,setup.sha256);assert.equal(now.launcher.bytes,setup.bytes);

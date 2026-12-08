@@ -1,0 +1,153 @@
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\outputs\last-call-market-preview-0.1.0\game\LastCallMarket_Data\Managed\Newtonsoft.Json.dll: warning CS1701: 'netstandard, Version=2.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' derleme ba�vurusunun 'netstandard, Version=2.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' ile e�le�ti�i varsay�l�yor, �al��ma zaman� ilkesi sa�laman�z gerekebilir
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\outputs\last-call-market-preview-0.1.0\game\LastCallMarket_Data\Managed\netstandard.dll: (�nceki uyar�yla ilgili simgenin konumu)
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketCameraPresentation.cs(171,94): warning CS0618: 'UnityEngine.FindObjectsSortMode' art�k kullan�lm�yor: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketCameraPresentation.cs(171,14): warning CS0618: 'UnityEngine.Object.FindObjectsByType<T>(UnityEngine.FindObjectsInactive, UnityEngine.FindObjectsSortMode)' art�k kullan�lm�yor: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketMonsterDirector.cs(313,71): warning CS0618: 'UnityEngine.FindObjectsSortMode' art�k kullan�lm�yor: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketMonsterDirector.cs(313,23): warning CS0618: 'UnityEngine.Object.FindObjectsByType<T>(UnityEngine.FindObjectsSortMode)' art�k kullan�lm�yor: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(585,92): warning CS0649: 'TikMnG.Market.MarketCommand.giftName' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(585,101): warning CS0649: 'TikMnG.Market.MarketCommand.giftId' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(586,56): warning CS0649: 'TikMnG.Market.MarketLiveStatus.status' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(586,63): warning CS0649: 'TikMnG.Market.MarketLiveStatus.username' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(586,72): warning CS0649: 'TikMnG.Market.MarketLiveStatus.message' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(586,80): warning CS0649: 'TikMnG.Market.MarketLiveStatus.roomId' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(586,87): warning CS0649: 'TikMnG.Market.MarketLiveStatus.at' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(587,53): warning CS0649: 'TikMnG.Market.MarketReceipt.id' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(587,56): warning CS0649: 'TikMnG.Market.MarketReceipt.status' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+d:\TikMnG-Startup-Hotfix-20261208\market-final-release\workspace\apps\last-call-market\MarketPlugin.cs(587,84): warning CS0649: 'TikMnG.Market.MarketReceipt.command' alan�na atama yap�lmam�� ve hep null varsay�lan de�erine sahip olacak
+Market mod assembly compiled.
+Default settings: 10 atomic seeding/preservation checks passed.
+Survival round checks passed: 30054
+Atomic receipt/WIN persistence checks passed: 4
+Signed WIN, migration, replay, mixed outcomes and atomic failure: 421 checks passed.
+Campaign progression, rollback, replay, persistence, migration and atomic faults: 1451 checks passed.
+Action continuity default-off, enabled carry, repeated death and new events: 8003 checks passed.
+Stage transition timing, collision, +/- delta, latest-wins, clear and resize: 3904 checks passed (pure model; not native rendering).
+Rear view: 26074 pure policy checks passed. Native rendering, keyboard, whistle suppression and movement need integrated game QA.
+Reverse mouse monotonic/dedupe/reset checks passed: 10610
+Sound trim range, duration, gain, mute and peak checks passed: 150
+User sound library pure checks passed: 55
+Camera vision: 14 pure checks passed; native rendering requires integrated QA.
+Entrance waits for Start; one admitted start and immediate countdown checks passed.
+Timer P latch: neighboring sources, hold, refractory, genuine presses and gated frames passed.
+Creature compiled contract: cap 12, dynamic patrol grid/configuration, speed 2.07. Real stage population/nav checks remain separate.
+Action hearing managed-native checks passed: 67. Native scene/agent/catch/audio integration is separate.
+Microphone/native brain checks passed: 72. No real microphone, Unity scene or LIVE audio was exercised.
+Window model/storage/frame ring: 40 checks passed.
+Round gift participants, source filtering, replay, portrait preservation and snapshot checks passed.
+Presentation audio leases and echo guard passed: 8
+Microphone toggle/storage/presentation policy: 75 checks passed. No native capture or game session.
+Native cue gain policy: 280 checks passed; sprint is 20% of prior audio, other cues unchanged. No actual audio/game session.
+Story and announcer policy/local PCM/manifest/presentation isolation: 232 checks passed. No real audio, game or network.
+Fourteen Turkish transcripts and the user-selected synthetic character voice retained; fixture tests never change the actual selection.
+Notification lifetimes, newest cards, reverse countdown and text checks passed: 14
+Blood/healing timing, round, menu, gift floor and native-hit isolation: 16 checks passed.
+Market motion/zoom: 4270 checks passed. Pure model only; native collisions, physical inputs and rendering require parent verification.
+✔ jumpscare keeps the actual gift sender portrait on its durable command and does not replay it (64.66ms)
+✔ no startup LIVE connection, explicit connection only and one owner (76.4034ms)
+✔ duplicate gift delivers once, genuinely new gift delivers again, receipt survives restart (115.2447ms)
+✔ five cumulative gifts total five units, final and stale combo packets do not repeat (122.7842ms)
+✔ like thresholds earn again, duplicated like/follow packets do not (160.1236ms)
+✔ queued native ownership permits a later effect immediately without repeating the first (88.9062ms)
+✔ corrupt settings are preserved and reported, no reset or connection (29.5801ms)
+✔ saved settings persist, local noise is valid and unsafe sound paths are rejected (45.0743ms)
+✔ enabled native local-noise gift, like and follow save and dispatch without requiring a sound file (145.6056ms)
+✔ bridge stops with its game process and releases both ownership locks (580.554ms)
+✔ reverse mouse seconds persist; new units extend, duplicate/combo-close/restart do not replay (209.47ms)
+✔ reverse seconds bind to each new like threshold and one follow per room (163.6133ms)
+✔ reverse validation uses explicit seconds limits and preserves unrelated settings (0.4368ms)
+✔ sound controls default to 180 percent and persist each binding without modifying trigger counts (142.5246ms)
+✔ health_add gift combo delivers one then two new health units, never duplicate or closing packets (156.7277ms)
+✔ health_add rewards each new like threshold and only one follow per sender in the same room (327.9877ms)
+✔ health_add pending commands retain native action and sound fields through restart without redelivery (122.6526ms)
+✔ health_add aggregates up to one million exactly and rejects excess without consuming a new receipt (110.2435ms)
+✔ health_remove gift combo delivers one then two new health units, never duplicate or closing packets (140.1777ms)
+✔ health_remove rewards each new like threshold and only one follow per sender in the same room (340.241ms)
+✔ health_remove pending commands retain native action and sound fields through restart without redelivery (121.9224ms)
+✔ health_remove aggregates up to one million exactly and rejects excess without consuming a new receipt (124.6018ms)
+✔ health binding limits are counts for gifts, likes and follows; duration and volume survive validation (0.9432ms)
+✔ stage bindings accept explicit counts without sound or changes to existing settings (1.5481ms)
+✔ stage_up gifts dispatch once per genuine unit and combo delta, preserving epochs, digests and terminal cancellation (279.0202ms)
+✔ stage_up rewards every new like threshold and one follow per sender without requiring sound (282.443ms)
+✔ stage_down gifts dispatch once per genuine unit and combo delta, preserving epochs, digests and terminal cancellation (281.0929ms)
+✔ stage_down rewards every new like threshold and one follow per sender without requiring sound (290.8784ms)
+✔ legacy schema-1 settings gain round defaults without changing saved action bindings (0.4565ms)
+✔ round settings validate integer ranges without coercion or input mutation (0.6527ms)
+✔ custom duration and WIN goal persist while pending commands, counts and replay protection stay unchanged (196.1389ms)
+✔ trim ranges validate and normalize independently on gift, like and follow bindings (1.3751ms)
+✔ trim command snapshots survive settings edits and restart; combos, likes and follows keep exact counts (265.726ms)
+✔ legacy pending commands stay byte-identical while new commands explicitly default trim to zero (140.2475ms)
+✔ invalid durable trim range is reported before dispatch and its pending journal is preserved (56.911ms)
+✔ gift continuity defaults OFF, validates only booleans and preserves all saved bindings (166.759ms)
+✔ cancelled native receipts are terminal across restart and release the next command without replay (169.4135ms)
+✔ epoch and blocked metadata capture fresh ingest state for every source and retain pending and dispatch digests (195.438ms)
+✔ undispatched epochless backlog gets a stale native snapshot while its durable pending bytes stay unchanged (134.4814ms)
+✔ already dispatched epochless commands keep their original native inbox and journal digests (120.354ms)
+✔ missing epoch is conservatively blocked; malformed fresh metadata never consumes the event receipt (508.1335ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6543.4202
+✔ EPERM reader contention retries the same complete flushed file, replacing once (16.9019ms)
+✔ EPERM persistent contention stops after eight attempts and preserves the original journal (9.8442ms)
+✔ EACCES reader contention retries the same complete flushed file, replacing once (14.1109ms)
+✔ EACCES persistent contention stops after eight attempts and preserves the original journal (10.2967ms)
+✔ EBUSY reader contention retries the same complete flushed file, replacing once (13.3267ms)
+✔ EBUSY persistent contention stops after eight attempts and preserves the original journal (10.5617ms)
+✔ the last permitted retry can succeed without rewriting the journal (10.9849ms)
+✔ EIO is not retried or hidden (10.2191ms)
+✔ ENOENT is not retried or hidden (9.5833ms)
+✔ EXDEV is not retried or hidden (11.3005ms)
+✔ ENOSPC is not retried or hidden (10.4917ms)
+✔ flush failure never publishes partial data or starts rename retries (6.8436ms)
+✔ temporary cleanup failure does not mask the original rename error or delete the valid journal (10.6766ms)
+✔ normal atomically created and replaced files retain valid JSON and leave no staging files (11.9705ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 205.9512
+✔ all selected sounds have verified playable PCM assets and unchanged natural durations (15.3821ms)
+✔ private preview contains the exact verified selected sound package (14.1654ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 76.1008
+✔ release defaults retain all twelve chosen gift/action/sound/trim settings (11.2746ms)
+✔ gift poster is a full-size PNG and the B menu exposes saving it (3.3148ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 57.958
+✔ only approved HTTPS CDN sources produce URL SHA256 keys, without rewriting signed query data (0.8249ms)
+✔ prefetch is asynchronous and deduplicated; the PNG appears at the unchanged native URL hash (11.1619ms)
+✔ two active conversions and sixteen queued entries bound a burst without dropping already accepted work (120.1971ms)
+✔ failure retries are deduplicated and bounded in time; exception text never becomes diagnostics (6.9946ms)
+✔ oversize input and malformed, oversize or wider-than-512 PNG output never enter the native cache (1.6701ms)
+✔ timeout and close abort pending input without publishing late images (25.0055ms)
+✔ cache restarts reuse PNGs and LRU pruning touches only bounded hash-named image files (574.094ms)
+✔ native command dispatch and receipt ownership never wait for conversion or change their digest (77.2225ms)
+✔ installed Sharp converts an actual WebP fixture to a native-compatible PNG at most 512 pixels (109.8359ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 986.529
+Yerel temel kontrolü geçti. Gerçek oyun ve gerçek LIVE kontrolleri ayrı raporlanmalıdır.

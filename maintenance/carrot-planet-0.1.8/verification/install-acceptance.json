@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-08T09:14:38.715Z",
+  "passed": true,
+  "freshInstall": true,
+  "upgradeFrom": "0.1.7",
+  "version": "0.1.8",
+  "steamBuild": "27215856",
+  "bindingsPreserved": true,
+  "savesPreserved": true,
+  "cachedCopyReused": true,
+  "freshPackage": "D:\\TikMnG-Startup-Hotfix-20261208\\carrot\\fresh-library\\.game-library\\carrot-planet\\versions\\058e2cd2-34a4-4eac-a638-5ee6334e2be4",
+  "freshGame": "D:\\TikMnG-Startup-Hotfix-20261208\\carrot\\fresh-library\\.game-library\\carrot-planet\\versions\\058e2cd2-34a4-4eac-a638-5ee6334e2be4\\game",
+  "upgradedPackage": "D:\\TikMnG-Startup-Hotfix-20261208\\carrot\\upgrade-library\\.game-library\\carrot-planet\\versions\\1605c923-a6e8-48ed-ac61-e7bba787fdab"
+}

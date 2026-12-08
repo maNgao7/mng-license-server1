@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-08T09:08:54.939Z",
+  "steamBuildId": "27215856",
+  "gameAssemblySha256": "20b7008163d4d067c9872ea07461081438ba9c3deaa97ce56076574cc3e32921",
+  "metadataSha256": "73829bc04401d5fbc69d402f939d53c359d630b0f4a30f8a743bbe43dd0fbdc9",
+  "steps": [
+    {
+      "name": "new-build-opening-title-and-wait",
+      "passed": true,
+      "elapsedMs": 3143
+    },
+    {
+      "name": "fresh-install-new-world-million-carrots",
+      "passed": true
+    },
+    {
+      "name": "all-twelve-tool-tiers",
+      "passed": true
+    },
+    {
+      "name": "native-tool-harvest-5",
+      "passed": true,
+      "harvested": 8
+    },
+    {
+      "name": "native-tool-harvest-8",
+      "passed": true,
+      "harvested": 1546
+    },
+    {
+      "name": "native-tool-harvest-11",
+      "passed": true,
+      "harvested": 1580
+    },
+    {
+      "name": "complete-million-countdown-win-clean-round",
+      "passed": true,
+      "elapsedMs": 52210
+    },
+    {
+      "name": "duplicate-gift-does-not-repeat",
+      "passed": true
+    },
+    {
+      "name": "native-normal-save-close",
+      "passed": true
+    },
+    {
+      "name": "native-reopen-exact-work-settings-and-tier",
+      "passed": true
+    }
+  ],
+  "realTikTokLive": false,
+  "status": "passed",
+  "settingsUnchanged": true,
+  "originalSteamReadOnly": true
+}

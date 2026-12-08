@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "language": "tr-TR",
+  "voiceStatus": "ready-selected",
+  "requestedVoice": "Kullanıcı 1 — Genç, nefesli ve korkmuş erkek sesini seçti. Her replik sahneye özel farklı duyguyla, aynı karakter tınısıyla söylenecek.",
+  "audioGenerated": true,
+  "lines": [
+    {
+      "id": "entry",
+      "cue": "Turun ilk girişi",
+      "text": "Burası neresi? Benim burada ne işim var? Bu sesler de ne?",
+      "acting": "Startled and disoriented, quiet breathy questions, searching the room, a clear breath between each question. Moderate unhurried diction. Speak in first person: the man asks himself why HE is here. Clearly articulate every complete word and first-person ending. Natural conversational pitch, not narration."
+    },
+    {
+      "id": "monster",
+      "cue": "Girişten en erken 13 saniye sonra",
+      "text": "İnanamıyorum, bu yaratıklar da ne böyle?",
+      "acting": "Sudden shock at seeing a monster; incredulous, voice catches briefly, frightened disbelief, clear words rather than a shout."
+    },
+    {
+      "id": "discovery",
+      "cue": "Girişten en erken 39 saniye sonra",
+      "text": "Sanırım beni görmüyorlar. Ama duyuyorlar. Sessiz olmam lazım.",
+      "acting": "Whispered realization to himself, very cautious and controlled, short pause after the first sentence, final warning hushed but intelligible."
+    },
+    {
+      "id": "five_minutes",
+      "cue": "300 saniye eşiği aşağı geçildiğinde; kısa turda söylenmez",
+      "text": "Beş dakika kaldı...",
+      "acting": "Worried and running out of breath, counting remaining time, anxious determination, not screaming."
+    },
+    {
+      "id": "thirty_seconds",
+      "cue": "30 saniye eşiği aşağı geçildiğinde",
+      "text": "Nerede lan bu çıkış?!",
+      "acting": "Loud, panicked frightened shout while frantically looking for an exit. Urgent raised voice, strained with fear, clear Turkish consonants and complete words. Natural young adult male acting, no robotic distortion."
+    },
+    {
+      "id": "gift_stop",
+      "cue": "Her üçüncü yeni hediye; tepkiler arasında en az 39 saniye",
+      "text": "Atmayın lan şu hediyeleri!",
+      "acting": "Startled, annoyed and pleading at the audience, a brief nervous outburst, naturally stressed Turkish words, not a theatrical scream."
+    },
+    {
+      "id": "gift_why",
+      "cue": "Sonraki uygun hediye tepkisi; dönüşümlü",
+      "text": "Yapmayın! Ne istiyorsunuz benden?",
+      "acting": "Scared pleading, frustrated and bewildered; first word a reflex protest, question softer and desperate."
+    },
+    {
+      "id": "idle",
+      "cue": "En az 104 saniyelik anlatım/hediye sessizliğinde",
+      "text": "Ben bittim... Buradan acilen çıkmam lazım.",
+      "acting": "Exhausted and shaken, voice low and almost giving up, breath catches, then urgent resolve to escape."
+    },
+    {
+      "id": "death",
+      "cue": "Ölümden en erken 5,5 saniye sonra; native yakalanma ve jumpscare bitince",
+      "text": "Sizin yüzünüzden öldüm... Acımasızlar.",
+      "acting": "Defeated and out of breath, hurt and reproachful toward the audience, tired bitter final word, no monster voice."
+    },
+    {
+      "cue": "Gerçek yakalanmadan kurtulduktan sonra; 39 saniye aralık",
+      "text": "Çok yakındı...",
+      "id": "close_call",
+      "acting": "A breath of shaky relief just after narrowly escaping a monster; quiet, trembling, still terrified, intimate natural delivery."
+    },
+    {
+      "cue": "Uzun sessizlikte seyrek ve dönüşümlü",
+      "text": "Sessiz ol... Ses çıkartma.",
+      "id": "quiet",
+      "acting": "A cautious frightened warning to himself, quiet voiced speech rather than a whisper, unmistakably Turkish, clear vowels and consonants, moderate pace with a brief nervous breath between the sentences."
+    },
+    {
+      "cue": "Seyrek hediye tepkilerinde dönüşümlü",
+      "text": "İzleyiciler, rahat bırakın beni! Yerinizde durun!",
+      "id": "gift_leave",
+      "acting": "Nervously protesting to the audience, annoyed and scared. Deliberate clear Istanbul Turkish articulation with every syllable complete. A tense plea, then softer and desperate, moderate pace."
+    },
+    {
+      "id": "first_catch",
+      "cue": "Her turun ilk gerçek yakalanmasında bir kez; native yakalanma animasyonu sırasında",
+      "text": "Ne oluyor lan burada!",
+      "acting": "A sudden loud frightened shout as a creature grabs him. Burst of genuine panicked shock, raised strong voice, breathless and strained, clear Istanbul Turkish words. Same selected young adult male timbre, not a monster or synthetic scream."
+    },
+    {
+      "id": "gift_help",
+      "cue": "Seyrek hediye tepkilerinde dönüşümlü; her üçüncü yeni hediye ve en az 39 saniye aralık",
+      "text": "İzleyenlere söyle, artık bir şey atmasınlar! Korkuyorum!",
+      "acting": "Loud frightened plea to a companion to tell the audience to stop. Raised panicky voice with human urgency, final Korkuyorum cried out in fear. Clear complete Turkish syllables, same young man, no theatrical monster sound."
+    }
+  ],
+  "selectionManifest": {
+    "path": "DataRoot/story-voice/selected.json",
+    "requiredKeys": [
+      "schemaVersion",
+      "voiceId",
+      "volumePercent",
+      "clips"
+    ],
+    "schemaVersion": 1,
+    "voiceId": "Kullanıcının seçtiği sesin kimliği; kendiliğinden seçilmez.",
+    "volumePercent": "0–100; yalnız bu anlatım AudioSource'u",
+    "clips": "Anahtarlar yalnız yukarıdaki replik kimlikleri; değerler aynı dizindeki basit yerel .wav dosya adları. Eksik replik sessizce atlanır.",
+    "wavFormat": "PCM signed 16-bit little-endian, mono/stereo, 8000–96000 Hz, en fazla 20 MiB / 120 saniye",
+    "absentBehavior": "Ses yok; hata yok; waiting-choice. Gerçek bir selected.json veya WAV bu katalogla oluşturulmaz."
+  },
+  "selectedVoiceId": "01-genc-nefesli-korkmus"
+}
