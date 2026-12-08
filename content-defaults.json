@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 2026120803,
-  "publishedAt": "2026-12-08T09:34:36.366Z",
+  "revision": 2026120804,
+  "publishedAt": "2026-12-08T14:34:57.996Z",
   "games": [
     {
       "id": "korku-seansi",
       "title": "Korku Seansı",
-      "version": "0.1.3",
-      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "version": "0.1.4",
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27230593 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "resources": [
         {
           "title": "Hazır hediye görselini indir (PNG)",
@@ -19,19 +19,19 @@
         }
       ],
       "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.3/TikMnG-Korku-Seansi-Mod-0.1.3.zip",
-      "sha256": "c988f4e544ce659059a2055ac66b282f37abe611ea9d60e3c04681ebf6846ec3",
-      "bytes": 58524292
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.4/TikMnG-Korku-Seansi-Mod-0.1.4.zip",
+      "sha256": "8b9c5338556c3f866aaff4578eec6f1275cec2fa07fb4d46ef93ae42ae9ac9e1",
+      "bytes": 58524278
     },
     {
       "id": "carrot-planet",
       "title": "Havuç Gezegeni",
       "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
-      "version": "0.1.8",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.8/TikMnG-Havuc-Gezegeni-Mod-0.1.8.zip",
-      "sha256": "698d1378eae0c478073687980ab528614d15752b7099e65115fd257d62203242",
-      "bytes": 52105624,
-      "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27215856 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
+      "version": "0.1.9",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.9/TikMnG-Havuc-Gezegeni-Mod-0.1.9.zip",
+      "sha256": "8703c02da2a978d78b44c5e1edaefdd48d41b940821937589a413cd128c9a721",
+      "bytes": 52106243,
+      "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27230861 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
       "resources": [
         {
           "title": "Steam · Ücretsiz Carrot Planet Demo indir",
@@ -2713,10 +2713,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.14",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.14/TikMnG-Setup-8.0.14.exe",
+    "version": "8.0.15",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.15/TikMnG-Setup-8.0.15.exe",
     "changelog": "Havuç Gezegeni yeni demo kurulumu; Korku Seansı açılış ve hediye teslimi düzeltmeleri.",
-    "bytes": 312204397,
-    "sha256": "ff1bb6e02f597582d7efa1bc1105b929ce598a49c8bdd293a5f252ebbb0d2541"
+    "bytes": 312207591,
+    "sha256": "02bdec35e87b7a1a2ce433a36d28ec22a14f9df2cf150afca36e55ebb69e6c51"
   }
 }

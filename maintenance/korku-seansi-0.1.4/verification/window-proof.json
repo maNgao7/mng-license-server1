@@ -1,0 +1,18 @@
+{
+  "windowPatch": {
+    "path": "LastCallMarket_Data/globalgamemanagers",
+    "offset": 1815,
+    "before": 0,
+    "after": 1,
+    "originalSha256": "b438fd896b4880d5478000de0dfa03515803bd514910ba4b04ac301e93bf140d",
+    "patchedSha256": "674f72935e69a9b0fdb54c6b5542553c3d0b6b3b7432fccc32cc8186fe84532a"
+  },
+  "serializedLayout": {
+    "unityPy": "1.25.4",
+    "unity": "6000.6.5f1",
+    "objectOffset": 1360,
+    "objectBytes": 932,
+    "unchangedTailBytes": 4,
+    "changedBytes": 1
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "lastCall": "LastCall, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "assemblyCSharp": "Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "preloader": "instance System.Void LastCall.UI.MainMenu::Start()",
+  "resolvedNativeReferences": 105,
+  "harmonyPatches": [
+    {
+      "hook": "ValidContactOnly",
+      "target": "instance System.Void LastCall.Monster.MonsterAI::CollectPlayers()"
+    },
+    {
+      "hook": "BeforeSpawn",
+      "target": "instance System.Void LastCall.Net.MonsterSpawner::FixedUpdateNetwork()"
+    },
+    {
+      "hook": "AfterSpawn",
+      "target": "instance System.Void LastCall.Net.MonsterSpawner::FixedUpdateNetwork()"
+    },
+    {
+      "hook": "BeforeSimulation",
+      "target": "instance System.Void LastCall.Monster.MonsterAI::FixedUpdateNetwork()"
+    },
+    {
+      "hook": "AfterHearing",
+      "target": "instance System.Void LastCall.Monster.MonsterAI::CollectNoise(System.Single now)"
+    },
+    {
+      "hook": "AfterDecisionSpeed",
+      "target": "instance System.Single LastCall.Monster.MonsterBrain::SpeedFor(LastCall.Monster.MonsterState state)"
+    },
+    {
+      "hook": "BeginRound",
+      "target": "instance System.Void LastCall.Shift.ShiftDirector::BeginShift(System.Int32 index, System.Boolean replay)"
+    },
+    {
+      "hook": "EndRound",
+      "target": "instance System.Void LastCall.Shift.ShiftDirector::ResetRun(System.Boolean startStraightAway, System.Boolean carryOver)"
+    },
+    {
+      "hook": "BrandAisleSign",
+      "target": "instance System.Void LastCall.Store.LocalizedSign::Refresh()"
+    },
+    {
+      "hook": "FullStamina",
+      "target": "static LastCall.Player.StaminaState LastCall.Player.StaminaRules::Step(LastCall.Player.StaminaState state, System.Boolean sprinting, System.Single deltaTime, LastCall.Player.StaminaSettings settings)"
+    },
+    {
+      "hook": "CanSprint",
+      "target": "static System.Boolean LastCall.Player.StaminaRules::CanSprint(LastCall.Player.StaminaState state)"
+    },
+    {
+      "hook": "SilentMovement",
+      "target": "instance System.Single LastCall.Player.PlayerMotor::NoiseFor(LastCall.Player.Gait gait)"
+    },
+    {
+      "hook": "JumpBeforeMove",
+      "target": "instance System.Void LastCall.Player.PlayerMotor::Move(UnityEngine.Vector3 direction)"
+    },
+    {
+      "hook": "JumpAfterMove",
+      "target": "instance System.Void LastCall.Player.PlayerMotor::Move(UnityEngine.Vector3 direction)"
+    },
+    {
+      "hook": "LeaveJumpContext",
+      "target": "instance System.Void LastCall.Player.PlayerMotor::Move(UnityEngine.Vector3 direction)"
+    },
+    {
+      "hook": "IntentionalJumpRise",
+      "target": "static UnityEngine.Vector3 LastCall.Player.RiseRules::Clamp(UnityEngine.Vector3 velocity, System.Single maxRise)"
+    },
+    {
+      "hook": "FreezeShift",
+      "target": "instance System.Void LastCall.Shift.ShiftDirector::FixedUpdateNetwork()"
+    },
+    {
+      "hook": "NoClockOut",
+      "target": "instance System.Boolean LastCall.Shift.ShiftDirector::UpdateClockOut()"
+    },
+    {
+      "hook": "NoShoppingTimeout",
+      "target": "instance System.Void LastCall.Shift.ShiftDirector::EndShift()"
+    },
+    {
+      "hook": "NoShoppingCarts",
+      "target": "instance System.Void LastCall.Shift.ShiftDirector::SpawnCarts()"
+    },
+    {
+      "hook": "ThreeCatches",
+      "target": "instance System.Void LastCall.Player.PlayerHealth::Kill(Fusion.NetworkObject catcher)"
+    },
+    {
+      "hook": "ThreeShotCatches",
+      "target": "instance System.Void LastCall.Player.PlayerHealth::KillShot()"
+    },
+    {
+      "hook": "NativeCatchFrame",
+      "target": "instance System.Void LastCall.Player.PlayerView::Render()"
+    },
+    {
+      "hook": "RestoreForwardBeforeNativeRender",
+      "target": "instance System.Void LastCall.Player.PlayerView::Render()"
+    },
+    {
+      "hook": "RearViewReservesQ",
+      "target": "instance System.Void LastCall.Player.PlayerInteractor::TryWhistle()"
+    },
+    {
+      "hook": "CameraReservesE",
+      "target": "instance System.Void LastCall.Player.PlayerInteractor::Interact(UnityEngine.Ray ray)"
+    },
+    {
+      "hook": "LouderGameEffects",
+      "target": "instance System.Single LastCall.Audio.SoundCue::get_Volume()"
+    },
+    {
+      "hook": "ModMicrophoneMode",
+      "target": "static System.Boolean LastCall.Core.GameSettings::get_PushToTalk()"
+    },
+    {
+      "hook": "SaveModMicrophoneMode",
+      "target": "static System.Void LastCall.Core.GameSettings::set_PushToTalk(System.Boolean value)"
+    },
+    {
+      "hook": "NoStoryDemoThanks",
+      "target": "instance System.Boolean LastCall.Shift.ShiftDirector::get_ShowsDemoThanks()"
+    },
+    {
+      "hook": "SurvivalExitState",
+      "target": "instance System.Void LastCall.Store.MarketDoor::SetState(System.Byte state)"
+    },
+    {
+      "hook": "RemoveShoppingGoal",
+      "target": "instance System.Void LastCall.Shift.ShiftDirector::BeginShift(System.Int32 index, System.Boolean replay)"
+    },
+    {
+      "hook": "HidePlayerHud",
+      "target": "instance System.Void LastCall.UI.PlayerHud::Update()"
+    },
+    {
+      "hook": "OwnMenu",
+      "target": "static System.Boolean LastCall.Core.GameMenuState::get_IsOpen()"
+    },
+    {
+      "hook": "MenuInput",
+      "target": "instance System.Void LastCall.Player.PlayerInputReader::Update()"
+    },
+    {
+      "hook": "ReverseMouseLook",
+      "target": "instance System.Void LastCall.Player.PlayerInputReader::Update()"
+    },
+    {
+      "hook": "QaWalkInput",
+      "target": "instance System.Void LastCall.Player.PlayerInputReader::OnInput(Fusion.NetworkRunner runner, Fusion.NetworkInput input)"
+    },
+    {
+      "hook": "NativePauseInput",
+      "target": "instance System.Void LastCall.UI.PauseMenu::Update()"
+    },
+    {
+      "hook": "RestorePauseGraphics",
+      "target": "instance System.Void LastCall.UI.PauseMenu::SetOpen(System.Boolean show)"
+    },
+    {
+      "hook": "RestoreSettingsGraphics",
+      "target": "instance System.Void LastCall.UI.PauseMenu::ShowSettings(System.Boolean show)"
+    },
+    {
+      "hook": "BeforeMicrophone",
+      "target": "instance System.Void LastCall.Player.PlayerVoice::UpdateMicrophone()"
+    },
+    {
+      "hook": "PackMicrophone",
+      "target": "instance System.Byte LastCall.Player.PlayerVoice::TakeVoice()"
+    },
+    {
+      "hook": "NativeMicrophoneNoise",
+      "target": "instance System.Void LastCall.Player.PlayerVoice::FixedUpdateNetwork()"
+    },
+    {
+      "hook": "AfterMicrophone",
+      "target": "instance System.Void LastCall.Player.PlayerVoice::UpdateMicrophone()"
+    },
+    {
+      "hook": "EndMicrophone",
+      "target": "instance System.Void LastCall.Player.PlayerVoice::UpdateMicrophone()"
+    },
+    {
+      "hook": "SensitiveMicrophone",
+      "target": "static System.Single LastCall.Audio.VoiceRules::Noise(System.Single amplitude, System.Single quietDb, System.Single shoutDb, System.Single quietNoise, System.Single shoutNoise)"
+    }
+  ],
+  "dynamicDeathHooks": [
+    "instance System.Void LastCall.UI.ResultsScreen::Update()",
+    "instance System.Void LastCall.Shift.ShiftDirector::FixedUpdateNetwork()",
+    "instance System.Void LastCall.Player.PlayerInputReader::Update()",
+    "instance System.Void LastCall.Player.PlayerMotor::Move(UnityEngine.Vector3 direction)",
+    "instance System.Void LastCall.UI.PauseMenu::Update()"
+  ],
+  "mouseLookReadSites": 1
+}

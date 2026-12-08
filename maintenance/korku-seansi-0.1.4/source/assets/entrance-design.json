@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "title": "TikMnG — Korku Seansı",
+  "referenceLock": "User revision: large cinematic title directly over generated artwork; retain Carrot Planet design only inside the existing B menu",
+  "references": [
+    "MarketMenu.cs PanelColor/Purple/Orange/Cream",
+    "refero-design/references/craft-details.md: explicit focus states"
+  ],
+  "researchNote": "Refero live search unavailable (NO_SUBSCRIPTION). Existing approved product is dominant reference; no new design system.",
+  "decisions": [
+    "Large cream two-line KORKU SEANSI title and small TikMnG above, no enclosing purple card",
+    "Original cinematic horror artwork fills the window",
+    "Orange primary Start, dark secondary LIVE/actions and settings",
+    "Only initial entrance waits for Start; all following death/WIN rounds begin countdown automatically",
+    "Generated backdrop loaded once; native settings visibility checks panel as well as pause root",
+    "B header keeps current WIN/goal visible on all tabs; microphone V status is centred below health"
+  ],
+  "artwork": "korku-seansi-menu-v1.png",
+  "artworkMethod": "built-in image_gen",
+  "artworkPrompt": "Original cinematic 16:9 horror supermarket at night, dark left 40% for menu, blind creature silhouette on right, green distant exit sign, violet/charcoal/cold green/orange emergency lighting, no gore, no text, no logo, premium realistic 3D key art.",
+  "announcer": {
+    "selectedVoiceId": "02-tok-otoriter",
+    "welcomeTempoMultiplier": 1.12,
+    "goodLuckTempoMultiplier": 1.25,
+    "goodLuckSeconds": 1.4533,
+    "preloadedClips": 8,
+    "cues": [
+      "welcome",
+      "good_luck",
+      "one_minute",
+      "escape_win",
+      "stage_next",
+      "stage_final",
+      "stage_retry",
+      "campaign_win"
+    ],
+    "gain": 1.15,
+    "pitchShift": 0,
+    "aiNoise": false
+  },
+  "loadingFailure": "Visible message after 45 seconds; not silently hidden"
+}

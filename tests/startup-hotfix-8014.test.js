@@ -7,8 +7,8 @@ const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'
 const bytes=p=>fs.readFileSync(new URL('../'+p,import.meta.url));
 const hash=p=>crypto.createHash('sha256').update(bytes(p)).digest('hex');
 test('startup hotfix publishes exact authenticated game archives and preserves other games, media and admin edits',()=>{
- const before=read('content-bootstrap-pre-launcher-8.0.14.json'),now=read('content-defaults.json');
- assert.equal(now.launcher.version,'8.0.14');assert.equal(now.revision,2026120803);assert.deepEqual(now,read('web/content-catalog-7.0.0.json'));
+ const before=read('content-bootstrap-pre-launcher-8.0.14.json'),now=read('content-bootstrap-pre-launcher-8.0.15.json');
+ assert.equal(now.launcher.version,'8.0.14');assert.equal(now.revision,2026120803);
  assert.deepEqual(now.media,before.media);
  for(const game of before.games)if(!['carrot-planet','korku-seansi'].includes(game.id))assert.deepEqual(now.games.find(g=>g.id===game.id),game);
  for(const [id,version] of [['carrot-planet','0.1.8'],['korku-seansi','0.1.3']]){

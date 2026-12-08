@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "voiceId": "02-tok-otoriter",
+  "volumePercent": 100,
+  "clips": {
+    "welcome": "welcome.wav",
+    "good_luck": "good_luck.wav",
+    "one_minute": "one_minute.wav",
+    "escape_win": "escape_win.wav",
+    "stage_next": "stage_next.wav",
+    "stage_final": "stage_final.wav",
+    "stage_retry": "stage_retry.wav",
+    "campaign_win": "campaign_win.wav"
+  }
+}

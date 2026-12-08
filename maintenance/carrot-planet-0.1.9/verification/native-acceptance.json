@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-08T14:28:09.408Z",
+  "steamBuildId": "27230861",
+  "gameAssemblySha256": "5085eece498fd96cbefa640e5f9dc11c193f98c8f454643262ac659d8a10717e",
+  "metadataSha256": "7561533609c0a5ae32bf045b2ee52a7069ff1c0dc524f5f3a30e315fe397a003",
+  "nativeSha256": {
+    "Game.exe": "97f44868d32ba2edfe5e190ddd33d89d16211fec2ad06dd64e6964118524a734",
+    "UnityPlayer.dll": "590f6a7659c8229c08fc83c796515d27cb8d3bd016019faee734756914d8bfb1",
+    "GameAssembly.dll": "5085eece498fd96cbefa640e5f9dc11c193f98c8f454643262ac659d8a10717e",
+    "Game_Data/il2cpp_data/Metadata/global-metadata.dat": "7561533609c0a5ae32bf045b2ee52a7069ff1c0dc524f5f3a30e315fe397a003"
+  },
+  "modSha256": "e925af4fd008a2f6ff2c068fd8f59c000b68a14b4be9b92d03f8d6c78d2bb94c",
+  "steps": [
+    {
+      "name": "new-build-opening-title-and-wait",
+      "passed": true,
+      "elapsedMs": 4117
+    },
+    {
+      "name": "fresh-install-new-world-million-carrots",
+      "passed": true
+    },
+    {
+      "name": "all-twelve-tool-tiers",
+      "passed": true
+    },
+    {
+      "name": "native-tool-harvest-5",
+      "passed": true,
+      "harvested": 8
+    },
+    {
+      "name": "native-tool-harvest-8",
+      "passed": true,
+      "harvested": 1546
+    },
+    {
+      "name": "native-tool-harvest-11",
+      "passed": true,
+      "harvested": 1580
+    },
+    {
+      "name": "complete-million-countdown-win-clean-round",
+      "passed": true,
+      "elapsedMs": 58401
+    },
+    {
+      "name": "duplicate-gift-does-not-repeat",
+      "passed": true
+    },
+    {
+      "name": "native-normal-save-close",
+      "passed": true
+    },
+    {
+      "name": "native-reopen-exact-work-settings-and-tier",
+      "passed": true
+    }
+  ],
+  "realTikTokLive": false,
+  "settingsUnchanged": true,
+  "originalSteamReadOnly": true,
+  "userAppDataGameAndOwnerPathsUnchanged": true,
+  "status": "passed"
+}
