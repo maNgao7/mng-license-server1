@@ -1,0 +1,110 @@
+{
+  "published": {
+    "version": "0.1.0",
+    "asset": "lazer-kopru-0.1.0-win-x64.zip",
+    "bytes": 111725849,
+    "sha256": "f808c51ae4047a66991a4327d9f1497e97081a99c49200b4cab5dd95e7bf7fb8"
+  },
+  "sourceFiles": [
+    {
+      "path": "desktop.cjs",
+      "bytes": 4106,
+      "sha256": "3e9d4fdc184369f8e9612d5f6b26fa9dcd5763a8111b0b2423b1c88e4e3e39c3"
+    },
+    {
+      "path": "package.json",
+      "bytes": 405,
+      "sha256": "19eae28b37fa83afeefe3e24be01801c16cc694f15bc3a6dabc2e83236e7bafb"
+    },
+    {
+      "path": "index.html",
+      "bytes": 5822,
+      "sha256": "e04c566ba8af018ffd87bce20ec729e7148f9416cba6baaf42000b7372b35fff"
+    },
+    {
+      "path": "show.html",
+      "bytes": 497,
+      "sha256": "41f12abfa38eccc4bf61122d9a0e8e9ed70aab4ed041cd24e62ee41d173bd4e1"
+    },
+    {
+      "path": "style.css",
+      "bytes": 11693,
+      "sha256": "fbcf3f6743d5b4ab0827d94e3c683f7aeb118b7fd3085120a9ba1184de11e8c7"
+    },
+    {
+      "path": "src/app.mjs",
+      "bytes": 6797,
+      "sha256": "037f2cd58f2d820fd5a8f58720013b435d05c126e189cbba682f4f33af188b5e"
+    },
+    {
+      "path": "src/controller.mjs",
+      "bytes": 1659,
+      "sha256": "064445921758761bcf154b3e1721b542788f7786801918361f7782e6536a8610"
+    },
+    {
+      "path": "src/scene.mjs",
+      "bytes": 11886,
+      "sha256": "4d59d3294a208244df5eae9b3c53656d7c3594281178c3dda7ab11f8c25ab271"
+    },
+    {
+      "path": "src/server.mjs",
+      "bytes": 5200,
+      "sha256": "70151aaa927e835c3284b61b9a6e0b0eb105291b88d51ac324e141dd30239a32"
+    },
+    {
+      "path": "src/settings.mjs",
+      "bytes": 930,
+      "sha256": "b87d00a3e43f83f53c2d60fa600c13c16885cfd34968f0aabbabeb5de19769b5"
+    },
+    {
+      "path": "src/show.mjs",
+      "bytes": 1082,
+      "sha256": "2c6ef7c6340947698aac38d847154c4bfb693a6ccd8905bbc39dd178e867f8c5"
+    },
+    {
+      "path": "src/show-queue.mjs",
+      "bytes": 4843,
+      "sha256": "a916a697be752384a9aa0ced65c4dafd6425b804d4cd9f0864c03100d7261a2c"
+    },
+    {
+      "path": "src/vectors.mjs",
+      "bytes": 6640,
+      "sha256": "89469104c496057bb6c9667b87d0d1eaac694f9ccc51ccc7adf7d96453eae9e4"
+    },
+    {
+      "path": "assets/bridge-reference-v2.webp",
+      "bytes": 442782,
+      "sha256": "3d35cf507e5740f9aaa10bbd9c1c6faad378b63943825b4d63101e25bdb3fdd5"
+    },
+    {
+      "path": "assets/tikmng-logo.png",
+      "bytes": 13402,
+      "sha256": "cdca65b6316cb408f55bd8bdb4f7fd83ad15dd7c6a5855c326fb13154c868d19"
+    },
+    {
+      "path": "assets/laser-glyphs.json",
+      "bytes": 533628,
+      "sha256": "312917fa00231086fa9489aea58cb5ccd3553c0fb13415782c8e22f25d5d1c3d"
+    },
+    {
+      "path": "assets/NotoSans-Regular.ttf",
+      "bytes": 512672,
+      "sha256": "89c3c497f618fdaa0b2d1e98fef93582f28c71debd2c4a8cdf41f190ced2909d"
+    },
+    {
+      "path": "assets/NOTO-OFL.txt",
+      "bytes": 4396,
+      "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+    },
+    {
+      "path": "assets/three.module.js",
+      "bytes": 1369252,
+      "sha256": "da7f8aecb0b1e4a55e820cce5dc5a5a8eb13dc379758f215e8fb07937be7a6a3"
+    },
+    {
+      "path": "assets/THREE-LICENSE.txt",
+      "bytes": 1102,
+      "sha256": "f57eb9202058667d12aebd854fe8a86d6feaeab51078180df5615bfdbd5cff05"
+    }
+  ]
+}

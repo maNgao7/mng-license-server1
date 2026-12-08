@@ -1,0 +1,36 @@
+{
+  "result": "passed",
+  "checks": [
+    "separate control and clean output",
+    "no UI or text in output",
+    "no external requests",
+    "caret heart insert",
+    "four manual shows",
+    "water boat traffic settings up to 300%",
+    "anonymous gift bar and saved target",
+    "9:16 viewport"
+  ],
+  "render": {
+    "metrics": {
+      "engine": "Three.js r170 / WebGL",
+      "width": 540,
+      "height": 960,
+      "frames": 855,
+      "meanFrameMs": 3.1241666666666634,
+      "p95FrameMs": 3.200000000000273,
+      "drawCalls": 1
+    },
+    "bounds": {
+      "x": 0,
+      "y": 0,
+      "width": 540,
+      "height": 960,
+      "top": 0,
+      "right": 540,
+      "bottom": 960,
+      "left": 0
+    },
+    "text": ""
+  },
+  "errors": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "tikmng-lazer-kopru-preview",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "main": "desktop.cjs",
+  "description": "TikMnG Lazer Köprü · elle yönetilen iki pencereli masaüstü gösterisi",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "package:win": "node ../package-tools/package.mjs"
+  }
+}

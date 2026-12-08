@@ -80,7 +80,7 @@ test('web is current while existing Launcher retains its published embedded fall
     assert.deepEqual(bundled.games, read('content-bootstrap-pre-carrot-0.1.5.json').games);
     assert.deepEqual(bundled.media, current.media);
     assert.equal(bundled.launcher.version, '8.0.3'); // Installer cannot embed its own final hash.
-    assert.equal(current.launcher.version, '8.0.12');
+    assert.equal(current.launcher.version, '8.0.13');
     const png = fs.readFileSync(new URL('../maintenance/launcher-8.0.1/renderer/assets/game-covers/carrot-planet.png', import.meta.url));
     assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });

@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-08T08:15:55.531Z",
+  "passed": true,
+  "scope": "actual installed Steam updated to a different build, no Steam metadata simulation",
+  "gameVersion": "0.1.7",
+  "pinnedBuild": "27208859",
+  "installedSteamBuild": "27215856",
+  "copiedBytes": 0,
+  "preservedBase": true,
+  "savedActionsUnchanged": true,
+  "realLiveTest": false
+}

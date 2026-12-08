@@ -1,0 +1,4039 @@
+{
+  "at": "2026-12-08T08:18:27.858Z",
+  "baselineLauncher": "8.0.12",
+  "baselineCommit": "f81a938b4e34bf3020d4f8d9dbac57a68a15271a",
+  "catalogGameCount": 24,
+  "publicAssetsChecked": 387,
+  "allPublicAssetChecksPassed": true,
+  "archivesChecked": 26,
+  "allArchiveChecksPassed": true,
+  "physicalInstallCount": 23,
+  "physicalInstallsPassed": true,
+  "legacyInstall": {
+    "id": "gelene-gecene",
+    "ok": true,
+    "physicalInstall": true,
+    "remoteHTTP": 200,
+    "remoteBodyVerified": false
+  },
+  "games": [
+    {
+      "id": "korku-seansi",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "korku-seansi",
+            "title": "Korku Seansı",
+            "cover": "korku-seansi",
+            "announcementId": "korku-seansi-0.1.0",
+            "definition": {
+              "id": "korku-seansi",
+              "klasor": "korku-seansi",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.2"
+            },
+            "version": "0.1.2",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [
+              {
+                "title": "Hazır hediye görselini indir (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+              },
+              {
+                "title": "Steam: Last Call Market Demo",
+                "url": "https://store.steampowered.com/app/5603940/"
+              }
+            ],
+            "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.2/TikMnG-Korku-Seansi-Mod-0.1.2.zip",
+            "sha256": "713cfcc1a962ccb37cdfa19af958e2979d0adcf92ce26b46479cb1fe2c99b79b",
+            "bytes": 58522801
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "korku-seansi",
+            "title": "Korku Seansı",
+            "cover": "korku-seansi",
+            "announcementId": "korku-seansi-0.1.0",
+            "definition": {
+              "id": "korku-seansi",
+              "klasor": "korku-seansi",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.2"
+            },
+            "version": "0.1.2",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [
+              {
+                "title": "Hazır hediye görselini indir (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+              },
+              {
+                "title": "Steam: Last Call Market Demo",
+                "url": "https://store.steampowered.com/app/5603940/"
+              }
+            ],
+            "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.2/TikMnG-Korku-Seansi-Mod-0.1.2.zip",
+            "sha256": "713cfcc1a962ccb37cdfa19af958e2979d0adcf92ce26b46479cb1fe2c99b79b",
+            "bytes": 58522801
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "korku-seansi",
+            "title": "Korku Seansı",
+            "cover": "korku-seansi",
+            "announcementId": "korku-seansi-0.1.0",
+            "definition": {
+              "id": "korku-seansi",
+              "klasor": "korku-seansi",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.2"
+            },
+            "version": "0.1.2",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [
+              {
+                "title": "Hazır hediye görselini indir (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+              },
+              {
+                "title": "Steam: Last Call Market Demo",
+                "url": "https://store.steampowered.com/app/5603940/"
+              }
+            ],
+            "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.2/TikMnG-Korku-Seansi-Mod-0.1.2.zip",
+            "sha256": "713cfcc1a962ccb37cdfa19af958e2979d0adcf92ce26b46479cb1fe2c99b79b",
+            "bytes": 58522801
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "korku-seansi",
+            "title": "Korku Seansı",
+            "cover": "korku-seansi",
+            "announcementId": "korku-seansi-0.1.0",
+            "definition": {
+              "id": "korku-seansi",
+              "klasor": "korku-seansi",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.2"
+            },
+            "version": "0.1.2",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [
+              {
+                "title": "Hazır hediye görselini indir (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+              },
+              {
+                "title": "Steam: Last Call Market Demo",
+                "url": "https://store.steampowered.com/app/5603940/"
+              }
+            ],
+            "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.2/TikMnG-Korku-Seansi-Mod-0.1.2.zip",
+            "sha256": "713cfcc1a962ccb37cdfa19af958e2979d0adcf92ce26b46479cb1fe2c99b79b",
+            "bytes": 58522801
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "korku-seansi",
+            "title": "Korku Seansı",
+            "cover": "korku-seansi",
+            "announcementId": "korku-seansi-0.1.0",
+            "definition": {
+              "id": "korku-seansi",
+              "klasor": "korku-seansi",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.2"
+            },
+            "version": "0.1.2",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27201904 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [
+              {
+                "title": "Hazır hediye görselini indir (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.0/TikMnG-Korku-Seansi-Hediye-Listesi.png"
+              },
+              {
+                "title": "Steam: Last Call Market Demo",
+                "url": "https://store.steampowered.com/app/5603940/"
+              }
+            ],
+            "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.2/TikMnG-Korku-Seansi-Mod-0.1.2.zip",
+            "sha256": "713cfcc1a962ccb37cdfa19af958e2979d0adcf92ce26b46479cb1fe2c99b79b",
+            "bytes": 58522801
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "carrot-planet",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "carrot-planet",
+            "title": "Havuç Gezegeni",
+            "cover": "carrot-planet",
+            "announcementId": "carrot-planet-0.1.0",
+            "definition": {
+              "id": "carrot-planet",
+              "klasor": "carrot-planet",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.7"
+            },
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.7/TikMnG-Havuc-Gezegeni-Mod-0.1.7.zip",
+            "sha256": "ce6dc8e6354a2d1ccc5f3e3c41ad824bf1274e272f885bb8163fc0f3f40c4f9d",
+            "bytes": 52105472,
+            "resources": [
+              {
+                "title": "Steam: Carrot Planet Demo",
+                "url": "https://store.steampowered.com/app/5533940/"
+              }
+            ],
+            "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27208859 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez."
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "carrot-planet",
+            "title": "Havuç Gezegeni",
+            "cover": "carrot-planet",
+            "announcementId": "carrot-planet-0.1.0",
+            "definition": {
+              "id": "carrot-planet",
+              "klasor": "carrot-planet",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.7"
+            },
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.7/TikMnG-Havuc-Gezegeni-Mod-0.1.7.zip",
+            "sha256": "ce6dc8e6354a2d1ccc5f3e3c41ad824bf1274e272f885bb8163fc0f3f40c4f9d",
+            "bytes": 52105472,
+            "resources": [
+              {
+                "title": "Steam · Ücretsiz Carrot Planet Demo indir",
+                "url": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/"
+              }
+            ],
+            "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27208859 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
+            "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan."
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "carrot-planet",
+            "title": "Havuç Gezegeni",
+            "cover": "carrot-planet",
+            "announcementId": "carrot-planet-0.1.0",
+            "definition": {
+              "id": "carrot-planet",
+              "klasor": "carrot-planet",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.7"
+            },
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.7/TikMnG-Havuc-Gezegeni-Mod-0.1.7.zip",
+            "sha256": "ce6dc8e6354a2d1ccc5f3e3c41ad824bf1274e272f885bb8163fc0f3f40c4f9d",
+            "bytes": 52105472,
+            "resources": [
+              {
+                "title": "Steam · Ücretsiz Carrot Planet Demo indir",
+                "url": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/"
+              }
+            ],
+            "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27208859 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
+            "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan."
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "carrot-planet",
+            "title": "Havuç Gezegeni",
+            "cover": "carrot-planet",
+            "announcementId": "carrot-planet-0.1.0",
+            "definition": {
+              "id": "carrot-planet",
+              "klasor": "carrot-planet",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.7"
+            },
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.7/TikMnG-Havuc-Gezegeni-Mod-0.1.7.zip",
+            "sha256": "ce6dc8e6354a2d1ccc5f3e3c41ad824bf1274e272f885bb8163fc0f3f40c4f9d",
+            "bytes": 52105472,
+            "resources": [
+              {
+                "title": "Steam · Ücretsiz Carrot Planet Demo indir",
+                "url": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/"
+              }
+            ],
+            "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27208859 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
+            "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan."
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "carrot-planet",
+            "title": "Havuç Gezegeni",
+            "cover": "carrot-planet",
+            "announcementId": "carrot-planet-0.1.0",
+            "definition": {
+              "id": "carrot-planet",
+              "klasor": "carrot-planet",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.7"
+            },
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.7/TikMnG-Havuc-Gezegeni-Mod-0.1.7.zip",
+            "sha256": "ce6dc8e6354a2d1ccc5f3e3c41ad824bf1274e272f885bb8163fc0f3f40c4f9d",
+            "bytes": 52105472,
+            "resources": [
+              {
+                "title": "Steam · Ücretsiz Carrot Planet Demo indir",
+                "url": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/"
+              }
+            ],
+            "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27208859 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
+            "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan."
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "yukari-bak",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yukari-bak",
+            "title": "Yukarı Bak",
+            "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+            "version": "0.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yukari-bak-0.1.0/yukari-bak-0.1.0-win-x64.zip",
+            "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b",
+            "bytes": 138470196,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [],
+            "cover": "yukari-bak",
+            "announcementId": "yukari-bak-0.1.0",
+            "definition": {
+              "id": "yukari-bak",
+              "klasor": "yukari-bak",
+              "boyut": "Oyun motoru dahil",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yukari-bak",
+            "title": "Yukarı Bak",
+            "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+            "version": "0.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yukari-bak-0.1.0/yukari-bak-0.1.0-win-x64.zip",
+            "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b",
+            "bytes": 138470196,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [],
+            "cover": "yukari-bak",
+            "announcementId": "yukari-bak-0.1.0",
+            "definition": {
+              "id": "yukari-bak",
+              "klasor": "yukari-bak",
+              "boyut": "Oyun motoru dahil",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yukari-bak",
+            "title": "Yukarı Bak",
+            "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+            "version": "0.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yukari-bak-0.1.0/yukari-bak-0.1.0-win-x64.zip",
+            "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b",
+            "bytes": 138470196,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [],
+            "cover": "yukari-bak",
+            "announcementId": "yukari-bak-0.1.0",
+            "definition": {
+              "id": "yukari-bak",
+              "klasor": "yukari-bak",
+              "boyut": "Oyun motoru dahil",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yukari-bak",
+            "title": "Yukarı Bak",
+            "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+            "version": "0.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yukari-bak-0.1.0/yukari-bak-0.1.0-win-x64.zip",
+            "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b",
+            "bytes": 138470196,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [],
+            "cover": "yukari-bak",
+            "announcementId": "yukari-bak-0.1.0",
+            "definition": {
+              "id": "yukari-bak",
+              "klasor": "yukari-bak",
+              "boyut": "Oyun motoru dahil",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yukari-bak",
+            "title": "Yukarı Bak",
+            "description": "On silahla balonları patlat, evi yere indir ve WIN kazan. Beğeni, takip ve seçili hediyeler kayıtlı eylemleri çalıştırır. Süreli yardımcılar ve ayarlanabilir WIN hedefi bulunur.",
+            "version": "0.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yukari-bak-0.1.0/yukari-bak-0.1.0-win-x64.zip",
+            "sha256": "d639815babb236f60789837c9840d84f93f25e15bb55a82d9da9243d5cd8d95b",
+            "bytes": 138470196,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir. Steam kurulumu gerekmez. Canlı yayın etkileşimleri için internet gerekir.",
+            "resources": [],
+            "cover": "yukari-bak",
+            "announcementId": "yukari-bak-0.1.0",
+            "definition": {
+              "id": "yukari-bak",
+              "klasor": "yukari-bak",
+              "boyut": "Oyun motoru dahil",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "lazer-kopru",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "lazer-kopru",
+            "title": "Lazer Köprü",
+            "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+            "version": "0.1.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.1/lazer-kopru-0.1.1-win-x64.zip",
+            "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605",
+            "bytes": 111725841,
+            "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
+            "resources": [],
+            "cover": "lazer-kopru",
+            "announcementId": "lazer-kopru-0.1.0",
+            "definition": {
+              "id": "lazer-kopru",
+              "klasor": "lazer-kopru",
+              "boyut": "İki pencereli masaüstü oyunu",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "lazer-kopru",
+            "title": "Lazer Köprü",
+            "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+            "version": "0.1.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.1/lazer-kopru-0.1.1-win-x64.zip",
+            "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605",
+            "bytes": 111725841,
+            "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
+            "resources": [],
+            "cover": "lazer-kopru",
+            "announcementId": "lazer-kopru-0.1.0",
+            "definition": {
+              "id": "lazer-kopru",
+              "klasor": "lazer-kopru",
+              "boyut": "İki pencereli masaüstü oyunu",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "lazer-kopru",
+            "title": "Lazer Köprü",
+            "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+            "version": "0.1.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.1/lazer-kopru-0.1.1-win-x64.zip",
+            "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605",
+            "bytes": 111725841,
+            "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
+            "resources": [],
+            "cover": "lazer-kopru",
+            "announcementId": "lazer-kopru-0.1.0",
+            "definition": {
+              "id": "lazer-kopru",
+              "klasor": "lazer-kopru",
+              "boyut": "İki pencereli masaüstü oyunu",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "lazer-kopru",
+            "title": "Lazer Köprü",
+            "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+            "version": "0.1.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.1/lazer-kopru-0.1.1-win-x64.zip",
+            "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605",
+            "bytes": 111725841,
+            "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
+            "resources": [],
+            "cover": "lazer-kopru",
+            "announcementId": "lazer-kopru-0.1.0",
+            "definition": {
+              "id": "lazer-kopru",
+              "klasor": "lazer-kopru",
+              "boyut": "İki pencereli masaüstü oyunu",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "lazer-kopru",
+            "title": "Lazer Köprü",
+            "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+            "version": "0.1.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/lazer-kopru-0.1.1/lazer-kopru-0.1.1-win-x64.zip",
+            "sha256": "97e733fbd1cd6b6246cdc21fa081d6faec0420af471feb61e76506489134b605",
+            "bytes": 111725841,
+            "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez.",
+            "resources": [],
+            "cover": "lazer-kopru",
+            "announcementId": "lazer-kopru-0.1.0",
+            "definition": {
+              "id": "lazer-kopru",
+              "klasor": "lazer-kopru",
+              "boyut": "İki pencereli masaüstü oyunu",
+              "paketSurumu": "0.1.0"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "ring",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "ring",
+            "title": "Ring",
+            "cover": "ring-v1",
+            "announcementId": "ring-0.1.0",
+            "definition": {
+              "id": "ring",
+              "klasor": "ring",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.6"
+            },
+            "version": "0.1.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.6/Ring-Windows-x64.zip",
+            "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+            "bytes": 357801640
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "ring",
+            "title": "Ring",
+            "cover": "ring-v1",
+            "announcementId": "ring-0.1.0",
+            "definition": {
+              "id": "ring",
+              "klasor": "ring",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.6"
+            },
+            "version": "0.1.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.6/Ring-Windows-x64.zip",
+            "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+            "bytes": 357801640,
+            "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
+            "resources": [
+              {
+                "title": "Kurulum ve kullanım videosu",
+                "url": "https://www.youtube.com/watch?v=Il6t2jrBy1c"
+              },
+              {
+                "title": "Steam · Online Boxing 3D Demo indir",
+                "url": "https://store.steampowered.com/app/4793540/"
+              }
+            ]
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "ring",
+            "title": "Ring",
+            "cover": "ring-v1",
+            "announcementId": "ring-0.1.0",
+            "definition": {
+              "id": "ring",
+              "klasor": "ring",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.6"
+            },
+            "version": "0.1.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.6/Ring-Windows-x64.zip",
+            "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+            "bytes": 357801640,
+            "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
+            "resources": [
+              {
+                "title": "Kurulum ve kullanım videosu",
+                "url": "https://www.youtube.com/watch?v=Il6t2jrBy1c"
+              },
+              {
+                "title": "Steam · Online Boxing 3D Demo indir",
+                "url": "https://store.steampowered.com/app/4793540/"
+              }
+            ]
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "ring",
+            "title": "Ring",
+            "cover": "ring-v1",
+            "announcementId": "ring-0.1.0",
+            "definition": {
+              "id": "ring",
+              "klasor": "ring",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.6"
+            },
+            "version": "0.1.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.6/Ring-Windows-x64.zip",
+            "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+            "bytes": 357801640,
+            "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
+            "resources": [
+              {
+                "title": "Kurulum ve kullanım videosu",
+                "url": "https://www.youtube.com/watch?v=Il6t2jrBy1c"
+              },
+              {
+                "title": "Steam · Online Boxing 3D Demo indir",
+                "url": "https://store.steampowered.com/app/4793540/"
+              }
+            ]
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "ring",
+            "title": "Ring",
+            "cover": "ring-v1",
+            "announcementId": "ring-0.1.0",
+            "definition": {
+              "id": "ring",
+              "klasor": "ring",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.6"
+            },
+            "version": "0.1.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ring-0.1.6/Ring-Windows-x64.zip",
+            "sha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+            "bytes": 357801640,
+            "description": "İzleyicileriniz mavi ve kırmızı köşede boksör olur. Hediye ve beğenilerle yumruk atar; kazanan ringde kalır, sıradaki rakip gelir. FPS puanı bekleyenlerin ringe giriş önceliğini belirler.",
+            "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Online Boxing 3D Demo (4793540) bir kez kurulmalıdır. Ring modunu TikMnG üzerinden indirip oynayın; Python kurulumu gerekmez. Canlı etkileşimler için internet gerekir.",
+            "resources": [
+              {
+                "title": "Kurulum ve kullanım videosu",
+                "url": "https://www.youtube.com/watch?v=Il6t2jrBy1c"
+              },
+              {
+                "title": "Steam · Online Boxing 3D Demo indir",
+                "url": "https://store.steampowered.com/app/4793540/"
+              }
+            ]
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "fetih",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "fetih",
+            "title": "Fetih",
+            "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
+            "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+            "bytes": 178155715,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "İzleyici dilekleri",
+                "url": "https://tikmng.com/rehber/fetih-izleyici-dilekleri.html"
+              }
+            ],
+            "cover": "fetih-v1",
+            "announcementId": "fetih-0.1.0",
+            "definition": {
+              "id": "fetih",
+              "klasor": "fetih",
+              "boyut": "124 MB · Oyun motoru dahil",
+              "paketSurumu": "0.1.6"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "fetih",
+            "title": "Fetih",
+            "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
+            "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+            "bytes": 178155715,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "İzleyici dilekleri",
+                "url": "https://tikmng.com/rehber/fetih-izleyici-dilekleri.html"
+              }
+            ],
+            "cover": "fetih-v1",
+            "announcementId": "fetih-0.1.0",
+            "definition": {
+              "id": "fetih",
+              "klasor": "fetih",
+              "boyut": "124 MB · Oyun motoru dahil",
+              "paketSurumu": "0.1.6"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "fetih",
+            "title": "Fetih",
+            "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
+            "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+            "bytes": 178155715,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "İzleyici dilekleri",
+                "url": "https://tikmng.com/rehber/fetih-izleyici-dilekleri.html"
+              }
+            ],
+            "cover": "fetih-v1",
+            "announcementId": "fetih-0.1.0",
+            "definition": {
+              "id": "fetih",
+              "klasor": "fetih",
+              "boyut": "124 MB · Oyun motoru dahil",
+              "paketSurumu": "0.1.6"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "fetih",
+            "title": "Fetih",
+            "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
+            "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+            "bytes": 178155715,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "İzleyici dilekleri",
+                "url": "https://tikmng.com/rehber/fetih-izleyici-dilekleri.html"
+              }
+            ],
+            "cover": "fetih-v1",
+            "announcementId": "fetih-0.1.0",
+            "definition": {
+              "id": "fetih",
+              "klasor": "fetih",
+              "boyut": "124 MB · Oyun motoru dahil",
+              "paketSurumu": "0.1.6"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "fetih",
+            "title": "Fetih",
+            "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
+            "version": "0.1.7",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
+            "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+            "bytes": 178155715,
+            "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "İzleyici dilekleri",
+                "url": "https://tikmng.com/rehber/fetih-izleyici-dilekleri.html"
+              }
+            ],
+            "cover": "fetih-v1",
+            "announcementId": "fetih-0.1.0",
+            "definition": {
+              "id": "fetih",
+              "klasor": "fetih",
+              "boyut": "124 MB · Oyun motoru dahil",
+              "paketSurumu": "0.1.6"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "hapisten-kac",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "hapisten-kac",
+            "title": "Hapisten Kaç",
+            "description": "Hapisten çıkışa ilerle. Canlı yayın hediyeleri kaçış mücadelesine destek ve engeller ekler.",
+            "version": "0.2.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip",
+            "sha256": "876caec9ad6732f29cc36ed71bdd972e173595ecdb88811538fc3dd7ac2afe9b",
+            "bytes": 123799413,
+            "requirements": "Önce Steam'den ücretsiz Punch Your Way Out Demo (App ID: 5466880) kurulmalıdır. Ardından TikMnG üzerinden mod paketini yükle. Windows 10/11 64 bit ve canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "Steam: Punch Your Way Out Demo",
+                "url": "https://store.steampowered.com/app/5466880/"
+              },
+              {
+                "title": "Hapisten Kaç hediye görseli",
+                "url": "https://tikmng.com/gift-guides/TikMnG-Hapisten-Kac-Hediyeler.png"
+              }
+            ],
+            "cover": "hapisten-kac-v1",
+            "announcementId": "hapisten-kac-0.2.0",
+            "definition": {
+              "id": "hapisten-kac",
+              "klasor": "hapisten-kac",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.2.0"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "hapisten-kac",
+            "title": "Hapisten Kaç",
+            "description": "Hapisten çıkışa ilerle. Canlı yayın hediyeleri kaçış mücadelesine destek ve engeller ekler.",
+            "version": "0.2.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip",
+            "sha256": "876caec9ad6732f29cc36ed71bdd972e173595ecdb88811538fc3dd7ac2afe9b",
+            "bytes": 123799413,
+            "requirements": "Önce Steam'den ücretsiz Punch Your Way Out Demo (App ID: 5466880) kurulmalıdır. Ardından TikMnG üzerinden mod paketini yükle. Windows 10/11 64 bit ve canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "Steam: Punch Your Way Out Demo",
+                "url": "https://store.steampowered.com/app/5466880/"
+              },
+              {
+                "title": "Hapisten Kaç hediye görseli",
+                "url": "https://tikmng.com/gift-guides/TikMnG-Hapisten-Kac-Hediyeler.png"
+              }
+            ],
+            "cover": "hapisten-kac-v1",
+            "announcementId": "hapisten-kac-0.2.0",
+            "definition": {
+              "id": "hapisten-kac",
+              "klasor": "hapisten-kac",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.2.0"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "hapisten-kac",
+            "title": "Hapisten Kaç",
+            "description": "Hapisten çıkışa ilerle. Canlı yayın hediyeleri kaçış mücadelesine destek ve engeller ekler.",
+            "version": "0.2.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip",
+            "sha256": "876caec9ad6732f29cc36ed71bdd972e173595ecdb88811538fc3dd7ac2afe9b",
+            "bytes": 123799413,
+            "requirements": "Önce Steam'den ücretsiz Punch Your Way Out Demo (App ID: 5466880) kurulmalıdır. Ardından TikMnG üzerinden mod paketini yükle. Windows 10/11 64 bit ve canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "Steam: Punch Your Way Out Demo",
+                "url": "https://store.steampowered.com/app/5466880/"
+              },
+              {
+                "title": "Hapisten Kaç hediye görseli",
+                "url": "https://tikmng.com/gift-guides/TikMnG-Hapisten-Kac-Hediyeler.png"
+              }
+            ],
+            "cover": "hapisten-kac-v1",
+            "announcementId": "hapisten-kac-0.2.0",
+            "definition": {
+              "id": "hapisten-kac",
+              "klasor": "hapisten-kac",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.2.0"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "hapisten-kac",
+            "title": "Hapisten Kaç",
+            "description": "Hapisten çıkışa ilerle. Canlı yayın hediyeleri kaçış mücadelesine destek ve engeller ekler.",
+            "version": "0.2.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip",
+            "sha256": "876caec9ad6732f29cc36ed71bdd972e173595ecdb88811538fc3dd7ac2afe9b",
+            "bytes": 123799413,
+            "requirements": "Önce Steam'den ücretsiz Punch Your Way Out Demo (App ID: 5466880) kurulmalıdır. Ardından TikMnG üzerinden mod paketini yükle. Windows 10/11 64 bit ve canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "Steam: Punch Your Way Out Demo",
+                "url": "https://store.steampowered.com/app/5466880/"
+              },
+              {
+                "title": "Hapisten Kaç hediye görseli",
+                "url": "https://tikmng.com/gift-guides/TikMnG-Hapisten-Kac-Hediyeler.png"
+              }
+            ],
+            "cover": "hapisten-kac-v1",
+            "announcementId": "hapisten-kac-0.2.0",
+            "definition": {
+              "id": "hapisten-kac",
+              "klasor": "hapisten-kac",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.2.0"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "hapisten-kac",
+            "title": "Hapisten Kaç",
+            "description": "Hapisten çıkışa ilerle. Canlı yayın hediyeleri kaçış mücadelesine destek ve engeller ekler.",
+            "version": "0.2.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/hapisten-kac-0.2.1/hapisten-kac.zip",
+            "sha256": "876caec9ad6732f29cc36ed71bdd972e173595ecdb88811538fc3dd7ac2afe9b",
+            "bytes": 123799413,
+            "requirements": "Önce Steam'den ücretsiz Punch Your Way Out Demo (App ID: 5466880) kurulmalıdır. Ardından TikMnG üzerinden mod paketini yükle. Windows 10/11 64 bit ve canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [
+              {
+                "title": "Steam: Punch Your Way Out Demo",
+                "url": "https://store.steampowered.com/app/5466880/"
+              },
+              {
+                "title": "Hapisten Kaç hediye görseli",
+                "url": "https://tikmng.com/gift-guides/TikMnG-Hapisten-Kac-Hediyeler.png"
+              }
+            ],
+            "cover": "hapisten-kac-v1",
+            "announcementId": "hapisten-kac-0.2.0",
+            "definition": {
+              "id": "hapisten-kac",
+              "klasor": "hapisten-kac",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.2.0"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "rezervuar-01",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "rezervuar-01",
+            "title": "Uslu Yaratık",
+            "description": "Sığ suya ses çıkarmadan platformlardan ilerle. Yayındaki hediyeler, takipler ve beğeniler parkurun akışını değiştirebilir.",
+            "version": "0.2.10",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/uslu-yaratik-0.2.10/uslu-yaratik.zip",
+            "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+            "bytes": 133790898,
+            "requirements": "Windows 10/11 64 bit ve en az 1 GB boş alan. TikMnG üzerinden yüklenir. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [],
+            "cover": "uslu-yaratik",
+            "announcementId": "rezervuar-01-0.2.9",
+            "definition": {
+              "id": "rezervuar-01",
+              "klasor": "rezervuar-01",
+              "boyut": "127 MB",
+              "paketSurumu": "0.2.9"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "rezervuar-01",
+            "title": "Uslu Yaratık",
+            "description": "Sığ suya ses çıkarmadan platformlardan ilerle. Yayındaki hediyeler, takipler ve beğeniler parkurun akışını değiştirebilir.",
+            "version": "0.2.10",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/uslu-yaratik-0.2.10/uslu-yaratik.zip",
+            "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+            "bytes": 133790898,
+            "requirements": "Windows 10/11 64 bit ve en az 1 GB boş alan. TikMnG üzerinden yüklenir. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [],
+            "cover": "uslu-yaratik",
+            "announcementId": "rezervuar-01-0.2.9",
+            "definition": {
+              "id": "rezervuar-01",
+              "klasor": "rezervuar-01",
+              "boyut": "127 MB",
+              "paketSurumu": "0.2.9"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "rezervuar-01",
+            "title": "Uslu Yaratık",
+            "description": "Sığ suya ses çıkarmadan platformlardan ilerle. Yayındaki hediyeler, takipler ve beğeniler parkurun akışını değiştirebilir.",
+            "version": "0.2.10",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/uslu-yaratik-0.2.10/uslu-yaratik.zip",
+            "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+            "bytes": 133790898,
+            "requirements": "Windows 10/11 64 bit ve en az 1 GB boş alan. TikMnG üzerinden yüklenir. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [],
+            "cover": "uslu-yaratik",
+            "announcementId": "rezervuar-01-0.2.9",
+            "definition": {
+              "id": "rezervuar-01",
+              "klasor": "rezervuar-01",
+              "boyut": "127 MB",
+              "paketSurumu": "0.2.9"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "rezervuar-01",
+            "title": "Uslu Yaratık",
+            "description": "Sığ suya ses çıkarmadan platformlardan ilerle. Yayındaki hediyeler, takipler ve beğeniler parkurun akışını değiştirebilir.",
+            "version": "0.2.10",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/uslu-yaratik-0.2.10/uslu-yaratik.zip",
+            "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+            "bytes": 133790898,
+            "requirements": "Windows 10/11 64 bit ve en az 1 GB boş alan. TikMnG üzerinden yüklenir. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [],
+            "cover": "uslu-yaratik",
+            "announcementId": "rezervuar-01-0.2.9",
+            "definition": {
+              "id": "rezervuar-01",
+              "klasor": "rezervuar-01",
+              "boyut": "127 MB",
+              "paketSurumu": "0.2.9"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "rezervuar-01",
+            "title": "Uslu Yaratık",
+            "description": "Sığ suya ses çıkarmadan platformlardan ilerle. Yayındaki hediyeler, takipler ve beğeniler parkurun akışını değiştirebilir.",
+            "version": "0.2.10",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/uslu-yaratik-0.2.10/uslu-yaratik.zip",
+            "sha256": "9af0e88b203d39b846399665a61fbce1551b4438b0c45177048b28647c299c8b",
+            "bytes": 133790898,
+            "requirements": "Windows 10/11 64 bit ve en az 1 GB boş alan. TikMnG üzerinden yüklenir. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
+            "resources": [],
+            "cover": "uslu-yaratik",
+            "announcementId": "rezervuar-01-0.2.9",
+            "definition": {
+              "id": "rezervuar-01",
+              "klasor": "rezervuar-01",
+              "boyut": "127 MB",
+              "paketSurumu": "0.2.9"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "profile-duel",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-duel",
+            "title": "Teke Tek Profil",
+            "cover": "profile-duel-v1",
+            "announcementId": "profile-duel-0.5.7",
+            "definition": {
+              "id": "profile-duel",
+              "klasor": "profile-duel",
+              "paketSurumu": "0.5.16",
+              "boyut": "Profil düellosu"
+            },
+            "version": "0.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.17/profile-duel.zip",
+            "sha256": "f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
+            "bytes": 208367,
+            "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
+            "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-duel",
+            "title": "Teke Tek Profil",
+            "cover": "profile-duel-v1",
+            "announcementId": "profile-duel-0.5.7",
+            "definition": {
+              "id": "profile-duel",
+              "klasor": "profile-duel",
+              "paketSurumu": "0.5.16",
+              "boyut": "Profil düellosu"
+            },
+            "version": "0.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.17/profile-duel.zip",
+            "sha256": "f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
+            "bytes": 208367,
+            "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
+            "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-duel",
+            "title": "Teke Tek Profil",
+            "cover": "profile-duel-v1",
+            "announcementId": "profile-duel-0.5.7",
+            "definition": {
+              "id": "profile-duel",
+              "klasor": "profile-duel",
+              "paketSurumu": "0.5.16",
+              "boyut": "Profil düellosu"
+            },
+            "version": "0.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.17/profile-duel.zip",
+            "sha256": "f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
+            "bytes": 208367,
+            "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
+            "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-duel",
+            "title": "Teke Tek Profil",
+            "cover": "profile-duel-v1",
+            "announcementId": "profile-duel-0.5.7",
+            "definition": {
+              "id": "profile-duel",
+              "klasor": "profile-duel",
+              "paketSurumu": "0.5.16",
+              "boyut": "Profil düellosu"
+            },
+            "version": "0.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.17/profile-duel.zip",
+            "sha256": "f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
+            "bytes": 208367,
+            "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
+            "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-duel",
+            "title": "Teke Tek Profil",
+            "cover": "profile-duel-v1",
+            "announcementId": "profile-duel-0.5.7",
+            "definition": {
+              "id": "profile-duel",
+              "klasor": "profile-duel",
+              "paketSurumu": "0.5.16",
+              "boyut": "Profil düellosu"
+            },
+            "version": "0.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.17/profile-duel.zip",
+            "sha256": "f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
+            "bytes": 208367,
+            "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
+            "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "turkish-forza-05",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "turkish-forza-05",
+            "title": "Turkish Forza 0.5",
+            "description": "Tsukuba pistinde Murat 131, Tofaş Şahin ve daha hızlı yarış araçlarıyla canlı yayın katılımcılarını yarıştır.",
+            "version": "0.5.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.22/turkish-forza-05.zip",
+            "sha256": "94ebcb27d0516f0a35151be64fb5a678d2fb48043d454f87b21b4f730e2ad833",
+            "bytes": 105733291,
+            "requirements": "Windows 10/11 64 bit, Steam'de kurulu iRacing Arcade Demo ve en az 2 GB boş alan gerekir.",
+            "resources": [],
+            "cover": "turkish-forza-05-v1",
+            "announcementId": "turkish-forza-05-0.5.0",
+            "definition": {
+              "id": "turkish-forza-05",
+              "klasor": "turkish-forza-05",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.5.1"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "turkish-forza-05",
+            "title": "Turkish Forza 0.5",
+            "description": "Tsukuba pistinde Murat 131, Tofaş Şahin ve daha hızlı yarış araçlarıyla canlı yayın katılımcılarını yarıştır.",
+            "version": "0.5.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.22/turkish-forza-05.zip",
+            "sha256": "94ebcb27d0516f0a35151be64fb5a678d2fb48043d454f87b21b4f730e2ad833",
+            "bytes": 105733291,
+            "requirements": "Windows 10/11 64 bit, Steam'de kurulu iRacing Arcade Demo ve en az 2 GB boş alan gerekir.",
+            "resources": [],
+            "cover": "turkish-forza-05-v1",
+            "announcementId": "turkish-forza-05-0.5.0",
+            "definition": {
+              "id": "turkish-forza-05",
+              "klasor": "turkish-forza-05",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.5.1"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "turkish-forza-05",
+            "title": "Turkish Forza 0.5",
+            "description": "Tsukuba pistinde Murat 131, Tofaş Şahin ve daha hızlı yarış araçlarıyla canlı yayın katılımcılarını yarıştır.",
+            "version": "0.5.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.22/turkish-forza-05.zip",
+            "sha256": "94ebcb27d0516f0a35151be64fb5a678d2fb48043d454f87b21b4f730e2ad833",
+            "bytes": 105733291,
+            "requirements": "Windows 10/11 64 bit, Steam'de kurulu iRacing Arcade Demo ve en az 2 GB boş alan gerekir.",
+            "resources": [],
+            "cover": "turkish-forza-05-v1",
+            "announcementId": "turkish-forza-05-0.5.0",
+            "definition": {
+              "id": "turkish-forza-05",
+              "klasor": "turkish-forza-05",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.5.1"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "turkish-forza-05",
+            "title": "Turkish Forza 0.5",
+            "description": "Tsukuba pistinde Murat 131, Tofaş Şahin ve daha hızlı yarış araçlarıyla canlı yayın katılımcılarını yarıştır.",
+            "version": "0.5.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.22/turkish-forza-05.zip",
+            "sha256": "94ebcb27d0516f0a35151be64fb5a678d2fb48043d454f87b21b4f730e2ad833",
+            "bytes": 105733291,
+            "requirements": "Windows 10/11 64 bit, Steam'de kurulu iRacing Arcade Demo ve en az 2 GB boş alan gerekir.",
+            "resources": [],
+            "cover": "turkish-forza-05-v1",
+            "announcementId": "turkish-forza-05-0.5.0",
+            "definition": {
+              "id": "turkish-forza-05",
+              "klasor": "turkish-forza-05",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.5.1"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "turkish-forza-05",
+            "title": "Turkish Forza 0.5",
+            "description": "Tsukuba pistinde Murat 131, Tofaş Şahin ve daha hızlı yarış araçlarıyla canlı yayın katılımcılarını yarıştır.",
+            "version": "0.5.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.22/turkish-forza-05.zip",
+            "sha256": "94ebcb27d0516f0a35151be64fb5a678d2fb48043d454f87b21b4f730e2ad833",
+            "bytes": 105733291,
+            "requirements": "Windows 10/11 64 bit, Steam'de kurulu iRacing Arcade Demo ve en az 2 GB boş alan gerekir.",
+            "resources": [],
+            "cover": "turkish-forza-05-v1",
+            "announcementId": "turkish-forza-05-0.5.0",
+            "definition": {
+              "id": "turkish-forza-05",
+              "klasor": "turkish-forza-05",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.5.1"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "yaratik-arena",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yaratik-arena",
+            "title": "Yaratık Arena",
+            "description": "Duvardaki skor tablosunda yaratık gönderenler ve yayıncıyı öldürenler, görünür can ve enerji barları, 20 saniyelik kan izi temizliği.",
+            "version": "0.1.32",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yaratik-arena-0.1.32/yaratik-arena.zip",
+            "sha256": "261079720f61e9d8cd72b0b6f12a9d08bbddfe56674a37827a7d0ffd1df6a173",
+            "bytes": 155446368,
+            "requirements": "Windows 10/11 64 bit. Steam'den ücretsiz Can 'Em All Demo kurulumu gerekir. Mod ve yerel oyun kopyası için en az 3 GB boş disk. Yüksek yaratık sayıları daha fazla RAM gerektirir.",
+            "resources": [],
+            "cover": "yaratik-arena-v1",
+            "announcementId": "yaratik-arena-0.1.20",
+            "definition": {
+              "id": "yaratik-arena",
+              "klasor": "yaratik-arena",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.32"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yaratik-arena",
+            "title": "Yaratık Arena",
+            "description": "Duvardaki skor tablosunda yaratık gönderenler ve yayıncıyı öldürenler, görünür can ve enerji barları, 20 saniyelik kan izi temizliği.",
+            "version": "0.1.32",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yaratik-arena-0.1.32/yaratik-arena.zip",
+            "sha256": "261079720f61e9d8cd72b0b6f12a9d08bbddfe56674a37827a7d0ffd1df6a173",
+            "bytes": 155446368,
+            "requirements": "Windows 10/11 64 bit. Steam'den ücretsiz Can 'Em All Demo kurulumu gerekir. Mod ve yerel oyun kopyası için en az 3 GB boş disk. Yüksek yaratık sayıları daha fazla RAM gerektirir.",
+            "resources": [],
+            "cover": "yaratik-arena-v1",
+            "announcementId": "yaratik-arena-0.1.20",
+            "definition": {
+              "id": "yaratik-arena",
+              "klasor": "yaratik-arena",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.32"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yaratik-arena",
+            "title": "Yaratık Arena",
+            "description": "Duvardaki skor tablosunda yaratık gönderenler ve yayıncıyı öldürenler, görünür can ve enerji barları, 20 saniyelik kan izi temizliği.",
+            "version": "0.1.32",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yaratik-arena-0.1.32/yaratik-arena.zip",
+            "sha256": "261079720f61e9d8cd72b0b6f12a9d08bbddfe56674a37827a7d0ffd1df6a173",
+            "bytes": 155446368,
+            "requirements": "Windows 10/11 64 bit. Steam'den ücretsiz Can 'Em All Demo kurulumu gerekir. Mod ve yerel oyun kopyası için en az 3 GB boş disk. Yüksek yaratık sayıları daha fazla RAM gerektirir.",
+            "resources": [],
+            "cover": "yaratik-arena-v1",
+            "announcementId": "yaratik-arena-0.1.20",
+            "definition": {
+              "id": "yaratik-arena",
+              "klasor": "yaratik-arena",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.32"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yaratik-arena",
+            "title": "Yaratık Arena",
+            "description": "Duvardaki skor tablosunda yaratık gönderenler ve yayıncıyı öldürenler, görünür can ve enerji barları, 20 saniyelik kan izi temizliği.",
+            "version": "0.1.32",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yaratik-arena-0.1.32/yaratik-arena.zip",
+            "sha256": "261079720f61e9d8cd72b0b6f12a9d08bbddfe56674a37827a7d0ffd1df6a173",
+            "bytes": 155446368,
+            "requirements": "Windows 10/11 64 bit. Steam'den ücretsiz Can 'Em All Demo kurulumu gerekir. Mod ve yerel oyun kopyası için en az 3 GB boş disk. Yüksek yaratık sayıları daha fazla RAM gerektirir.",
+            "resources": [],
+            "cover": "yaratik-arena-v1",
+            "announcementId": "yaratik-arena-0.1.20",
+            "definition": {
+              "id": "yaratik-arena",
+              "klasor": "yaratik-arena",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.32"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "yaratik-arena",
+            "title": "Yaratık Arena",
+            "description": "Duvardaki skor tablosunda yaratık gönderenler ve yayıncıyı öldürenler, görünür can ve enerji barları, 20 saniyelik kan izi temizliği.",
+            "version": "0.1.32",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/yaratik-arena-0.1.32/yaratik-arena.zip",
+            "sha256": "261079720f61e9d8cd72b0b6f12a9d08bbddfe56674a37827a7d0ffd1df6a173",
+            "bytes": 155446368,
+            "requirements": "Windows 10/11 64 bit. Steam'den ücretsiz Can 'Em All Demo kurulumu gerekir. Mod ve yerel oyun kopyası için en az 3 GB boş disk. Yüksek yaratık sayıları daha fazla RAM gerektirir.",
+            "resources": [],
+            "cover": "yaratik-arena-v1",
+            "announcementId": "yaratik-arena-0.1.20",
+            "definition": {
+              "id": "yaratik-arena",
+              "klasor": "yaratik-arena",
+              "boyut": "Mod paketi + Steam demosu",
+              "paketSurumu": "0.1.32"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "profile-contest",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-contest",
+            "title": "Profil Yarışması",
+            "cover": "profile-contest-v1",
+            "definition": {
+              "id": "profile-contest",
+              "klasor": "profile-contest",
+              "boyut": "Küçük oyun paketi",
+              "paketSurumu": "0.4.2"
+            },
+            "version": "0.4.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.3/profile-contest-0.4.3.zip",
+            "sha256": "703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87",
+            "bytes": 47220436,
+            "description": "İki, üç veya dört profil seç. Her slot için bir hediye belirle; hediyeler profilden bağımsız çubuklarda adet olarak sayılır. Profil ve süre, hediye çubukları ve kalıcı Top için ayrı widget bağlantıları bulunur.",
+            "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-contest",
+            "title": "Profil Yarışması",
+            "cover": "profile-contest-v1",
+            "definition": {
+              "id": "profile-contest",
+              "klasor": "profile-contest",
+              "boyut": "Küçük oyun paketi",
+              "paketSurumu": "0.4.2"
+            },
+            "version": "0.4.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.3/profile-contest-0.4.3.zip",
+            "sha256": "703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87",
+            "bytes": 47220436,
+            "description": "İki, üç veya dört profil seç. Her slot için bir hediye belirle; hediyeler profilden bağımsız çubuklarda adet olarak sayılır. Profil ve süre, hediye çubukları ve kalıcı Top için ayrı widget bağlantıları bulunur.",
+            "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-contest",
+            "title": "Profil Yarışması",
+            "cover": "profile-contest-v1",
+            "definition": {
+              "id": "profile-contest",
+              "klasor": "profile-contest",
+              "boyut": "Küçük oyun paketi",
+              "paketSurumu": "0.4.2"
+            },
+            "version": "0.4.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.3/profile-contest-0.4.3.zip",
+            "sha256": "703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87",
+            "bytes": 47220436,
+            "description": "İki, üç veya dört profil seç. Her slot için bir hediye belirle; hediyeler profilden bağımsız çubuklarda adet olarak sayılır. Profil ve süre, hediye çubukları ve kalıcı Top için ayrı widget bağlantıları bulunur.",
+            "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-contest",
+            "title": "Profil Yarışması",
+            "cover": "profile-contest-v1",
+            "definition": {
+              "id": "profile-contest",
+              "klasor": "profile-contest",
+              "boyut": "Küçük oyun paketi",
+              "paketSurumu": "0.4.2"
+            },
+            "version": "0.4.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.3/profile-contest-0.4.3.zip",
+            "sha256": "703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87",
+            "bytes": 47220436,
+            "description": "İki, üç veya dört profil seç. Her slot için bir hediye belirle; hediyeler profilden bağımsız çubuklarda adet olarak sayılır. Profil ve süre, hediye çubukları ve kalıcı Top için ayrı widget bağlantıları bulunur.",
+            "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "profile-contest",
+            "title": "Profil Yarışması",
+            "cover": "profile-contest-v1",
+            "definition": {
+              "id": "profile-contest",
+              "klasor": "profile-contest",
+              "boyut": "Küçük oyun paketi",
+              "paketSurumu": "0.4.2"
+            },
+            "version": "0.4.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.3/profile-contest-0.4.3.zip",
+            "sha256": "703d7f6a49664c27893da8d43dbced04dc944403b8f65bdba1aa6403a90c7f87",
+            "bytes": 47220436,
+            "description": "İki, üç veya dört profil seç. Her slot için bir hediye belirle; hediyeler profilden bağımsız çubuklarda adet olarak sayılır. Profil ve süre, hediye çubukları ve kalıcı Top için ayrı widget bağlantıları bulunur.",
+            "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "minecraft-snake-arena",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "minecraft-snake-arena",
+            "title": "Minecraft Yılan Oyunu",
+            "description": "İzleyiciler yılanlarıyla arenaya katılır. Hediyeler kütleyi artırır; yılanlar yem toplar ve birbirlerini kovalayarak büyür.",
+            "version": "0.16.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snake-0.16.1/minecraft-snake-arena-0.16.1.zip",
+            "sha256": "ac8b95c35e8b9222771347c53cddd04a20f3aaa69bd763cde3c15887f5d27c7a",
+            "bytes": 823042508,
+            "requirements": "Windows 10/11 64 bit, 8 GB RAM. Minecraft 1.20.1 / Forge 47.4.20 oyun paketi gerekir.",
+            "resources": [],
+            "cover": "minecraft-yilan-cover-v2",
+            "definition": {
+              "id": "minecraft-snake-arena",
+              "klasor": "minecraft-snake-arena",
+              "boyut": "787 MB",
+              "paketSurumu": "0.16.1",
+              "minecraft": true,
+              "modFile": "tikmng_snake_arena-0.16.0.jar",
+              "configFile": "tikmng-snake-arena.json"
+            }
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "minecraft-snake-arena",
+            "title": "Minecraft Yılan Oyunu",
+            "description": "İzleyiciler yılanlarıyla arenaya katılır. Hediyeler kütleyi artırır; yılanlar yem toplar ve birbirlerini kovalayarak büyür.",
+            "version": "0.16.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snake-0.16.1/minecraft-snake-arena-0.16.1.zip",
+            "sha256": "ac8b95c35e8b9222771347c53cddd04a20f3aaa69bd763cde3c15887f5d27c7a",
+            "bytes": 823042508,
+            "requirements": "Windows 10/11 64 bit, 8 GB RAM. Minecraft 1.20.1 / Forge 47.4.20 oyun paketi gerekir.",
+            "resources": [],
+            "cover": "minecraft-yilan-cover-v2",
+            "definition": {
+              "id": "minecraft-snake-arena",
+              "klasor": "minecraft-snake-arena",
+              "boyut": "787 MB",
+              "paketSurumu": "0.16.1",
+              "minecraft": true,
+              "modFile": "tikmng_snake_arena-0.16.0.jar",
+              "configFile": "tikmng-snake-arena.json"
+            }
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "minecraft-snake-arena",
+            "title": "Minecraft Yılan Oyunu",
+            "description": "İzleyiciler yılanlarıyla arenaya katılır. Hediyeler kütleyi artırır; yılanlar yem toplar ve birbirlerini kovalayarak büyür.",
+            "version": "0.16.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snake-0.16.1/minecraft-snake-arena-0.16.1.zip",
+            "sha256": "ac8b95c35e8b9222771347c53cddd04a20f3aaa69bd763cde3c15887f5d27c7a",
+            "bytes": 823042508,
+            "requirements": "Windows 10/11 64 bit, 8 GB RAM. Minecraft 1.20.1 / Forge 47.4.20 oyun paketi gerekir.",
+            "resources": [],
+            "cover": "minecraft-yilan-cover-v2",
+            "definition": {
+              "id": "minecraft-snake-arena",
+              "klasor": "minecraft-snake-arena",
+              "boyut": "787 MB",
+              "paketSurumu": "0.16.1",
+              "minecraft": true,
+              "modFile": "tikmng_snake_arena-0.16.0.jar",
+              "configFile": "tikmng-snake-arena.json"
+            }
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "minecraft-snake-arena",
+            "title": "Minecraft Yılan Oyunu",
+            "description": "İzleyiciler yılanlarıyla arenaya katılır. Hediyeler kütleyi artırır; yılanlar yem toplar ve birbirlerini kovalayarak büyür.",
+            "version": "0.16.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snake-0.16.1/minecraft-snake-arena-0.16.1.zip",
+            "sha256": "ac8b95c35e8b9222771347c53cddd04a20f3aaa69bd763cde3c15887f5d27c7a",
+            "bytes": 823042508,
+            "requirements": "Windows 10/11 64 bit, 8 GB RAM. Minecraft 1.20.1 / Forge 47.4.20 oyun paketi gerekir.",
+            "resources": [],
+            "cover": "minecraft-yilan-cover-v2",
+            "definition": {
+              "id": "minecraft-snake-arena",
+              "klasor": "minecraft-snake-arena",
+              "boyut": "787 MB",
+              "paketSurumu": "0.16.1",
+              "minecraft": true,
+              "modFile": "tikmng_snake_arena-0.16.0.jar",
+              "configFile": "tikmng-snake-arena.json"
+            }
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "minecraft-snake-arena",
+            "title": "Minecraft Yılan Oyunu",
+            "description": "İzleyiciler yılanlarıyla arenaya katılır. Hediyeler kütleyi artırır; yılanlar yem toplar ve birbirlerini kovalayarak büyür.",
+            "requirements": "Windows 10/11 64 bit, 8 GB RAM. Minecraft 1.20.1 / Forge 47.4.20 oyun paketi gerekir.",
+            "resources": [],
+            "version": "0.16.1",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snake-0.16.1/minecraft-snake-arena-0.16.1.zip",
+            "bytes": 823042508,
+            "sha256": "ac8b95c35e8b9222771347c53cddd04a20f3aaa69bd763cde3c15887f5d27c7a",
+            "cover": "minecraft-yilan-cover-v2",
+            "definition": {
+              "id": "minecraft-snake-arena",
+              "klasor": "minecraft-snake-arena",
+              "boyut": "787 MB",
+              "paketSurumu": "0.16.1",
+              "minecraft": true,
+              "modFile": "tikmng_snake_arena-0.16.0.jar",
+              "configFile": "tikmng-snake-arena.json"
+            }
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "caahr",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "caahr",
+            "title": "Sesli Sürüş",
+            "description": "Sesinle ya da WASD ile hızlan; rampaları, kavşakları ve dönen trafiği geç. İzleyici hediyeleri seni ileri taşıyabilir, kafese hapsedebilir veya bir hortumla geri savurabilir.",
+            "version": "0.6.12",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-hotfix-7.0.5/voice-driving-0.6.12.zip",
+            "sha256": "0f253c9c7d547ffad23ed40a75ef7510e61b31b935f4767ecfc6af19758e9f0f",
+            "bytes": 63233577,
+            "requirements": "Steam üzerinden CAAAHR Demo ve TikMnG oyun eklentisi gerekir.",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "caahr",
+            "title": "Sesli Sürüş",
+            "description": "Sesinle ya da WASD ile hızlan; rampaları, kavşakları ve dönen trafiği geç. İzleyici hediyeleri seni ileri taşıyabilir, kafese hapsedebilir veya bir hortumla geri savurabilir.",
+            "version": "0.6.12",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-hotfix-7.0.5/voice-driving-0.6.12.zip",
+            "sha256": "0f253c9c7d547ffad23ed40a75ef7510e61b31b935f4767ecfc6af19758e9f0f",
+            "bytes": 63233577,
+            "requirements": "Steam üzerinden CAAAHR Demo ve TikMnG oyun eklentisi gerekir.",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "caahr",
+            "title": "Sesli Sürüş",
+            "description": "Sesinle ya da WASD ile hızlan; rampaları, kavşakları ve dönen trafiği geç. İzleyici hediyeleri seni ileri taşıyabilir, kafese hapsedebilir veya bir hortumla geri savurabilir.",
+            "version": "0.6.12",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-hotfix-7.0.5/voice-driving-0.6.12.zip",
+            "sha256": "0f253c9c7d547ffad23ed40a75ef7510e61b31b935f4767ecfc6af19758e9f0f",
+            "bytes": 63233577,
+            "requirements": "Steam üzerinden CAAAHR Demo ve TikMnG oyun eklentisi gerekir.",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "caahr",
+            "title": "Sesli Sürüş",
+            "description": "Sesinle ya da WASD ile hızlan; rampaları, kavşakları ve dönen trafiği geç. İzleyici hediyeleri seni ileri taşıyabilir, kafese hapsedebilir veya bir hortumla geri savurabilir.",
+            "version": "0.6.12",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-hotfix-7.0.5/voice-driving-0.6.12.zip",
+            "sha256": "0f253c9c7d547ffad23ed40a75ef7510e61b31b935f4767ecfc6af19758e9f0f",
+            "bytes": 63233577,
+            "requirements": "Steam üzerinden CAAAHR Demo ve TikMnG oyun eklentisi gerekir.",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "caahr",
+            "title": "Sesli Sürüş",
+            "description": "Sesinle ya da WASD ile hızlan; rampaları, kavşakları ve dönen trafiği geç. İzleyici hediyeleri seni ileri taşıyabilir, kafese hapsedebilir veya bir hortumla geri savurabilir.",
+            "version": "0.6.12",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-hotfix-7.0.5/voice-driving-0.6.12.zip",
+            "sha256": "0f253c9c7d547ffad23ed40a75ef7510e61b31b935f4767ecfc6af19758e9f0f",
+            "bytes": 63233577,
+            "requirements": "Steam üzerinden CAAAHR Demo ve TikMnG oyun eklentisi gerekir.",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "battle-royale",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "battle-royale",
+            "title": "Minecraft, PUBG",
+            "description": "İzleyiciler uçaktan paraşütle iner, hediyelerle silahlarını ve zırhlarını geliştirir. Daralan güvenli alanın içinde son kişi olmak için savaşırlar.",
+            "version": "7.0.5",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-components-7.0.9/c7b568fd217e48bc7a255b8dc37a2637960a22a33b59f8fc1e24ded6556e4b8b.zip",
+            "sha256": "c7b568fd217e48bc7a255b8dc37a2637960a22a33b59f8fc1e24ded6556e4b8b",
+            "bytes": 179840132,
+            "requirements": "",
+            "resources": [],
+            "files": [
+              {
+                "path": ".tikmng-content.json",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-components-7.0.9/51db1494f06b9019f17ccc4ab4ca21fba78a2099662a2a38dfd75085d3fab99e.json",
+                "sha256": "51db1494f06b9019f17ccc4ab4ca21fba78a2099662a2a38dfd75085d3fab99e",
+                "bytes": 1741882
+              }
+            ],
+            "format": "shared-runtime-v2"
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "battle-royale",
+            "title": "Minecraft, PUBG",
+            "description": "İzleyiciler uçaktan paraşütle iner, hediyelerle silahlarını ve zırhlarını geliştirir. Daralan güvenli alanın içinde son kişi olmak için savaşırlar.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/battle-royale-7.0.4.zip",
+            "sha256": "e2b7f1a3e87b9ded7c0d5afca85df4ded1e7893d054b633295e96fada38d6ac8",
+            "bytes": 956511710,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "battle-royale",
+            "title": "Minecraft, PUBG",
+            "description": "İzleyiciler uçaktan paraşütle iner, hediyelerle silahlarını ve zırhlarını geliştirir. Daralan güvenli alanın içinde son kişi olmak için savaşırlar.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/battle-royale-7.0.4.zip",
+            "sha256": "e2b7f1a3e87b9ded7c0d5afca85df4ded1e7893d054b633295e96fada38d6ac8",
+            "bytes": 956511710,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "battle-royale",
+            "title": "Minecraft, PUBG",
+            "description": "İzleyiciler uçaktan paraşütle iner, hediyelerle silahlarını ve zırhlarını geliştirir. Daralan güvenli alanın içinde son kişi olmak için savaşırlar.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/battle-royale-7.0.4.zip",
+            "sha256": "e2b7f1a3e87b9ded7c0d5afca85df4ded1e7893d054b633295e96fada38d6ac8",
+            "bytes": 956511710,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "battle-royale",
+            "title": "Minecraft, PUBG",
+            "description": "İzleyiciler uçaktan paraşütle iner, hediyelerle silahlarını ve zırhlarını geliştirir. Daralan güvenli alanın içinde son kişi olmak için savaşırlar.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/battle-royale-7.0.4.zip",
+            "sha256": "e2b7f1a3e87b9ded7c0d5afca85df4ded1e7893d054b633295e96fada38d6ac8",
+            "bytes": 956511710,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "snow-war",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "snow-war",
+            "title": "Minecraft Kartopu Savaşı",
+            "description": "İzleyici profilleri kartopu savaşçılarına dönüşür. Gelen hediyeler takımları, canı ve özel kar saldırılarını güçlendirirken kış arenasında rekabet büyür.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snow-war-7.0.6/b8cae611264a6518c1ff9d3ac358b1bdf1230c81cd6e11346387f33265882dc2.zip",
+            "sha256": "b8cae611264a6518c1ff9d3ac358b1bdf1230c81cd6e11346387f33265882dc2",
+            "bytes": 105812215,
+            "requirements": "",
+            "resources": [],
+            "files": [
+              {
+                "path": ".tikmng-content.json",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snow-war-7.0.6/aa5fe53955162ec5fa640b7d914891d09ca5e66a2dba9266c94ff7f7ea74432c.json",
+                "sha256": "aa5fe53955162ec5fa640b7d914891d09ca5e66a2dba9266c94ff7f7ea74432c",
+                "bytes": 1872495
+              }
+            ],
+            "format": "shared-runtime-v2"
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "snow-war",
+            "title": "Minecraft Kartopu Savaşı",
+            "description": "İzleyici profilleri kartopu savaşçılarına dönüşür. Gelen hediyeler takımları, canı ve özel kar saldırılarını güçlendirirken kış arenasında rekabet büyür.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/snow-war-7.0.4.zip",
+            "sha256": "0b6ab673a28e50d33909c23e4d7766114e971034364e017bd5980b805428bfc2",
+            "bytes": 914729845,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "snow-war",
+            "title": "Minecraft Kartopu Savaşı",
+            "description": "İzleyici profilleri kartopu savaşçılarına dönüşür. Gelen hediyeler takımları, canı ve özel kar saldırılarını güçlendirirken kış arenasında rekabet büyür.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/snow-war-7.0.4.zip",
+            "sha256": "0b6ab673a28e50d33909c23e4d7766114e971034364e017bd5980b805428bfc2",
+            "bytes": 914729845,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "snow-war",
+            "title": "Minecraft Kartopu Savaşı",
+            "description": "İzleyici profilleri kartopu savaşçılarına dönüşür. Gelen hediyeler takımları, canı ve özel kar saldırılarını güçlendirirken kış arenasında rekabet büyür.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/snow-war-7.0.4.zip",
+            "sha256": "0b6ab673a28e50d33909c23e4d7766114e971034364e017bd5980b805428bfc2",
+            "bytes": 914729845,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "snow-war",
+            "title": "Minecraft Kartopu Savaşı",
+            "description": "İzleyici profilleri kartopu savaşçılarına dönüşür. Gelen hediyeler takımları, canı ve özel kar saldırılarını güçlendirirken kış arenasında rekabet büyür.",
+            "version": "7.0.4",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/minecraft-install-20261027/snow-war-7.0.4.zip",
+            "sha256": "0b6ab673a28e50d33909c23e4d7766114e971034364e017bd5980b805428bfc2",
+            "bytes": 914729845,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "vs",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "vs",
+            "title": "TikTok VS Profil",
+            "description": "Yayından iki profil seç. Her tarafa bir hediye belirle; hediyeler bağımsız barı doldurur. Profil ve süre ile hediye barını iki ayrı yayın bağlantısından göster.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "vs",
+            "title": "TikTok VS Profil",
+            "description": "Yayından iki profil seç. Her tarafa bir hediye belirle; hediyeler bağımsız barı doldurur. Profil ve süre ile hediye barını iki ayrı yayın bağlantısından göster.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "vs",
+            "title": "TikTok VS Profil",
+            "description": "Yayından iki profil seç. Her tarafa bir hediye belirle; hediyeler bağımsız barı doldurur. Profil ve süre ile hediye barını iki ayrı yayın bağlantısından göster.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "vs",
+            "title": "TikTok VS Profil",
+            "description": "Yayından iki profil seç. Her tarafa bir hediye belirle; hediyeler bağımsız barı doldurur. Profil ve süre ile hediye barını iki ayrı yayın bağlantısından göster.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "vs",
+            "title": "TikTok VS Profil",
+            "description": "Yayından iki profil seç. Her tarafa bir hediye belirle; hediyeler bağımsız barı doldurur. Profil ve süre ile hediye barını iki ayrı yayın bağlantısından göster.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "puanlama",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "puanlama",
+            "title": "Profil Puanlama",
+            "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "puanlama",
+            "title": "Profil Puanlama",
+            "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "puanlama",
+            "title": "Profil Puanlama",
+            "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "puanlama",
+            "title": "Profil Puanlama",
+            "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "puanlama",
+            "title": "Profil Puanlama",
+            "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
+            "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
+            "bytes": 58407502,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "orbit",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "orbit",
+            "title": "MNG Orbit",
+            "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
+            "version": "7.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/orbit-7.1.0/mng-orbit-7.1.0.zip",
+            "sha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+            "bytes": 711193510,
+            "requirements": "Windows 10 / 11, 64 bit. Mevcut TikMnG Launcher üzerinden güncellenir. B: yayın ve eylemler; P: başlat; Q: görünümü gizle; sol tuş: top ver; H: 5× hız.",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "orbit",
+            "title": "MNG Orbit",
+            "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
+            "version": "7.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/orbit-7.1.0/mng-orbit-7.1.0.zip",
+            "sha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+            "bytes": 711193510,
+            "requirements": "Windows 10 / 11, 64 bit. Mevcut TikMnG Launcher üzerinden güncellenir. B: yayın ve eylemler; P: başlat; Q: görünümü gizle; sol tuş: top ver; H: 5× hız.",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "orbit",
+            "title": "MNG Orbit",
+            "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
+            "version": "7.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/orbit-7.1.0/mng-orbit-7.1.0.zip",
+            "sha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+            "bytes": 711193510,
+            "requirements": "Windows 10 / 11, 64 bit. Mevcut TikMnG Launcher üzerinden güncellenir. B: yayın ve eylemler; P: başlat; Q: görünümü gizle; sol tuş: top ver; H: 5× hız.",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "orbit",
+            "title": "MNG Orbit",
+            "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
+            "version": "7.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/orbit-7.1.0/mng-orbit-7.1.0.zip",
+            "sha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+            "bytes": 711193510,
+            "requirements": "Windows 10 / 11, 64 bit. Mevcut TikMnG Launcher üzerinden güncellenir. B: yayın ve eylemler; P: başlat; Q: görünümü gizle; sol tuş: top ver; H: 5× hız.",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "orbit",
+            "title": "MNG Orbit",
+            "description": "Katıl, beğeni veya takiple arenaya gir. Yayıncı sol tuşla +50 kütle verir, H ile 5× hızlandırır ve P ile savaşı başlatır. Profiller çarpışarak mücadele eder; hediyeler ayrı bağlantıda yalnız adet olarak gösterilir.",
+            "version": "7.1.0",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/orbit-7.1.0/mng-orbit-7.1.0.zip",
+            "sha256": "57a18a1d5b90025a63e8a14f7e7f05ae8ffac77bb5f9125137be4f293adca339",
+            "bytes": 711193510,
+            "requirements": "Windows 10 / 11, 64 bit. Mevcut TikMnG Launcher üzerinden güncellenir. B: yayın ve eylemler; P: başlat; Q: görünümü gizle; sol tuş: top ver; H: 5× hız.",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "gelene-gecene",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "gelene-gecene",
+            "title": "Gelene Geçene",
+            "description": "Unturned dünyasında yayın hediyeleri canavarlara dönüşür. Kurtuluş görevini tamamlamaya çalışırken izleyicilerin kalkan, bomba ve yeni düşman hamlelerine uyum sağla.",
+            "version": "6.1.2",
+            "url": "https://mng-license-server1.onrender.com/download/game/gelene-gecene.zip",
+            "sha256": null,
+            "bytes": null,
+            "requirements": "Steam ve Unturned (App ID: 304930) kurulumu gereklidir.",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "gelene-gecene",
+            "title": "Gelene Geçene",
+            "description": "Unturned dünyasında yayın hediyeleri canavarlara dönüşür. Kurtuluş görevini tamamlamaya çalışırken izleyicilerin kalkan, bomba ve yeni düşman hamlelerine uyum sağla.",
+            "version": "6.1.2",
+            "url": "https://mng-license-server1.onrender.com/download/game/gelene-gecene.zip",
+            "sha256": null,
+            "bytes": null,
+            "requirements": "Steam ve Unturned (App ID: 304930) kurulumu gereklidir.",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "gelene-gecene",
+            "title": "Gelene Geçene",
+            "description": "Unturned dünyasında yayın hediyeleri canavarlara dönüşür. Kurtuluş görevini tamamlamaya çalışırken izleyicilerin kalkan, bomba ve yeni düşman hamlelerine uyum sağla.",
+            "version": "6.1.2",
+            "url": "https://mng-license-server1.onrender.com/download/game/gelene-gecene.zip",
+            "sha256": null,
+            "bytes": null,
+            "requirements": "Steam ve Unturned (App ID: 304930) kurulumu gereklidir.",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "gelene-gecene",
+            "title": "Gelene Geçene",
+            "description": "Unturned dünyasında yayın hediyeleri canavarlara dönüşür. Kurtuluş görevini tamamlamaya çalışırken izleyicilerin kalkan, bomba ve yeni düşman hamlelerine uyum sağla.",
+            "version": "6.1.2",
+            "url": "https://mng-license-server1.onrender.com/download/game/gelene-gecene.zip",
+            "sha256": null,
+            "bytes": null,
+            "requirements": "Steam ve Unturned (App ID: 304930) kurulumu gereklidir.",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "gelene-gecene",
+            "title": "Gelene Geçene",
+            "description": "Unturned dünyasında yayın hediyeleri canavarlara dönüşür. Kurtuluş görevini tamamlamaya çalışırken izleyicilerin kalkan, bomba ve yeni düşman hamlelerine uyum sağla.",
+            "version": "6.1.2",
+            "url": "https://mng-license-server1.onrender.com/download/game/gelene-gecene.zip",
+            "sha256": null,
+            "bytes": null,
+            "requirements": "Steam ve Unturned (App ID: 304930) kurulumu gereklidir.",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "duck-hunt",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "duck-hunt",
+            "title": "MNG Dodge Hunter",
+            "description": "Karnaval poligonunda canlı yayın hediyeleri ördeklere dönüşür. Hareketli hedefleri vur ve izleyicilerinin katkılarıyla değişen sıralamada ilerle.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/duck-hunt-7.0.3.zip",
+            "sha256": "709e8b68728e2773a7f8bb567a0a3fae01d9e7550d920195ae1ca30d72bd197e",
+            "bytes": 13893569,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "duck-hunt",
+            "title": "MNG Dodge Hunter",
+            "description": "Karnaval poligonunda canlı yayın hediyeleri ördeklere dönüşür. Hareketli hedefleri vur ve izleyicilerinin katkılarıyla değişen sıralamada ilerle.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/duck-hunt-7.0.3.zip",
+            "sha256": "709e8b68728e2773a7f8bb567a0a3fae01d9e7550d920195ae1ca30d72bd197e",
+            "bytes": 13893569,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "duck-hunt",
+            "title": "MNG Dodge Hunter",
+            "description": "Karnaval poligonunda canlı yayın hediyeleri ördeklere dönüşür. Hareketli hedefleri vur ve izleyicilerinin katkılarıyla değişen sıralamada ilerle.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/duck-hunt-7.0.3.zip",
+            "sha256": "709e8b68728e2773a7f8bb567a0a3fae01d9e7550d920195ae1ca30d72bd197e",
+            "bytes": 13893569,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "duck-hunt",
+            "title": "MNG Dodge Hunter",
+            "description": "Karnaval poligonunda canlı yayın hediyeleri ördeklere dönüşür. Hareketli hedefleri vur ve izleyicilerinin katkılarıyla değişen sıralamada ilerle.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/duck-hunt-7.0.3.zip",
+            "sha256": "709e8b68728e2773a7f8bb567a0a3fae01d9e7550d920195ae1ca30d72bd197e",
+            "bytes": 13893569,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "duck-hunt",
+            "title": "MNG Dodge Hunter",
+            "description": "Karnaval poligonunda canlı yayın hediyeleri ördeklere dönüşür. Hareketli hedefleri vur ve izleyicilerinin katkılarıyla değişen sıralamada ilerle.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/duck-hunt-7.0.3.zip",
+            "sha256": "709e8b68728e2773a7f8bb567a0a3fae01d9e7550d920195ae1ca30d72bd197e",
+            "bytes": 13893569,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "pony-life",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "pony-life",
+            "title": "Pony Katırı",
+            "description": "Profil fotoğraflı atlar canlı yarış pistinde sıralanır. Hediyeler ve beğenilerle yarışa katılan izleyiciler atlarını hızlandırarak kürsüye ulaşmaya çalışır.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/pony-life-7.0.3.zip",
+            "sha256": "59772411ef65f274347b9b9ea832e0ed0a000d165abdea38e4a43e5bb0421110",
+            "bytes": 26202443,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "pony-life",
+            "title": "Pony Katırı",
+            "description": "Profil fotoğraflı atlar canlı yarış pistinde sıralanır. Hediyeler ve beğenilerle yarışa katılan izleyiciler atlarını hızlandırarak kürsüye ulaşmaya çalışır.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/pony-life-7.0.3.zip",
+            "sha256": "59772411ef65f274347b9b9ea832e0ed0a000d165abdea38e4a43e5bb0421110",
+            "bytes": 26202443,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "pony-life",
+            "title": "Pony Katırı",
+            "description": "Profil fotoğraflı atlar canlı yarış pistinde sıralanır. Hediyeler ve beğenilerle yarışa katılan izleyiciler atlarını hızlandırarak kürsüye ulaşmaya çalışır.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/pony-life-7.0.3.zip",
+            "sha256": "59772411ef65f274347b9b9ea832e0ed0a000d165abdea38e4a43e5bb0421110",
+            "bytes": 26202443,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "pony-life",
+            "title": "Pony Katırı",
+            "description": "Profil fotoğraflı atlar canlı yarış pistinde sıralanır. Hediyeler ve beğenilerle yarışa katılan izleyiciler atlarını hızlandırarak kürsüye ulaşmaya çalışır.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/pony-life-7.0.3.zip",
+            "sha256": "59772411ef65f274347b9b9ea832e0ed0a000d165abdea38e4a43e5bb0421110",
+            "bytes": 26202443,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "pony-life",
+            "title": "Pony Katırı",
+            "description": "Profil fotoğraflı atlar canlı yarış pistinde sıralanır. Hediyeler ve beğenilerle yarışa katılan izleyiciler atlarını hızlandırarak kürsüye ulaşmaya çalışır.",
+            "version": "7.0.3",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/pony-life-7.0.3.zip",
+            "sha256": "59772411ef65f274347b9b9ea832e0ed0a000d165abdea38e4a43e5bb0421110",
+            "bytes": 26202443,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "frog-river",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "frog-river",
+            "title": "Vak Vak Jump",
+            "description": "Kurbağanı seç, nehirdeki nilüferlerden ilerle. Canlı yayından gelen destek ve cezalarla değişen yarışta düşmeden hedefe ulaş.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/frog-river-7.0.6.zip",
+            "sha256": "b22c9f69a4ce63a9c265a6a7b31d4a9d4085ac8317d9ffdfd6c2d77d078469a3",
+            "bytes": 70595345,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "frog-river",
+            "title": "Vak Vak Jump",
+            "description": "Kurbağanı seç, nehirdeki nilüferlerden ilerle. Canlı yayından gelen destek ve cezalarla değişen yarışta düşmeden hedefe ulaş.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/frog-river-7.0.6.zip",
+            "sha256": "b22c9f69a4ce63a9c265a6a7b31d4a9d4085ac8317d9ffdfd6c2d77d078469a3",
+            "bytes": 70595345,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "frog-river",
+            "title": "Vak Vak Jump",
+            "description": "Kurbağanı seç, nehirdeki nilüferlerden ilerle. Canlı yayından gelen destek ve cezalarla değişen yarışta düşmeden hedefe ulaş.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/frog-river-7.0.6.zip",
+            "sha256": "b22c9f69a4ce63a9c265a6a7b31d4a9d4085ac8317d9ffdfd6c2d77d078469a3",
+            "bytes": 70595345,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "frog-river",
+            "title": "Vak Vak Jump",
+            "description": "Kurbağanı seç, nehirdeki nilüferlerden ilerle. Canlı yayından gelen destek ve cezalarla değişen yarışta düşmeden hedefe ulaş.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/frog-river-7.0.6.zip",
+            "sha256": "b22c9f69a4ce63a9c265a6a7b31d4a9d4085ac8317d9ffdfd6c2d77d078469a3",
+            "bytes": 70595345,
+            "requirements": "",
+            "resources": []
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "frog-river",
+            "title": "Vak Vak Jump",
+            "description": "Kurbağanı seç, nehirdeki nilüferlerden ilerle. Canlı yayından gelen destek ve cezalarla değişen yarışta düşmeden hedefe ulaş.",
+            "version": "7.0.6",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/v7.0.26/frog-river-7.0.6.zip",
+            "sha256": "b22c9f69a4ce63a9c265a6a7b31d4a9d4085ac8317d9ffdfd6c2d77d078469a3",
+            "bytes": 70595345,
+            "requirements": "",
+            "resources": []
+          }
+        }
+      },
+      "physicalInstall": true
+    },
+    {
+      "id": "zombie-war",
+      "scenarios": {
+        "remote": {
+          "status": {
+            "source": "remote",
+            "code": "remote",
+            "message": "Sunucudaki içerik kataloğu kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": false,
+            "cacheable": true,
+            "revision": 2026120705,
+            "remoteRevision": 2026120705,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "zombie-war",
+            "title": "Zombie War",
+            "description": "Minecraft savaş alanında yayın hediyeleri yaratıklara, silah geliştirmelerine ve özel etkilere dönüşür. İzleyicilerin desteğiyle dalgalara dayan; sesle ateş ederek mücadeleyi sürdür.",
+            "version": "6.5.18",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-components-7.0.9/a52ae142d105715cff7578e1c66b80bfc6d72dd8989b6829ddaa7bbd1810c86d.zip",
+            "sha256": "a52ae142d105715cff7578e1c66b80bfc6d72dd8989b6829ddaa7bbd1810c86d",
+            "bytes": 174352665,
+            "requirements": "",
+            "resources": [
+              {
+                "title": "Hazır hediye görseli (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/TikMnG-Zombie-War-Hediye-Listesi.png"
+              }
+            ],
+            "files": [
+              {
+                "path": ".tikmng-content.json",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-components-7.0.9/c8fe001340b1bedb6e26d53fe41449b0f221e4184a5f99ddb0c853a5150e1019.json",
+                "sha256": "c8fe001340b1bedb6e26d53fe41449b0f221e4184a5f99ddb0c853a5150e1019",
+                "bytes": 1905040
+              }
+            ],
+            "format": "shared-runtime-v2"
+          }
+        },
+        "bundled": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "zombie-war",
+            "title": "Zombie War",
+            "description": "Minecraft savaş alanında yayın hediyeleri yaratıklara, silah geliştirmelerine ve özel etkilere dönüşür. İzleyicilerin desteğiyle dalgalara dayan; sesle ateş ederek mücadeleyi sürdür.",
+            "version": "6.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/zombie-war.zip",
+            "sha256": "9d2d641f05d2bec905522202d0f523e64bd5b4868e45f03148bfe37ece466749",
+            "bytes": 947576508,
+            "requirements": "",
+            "resources": [
+              {
+                "title": "Hazır hediye görseli (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/TikMnG-Zombie-War-Hediye-Listesi.png"
+              }
+            ]
+          }
+        },
+        "stale-cache": {
+          "status": {
+            "source": "bundled",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "zombie-war",
+            "title": "Zombie War",
+            "description": "Minecraft savaş alanında yayın hediyeleri yaratıklara, silah geliştirmelerine ve özel etkilere dönüşür. İzleyicilerin desteğiyle dalgalara dayan; sesle ateş ederek mücadeleyi sürdür.",
+            "version": "6.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/zombie-war.zip",
+            "sha256": "9d2d641f05d2bec905522202d0f523e64bd5b4868e45f03148bfe37ece466749",
+            "bytes": 947576508,
+            "requirements": "",
+            "resources": [
+              {
+                "title": "Hazır hediye görseli (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/TikMnG-Zombie-War-Hediye-Listesi.png"
+              }
+            ]
+          }
+        },
+        "stale-remote": {
+          "status": {
+            "source": "bundled",
+            "code": "stale-remote",
+            "message": "Sunucudaki katalog kullanılan sürümden eski; mevcut sürüm korundu. Uygulamayla gelen katalog kullanılıyor.",
+            "remoteAvailable": true,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 2026120704,
+            "remoteRevision": 0,
+            "httpStatus": 200,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "zombie-war",
+            "title": "Zombie War",
+            "description": "Minecraft savaş alanında yayın hediyeleri yaratıklara, silah geliştirmelerine ve özel etkilere dönüşür. İzleyicilerin desteğiyle dalgalara dayan; sesle ateş ederek mücadeleyi sürdür.",
+            "version": "6.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/zombie-war.zip",
+            "sha256": "9d2d641f05d2bec905522202d0f523e64bd5b4868e45f03148bfe37ece466749",
+            "bytes": 947576508,
+            "requirements": "",
+            "resources": [
+              {
+                "title": "Hazır hediye görseli (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/TikMnG-Zombie-War-Hediye-Listesi.png"
+              }
+            ]
+          }
+        },
+        "no-catalog": {
+          "status": {
+            "source": "none",
+            "code": "network",
+            "message": "Katalog sunucusuna ulaşılamadı. Kullanılabilir içerik kataloğu bulunamadı.",
+            "remoteAvailable": false,
+            "degraded": true,
+            "cacheable": false,
+            "revision": 0,
+            "remoteRevision": null,
+            "httpStatus": null,
+            "cacheRejected": false,
+            "bundledRejected": false
+          },
+          "package": {
+            "id": "zombie-war",
+            "title": "Zombie War",
+            "description": "Minecraft savaş alanında yayın hediyeleri yaratıklara, silah geliştirmelerine ve özel etkilere dönüşür. İzleyicilerin desteğiyle dalgalara dayan; sesle ateş ederek mücadeleyi sürdür.",
+            "version": "6.5.17",
+            "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/zombie-war.zip",
+            "sha256": "9d2d641f05d2bec905522202d0f523e64bd5b4868e45f03148bfe37ece466749",
+            "bytes": 947576508,
+            "requirements": "",
+            "resources": [
+              {
+                "title": "Hazır hediye görseli (PNG)",
+                "url": "https://github.com/maNgao7/mng-license-server1/releases/download/zombie-war-6.5.17/TikMnG-Zombie-War-Hediye-Listesi.png"
+              }
+            ]
+          }
+        }
+      },
+      "physicalInstall": true
+    }
+  ],
+  "limitations": [
+    "No real TikTok LIVE used",
+    "Download/install verification is separate from full gameplay for all 24 games",
+    "Legacy Gelene Geçene endpoint: HEAD and exact published Git blob installed, remote body not downloaded"
+  ]
+}

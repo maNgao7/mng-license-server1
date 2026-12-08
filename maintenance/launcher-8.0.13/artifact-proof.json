@@ -1,0 +1,18 @@
+{
+  "TikMnG-Setup-8.0.13.exe": {
+    "bytes": 312201858,
+    "sha256": "b7d9eba9b5992951d01dc1d792e16a6c788b7b5c63270fc0ee23cbedaed22980"
+  },
+  "TikMnG-8.0.13-Portable.exe": {
+    "bytes": 312023298,
+    "sha256": "e388451f881e666aa5771a6d2a64f332f71533813c0c8e8b17b222d62e10706c"
+  },
+  "TikMnG-Setup-8.0.13.exe.blockmap": {
+    "bytes": 323308,
+    "sha256": "e2f2903c9735650ade0a64586f56264ee990cc0caacc79a843e3c3bb5ca06067"
+  },
+  "latest.yml": {
+    "bytes": 503,
+    "sha256": "5de49c178296d718ca0232437ce01dc7d3da1d7bd5b6206ed1b6cd4033b011ed"
+  }
+}

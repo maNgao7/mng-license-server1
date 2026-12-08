@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-08T08:34:30.717Z",
+  "passed": true,
+  "scope": "actual installed CAAAHR Steam base and public 0.6.12 mod package prepared twice in isolated private copy",
+  "privateBaseFiles": 189,
+  "privateBaseBytes": 438370836,
+  "gameDirectoryIsPrivate": true,
+  "repeatModInstallChanges": 0,
+  "steamOriginalUnmodified": true,
+  "nativeGameplayTest": false
+}

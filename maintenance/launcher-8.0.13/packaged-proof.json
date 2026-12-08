@@ -1,0 +1,74 @@
+{
+  "version": "8.0.13",
+  "sourceBytesMatch": true,
+  "files": {
+    "main.js": {
+      "sha256": "5bfd6d3dbb87c49ee3cb9027ed54fcfb5413d1ec50e7ec6454210505a531dfa5",
+      "sourceBytesMatch": true
+    },
+    "lib/carrot-package.cjs": {
+      "sha256": "786f1767552edec5a7c157cc30d3d73c5b328b5a307aa69cec59ff4403846e5d",
+      "sourceBytesMatch": true
+    },
+    "lib/market-package.cjs": {
+      "sha256": "1fc0126dae247a9f05f98e7644120059b6e3529d101b4cb26a423ac6e18b024b",
+      "sourceBytesMatch": true
+    },
+    "lib/prison-package.cjs": {
+      "sha256": "422adbcd37499bad6d28f7b303067a995e1d45943e8c64ba0ef1e5354803e685",
+      "sourceBytesMatch": true
+    },
+    "lib/ring-package.cjs": {
+      "sha256": "47aef0c80556429e85f7d888dc44297be8f33e9c3ed0d0e7dcc28b7d13364814",
+      "sourceBytesMatch": true
+    },
+    "lib/arena-package.cjs": {
+      "sha256": "30cea01aeda158297ea729149451a21a33cc379326ff5752aa359b6c7d080ed4",
+      "sourceBytesMatch": true
+    },
+    "lib/forza-package.cjs": {
+      "sha256": "423fafe8c587647adc956e1370d16a16c91fce8787c2e6f8b4a29c8c63463acb",
+      "sourceBytesMatch": true
+    },
+    "lib/verified-private-copy.cjs": {
+      "sha256": "8e62afa1e0c7132a441de60df73af2b760c9b4ec7707395fd8d6779268a1a7b3",
+      "sourceBytesMatch": true
+    },
+    "lib/voice-private-base.cjs": {
+      "sha256": "56a9d8747d705ab372f10f7675da824cbb122d8948dd9386d1c303ec039fdb46",
+      "sourceBytesMatch": true
+    },
+    "lib/voice-driving-package.cjs": {
+      "sha256": "54f8d6482059a579e91aea0faa48a672573fd471f2031c9aefa7fc3e9afef660",
+      "sourceBytesMatch": true
+    },
+    "lib/two-new-games.cjs": {
+      "sha256": "a89f3e4a13f170d42457763e60ecb4254a329283c7e41532074192f7b164a6ce",
+      "sourceBytesMatch": true
+    },
+    "lib/game-widget-host.cjs": {
+      "sha256": "b8fe9fde996100081017ca024d4beba54a480036d7791f33ade0aa84f361bf80",
+      "sourceBytesMatch": true
+    },
+    "lib/game-widget-specs.cjs": {
+      "sha256": "650adf8a4b25afa05e4507fea14ed55db003b51cafd2a6385ec9254056c824ab",
+      "sourceBytesMatch": true
+    },
+    "lib/native-game-widget.cjs": {
+      "sha256": "2ff0fe10549cc9ce8b9dd3460604956dbcd160447ca46e2f5137e93b16be5620",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/lazer-gifts.html": {
+      "sha256": "3f2b5bb23b36b6f76b0096eeef086a63545eb02fa7f82955e1afaec86824d235",
+      "sourceBytesMatch": true
+    },
+    "lib/platform.cjs": {
+      "sha256": "3860f321c9b12ed44ea2b8697276dfbec08c124693aee47517f2a4a7cf3407a0",
+      "sourceBytesMatch": true
+    },
+    "lib/catalog-defaults.json": {
+      "sha256": "50a95c315c3b1f1c5dfed289e55e86db14f9ccd051112de76ab298c29486f133",
+      "sourceBytesMatch": true
+    }
+  }
+}

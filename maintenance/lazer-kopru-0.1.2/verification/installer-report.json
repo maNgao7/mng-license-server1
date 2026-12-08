@@ -1,0 +1,77 @@
+{
+  "result": "passed",
+  "archive": {
+    "version": "0.1.2",
+    "asset": "lazer-kopru-0.1.2-win-x64.zip",
+    "bytes": 111734687,
+    "sha256": "3b2e4227f4acfec86675108470c8123ce0171974aef941991a86d67cd304261e"
+  },
+  "launcherVersion": "8.0.2",
+  "launcherRoot": "D:\\TikMnG-Lazer-012-20261208\\launcher\\source",
+  "dependencies": {
+    "extractZip": "2.0.1",
+    "yauzl": "2.10.0"
+  },
+  "delivery": "real Launcher installer over loopback HTTP; final asset is not published yet",
+  "rawCentralNames": 98,
+  "rawLocalNames": 98,
+  "backslashNames": 0,
+  "strictExtractPath": "D:\\TikMnG-Lazer-012-20261208\\package-tools\\qa\\strict-extract-g8Vjd2",
+  "installedPath": "D:\\TikMnG-Lazer-012-20261208\\package-tools\\qa\\Kurulum Türkçe boşluk o2MRcd\\.game-library\\lazer-kopru\\versions\\160e7aa8-e704-4037-84ac-49a1c0b3b362",
+  "root": "D:\\TikMnG-Lazer-012-20261208\\package-tools\\qa\\Kurulum Türkçe boşluk o2MRcd",
+  "progress": [
+    {
+      "phase": "checking",
+      "message": "Checking package information"
+    },
+    {
+      "phase": "downloading",
+      "message": "Downloading game package"
+    },
+    {
+      "phase": "extracting",
+      "message": "Checking archive paths and available space"
+    },
+    {
+      "phase": "preserving",
+      "message": "Preserving game settings and saves"
+    },
+    {
+      "phase": "validating",
+      "message": "Validating staged installation"
+    },
+    {
+      "phase": "activating",
+      "message": "Activating verified game version"
+    },
+    {
+      "phase": "complete",
+      "message": "Game installation complete"
+    },
+    {
+      "phase": "checking",
+      "message": "Checking package information"
+    },
+    {
+      "phase": "complete",
+      "message": "Game already up to date"
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "/lazer-kopru-0.1.2-win-x64.zip"
+    }
+  ],
+  "checks": [
+    "raw local and central entry names agree",
+    "all names canonical",
+    "strict yauzl accepts all entries",
+    "guarded extract-zip extraction",
+    "real download/hash/extract/activate path",
+    "all installed payload hashes match",
+    "library restart resolves installed version",
+    "repeat install performs no second download",
+    "staging cleared"
+  ]
+}

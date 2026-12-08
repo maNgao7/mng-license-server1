@@ -1,5 +1,5 @@
 {
-  "revision": "20261207-profile-photo-korku-hotfix",
+  "revision": 2026120802,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -57,14 +57,14 @@
       "category": "İzleyici Oyunları",
       "cover": "lazer-kopru",
       "isNew": true,
-      "tagline": "İsim, kalp ve lazer gösterini elle yönet.",
-      "description": "İsim, kalp ve lazer animasyonlarını elle yönet. Ayrı kontrol penceresiyle dikey gösteri ekranını düzenle; yazı boyutunu ve gösteri ayarlarını kaydet. Yayın hesabı bağlantısı kullanmaz.",
+      "tagline": "Gösteriyi elle yönet, hediyeleri ayrı çubukta göster.",
+      "description": "Elle yönetilen isim, kalp ve lazer gösterisi. Hediyeler bağımsız widget çubuğunda görünür; profil veya isim ataması yapmaz. Dalga ve tekne salınımı %300’e kadar ayarlanır.",
       "features": [
-        "Elle yönetilen isim, kalp ve lazer animasyonları",
-        "Ayrı kontrol ve 9:16 gösteri pencereleri",
-        "Kayıtlı gösteri ayarları · Yayın hesabı gerekmez"
+        "Elle yönetilen gösteri ve ayrı 9:16 görüntü",
+        "Profilden bağımsız hediye çubuğu bağlantısı",
+        "%300’e kadar dalga ve salınım · Kayıtlı ayarlar"
       ],
-      "requirements": "Windows 10/11 64 bit. Masaüstü çalışma zamanı pakete dahildir. Kontrol ve 9:16 gösteri pencereleri ayrıdır. Yayın hesabı bağlamak gerekmez."
+      "requirements": "Windows 10/11 64 bit. Gösteri çevrimdışı çalışır. Ayrı hediye widget’ı için Launcher 8.0.13 veya üzeri gerekir."
     },
     {
       "id": "ring",

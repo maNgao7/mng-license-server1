@@ -79,3 +79,8 @@ maintenance/launcher-8.0.11/** -text -whitespace
 maintenance/launcher-8.0.12/** -text -whitespace
 maintenance/carrot-planet-0.1.7/** -text -whitespace
 maintenance/ring-0.1.6/** -text -whitespace
+
+maintenance/launcher-8.0.13/** -text -whitespace
+maintenance/lazer-kopru-0.1.2/** -text whitespace=cr-at-eol,-blank-at-eof
+maintenance/lazer-kopru-0.1.2/source/assets/NOTO-OFL.txt -whitespace
+maintenance/lazer-kopru-0.1.2/source/assets/three.module.js -whitespace

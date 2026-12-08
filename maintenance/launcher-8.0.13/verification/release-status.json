@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-08T08:32:18.032Z",
+  "launcher": "8.0.13",
+  "laser": "0.1.2",
+  "launcherFullGate": {
+    "passed": true,
+    "skipped": 0
+  },
+  "laserPackageFullGate": {
+    "passed": true
+  },
+  "laserWidgetBrowser": {
+    "passed": true,
+    "realLive": false
+  },
+  "sharedSSETransport": {
+    "passed": true,
+    "realLive": false
+  },
+  "steamDemoCoverage": [
+    "carrot-planet",
+    "korku-seansi",
+    "hapisten-kac",
+    "ring",
+    "turkish-forza-05",
+    "yaratik-arena",
+    "caahr"
+  ],
+  "actualUpdatedSteam": {
+    "game": "carrot-planet",
+    "from": "27208859",
+    "to": "27215856",
+    "baseKept": true,
+    "actionsKept": true
+  },
+  "renderDeployment": "user-managed",
+  "serverFullGate": {
+    "passed": true,
+    "tests": 581,
+    "skipped": 6,
+    "existingSkips": true
+  },
+  "voiceActualSteamBase": {
+    "files": 189,
+    "bytes": 438370836,
+    "private": true,
+    "originalSteamUnmodified": true,
+    "nativeGameplayTest": false
+  }
+}

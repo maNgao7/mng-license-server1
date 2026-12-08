@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "scope": "actual public voice-driving0.6.12 package, full prepareLaunch with synthetic Steam native files, repeated after simulated Steam update",
+  "returnedPrivateDirectory": true,
+  "originalSteamModUntouched": true,
+  "nativeGameplayTest": false
+}

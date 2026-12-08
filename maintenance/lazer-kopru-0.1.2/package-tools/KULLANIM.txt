@@ -1,0 +1,34 @@
+TikMnG Lazer Köprü 0.1.1 · Windows x64
+
+ZIP'in tamamını yazılabilir bir klasöre çıkarın. LazerKopru.exe dosyasını açın.
+EXE'yi yanındaki DLL, locales ve resources klasörlerinden ayırmayın.
+Node.js, npm, PowerShell betiği veya ayrıca Electron kurulumu gerekmez.
+Uygulama yönetici izni istemez; klasör başka bir yere taşınabilir.
+
+İki pencere açılır: Kontrol ve Görüntü. Yayına yalnız Görüntü'yü verin.
+İsmi yazın, Kalp ekle ile imlece ♡ ekleyin, Yazıyı yansıt ile başlatın.
+Tavşan, kalp ve kelebek ayrı düğmelerle sıraya eklenir.
+Süre 2–30 saniyedir. Sonrakine geç ve Gösteriyi bitir kuyruğu yönetir.
+B: gizlenen Kontrol penceresini geri getirir. F11: Görüntü tam ekranı.
+Kontrol penceresinin X düğmesi onu gizler. Görüntü'yü kapatmak uygulamayı kapatır.
+Pencereler kenardan boyutlandırılabilir; küçültülebilir ve büyütülebilir.
+İkinci açılış mevcut pencerelere döner; ikinci bir oyun oluşturmaz.
+
+TikTok/LIVE, hediye, hesap girişi ve internet bağlantısı yoktur.
+Yalnız bu bilgisayardaki 127.0.0.1 sunucusu iki pencereyi besler.
+Önceki gösteri sırası yeniden açılışta otomatik başlamaz.
+
+Ayarlar ve önceki önizlemeden kalan tercihler:
+%APPDATA%\TikMnG-Lazer-Kopru-Onizleme\settings\settings-v1.json
+Tanılama:
+%APPDATA%\TikMnG-Lazer-Kopru-Onizleme\diagnostics\desktop-runtime.json
+Chromium önbelleği aynı kullanıcı dizinindedir. Kurulum klasörüne kayıt yazılmaz.
+Şema 1 ayarlar atomik kaydedilir. Bozuk ayarlar güvenli varsayılana döner.
+Kayıt başarısız olursa Kontrol penceresinde hata görünür.
+Klasörü taşımak aynı Windows kullanıcısındaki ayarları korur. Başka bilgisayara
+tercih taşımak için uygulama kapalıyken settings klasörünü ayrıca kopyalayın.
+
+Görsel: fotoğraf üzerinde Three.js WebGL hareketli su, trafik ve lazer katmanları.
+Font: Noto Sans Regular (SIL OFL); Three.js r170 (MIT).
+Bu lisanslar resources/app/assets içindedir. Electron ve Chromium lisansları
+bu klasördeki LICENSE ve LICENSES.chromium.html dosyalarındadır.

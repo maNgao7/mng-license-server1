@@ -12,7 +12,7 @@ test('8.0.0 public catalog adds exactly two games and preserves every previous p
  assert.deepEqual(old.map(g => g.id), ["ring","fetih","hapisten-kac","rezervuar-01","turkish-forza-05","profile-duel","yaratik-arena","minecraft-snake-arena","caahr","zombie-war","battle-royale","snow-war","vs","puanlama","orbit","gelene-gecene","pony-life","duck-hunt","frog-river"]);
  assert.equal(hash(JSON.stringify(old)), '93513d82e31e9431450d6f0fbe7dcaf3c9a5b3b351c34c9a2b04f121ee1a9bf5');
  assert.deepEqual(catalog.games.filter(g => ids.includes(g.id)).map(g => g.id), ids);
- const defaults = json('content-defaults.json');
+ const defaults = json('content-bootstrap-pre-launcher-8.0.13.json');
  for (const id of ids) { const g = catalog.games.find(g => g.id === id); const source = defaults.games.find(g => g.id === id); for (const key of ['title','description','requirements']) assert.equal(g[key], source[key], id + ':' + key); assert.equal(g.isNew, true); assert.equal(g.cover, id); for (const width of [480,720,1000,1440,500]) { const image = read('web/game-covers/' + id + '-' + width + '.webp'); assert.equal(image.subarray(0,4).toString(), 'RIFF'); assert.equal(image.subarray(8,12).toString(), 'WEBP'); } }
  const balloon = catalog.games.find(g => g.id === ids[0]);
  assert.match([balloon.tagline,...balloon.features].join(' '), /[Mm]ilyon balon/);

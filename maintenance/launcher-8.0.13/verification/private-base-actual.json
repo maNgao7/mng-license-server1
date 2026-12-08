@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-08T08:14:49.787Z",
+  "passed": true,
+  "scope": "actual native Carrot 0.1.7 private base, simulated future Steam build ID, original Steam untouched",
+  "files": 45,
+  "preservedBase": true,
+  "copiedBytes": 0,
+  "savedActionsUnchanged": true,
+  "steamBuildObserved": "27215856",
+  "realLiveTest": false
+}

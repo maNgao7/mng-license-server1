@@ -1,0 +1,47 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lazer Köprü · Kontrol</title><link rel="stylesheet" href="style.css"><script type="module" src="src/app.mjs"></script></head><body class="control-page">
+  <main id="controls" class="controls">
+    <header class="panel-header"><div><p class="eyebrow">GÖSTERİ MASASI</p><h1>Lazer Köprü</h1></div><a class="view-output" href="/show" target="_blank" rel="noopener">Görüntü penceresi ↗</a></header>
+    <nav class="tabs" aria-label="Kontrol bölümleri"><button class="active" data-tab="show" aria-selected="true">Gösteri</button><button data-tab="atmosphere" aria-selected="false">Atmosfer</button><button data-tab="gifts" aria-selected="false">Hediye Çubuğu</button></nav>
+    <section id="tab-show" class="tab-content">
+      <label class="field-label" for="show-text">Köprüye ne yazalım?</label>
+      <div class="text-editor"><textarea id="show-text" rows="2" maxlength="80" spellcheck="false" placeholder="İsim veya istediğin bir yazı"></textarea><div class="editor-tools"><button id="insert-heart" title="İmlecin olduğu yere kalp ekle" aria-label="Yazıya kalp ekle"><span>♡</span> Kalp ekle</button><span id="char-count">0 / 40</span></div></div>
+      <div class="duration-row"><label for="duration">Geçiş / gösteri süresi</label><div><input id="duration" type="number" min="2" max="30" value="10" aria-label="Gösteri süresi saniye"><span>sn</span></div></div>
+      <div class="travel-settings"><div class="travel-direction"><span>SOL ÇIKIŞ</span><span>←</span><span>SAĞ GİRİŞ</span></div><div class="travel-fields"><label>Çıkış <input id="exit" type="number" min="0" max="90" value="0" aria-label="Soldaki bitiş noktası yüzde"><span>%</span></label><label>Giriş <input id="entry" type="number" min="10" max="100" value="100" aria-label="Sağdaki başlangıç noktası yüzde"><span>%</span></label></div><p>Yazı sağdan girer, sola akar ve bitişte çıkar. Süre uzadıkça daha yavaş ilerler.</p></div>
+      <button id="write-name" class="button primary"><span class="button-symbol">↗</span><span>Yazıyı yansıt</span><kbd>Enter</kbd></button>
+      <div class="section-label"><span>LAZER ANİMASYONLARI</span><span>Yazınla birlikte</span></div>
+      <div class="effect-list">
+        <button data-effect="heart"><span class="effect-art">♡</span><span><strong>Kalpleri gönder</strong><small>Kanatlı kalpler, yavaş bir ışık dansı</small></span><span class="effect-arrow">↗</span></button>
+        <button data-effect="rabbit"><span class="effect-art" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M7 27c-5-5 1-8 4-4 4-10 13-9 15-6l-2-12c0-5 5-5 5 0l1 12 4-10c2-5 6-3 4 1l-6 12c5 1 6 6 2 8l-7 1 7 5h-7l-8-6-8 7H5l8-8Z"/></svg></span><span><strong>Tavşanı koştur</strong><small>Sıçrayarak geçen lazer tavşan</small></span><span class="effect-arrow">↗</span></button>
+        <button data-effect="butterfly"><span class="effect-art" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 32V13m0 4C13 0 1 5 5 17c2 5 9 5 15 5C5 17 7 36 16 31l4-9c15-5 13 14 4 9l-4-9c6 0 13 0 15-5 4-12-8-17-15 0ZM20 13l-5-6m5 6 5-6"/></svg></span><span><strong>Kelebekleri uçur</strong><small>Üç kelebek, hareketli kanatlar</small></span><span class="effect-arrow">↗</span></button>
+      </div>
+      <div class="queue-heading"><h2>Sıradaki gösteriler</h2><span id="queue-count">0</span></div><ol id="queue-list" class="queue-list"></ol>
+      <div class="queue-actions"><button id="skip" class="button secondary">Sonrakine geç <span>→</span></button><button id="clear" class="button text-button">Gösteriyi bitir</button></div>
+      <p class="panel-note">Tamamen elle yönetilir. Eklediğin gösteriler sırayla oynar.</p>
+    </section>
+    <section id="tab-atmosphere" class="tab-content" hidden>
+      <p class="atmosphere-intro">Teknedesin. Şehir yaşıyor.<br>Geceyi istediğin gibi ayarla.</p>
+      <div class="range-field"><label for="water">Suyun hareketi <output id="water-value"></output></label><input id="water" data-setting="water" type="range" min="0" max="300"><small>Dalgaları %300’e kadar artırabilirsin.</small></div>
+      <div class="range-field"><label for="rocking">Tekne salınımı <output id="rocking-value"></output></label><input id="rocking" data-setting="rocking" type="range" min="0" max="300"><small>Salınımı %300’e kadar artırabilirsin.</small></div>
+      <div class="range-field"><label for="traffic">Köprü trafiği <output id="traffic-value"></output></label><input id="traffic" data-setting="traffic" type="range" min="0" max="100"><small>İki yönde farlar, otomobiller ve kamyonlar</small></div>
+      <div class="range-field"><label for="intensity">Lazer parlaklığı <output id="intensity-value"></output></label><input id="intensity" data-setting="intensity" type="range" min="25" max="150"></div>
+      <div class="range-field"><label for="beams">Havadaki ışınlar <output id="beams-value"></output></label><input id="beams" data-setting="beams" type="range" min="0" max="100"></div>
+      <div class="quality-row"><label for="quality">Görüntü kalitesi</label><select id="quality"><option value="high">Yüksek · 1080p</option><option value="balanced">Dengeli · 720p</option></select></div>
+      <button id="fullscreen" class="button secondary wide">Görüntüyü tam ekran yap <kbd>F11</kbd></button>
+      <p class="separate-note">Bu pencere yalnızca ayarlar içindir. Görüntü penceresinde menü veya düğme görünmez.</p>
+      <div class="settings-status" id="save-status" role="status">Ayarlar bu bilgisayarda saklanır.</div>
+    </section>
+    <section id="tab-gifts" class="tab-content" hidden>
+      <p class="atmosphere-intro">Hediyeler ayrı bir çubukta.<br>Gösterinin kontrolü sende.</p>
+      <p class="separate-note">Bu bağlantıda yalnız hediye görselleri, adetleri ve ortak ilerleme çubuğu görünür. Profiller ve gönderici isimleri gösterilmez. Gösteriler elle başlatılır.</p>
+      <label class="field-label" for="gift-username">Yayın hesabı</label>
+      <div class="gift-account"><input id="gift-username" maxlength="32" placeholder="TikTok kullanıcı adı" autocomplete="off"><button id="gift-connect" class="button secondary">Bağlan</button><button id="gift-disconnect" class="button text-button">Kes</button></div>
+      <p id="gift-status" class="settings-status" role="status">Bağlantı durumu okunuyor…</p>
+      <div class="duration-row"><label for="gift-target">Çubuğun hedefi · hediye adedi</label><div><input id="gift-target" type="number" min="1" max="1000000" value="100"><button id="gift-target-save" class="button secondary">Kaydet</button></div></div>
+      <div class="gift-preview" aria-label="Hediye çubuğu ön izlemesi"><div class="gift-preview-heading"><strong>HEDİYE ÇUBUĞU</strong><span id="gift-progress">0 / 100 · %0</span></div><div class="gift-track"><div id="gift-fill"></div></div><div id="gift-rows"></div></div>
+      <label class="field-label" for="gift-url">Ayrı widget bağlantısı</label><input id="gift-url" readonly placeholder="Bağlantıyı hazırla" aria-label="Hediye widget bağlantısı">
+      <div class="gift-actions"><button id="gift-link-refresh" class="button secondary">Bağlantıyı hazırla</button><button id="gift-copy" class="button primary" disabled>Kopyala</button><button id="gift-reset" class="button text-button">Çubuğu sıfırla</button></div>
+      <p id="gift-link-status" class="settings-status" role="status">Bağlantıyı OBS veya LIVE Studio’ya tarayıcı kaynağı olarak ekleyebilirsin.</p>
+    </section>
+    <footer class="panel-footer"><span><i></i>Elle yönetilen gösteri</span><span>9:16 · v0.1.2</span></footer>
+  </main>
+<div id="toast" class="toast" role="status" hidden></div></body></html>
