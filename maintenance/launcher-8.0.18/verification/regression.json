@@ -1,0 +1,36 @@
+{
+  "version": "8.0.18",
+  "launcher": {
+    "passed": 700,
+    "failed": 0,
+    "skipped": 1
+  },
+  "desktopPostVS": {
+    "passed": 107,
+    "failed": 0,
+    "skipped": 1,
+    "localPreviewOnly": true
+  },
+  "freshAnonymousConnectionVerified": true,
+  "packagedLive": {
+    "version": "8.0.18",
+    "connected": true,
+    "sharedGameClients": 2,
+    "upstreamConnections": 1,
+    "deliveredEventCounts": {
+      "chat": 0,
+      "like": 10,
+      "gift": 0,
+      "follow": 0,
+      "roomUser": 6
+    }
+  },
+  "giftDeliveryVerified": false,
+  "chatDeliveryVerified": false,
+  "providerLimitsRemoved": false,
+  "customerMachineVerified": false,
+  "independentReview": "two findings fixed and rechecked",
+  "rollbackVersion": "8.0.17",
+  "serverReleaseGatePassed": true,
+  "serverReleaseGateExitCode": 0
+}

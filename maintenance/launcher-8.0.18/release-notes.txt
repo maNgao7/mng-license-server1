@@ -1,0 +1,11 @@
+TikMnG 8.0.18
+
+Anonim yayın bağlantısında WebSocket uyumluluğu düzeltildi.
+Bekleme hesabı servis saatini ve açık yeniden deneme talimatını kullanır.
+Tekrarlayan bağlantı retlerinin gereksiz imza isteği tüketmesi sınırlandırıldı.
+Destek raporunda bekleme kaynağı ve güvenli bağlantı reddi ayrıntıları bulunur.
+Mevcut oyun, hediye ve profil ayarları korunur.
+
+Doğrulama: Launcher 700 başarılı kontrol, Gönderi VS 107 başarılı kontrol. Temiz anonim süreçte ve paket içinden gerçek yayına bağlantı doğrulandı. İki oyun istemcisi tek bağlantıyı paylaştı; gerçek beğeni olayları ulaştı. Hediye ve yorum teslimi bu canlı denemede doğrulanmadı.
+
+Harici bağlantı sağlayıcısının gerçek kullanım sınırları devam eder. Bu sürüm o sınırları kaldırmaz. Müşterinin kendi bilgisayarındaki sonuç ayrıca doğrulanmalıdır.
