@@ -80,7 +80,7 @@ test('web is current while existing Launcher retains its published embedded fall
     assert.deepEqual(bundled.games, read('content-bootstrap-pre-carrot-0.1.5.json').games);
     assert.deepEqual(bundled.media, current.media);
     assert.equal(bundled.launcher.version, '8.0.3'); // Installer cannot embed its own final hash.
-    assert.equal(current.launcher.version, '8.0.19');
+    assert.equal(current.launcher.version, '8.0.20');
     const png = fs.readFileSync(new URL('../maintenance/launcher-8.0.1/renderer/assets/game-covers/carrot-planet.png', import.meta.url));
     assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });
@@ -121,7 +121,7 @@ test('fresh content startup serves Carrot without generating migration backups o
 
 test('previous game and launcher bootstraps reach the current catalog', async t => {
     for (const filename of ['content-bootstrap-pre-carrot-0.1.4.json', 'content-bootstrap-pre-profile-duel-0.5.12.json', 'content-bootstrap-pre-fetih-0.1.7.json',
-        'content-bootstrap-pre-launcher-8.0.19.json']) {
+        'content-bootstrap-pre-launcher-8.0.19.json', 'content-bootstrap-pre-launcher-8.0.20.json']) {
         const previous = read(filename);
         const f = fixture(t, stateFor(previous));
         assert.deepEqual((await f.get()).body, current, filename);
