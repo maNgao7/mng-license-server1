@@ -1,0 +1,14 @@
+{
+  "version": "0.1.5",
+  "steamBuildId": "27259318",
+  "bytes": 58876703,
+  "sha256": "f3e704a88a3ccf3fecc4f7fbd07f1aae2bcc0dde830fdaa8ebe20a9a10423918",
+  "checks": [
+    "compiled against installed managed assemblies",
+    "fresh private copy logged TIKMNG_MARKET_READY",
+    "PlayerSettings resizableWindow transformation verified with UnityPy"
+  ],
+  "remaining": [
+    "real LIVE actions in this native game were not exercised"
+  ]
+}

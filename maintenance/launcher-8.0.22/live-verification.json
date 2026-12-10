@@ -1,0 +1,27 @@
+{
+  "version": "8.0.21",
+  "username": "alibisakinol",
+  "events": {
+    "chat": 4,
+    "viewer": 5,
+    "like": 8,
+    "member": 2,
+    "gift": 1,
+    "pk": 1
+  },
+  "productionLicenseAuthorized": true,
+  "shortLeaseReused": true,
+  "roomShape": {
+    "keys": [
+      "data",
+      "extra",
+      "status_code"
+    ],
+    "dataKeys": [
+      "prompts"
+    ]
+  },
+  "connected": true,
+  "reason": "connected",
+  "checkedAt": "2026-12-10T18:15:04.453Z"
+}
