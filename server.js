@@ -14,6 +14,7 @@ import { assertLicenseEditable, editLicense, renewLicense } from "./license-mana
 import { registerContentRoutes } from "./content-management.js";
 import { registerOverlayRelay } from "./overlay-relay.js";
 import { createOverlayAuthorization } from "./overlay-authorization.js";
+import { createLiveSigning } from "./live-signing.js";
 import { createHttpTraffic } from "./http-traffic.js";
 import { createShopierCheckout, shopierProductIds } from "./shopier-checkout.js";
 import { checkShopierOffer } from "./shopier-payment.js";
@@ -466,6 +467,28 @@ app.use(cors({
 app.use("/api/admin/lisanslar-senkronize", adminKontrol, express.json({ limit: "8mb" }));
 app.use("/api/admin/content", adminKontrol, express.json({ limit: "2mb" }));
 app.use(express.json({ limit: "64kb" }));
+const issueLiveSigningToken = createLiveSigning({
+    apiKey: process.env.EULER_API_KEY, accountId: process.env.EULER_ACCOUNT_ID,
+    authorize: body => {
+        const { licenseCode, deviceId, activationToken } = body;
+        if (typeof activationToken !== 'string' || !activationToken || activationToken.length > 8192) return false;
+        const owner = overlayAuthorize(body);
+        if (!owner) return false;
+        const code = licenseCode.trim().toUpperCase(), device = deviceId.trim();
+        const record = findLauncherLicense(lisanslarVeritabani, code, device);
+        return record && !karaListeVeritabani.includes(record.kod)
+            && aktivasyonTokenDogrula(code, device, record.bitis_zamani, activationToken) && owner.ownerId;
+    }
+});
+app.post('/api/live/signing-token', rateLimit({ windowMs: 60000, limit: 100, legacyHeaders: false }), async (req, res) => {
+    res.set('Cache-Control', 'no-store');
+    try { res.json(await issueLiveSigningToken(req.body)); }
+    catch (error) {
+        if (error.retryAfter) res.set('Retry-After', String(error.retryAfter));
+        const known = [403, 429, 502, 503].includes(error.status);
+        res.status(known ? error.status : 502).json({ error: known ? error.message : 'live-signing-unavailable' });
+    }
+});
 registerAgencyPortal(app, {
     licenses: () => lisanslarVeritabani, blacklist: () => karaListeVeritabani,
     save: dbKaydet, durableRoute: durableLicenseRoute,

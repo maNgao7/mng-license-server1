@@ -72,6 +72,28 @@ async function fixture(t, initial = [], directory, nodeArgs = []) {
 const verify = (f, code, deviceId) => f.request("/api/license/verify", { code, deviceId, clientVersion: "6.5.16" });
 const check = (f, code, deviceId, token = {}) => f.request("/api/license/check", { code, deviceId, clientVersion: "6.5.16", ...token });
 const detail = (f, code) => f.request(`/api/admin/ajans/${code}`, undefined, true);
+test('LIVE signing requires an active device receipt on the HTTP route, including for a cached lease', async t => {
+    // Replace exactly the provider in this child. Everything from license
+    // activation to validation, HTTP registration and lease caching runs normally.
+    const providerFixture = `
+        process.env.EULER_API_KEY = 'test-only';
+        process.env.EULER_ACCOUNT_ID = '12';
+        const realFetch = globalThis.fetch;
+        globalThis.fetch = (url, options) => String(url) === 'https://api.eulerstream.com/accounts/12/jwt/create'
+          ? Promise.resolve(Response.json({token:'fixture-lease-123'})) : realFetch(url, options);
+    `;
+    const f = await fixture(t, [], undefined, ['--import', 'data:text/javascript,' + encodeURIComponent(providerFixture)]);
+    const code = await f.create(), deviceId = 'live-device';
+    const { data } = await verify(f, code, deviceId);
+    const body = { licenseCode: code, activationToken: data.activationToken, deviceId, username: 'host' };
+    assert.ok(body.activationToken);
+    const url = '/api/live/signing-token';
+    const issued = await f.request(url, body);
+    assert.equal(issued.status, 200);
+    assert.equal(issued.data.token, 'fixture-lease-123');
+    for (const change of [{ deviceId: 'other' }, { activationToken: 'invalid' }])
+        assert.equal((await f.request(url, { ...body, ...change })).status, 403);
+});
 const publisherLicense = (parent, overrides = {}) => ({
     schema_version: 1, id: crypto.randomUUID(), kod: `MNGP-${crypto.randomBytes(10).toString("hex").toUpperCase()}`,
     tip: "tekil", agency_parent_id: parent.id, musteri_adi: "Test publisher",
