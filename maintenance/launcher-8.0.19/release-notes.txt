@@ -1,0 +1,1 @@
+LIVE bağlantıları lisanslı cihaz yetkisiyle kısa süreli sunucu imzası kullanır. Sağlayıcı anahtarı kurulum paketine dahil edilmez. Mevcut ortak oturum ve olayların tek kez işlenmesi korunur. Sağlayıcının hesap kapasitesi ve TikTok erişim koşulları geçerlidir.

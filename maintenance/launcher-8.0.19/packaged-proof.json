@@ -1,0 +1,826 @@
+{
+  "version": "8.0.19",
+  "sourceBytesMatch": true,
+  "files": {
+    "license-server.txt": {
+      "sha256": "d4874c2773f66bb6e87ca1edf0ff65c2dff738670d71ca8b8bfba8477dc036aa",
+      "sourceBytesMatch": true
+    },
+    "main.js": {
+      "sha256": "c67a1e4dd4c87e1e43f175698af8497b3f8bb4ee4bb01efc9a9b643f3721675f",
+      "sourceBytesMatch": true
+    },
+    "preload.js": {
+      "sha256": "45abaabef50f6606fe40b7ff2b1b9937408b7e59ce1bccd2a5806e5141810fcc",
+      "sourceBytesMatch": true
+    },
+    "renderer/app.js": {
+      "sha256": "2ad9d02d682c108dea2e3e1fd022e1cd66799d874b34f2ece0263e85e0bab570",
+      "sourceBytesMatch": true
+    },
+    "renderer/entry-videos.js": {
+      "sha256": "5260b40e74328d899ce3988c5270142330e48d460bd749df7e704bdc00bb4ac3",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-catalog-view.js": {
+      "sha256": "914515ca76dc6547b4031857c85322853b403c0a0bd36d5efbe8abfaeb9a7cd7",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-design-model.js": {
+      "sha256": "b1fb37f01184a9c396326a0e458a5b24132faf1f90749a6d3f7a67c8292cbccb",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-designer-v2.css": {
+      "sha256": "0cb833db282e6cab108dfeb12ef4e73d5551e3fced6527619b03431c8fbe79e3",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-designer-v3.css": {
+      "sha256": "7ae19fd8db98fac57806f5005a6c8ffbc5128bf4b74ae9e28496bb5eaaeffe87",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-designer.css": {
+      "sha256": "784512c27e8e234ce5ff55415db35c8816e462bda20bd2392af9a9fdd57872fa",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-designer.html": {
+      "sha256": "58632e2c16ad2ffc0022554cea3a0688047ece958f41d45355184754d7673aac",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-designer.js": {
+      "sha256": "b3056ba86d5a9172d9ba9859567b21764f091c1ec2d57a40dcffa938cc345d72",
+      "sourceBytesMatch": true
+    },
+    "renderer/gift-guide.css": {
+      "sha256": "f5c7f98f5d17847faea1e7713b188a01ea075725c076d954560a7fca42f7c696",
+      "sourceBytesMatch": true
+    },
+    "renderer/index.html": {
+      "sha256": "09a4ce15a8945cc708b37b5a9581bfd004a31633771ff16a4143def7624b7b19",
+      "sourceBytesMatch": true
+    },
+    "renderer/license-entry.css": {
+      "sha256": "5dd429129e8ec21451beb4f78748852833bc8e5a6b6c3e7acf6d497cf434007a",
+      "sourceBytesMatch": true
+    },
+    "renderer/license-entry.js": {
+      "sha256": "90f6c519dc500b7eb8390af56f778fe88e3a0d770a6988040e8d96e7d556d1dc",
+      "sourceBytesMatch": true
+    },
+    "renderer/minecraft-loading.html": {
+      "sha256": "9a46c9175720c62edf20fc71472077216699c9f9839a72f69b39d0a1a20918c2",
+      "sourceBytesMatch": true
+    },
+    "renderer/remote-media.css": {
+      "sha256": "da6dc8abbaeea34edfc1da19f0bd4b89a87ca4a53f8d834e8948b1132a7bdf76",
+      "sourceBytesMatch": true
+    },
+    "renderer/sound-library.css": {
+      "sha256": "9c6f131afacfcf91a3ad678c9fa56889796d32a06a2f63e6436adbe1c6b1f4e7",
+      "sourceBytesMatch": true
+    },
+    "renderer/speech-engine.js": {
+      "sha256": "1424c8e28d452c247b004055a6a710259227087130108ada0dda612f727d5f6f",
+      "sourceBytesMatch": true
+    },
+    "renderer/speech-library.css": {
+      "sha256": "51d1e069b3f4b1b3cd6708f063b37d0314ca051614eae20d70ab073b6d1929b0",
+      "sourceBytesMatch": true
+    },
+    "renderer/speech-previews.js": {
+      "sha256": "09162bed2b35c5498ee411142b80df8a285dd1b5674a710ec4e51be8602e56cf",
+      "sourceBytesMatch": true
+    },
+    "renderer/style.css": {
+      "sha256": "1047ed9d1a16959417dd0ff5d72f2032be032ece4bf97315d5e3b657ae1ece85",
+      "sourceBytesMatch": true
+    },
+    "renderer/tiktok-account.css": {
+      "sha256": "07ea80b938a35f895c7d29de36757dd35e7b94a3a2895414bad88bf21db7cdee",
+      "sourceBytesMatch": true
+    },
+    "renderer/widget-hub.css": {
+      "sha256": "3b36744d252dc091484966aad2340c079d0666496bd28a41f1fecc53a6d13ce9",
+      "sourceBytesMatch": true
+    },
+    "renderer/widget-hub.js": {
+      "sha256": "f3e5a62da487e7b8e605a6593ada41e881781ae90ef1776e88e36f12b0bb495b",
+      "sourceBytesMatch": true
+    },
+    "renderer/widget-preview.css": {
+      "sha256": "7fa23fafe737826eea0703fe57a6b3425edf960064ceb00083513f66dcf1824a",
+      "sourceBytesMatch": true
+    },
+    "renderer/widget-preview.html": {
+      "sha256": "b71fe4394801552b08192977fbdd45341957a9bfaf4cbaca9b014569a5e99dcd",
+      "sourceBytesMatch": true
+    },
+    "renderer/widget-preview.js": {
+      "sha256": "3a43bc97294c286fc93038298fc03b9a41f3a430b8c169a1a586e2f6fb41db85",
+      "sourceBytesMatch": true
+    },
+    "renderer/widget-studio.css": {
+      "sha256": "6b30f50405144e686d7657e087f0cedea797931426d779f9663207f8be2d9c54",
+      "sourceBytesMatch": true
+    },
+    "renderer/workspace-v3.css": {
+      "sha256": "86b951c5f15d81ea316285b66cc7da7831c8e85a80e4d47bed64d1328f84a206",
+      "sourceBytesMatch": true
+    },
+    "renderer/workspace.css": {
+      "sha256": "0ba37e1e68db6f3a9452e7eeeb70442bef57c512e530415c3f3fd19c0d914732",
+      "sourceBytesMatch": true
+    },
+    "renderer/workspace.js": {
+      "sha256": "b74e9b992f17e32027dc000c4343539b31f7b3b65bc6f3be5697fc3d8b4c54f4",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/activity.html": {
+      "sha256": "a74a5b0b86b01eda4443c3ae25ed4169528f8a29d9a69c0311c067bae13d6e7e",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/champion-motion.js": {
+      "sha256": "89e2eafa87beca621e7f92e0144b53ef47875a52e6c8acafa2200e2dc52d3f19",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/change-transport.js": {
+      "sha256": "295e09ba3e688be550b8539a0c0fd5a74fe56da9b1069795cebbbcfbbef92930",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/expansion.html": {
+      "sha256": "49d42766bac71efc849d999106caf1bda68d73c7a9fadef581f13717afbb12d6",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/game.html": {
+      "sha256": "e8af846401babd42dae6bc47d92b006c41615ad919ef94be9a86f1c0488e32c9",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/gift-feed.html": {
+      "sha256": "4df2848cd3e24f88dff343aad3bce18fabbcfeda0867a3a7a2c9ae309139fc9e",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/leaderboard.html": {
+      "sha256": "2c23d1aa7a20a84d85e5c78f97011c8a93cccabd302c79aa59394c03943c45e3",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/live-score-widgets.html": {
+      "sha256": "eb28a7756ac07935631c5a107a4f8ab1f90467abb477f12582cc489c8a98b02f",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native-game-transport.js": {
+      "sha256": "f6280bd1b95fe726e49fb23e893fa400ef534305f0ffaadca7abf975c7681c02",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/overlay.html": {
+      "sha256": "ad7a3e633716dcd95febd52aa79a3dd7355e6e375f7511ec767613133f8b4b14",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/physical-jar.js": {
+      "sha256": "53a21b42b8f77a16abcd7222dc45ed3e0790779dc39b44f93451539298f188d5",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/pk-hub.html": {
+      "sha256": "398ba62c677ca1c9cb668e2c6f6c90068f112748f6e7e4300a067015b432f2e8",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/profile-duel-transport.js": {
+      "sha256": "e65c39b191e968c3f934c407a17918abce40154f4d00167693f51fd683cd5386",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/reference-widgets.html": {
+      "sha256": "4801f3225909520dde6800a5854bf9b105a81256ff9632028ee2eccc2ac0d036",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/royal-widgets.html": {
+      "sha256": "b7c8db9febe4e790f542a552a7ff51a85a42ab9729db66d3fa327595d144ff0d",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/state-patch.js": {
+      "sha256": "458eea5c9412afbc896353eab27ca4f68d17d73f99acc6c533d1680996b4e9d9",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/top-gift.html": {
+      "sha256": "5797260e1ee8f6cb1fde18df2e97b169948a58d089000246239c701004dd8ecb",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/top-likes.html": {
+      "sha256": "1608da8d31b7cec982b331be861c2869173e29c1dd75e1166d00b0cfa6bf81dd",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/vendor/matter.js": {
+      "sha256": "40120ab0e4f6c956b6ee691ba38ade20d38c8fac9b74079b75071276baa8fa93",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/lazer-gifts.html": {
+      "sha256": "3f2b5bb23b36b6f76b0096eeef086a63545eb02fa7f82955e1afaec86824d235",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/puanlama-leaderboard.html": {
+      "sha256": "76c50c3daff653072ff0fdc69fdd8ae995c24276152db7fca5d9c96ecc496b8d",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/puanlama.html": {
+      "sha256": "1b6472640d39707d3f5e88e29a0990c1e3a325826c111deb855c53b06aa9794b",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/vs-split.html": {
+      "sha256": "7ad01ef53aa4c879705a40f46da298e3687c4afd0dc3f1ab577f3b5d5ff78666",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/vs-winners.html": {
+      "sha256": "72ab78b563777d9ddf3845592af88b8b57fac3025669e1b4c27d239af76da297",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/native/vs.html": {
+      "sha256": "39bb8ddf5c1c613e82142b7d20ca7b96833e10ac2d1a3d9c2a77582ff3bbe840",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/FontLoader.js": {
+      "sha256": "fe73e97b9082c18936ed6d06279d9bfb36e7117bd3389f96e700193e8986896c",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/RoomEnvironment.js": {
+      "sha256": "d1883079b621491972d304d0b0737cd7e1ce0947ebf0233f46d900b3af61e4d4",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/TextGeometry.js": {
+      "sha256": "64e6921fa298e0cff84b55689901df4ced28dee1bc4fb52ba211dc8dee598d25",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/jar-silhouettes.js": {
+      "sha256": "553cf02c620e386ad88ef58e27ed9e7cbe00bd7fb44c50acbb32cd70a81744b4",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/legacy-scenes.js": {
+      "sha256": "94d198c13c0c6780fff1b552a35cb4f74c194f2b135dff7e06e9e768ea175b08",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/loot-model.js": {
+      "sha256": "4b358b0d3e6b274f0b17f6d25f0056021f177be48e306652cf3ce4db5fac87e9",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/loot-opening.js": {
+      "sha256": "61452816b9c094b9dffbeac269bbe0e2bd26ed90fe03a25b2e05329699bddb8c",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/pk-character-rig.js": {
+      "sha256": "e4009249d4942e27c6c6ddb47ec872e5dda51dc5d0898437cdbc59d8d246f889",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/pk-impact.js": {
+      "sha256": "ba7c864883edd2246a995025bc8a66d040812defaa0debc553ca5bb9ceed37c6",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/premium-scenes.js": {
+      "sha256": "eec1bf958100f45f433d26a9d55ecfe30ce21a0acadf987995ec6c073b2c49ca",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/three.core.js": {
+      "sha256": "7c075bd6b2414b6c4ed4b3416b180df2984051118c2b89965de066ce99307f1c",
+      "sourceBytesMatch": true
+    },
+    "renderer/widgets/cinematic/three.module.js": {
+      "sha256": "9e06b55afc5c845ad8663d0dba7dc8f4e815c218bedae8a9917fac5972e5314f",
+      "sourceBytesMatch": true
+    },
+    "renderer/vendor/lucide.js": {
+      "sha256": "5505ecf375ed60ed0beb1dcca4a57108793b41b152bc92c43b8da69e5a219436",
+      "sourceBytesMatch": true
+    },
+    "renderer/studio/overlay.css": {
+      "sha256": "1c51b489c5bf45e45ecabf89e662fdce40a5eda1d319edeb435f63b01e361730",
+      "sourceBytesMatch": true
+    },
+    "renderer/studio/overlay.html": {
+      "sha256": "1c699c477ffd4942b007904aa40a313a92e8f6073735e0498537cee31acec757",
+      "sourceBytesMatch": true
+    },
+    "renderer/studio/overlay.js": {
+      "sha256": "7d9529661a795705033f4f0f2bd47df13bd9cd58d184f8463c3e56325ead9a98",
+      "sourceBytesMatch": true
+    },
+    "lib/account-live-router.cjs": {
+      "sha256": "9e94fa00dab214123e082bc727725b0329d2af2225946faf89ce34385e9a0529",
+      "sourceBytesMatch": true
+    },
+    "lib/account-selection.cjs": {
+      "sha256": "aaf4d180633a65e014335cdd1b7bb892d8e90a7149a58a087e5aae4fdac7204c",
+      "sourceBytesMatch": true
+    },
+    "lib/admin-games.json": {
+      "sha256": "87f043e163c6ac5085e31d2b79c269c850882e93ec91700b7e99198a5eaf83cf",
+      "sourceBytesMatch": true
+    },
+    "lib/app-updates.cjs": {
+      "sha256": "41a57f2fe1cd2685f6e123f18d0d4ef8308ac679786faf01dfd9cd6fdd59625a",
+      "sourceBytesMatch": true
+    },
+    "lib/archive.cjs": {
+      "sha256": "e611a7c69b625add53172d9bea612c745d86f00a639c48d9f11695ebf33f1496",
+      "sourceBytesMatch": true
+    },
+    "lib/arena-package.cjs": {
+      "sha256": "9fad6a04eb1cabdac478079e3f8ec04c140a60c7bd0c9581f7fd61885a00d736",
+      "sourceBytesMatch": true
+    },
+    "lib/cached-store.cjs": {
+      "sha256": "2fab7668573a54476cfb6ac22c856b33e8e68dfdeb4e8e7365c900155f9c8903",
+      "sourceBytesMatch": true
+    },
+    "lib/carrot-native-compatibility.json": {
+      "sha256": "4738486abb8f983cd7840c0681f11e1f1a309cb877642d7ccdf742d0c3baa097",
+      "sourceBytesMatch": true
+    },
+    "lib/carrot-owner-entry.cjs": {
+      "sha256": "eff20eaf1cf46d3660ccc9eb76afd1268cf3cbd7585f0d3c7be448822d3fb441",
+      "sourceBytesMatch": true
+    },
+    "lib/carrot-package.cjs": {
+      "sha256": "fa778a8c4612bba4fb981fd0eb9a167468644e06c808e8495e8693b5fd263312",
+      "sourceBytesMatch": true
+    },
+    "lib/catalog-defaults.json": {
+      "sha256": "b3e1c644bbe589fb287eabaeb2867e48340b38d0c7dc8b45f50f7cf7783d6116",
+      "sourceBytesMatch": true
+    },
+    "lib/central-speech.cjs": {
+      "sha256": "3fff426050347bb73a64511553ac597c66b11aed1d19e3eed22161f32672dad0",
+      "sourceBytesMatch": true
+    },
+    "lib/champion-art.json": {
+      "sha256": "5972e06c339be07630c4fe9577b9b7e36dd532a4f760fced253e6ac81d35c427",
+      "sourceBytesMatch": true
+    },
+    "lib/chatterbox-pack-manager.cjs": {
+      "sha256": "30c8429b3318f627e94a0d741008366a898c276a9f4ec45890cb158a81e821fb",
+      "sourceBytesMatch": true
+    },
+    "lib/chatterbox-runtime.cjs": {
+      "sha256": "a194e96078e2461bcffa136d04fce0ef5032915334fb1eafadf028a1c0ba409a",
+      "sourceBytesMatch": true
+    },
+    "lib/chatterbox-voices.json": {
+      "sha256": "32963d735851b91633395efc9039af4018bf7cb0b6fcccb2ecbf72dbd1b7d5f3",
+      "sourceBytesMatch": true
+    },
+    "lib/cinematic-assets.cjs": {
+      "sha256": "d5d199bae19446d2285aa7c7bf621b6577f76d0caea27e907b3cf0369f7c5001",
+      "sourceBytesMatch": true
+    },
+    "lib/content-catalog.cjs": {
+      "sha256": "e8cb46232d02cdde1c0c5e41c8471885c44fd7a6025e9b13c2d71ecf666dc4ef",
+      "sourceBytesMatch": true
+    },
+    "lib/desktop-live-broker.cjs": {
+      "sha256": "da5f6e14de4f8bb13a90adc384e045c507a5d56ea2f9c6ec9dd6fb2d38d48e01",
+      "sourceBytesMatch": true
+    },
+    "lib/download.cjs": {
+      "sha256": "9ec823081736a7b9113329d089ae813621095ff834efe2957dbacb0edbb29e48",
+      "sourceBytesMatch": true
+    },
+    "lib/edit-context-menu.cjs": {
+      "sha256": "6317ce97b896679db60df822294ab9e17c3d513c07df8a74222190aea915d4bb",
+      "sourceBytesMatch": true
+    },
+    "lib/entry-videos.cjs": {
+      "sha256": "f33b1e490e2c60c261f77cf4ea74ae8420b44e639f3d4572abdf1604c65e4308",
+      "sourceBytesMatch": true
+    },
+    "lib/external-links.cjs": {
+      "sha256": "24a4aeb21408d1d885c0037157ed74c5c80977b98b8c394a7f4f1d8f1e709ab0",
+      "sourceBytesMatch": true
+    },
+    "lib/fetih-package.cjs": {
+      "sha256": "5ba6244f83bb69fb45b36c27c79f0be440e0ab32d0f1c98e0fab55db865785be",
+      "sourceBytesMatch": true
+    },
+    "lib/forza-launch-lock.cjs": {
+      "sha256": "a95a5bdffe787039edf6087666ced3f0b81eafb1757b1b1fafbaa3024ac0aaf8",
+      "sourceBytesMatch": true
+    },
+    "lib/forza-package.cjs": {
+      "sha256": "f1f246e8f01edb6db837862885f01564c1c053792c6fed424f727fe4a4670577",
+      "sourceBytesMatch": true
+    },
+    "lib/forza-preview-package.json": {
+      "sha256": "ee766f88e21c96df5af14e60a011509146f91af20006d514ecb061d881b6daf9",
+      "sourceBytesMatch": true
+    },
+    "lib/forza-preview.cjs": {
+      "sha256": "bc0d2c3ddb641dea06f34ffbbb5ffe4bd12e639daf40f138077a27d52bc71530",
+      "sourceBytesMatch": true
+    },
+    "lib/forza-publisher.cjs": {
+      "sha256": "964f19c3ad31246977f230bbde032702d7ec062caa55b34927c024618a84b950",
+      "sourceBytesMatch": true
+    },
+    "lib/game-account-handoff.cjs": {
+      "sha256": "f3a7d5c793357a91b7bf87c55c6cc0700b50eb9dd8f27e7ed73a8a097a1d51ec",
+      "sourceBytesMatch": true
+    },
+    "lib/game-announcements.cjs": {
+      "sha256": "150d26b8c4e5ab233721bf27af246ee3cf48773af075c640673eb2e9b2e17f8c",
+      "sourceBytesMatch": true
+    },
+    "lib/game-content.cjs": {
+      "sha256": "29151609a13b399c401231fc91ba00d042227144a48cd4aed15fc83fe9831715",
+      "sourceBytesMatch": true
+    },
+    "lib/game-launch-session.cjs": {
+      "sha256": "10f65d82d21f5e679e5f59d54a8d4cb48b8d5ee210ee9494a2071fcf7db8ae10",
+      "sourceBytesMatch": true
+    },
+    "lib/game-library.cjs": {
+      "sha256": "9b46e2867040affe76d9ad3149085086829c03434b9c775f20e0a4185b1b0a82",
+      "sourceBytesMatch": true
+    },
+    "lib/game-live-client.cjs": {
+      "sha256": "528a54281929803300387d62035a24b85f6b8884897e47efaf80376e442cb42d",
+      "sourceBytesMatch": true
+    },
+    "lib/game-live-owner.cjs": {
+      "sha256": "f5054c41380b05ca91013b373e4755c485ab110f3e086a817ba2aecac13eb052",
+      "sourceBytesMatch": true
+    },
+    "lib/game-live-server.cjs": {
+      "sha256": "57a34fc50342a76954418cae66b075c30cc43fb4e4bd3dea383079b907ec2be5",
+      "sourceBytesMatch": true
+    },
+    "lib/game-resources.cjs": {
+      "sha256": "9346d7d55cbbbd373c5fa8c380880c8cb13546239e5632ea6b084a0182eba0fa",
+      "sourceBytesMatch": true
+    },
+    "lib/game-resources.json": {
+      "sha256": "7e0de61a1a2285474e71c266fe39c2ace0e8dac185239511185eebf1b35f675b",
+      "sourceBytesMatch": true
+    },
+    "lib/game-widget-host.cjs": {
+      "sha256": "b8fe9fde996100081017ca024d4beba54a480036d7791f33ade0aa84f361bf80",
+      "sourceBytesMatch": true
+    },
+    "lib/game-widget-links.cjs": {
+      "sha256": "75276d6e74975afedf542582ce7489dcd222aedfa4f17133ea0674b2e1b8ae87",
+      "sourceBytesMatch": true
+    },
+    "lib/game-widget-specs.cjs": {
+      "sha256": "650adf8a4b25afa05e4507fea14ed55db003b51cafd2a6385ec9254056c824ab",
+      "sourceBytesMatch": true
+    },
+    "lib/game-widget-target.cjs": {
+      "sha256": "9ac97001cc8f976c9a61bd4277d9ecb4b2d5af4f9ff56a3791215ddfc94298ad",
+      "sourceBytesMatch": true
+    },
+    "lib/gift-ranking.cjs": {
+      "sha256": "7a380bb7689153d150f3baa4ecfc63f520f3586bf369aaccbc8104b92954d3d0",
+      "sourceBytesMatch": true
+    },
+    "lib/license-server.cjs": {
+      "sha256": "2db888b220233c6c74f71979475216ce5b36920564c7f926bc86cb9680d2d85a",
+      "sourceBytesMatch": true
+    },
+    "lib/licensed-signing.cjs": {
+      "sha256": "1bb6fdf9265c621a698ddc64619f293958492ed160c073768fe29355e5c57eef",
+      "sourceBytesMatch": true
+    },
+    "lib/live-failure.cjs": {
+      "sha256": "3bf21cfb587f6aa2acbf845c020bfa17e1e916ee6b477240bd6b1de6a715e557",
+      "sourceBytesMatch": true
+    },
+    "lib/live-report.cjs": {
+      "sha256": "2400585d5acb131febfbd31a8d6fa71f91dfd2f3e3879b797510cad3347a0dde",
+      "sourceBytesMatch": true
+    },
+    "lib/live-retry-policy.cjs": {
+      "sha256": "c45f9f6abf7950739178f22bb841f5fefad84ba5071433dd78b8a2302d5dd009",
+      "sourceBytesMatch": true
+    },
+    "lib/live-session.cjs": {
+      "sha256": "1238740a621006c2c65e2cbc71541a0c52fce529ef90288a26bd444e5d1db78a",
+      "sourceBytesMatch": true
+    },
+    "lib/market-package.cjs": {
+      "sha256": "db7cef42483fc8400af9221e4316dddcb8780abb105f872a73fc474b38373b06",
+      "sourceBytesMatch": true
+    },
+    "lib/market-policy.json": {
+      "sha256": "666da0c3277bfb6ba8d76344f7efd02ea46e4319d78ecab85626a443e0167ba9",
+      "sourceBytesMatch": true
+    },
+    "lib/media-archive.cjs": {
+      "sha256": "57b81658cf8707b949d944efc8150b3f36eabfb3f7545edb5b53e3884a1a769f",
+      "sourceBytesMatch": true
+    },
+    "lib/media-downloads.cjs": {
+      "sha256": "8d783486fd3093cd21510e521eb2be41f24e059cdfecc26df7d1ae648be47fed",
+      "sourceBytesMatch": true
+    },
+    "lib/media-studio.cjs": {
+      "sha256": "562bf091dbadd2ff65e6e3fc62057775005bfe6f4631d14610a54931f7804045",
+      "sourceBytesMatch": true
+    },
+    "lib/minecraft-path-compat.cjs": {
+      "sha256": "678a3ebf646acadac7f6b45a33e7296fa9fc8998841d27abf69ae923a737c18f",
+      "sourceBytesMatch": true
+    },
+    "lib/native-game-widget.cjs": {
+      "sha256": "2ff0fe10549cc9ce8b9dd3460604956dbcd160447ca46e2f5137e93b16be5620",
+      "sourceBytesMatch": true
+    },
+    "lib/native-game.cjs": {
+      "sha256": "6173688a7a3403f6a76ef3250b3a641e33d722e677e0e993e998a33c791a4709",
+      "sourceBytesMatch": true
+    },
+    "lib/native-package-checks.cjs": {
+      "sha256": "937cfb7b3078d50a19d6d375aae85a08673a216a66b89ed41a1639f27903a6b9",
+      "sourceBytesMatch": true
+    },
+    "lib/native-window.cjs": {
+      "sha256": "487259175dd0446ff2d4ec69fd40a705ef735df93d652174f1e8488dcd204382",
+      "sourceBytesMatch": true
+    },
+    "lib/offline-speech.cjs": {
+      "sha256": "d2600dfa86a05991932baf98c5eb24df5672647db9e36cebd306967ca58d2bd9",
+      "sourceBytesMatch": true
+    },
+    "lib/overlay-bridge.cjs": {
+      "sha256": "c2bad2b758563cdc640d421613e0a80b7d3f5ac3e51219632570b35bc740ffb9",
+      "sourceBytesMatch": true
+    },
+    "lib/pk-effect-events.cjs": {
+      "sha256": "118e3e37c16a142ebfd7879ea5edf57fcde6656cc39338fe98d63b086c7c59c7",
+      "sourceBytesMatch": true
+    },
+    "lib/pk-notifications.cjs": {
+      "sha256": "3133e8c7f2cbd8d42347e46894cfd5a588e428e047fee2829e176100c5a997e7",
+      "sourceBytesMatch": true
+    },
+    "lib/pk-profiles.cjs": {
+      "sha256": "4c51b622272d3975c8d328879940b75cb84b7693193c581e361a31d449fd06d9",
+      "sourceBytesMatch": true
+    },
+    "lib/pk-state.cjs": {
+      "sha256": "49affdb9acf739e7b4b51858962ce0f89110c47068eb2d506e366494a9a7d421",
+      "sourceBytesMatch": true
+    },
+    "lib/pk-viewer-counts.cjs": {
+      "sha256": "c3eee065de50959b7132494ed19e59ea12a83c15aa58c31703e9f65cc740c87f",
+      "sourceBytesMatch": true
+    },
+    "lib/platform.cjs": {
+      "sha256": "a563315d5f8b4eb7e8e366d870b36a4b0880e854881dc1ca3ab08f0e2c949405",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-engine.cjs": {
+      "sha256": "2483b275f9bc568599e850b505d587dd60c69bac13c441c0fc436a78f2b0170f",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-frames.cjs": {
+      "sha256": "f9994ccb2ea6e718312ec3339d066000fda141505c59d64c0db73bdc6fa601dd",
+      "sourceBytesMatch": true
+    },
+    "lib/portrait-identity.cjs": {
+      "sha256": "ef6033de7655bc0813f0cc0456262c45f64d0f6641a2ef259f23c6bfd4bd741e",
+      "sourceBytesMatch": true
+    },
+    "lib/preview-package.cjs": {
+      "sha256": "9f21abc92dc6b3aa7507255aa1bea9035f39655f03f0a610228f1f9331a95593",
+      "sourceBytesMatch": true
+    },
+    "lib/preview-ports.cjs": {
+      "sha256": "580c040604992a539e1261f45633dc1edc8e60028daa6bf88b3757199dbeb862",
+      "sourceBytesMatch": true
+    },
+    "lib/preview-profile.cjs": {
+      "sha256": "296e25b591ce4cd0e4348cc1eb577bd2b83a7f592f801aefe641e2cbab8a8d2a",
+      "sourceBytesMatch": true
+    },
+    "lib/prison-package.cjs": {
+      "sha256": "e0a4e5cb3100c9f97672bc6480709bd8f20cde8a9656824be13883cd9feb330e",
+      "sourceBytesMatch": true
+    },
+    "lib/profile-contest-launch.cjs": {
+      "sha256": "c998abf6a869284c809a8764d214d10061c32554a778f8b29d4355c58cd6e5b1",
+      "sourceBytesMatch": true
+    },
+    "lib/profile-duel-launch.cjs": {
+      "sha256": "bf06a634a891c646a5f1b6ecf43b700352b924856e0399ebdb2d2fb318a549e3",
+      "sourceBytesMatch": true
+    },
+    "lib/profile-duel-overlay.cjs": {
+      "sha256": "5267917253a8c27e04673a68fbc5c196e11f4bb64dada83a2059e91f03fb4903",
+      "sourceBytesMatch": true
+    },
+    "lib/published-games.json": {
+      "sha256": "f434bc8142ab32b068aa7a4d49205acd4a275a033a3a08b5a7ca931854c59be6",
+      "sourceBytesMatch": true
+    },
+    "lib/required-game-hotfix.cjs": {
+      "sha256": "3a091c06302931d42269c061a4a05938a1f93dd3dac73a2c218090ea41920977",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar-package.cjs": {
+      "sha256": "6b3458a97d54d2f8966b6868bb3fea01135839b3b6e9fdda3b8396baa890b1ba",
+      "sourceBytesMatch": true
+    },
+    "lib/ring-package.cjs": {
+      "sha256": "71e05cfb993c6e56e3ce219e689a64ab1fb5a2c7af23f634657b3938a606ce3d",
+      "sourceBytesMatch": true
+    },
+    "lib/runtime-location.cjs": {
+      "sha256": "37fe7a116ba13319cd3e9ce9554694638bcee425281aed10732a6a6b1131655a",
+      "sourceBytesMatch": true
+    },
+    "lib/selected-live-owner.cjs": {
+      "sha256": "ae42dd83506f265378cb1d3b024a297ab604b0513db46ec301141d2ad1cd60ac",
+      "sourceBytesMatch": true
+    },
+    "lib/shared-game-assets.cjs": {
+      "sha256": "4bc2008595f187a47646f66d9dabe5f514922c884ea20c9157e29e410ddee07e",
+      "sourceBytesMatch": true
+    },
+    "lib/shared-game-events.cjs": {
+      "sha256": "6df66f92cb5cf1571458e840f2df43d2c43379d4b7111c743616fcadc4ae7067",
+      "sourceBytesMatch": true
+    },
+    "lib/shared-live-connection.cjs": {
+      "sha256": "5b176b3048122ba7295648bedb4b0ef56f83a8be8b93f22b0b99c5994d9765e2",
+      "sourceBytesMatch": true
+    },
+    "lib/sound-effects.cjs": {
+      "sha256": "10fcac7e568a42d1f97a0ac17cd6c8a422fdb87c61548de64865cb3be3c2c454",
+      "sourceBytesMatch": true
+    },
+    "lib/speech-credentials.cjs": {
+      "sha256": "ad21104740323b29ff13e9a9b61eba8e87cd2bb60ad1cb62d481e63fa8ce4918",
+      "sourceBytesMatch": true
+    },
+    "lib/speech-emoji.cjs": {
+      "sha256": "6f27346d7e0d76744f087042748d84743f5a0171bb5f4efb244855f2897aca0f",
+      "sourceBytesMatch": true
+    },
+    "lib/speech-message.cjs": {
+      "sha256": "c14a1d1827998a8080e3b6932d4ec553940048e8c8bca4eaebaee3386f101597",
+      "sourceBytesMatch": true
+    },
+    "lib/speech-preview-resources.cjs": {
+      "sha256": "b6c52bba883697ed18168e7a76d225091137991196718b89cdc9df21cc131f99",
+      "sourceBytesMatch": true
+    },
+    "lib/speech-service.cjs": {
+      "sha256": "baf8943dc6a4aff38f5c476cc208fbacf574355ad2980171af707a3ea9d1f340",
+      "sourceBytesMatch": true
+    },
+    "lib/speech-text.cjs": {
+      "sha256": "88c708bf238ba0018b1171b612e31266a935c5d1cba736855159387078815091",
+      "sourceBytesMatch": true
+    },
+    "lib/steam-installation-cache.cjs": {
+      "sha256": "d8816ae65c18565b40fc20ed9a72e12957962bdf2d7a8bad273aea8c30f891c4",
+      "sourceBytesMatch": true
+    },
+    "lib/stream-health.cjs": {
+      "sha256": "f72e672f95314bf4688ed3b21573ec2bc47e126d8b1b0bb26d0a975981f0c1ef",
+      "sourceBytesMatch": true
+    },
+    "lib/stream-timer.cjs": {
+      "sha256": "f72ee8344c171a5f0200b620032684f846f0cfa6c4e8043138a3a1a5a49edf36",
+      "sourceBytesMatch": true
+    },
+    "lib/tikfinity.cjs": {
+      "sha256": "af4a87874d3cfecef03e4f1a9b8ead4189c22b74736512db0674152afa8c229c",
+      "sourceBytesMatch": true
+    },
+    "lib/tiktok-connection.cjs": {
+      "sha256": "059173860a48a49239938f13dd8242c77b970d3cb2c4602e6393e7924798204a",
+      "sourceBytesMatch": true
+    },
+    "lib/top-gift.cjs": {
+      "sha256": "fae18c338af0277278441fa0bda09f715e59bb6fd069e42fe87e336270391089",
+      "sourceBytesMatch": true
+    },
+    "lib/transfer-pool.cjs": {
+      "sha256": "f255726ad20e1f193ccf8895a81fc538381a7fe46758e663f8722cf2f83e2ee2",
+      "sourceBytesMatch": true
+    },
+    "lib/tts-audience.cjs": {
+      "sha256": "e4a5d5d9b19672e070af5a4bfe86bcab7df328a98197e0448a6828288ff75ba6",
+      "sourceBytesMatch": true
+    },
+    "lib/two-new-games.cjs": {
+      "sha256": "a89f3e4a13f170d42457763e60ecb4254a329283c7e41532074192f7b164a6ce",
+      "sourceBytesMatch": true
+    },
+    "lib/unturned-startup.cjs": {
+      "sha256": "7e82df64ce20ef3f7176e46891a16055b0e1bf956467fed2ce998bbb7c6c1788",
+      "sourceBytesMatch": true
+    },
+    "lib/update-release.cjs": {
+      "sha256": "7a23ccc9eba81e079e2653ccc7931cbd62f3f51cb6b604bad95f3b8e00506858",
+      "sourceBytesMatch": true
+    },
+    "lib/verified-private-copy.cjs": {
+      "sha256": "7e72aa04df04ad970a3c47a819d46a71a295faf7e7a415ba8aec0aa2b6b9565b",
+      "sourceBytesMatch": true
+    },
+    "lib/voice-driving-package.cjs": {
+      "sha256": "54f8d6482059a579e91aea0faa48a672573fd471f2031c9aefa7fc3e9afef660",
+      "sourceBytesMatch": true
+    },
+    "lib/voice-pack-manager.cjs": {
+      "sha256": "46bb407cf6646d3dc04d701636d16ef559508379026a5241480ef395732e6959",
+      "sourceBytesMatch": true
+    },
+    "lib/voice-private-base.cjs": {
+      "sha256": "dd8717617318a9543afcb2838cb93ebdf8f1d35139e3efe73f3b302ddfecc4c4",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-announcements.cjs": {
+      "sha256": "e895cd44f1dce0a6b7a4fbd6c1abc66f7eb1b6d33f8a2af44b51cd38e2958b99",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-audience.cjs": {
+      "sha256": "3d18b6d0a1c62066d8c6deee98597ac2bd95218e8c7de5e8aef3c37391c3f21c",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-changes.cjs": {
+      "sha256": "d5cc20027f8adf3ec370636847012a8719d252fd3f3aae28e118176c61de5631",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-delta.cjs": {
+      "sha256": "027345cfa428dc38415cd56c103e9d91bcf5054f9c0b342e8bf6eb18df63c3d0",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-document-route.cjs": {
+      "sha256": "2a6dd6bd78e3a8c99126d685bb3c865d87f06fcce6567bcfa961d2de330f0d02",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-expansion.cjs": {
+      "sha256": "c0be023ddad6e62a31c122b58847ac318eb3a3d417ccab75c748e5f635221f3d",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-portraits.cjs": {
+      "sha256": "cc82908d1267db26989395adc371507cb773f7de61a1bd4133e5028b74454395",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-presets.cjs": {
+      "sha256": "1bb41eb92979b0ef4bbb1b34565eb10072210c25ff13804305e085578cc71319",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-scene-catalog.cjs": {
+      "sha256": "724a9847d7c2496ca3690e207e7c29d768863efbaac1af003172c5bc70213e9c",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-snapshot.cjs": {
+      "sha256": "38fefe2f2bfad0ca480a608aebd86a9f91cba12ef9995d605e2776d057278715",
+      "sourceBytesMatch": true
+    },
+    "lib/widget-studio.cjs": {
+      "sha256": "a5af418ccde0c6a9c248a1327773ba5a0a2c13cbd6f6f620123bdbbd5584ff1e",
+      "sourceBytesMatch": true
+    },
+    "lib/vendor/ema-worker.cjs": {
+      "sha256": "a379fc6b2f288120b87c70c3b0759b959ff257619cae44b814ef9b420779b028",
+      "sourceBytesMatch": true
+    },
+    "lib/vendor/okur-worker.cjs": {
+      "sha256": "6b9be4ae8afdfbee17a2b4a6dd664758b62bcd7a24b3e07441b66d91945034cd",
+      "sourceBytesMatch": true
+    },
+    "lib/vendor/speech-inference-worker.cjs": {
+      "sha256": "e93ab17168b6c57ebe319de9760533b1ebf31e931b8b49d0835eab90556ee80c",
+      "sourceBytesMatch": true
+    },
+    "lib/vendor/steam-vdf/package.json": {
+      "sha256": "21948e920518b873b64319d8ea71a45d0ee4f25b9743f0faf6e2062737807150",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/launcher-glue.cjs": {
+      "sha256": "b8a73d4bf1dd95d828599c353f87344cfa06489af65ec94d60d7254e555c1494",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/owner-helper.cjs": {
+      "sha256": "11965c4263c26b0b3691b96a2c68c9afae1db4a4ba8a5e4071f7cadf5d605c20",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/lib/catalog.cjs": {
+      "sha256": "1ebaa4060ce42cf06f25aa393534746b4183a37a4d2956692263630b5225c41e",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/lib/events.cjs": {
+      "sha256": "cbb7a0adc7455d6ee5059e21579a4b91d015db12cc12f0caa8766bced58ec800",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/lib/journal.cjs": {
+      "sha256": "80ce05692927697cfffd1e08433e5d89da8149f5e9d695409d39656dbacc0383",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/lib/owner.cjs": {
+      "sha256": "fed9cb20c0352fbf1b894404d4df8090be047522e96ae32d6409cada275274db",
+      "sourceBytesMatch": true
+    },
+    "lib/rezervuar/lib/server.cjs": {
+      "sha256": "9091bcd351d940261c4fdf9d25dc37f29fe8c31e753e2801e4c29d5b30e3e210",
+      "sourceBytesMatch": true
+    }
+  }
+}
