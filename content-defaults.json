@@ -2713,10 +2713,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.20",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.20/TikMnG-Setup-8.0.20.exe",
-    "changelog": "Oyun kütüphanesi açılırken kurulu oyunlar arka planda kontrol edilir.",
-    "bytes": 312211353,
-    "sha256": "20fbbbb651f2148389ed72ca8202a2b371a12f86901924bcdbfbcaf4eeecd936"
+    "version": "8.0.21",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.21/TikMnG-Setup-8.0.21.exe",
+    "changelog": "Steam tabanlı oyunlar açılırken yayımlanmış mod güncellemeleri otomatik alınır. Steam derleme değişiklikleri gerçek dosyalarla doğrulanır.",
+    "bytes": 312211276,
+    "sha256": "3a9d0b5fbf279df24c48f3e695b6c905704810e79c4f8f04ffbc01a985e33827"
   }
 }
