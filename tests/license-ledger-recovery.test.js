@@ -4,6 +4,17 @@ import { createLicenseLedger } from '../license-ledger.js';
 
 const empty=()=>({licenses:[],blacklist:[],activationLogs:[],shopierOrders:[],shopierCheckouts:[]});
 
+test('committed license changes and read-only refreshes do not schedule duplicate backups', async () => {
+    let state = empty(), backups = 0, commits = 0;
+    const ledger = createLicenseLedger({read:()=>state,write:next=>{state=next},
+        checkpoint(next,publish){commits++;publish()},scheduleBackup(){backups++}});
+    await ledger.transact(()=>state.licenses.push({kod:'one'}));
+    for (let i = 0; i < 5; i++) await ledger.transact(()=>state.licenses.length);
+    assert.deepEqual([commits,backups],[1,0]);
+    await ledger.transact(()=>{state.licenses[0].son_kontrol=1});
+    assert.deepEqual([commits,backups],[1,1]);
+});
+
 test('only rejected revision conflicts reapply against a newly prepared state',async()=>{
     let state=empty(),ready=0,writes=0;
     const ledger=createLicenseLedger({read:()=>state,write:value=>{state=value},

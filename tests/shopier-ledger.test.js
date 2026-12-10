@@ -115,7 +115,7 @@ async function createLedgerFixture(t) {
     }
     t.after(async () => {
         await stop();
-        for (const name of ["github.json", "git-objects.json", "order.json", "block-order-reads.json", "reject-write.json", "lost-ack.json", "created-products.json",
+        for (const name of ["github.json", "git-objects.json", "order.json", "block-order-reads.json", "reject-write.json", "lost-ack.json", "contents-unavailable.json", "created-products.json",
             "lisanslar.json", "lisanslar_backup.json", "aktivasyon_log.json", "talepler.json", "kara_liste.json", "content-state.json"]) {
             await rm(path.join(root, name), { force: true });
         }
@@ -204,6 +204,24 @@ test('10,000 mixed licenses remain intact while new individual and agency licens
         const {kullanim,...license}=retained[i];
         assert.deepEqual(license,seed.licenses[i],`retained license ${i}`);
     }
+});
+
+test('a GitHub Contents outage still creates one durable license through the atomic alternative', async t => {
+    const {file,base,start,stop} = await createLedgerFixture(t);
+    await file('github',{sha:'existing-ledger',content:encryptedBackup(deploymentBackup(23))});
+    await file('contents-unavailable',true);
+    await start({salesEnabled:false,trialEnabled:false});
+    let admin = await adminLedgerClient(base);
+    const response = await admin('/api/admin/lisans-olustur',{ad:'Outage fixture',sure_birim:'gun',sure_miktar:3});
+    assert.equal(response.status,200);
+    const {kod} = await response.json();
+    await stop();
+    await start({salesEnabled:false,trialEnabled:false});
+    admin = await adminLedgerClient(base);
+    const rows = await (await admin('/api/admin/lisanslar')).json();
+    assert.equal(rows.length,24);
+    assert.equal(rows.filter(row=>row.kod===kod).length,1);
+    assert.equal(rows.filter(row=>row.kod.startsWith('RETAINED-')).length,23);
 });
 
 test('a deployment revision conflict refreshes the verified ledger and creates license 24 without losing existing records', async t=>{

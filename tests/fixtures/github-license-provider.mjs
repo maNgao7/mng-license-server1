@@ -21,6 +21,7 @@ export function mockGithubRequest(input, options, root) {
     const rejected = () => exists('reject-write');
     if (route.startsWith('/contents/') && method==='GET' && !url.searchParams.has('ref')) return content(current);
     if (route.startsWith('/contents/') && method==='PUT') {
+        if (exists('contents-unavailable')) return new Response(null,{status:500});
         const body=JSON.parse(options.body);
         if (body.sha!==current.sha) return new Response(null,{status:409});
         if (rejected()) return new Response(null,{status:503});

@@ -15,7 +15,8 @@ function conflict() {
 
 // Small existing v1 backups retain their original format and API. Large backups
 // publish all encrypted parts and their manifest with one fast-forward commit.
-export function createGithubLicenseStorage({ path, request }) {
+export function createGithubLicenseStorage({ path, request,
+    sleep = ms => new Promise(resolve => setTimeout(resolve, ms)) }) {
     const contents = '/contents/' + encodePath(path);
     const cache = new Map();
     function remember(sha, data) {
@@ -62,9 +63,9 @@ export function createGithubLicenseStorage({ path, request }) {
         return { ...root, content: encrypted.toString('base64') };
     }
 
-    async function write(encrypted, expectedSha) {
+    async function write(encrypted, expectedSha, { useGitData = false } = {}) {
         const bytes = Buffer.from(encrypted, 'utf8');
-        if (bytes.length <= INLINE_BYTES) {
+        if (bytes.length <= INLINE_BYTES && !useGitData) {
             return request('PUT', contents, { message:'MNG lisans verisi yedegi', content:bytes.toString('base64'),
                 ...(expectedSha ? { sha:expectedSha } : {}) });
         }
@@ -114,5 +115,26 @@ export function createGithubLicenseStorage({ path, request }) {
         }
         return { content:{ sha } };
     }
-    return { read, write };
+    async function commit(encrypted, expectedSha) {
+        const content = Buffer.from(encrypted, 'utf8').toString('base64');
+        for (let attempt = 0; ; attempt++) {
+            try {
+                return await write(encrypted, expectedSha, {useGitData:attempt > 0});
+            } catch (error) {
+                // A failed response may follow a successful commit. Confirm the
+                // exact snapshot before retrying the same compare-and-swap.
+                const current = await read().catch(() => null);
+                if (current?.sha && current.content?.replace(/\s/g, '') === content) {
+                    return { content: { sha: current.sha } };
+                }
+                // A changed revision after an uncertain write cannot prove
+                // whether our snapshot committed before another writer.
+                if (current?.sha && current.sha !== expectedSha) throw error;
+                if (attempt >= 2 || current?.sha !== expectedSha
+                    || ![500, 502, 503, 504].includes(error.githubStatus)) throw error;
+                await sleep(400 * (attempt + 1));
+            }
+        }
+    }
+    return { read, write, commit };
 }

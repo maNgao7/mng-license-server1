@@ -203,7 +203,7 @@ async function githubBackupSave(snapshot = githubBackupSnapshot()) {
     const encrypted = githubBackupEncrypt(snapshot);
     const content = Buffer.from(encrypted, "utf8").toString("base64");
     try {
-        const result = await githubLicenseStorage.write(encrypted, githubBackupSha);
+        const result = await githubLicenseStorage.commit(encrypted, githubBackupSha);
         if (!result?.content?.sha) throw storageUnavailable();
         githubBackupSha = result.content.sha;
     } catch (error) {
@@ -2132,7 +2132,9 @@ app.get('/api/admin/http-traffic', adminKontrol, (req, res) => {
 app.use((error, req, res, next) => {
     if (res.headersSent) return next(error);
     const status = error.status || 500;
-    res.status(status).json({ error: error.publicMessage ? error.message : status === 503 ? "Lisans kaydedilemedi. Sunucu depolamasını kontrol edip tekrar deneyin."
+    res.status(status).json({ error: error.publicMessage ? error.message : status === 503
+        ? (req.method === "GET" ? "Lisans kayıtları şu an okunamadı. Listeyi yenileyin."
+            : "Lisans kaydı doğrulanamadı. Tekrar oluşturmadan önce listeyi yenileyin.")
         : status === 413 ? "Yedek dosyası çok büyük. En fazla 8 MB yükleyebilirsiniz."
         : status === 400 ? "Gönderilen veri okunamadı." : "Sunucu işlemi tamamlayamadı." });
 });

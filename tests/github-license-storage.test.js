@@ -30,6 +30,62 @@ function fixture(t,initial=encrypted(30)) {
 }
 const decoded=result=>Buffer.from(result.content,'base64').toString('utf8');
 
+test('GitHub Contents 500 recovers through the atomic Git Data API after read-back', async t => {
+    const f = fixture(t), before = f.read('github'), value = encrypted(100);
+    let writes = 0;
+    const store = createGithubLicenseStorage({path:rootPath, sleep:async()=>{},
+        async request(method, resource, body, options) {
+            if (method === 'PUT') {
+                assert.equal(body.sha, before.sha);
+                assert.equal(Buffer.from(body.content,'base64').toString(), value);
+                writes++;
+                throw Object.assign(new Error('provider failure'), {githubStatus:500});
+            }
+            return f.request(method, resource, body, options);
+        }});
+    const result = await store.commit(value, before.sha);
+    assert.equal(writes, 1);
+    assert.ok(f.calls.some(call => call.method === 'PATCH'));
+    assert.equal(result.content.sha, f.read('github').sha);
+    assert.equal(decoded(await store.read()), value);
+});
+
+test('a committed snapshot with a lost response succeeds without a second write', async t => {
+    const f = fixture(t), before = f.read('github'), value = encrypted(100);
+    let writes = 0;
+    const store = createGithubLicenseStorage({path:rootPath, sleep:async()=>{},
+        async request(method, resource, body, options) {
+            const result = await f.request(method, resource, body, options);
+            if (method === 'PUT') {
+                writes++;
+                throw Object.assign(new Error('provider failure after commit'), {githubStatus:500});
+            }
+            return result;
+        }});
+    assert.equal((await store.commit(value,before.sha)).content.sha, f.read('github').sha);
+    assert.equal(writes, 1);
+});
+
+for (const failure of ['unreadable', 'changed', 'forbidden', 'persistent']) {
+    test(`write recovery preserves records when the backup is ${failure}`, async t => {
+        const f = fixture(t), before = f.read('github'), value = encrypted(100);
+        let writes = 0;
+        const store = createGithubLicenseStorage({path:rootPath, sleep:async()=>{},
+            async request(method, resource, body, options) {
+                if (method === 'PUT' || method === 'POST') {
+                    writes++;
+                    if (failure === 'changed') f.write('github',{sha:gitHash(value),content:Buffer.from(encrypted(50)).toString('base64')});
+                    throw Object.assign(new Error('provider failure'), {githubStatus:failure === 'forbidden' ? 403 : 500});
+                }
+                if (failure === 'unreadable') throw new Error('read failed');
+                return f.request(method, resource, body, options);
+            }});
+        await assert.rejects(store.commit(value,before.sha));
+        assert.equal(writes, failure === 'persistent' ? 3 : 1);
+        if (failure !== 'changed') assert.deepEqual(f.read('github'), before);
+    });
+}
+
 test('legacy small backups retain their format; legacy large inline files are read by immutable blob',async t=>{
     for(const size of [100,850_000]) {
         const value=encrypted(size),f=fixture(t,value);

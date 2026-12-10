@@ -26,8 +26,9 @@ export function createLicenseLedger({ read, write, checkpoint, scheduleBackup, p
                 try {
                     if (accessState(updated) !== accessState(previous)) {
                         await checkpoint(updated, () => write(updated));
-                    } else {
+                    } else if (JSON.stringify(updated) !== JSON.stringify(previous)) {
                         write(updated);
+                        scheduleBackup();
                     }
                 } catch (error) {
                     // A rejected revision can be reapplied to a freshly verified
@@ -35,7 +36,6 @@ export function createLicenseLedger({ read, write, checkpoint, scheduleBackup, p
                     if (attempt < 2 && isConflict?.(error)) continue;
                     throw error;
                 }
-                scheduleBackup();
                 return reply;
             }
         });
