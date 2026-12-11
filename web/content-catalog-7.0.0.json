@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121202,
-  "publishedAt": "2026-12-11T22:35:31.014Z",
+  "revision": 2026121203,
+  "publishedAt": "2026-12-11T23:35:33.491Z",
   "games": [
     {
       "id": "post-vs",
@@ -95,15 +95,15 @@
     {
       "id": "fetih",
       "title": "Fetih",
-      "description": "Türkiye ve Dünya haritalarında izleyicilerinin ordularını yerleştir; asker, tank, helikopter ve jetlerle gerçek zamanlı mücadeleyi yönet. Yayın etkileşimleri orduları güçlendirir, kazanan Fetih sahnesinde ilan edilir.",
-      "version": "0.1.7",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.7/Fetih-Windows-x64.zip",
-      "sha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
-      "bytes": 178155715,
+      "description": "Türkiye ve Dünya haritalarında ordularını yönet. Katıl, takip ve her 100 kişisel beğeni 250 asker verir. Sağdaki paletten elle asker dağıt; karargâh ve araçları sen ekle. Hediyeler profili veya oyunu etkilemez.",
+      "version": "0.1.8",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.8/Fetih-Windows-x64.zip",
+      "sha256": "b3a0a0594bfe0f41898e38e6663b9f4b005fbd40d242fae0ac7a39b9713abd3c",
+      "bytes": 178166463,
       "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
       "resources": [
         {
-          "title": "İzleyici dilekleri",
+          "title": "Yeni oynanış rehberi",
           "url": "https://tikmng.com/rehber/fetih-izleyici-dilekleri.html"
         }
       ]

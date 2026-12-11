@@ -1,0 +1,11 @@
+{
+  "version": "0.1.8",
+  "sha256": "b3a0a0594bfe0f41898e38e6663b9f4b005fbd40d242fae0ac7a39b9713abd3c",
+  "bytes": 178166463,
+  "sourceBase": "fetih-0.1.7",
+  "baseSha256": "ded9d732a7825edab934d2fee821d0601cf84ff22a0a540eca1490c79aba80f7",
+  "firstRunGuideAdded": true,
+  "focusedTestsPassed": true,
+  "fullReleaseGateRun": false,
+  "realLiveConfirmed": false
+}

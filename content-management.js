@@ -92,6 +92,7 @@ const arena025Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap
 const postVs010Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.0.json", import.meta.url), "utf8"));
 const korku016Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-korku-seansi-0.1.6.json", import.meta.url), "utf8"));
 const ring017Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-ring-0.1.7.json", import.meta.url), "utf8"));
+const fetih018Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-fetih-0.1.8.json", import.meta.url), "utf8"));
 const clone = value => structuredClone(value);
 const fail = (message, status = 400) => { throw Object.assign(new Error(message), { status }); };
 
@@ -310,7 +311,8 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
         atomicWrite(stateFile, JSON.stringify(state));
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
-    const upgraded = upgradedBootstrapState(state, catalogShape(ring017Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+    const upgraded = upgradedBootstrapState(state, catalogShape(fetih018Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(ring017Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(korku016Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(postVs010Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(launcher8020Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
