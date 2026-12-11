@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121101,
-  "publishedAt": "2026-12-11T20:45:44.145Z",
+  "revision": 2026121201,
+  "publishedAt": "2026-12-11T21:10:53.015Z",
   "games": [
     {
       "id": "post-vs",
@@ -17,8 +17,8 @@
     {
       "id": "korku-seansi",
       "title": "Korku Seansı",
-      "version": "0.1.5",
-      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27259318 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "version": "0.1.6",
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27322716 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "resources": [
         {
           "title": "Hazır hediye görselini indir (PNG)",
@@ -30,9 +30,9 @@
         }
       ],
       "description": "Sesini duyan yaratıklardan saklan; çıkış açılınca kaç. On zorluk etabı, hazır hediye eylemleri ve oyun içi B paneli.",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.5/TikMnG-Korku-Seansi-Mod-0.1.5.zip",
-      "sha256": "f3e704a88a3ccf3fecc4f7fbd07f1aae2bcc0dde830fdaa8ebe20a9a10423918",
-      "bytes": 58876703
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/korku-seansi-0.1.6/TikMnG-Korku-Seansi-Mod-0.1.6.zip",
+      "sha256": "90bea057017e65e44bbfe457c2790969cb7daefab48af9d3502404d17e1d19eb",
+      "bytes": 58524272
     },
     {
       "id": "carrot-planet",

@@ -1,0 +1,11 @@
+{
+  "version": "0.1.6",
+  "steamBuildId": "27322716",
+  "bytes": 58524272,
+  "sha256": "90bea057017e65e44bbfe457c2790969cb7daefab48af9d3502404d17e1d19eb",
+  "supportFiles": 2023,
+  "localBaseFiles": 242,
+  "steamBinariesShipped": false,
+  "compilationExitCode": 0,
+  "runtimeTestPerformed": false
+}

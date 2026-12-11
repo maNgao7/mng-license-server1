@@ -1,5 +1,5 @@
 {
-  "revision": 2026121101,
+  "revision": 2026121201,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -30,7 +30,7 @@
         "12 hazır hediye eylemi · Beğeni ve takip etkileşimleri",
         "Oyun içi B paneli · İndirilebilir hediye görseli"
       ],
-      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27230593 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Last Call Market Demo (5603940), build 27322716 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez; kurulu demodan ayrı kopya hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "steamUrl": "https://store.steampowered.com/app/5603940/",
       "giftGuide": "/gift-guides/korku-seansi.png"
     },

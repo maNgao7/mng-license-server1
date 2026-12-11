@@ -1,0 +1,17 @@
+{
+  "steamBuildId": "27322716",
+  "nativeHashes": {
+    "LastCallMarket_Data/Managed/LastCall.dll": "20662bddf98bd0886f7394d04e93f81b3751c883bd7a246259b3d800ef5ae405",
+    "LastCallMarket_Data/Managed/Assembly-CSharp.dll": "702910466f54b18a9eab474df7ba86c6d7c328ce51159eb0cc2786097239dc96",
+    "UnityPlayer.dll": "3bdc6e4cd1b5eb85e1562b1c6018949145cdedf50cf7aceab0d1518143f9aa7c"
+  },
+  "windowPatch": {
+    "path": "LastCallMarket_Data/globalgamemanagers",
+    "offset": 1815,
+    "before": 0,
+    "after": 1,
+    "originalSha256": "1a06d529eec7e7ae85c794a1ca63127ab9616550aebd5fa9942de47a6337d6b7",
+    "patchedSha256": "78599559d79b16192baf630a701b6d2f339a7f9cb94eefaf9b1e51fc23125857"
+  },
+  "steamUnchanged": true
+}
