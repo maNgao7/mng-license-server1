@@ -1,0 +1,382 @@
+{
+  "version": "0.1.7",
+  "nativeHash": "9132d5631f59661f8bde912d6b1e5b9788c24fd7031bb1aa81d16b298b293e67",
+  "compatibility": [
+    {
+      "sourceHash": "fe6f213d0f8eabc4674f9160fcee128f448727c255a8ed8a1a029b5a58d782ed",
+      "file": "native-compatibility.delta",
+      "sha256": "271dc340113b6a7b4eda29f97c5db9d90a590e4aab52b1de9fe2c1cf669ba12f"
+    },
+    {
+      "sourceHash": "dc29a02700696635ad5aea932f9997d45aab3537a568660d09749ad508be4d96",
+      "file": "native-compatibility-27136968.delta",
+      "sha256": "58f9e691740f0f58a4f62d9d56a160df817b7149dd7bb3fd78d7d68c98a1e1f9"
+    }
+  ],
+  "files": [
+    {
+      "path": "config/settings.json",
+      "sha256": "502070b375aaca6788f25d1a139342621d4f26f9e38b08ff6a7b41e4175e0820"
+    },
+    {
+      "path": "properties/audience_sound.properties",
+      "sha256": "6d141d276364c9a018f6ca8e2ef8cd7b778974579a7cf3b2ddc73e6465645a9c"
+    },
+    {
+      "path": "properties/basestyles.json",
+      "sha256": "87b361277eb632ecb84f0b78dabd7e74485d8908ceff709c132a105905ecb471"
+    },
+    {
+      "path": "properties/bob_weave_ellipsoids.properties",
+      "sha256": "dae3439089d0ea477962097cea65bced8b1f8a02a3871ce4fb9c2897d1172769"
+    },
+    {
+      "path": "properties/bob_weave_other_axes.properties",
+      "sha256": "15d6c2cdd2238742769e5f3fee18a83cf1eef5640a04c40498d302f3972971e0"
+    },
+    {
+      "path": "properties/body_dimensions.json",
+      "sha256": "6384de2a750282b104821f53fd1494423f067b6f146f6da55c86b18c3cd013c0"
+    },
+    {
+      "path": "properties/body_energy.properties",
+      "sha256": "f3147bbe94fa40afae5a39a342bbd31907ffc182e804ab59dbae91316c24f843"
+    },
+    {
+      "path": "properties/bone_strength_map.properties",
+      "sha256": "88a90c2e223beb12851384a9ef73621a04865f99ccb12c4015d23d880dbb7350"
+    },
+    {
+      "path": "properties/boxer_ai.json",
+      "sha256": "a0a51a867a1822c6eccbce20aaf332d2721e2c8f4bac6d5665d2f6c3d4c34862"
+    },
+    {
+      "path": "properties/brawler_ai.json",
+      "sha256": "8e1d794b49e35ea828279c6a8c95282bbb9a0787cf5c9385256c2cc9d17baeb7"
+    },
+    {
+      "path": "properties/camera_settings.json",
+      "sha256": "c7a0f2a82f7295a201f955cecd39b2894e1f6610e28379eeb9457f79e500f32a"
+    },
+    {
+      "path": "properties/career_mode.json",
+      "sha256": "b5bf33056856ef9f1e3f9e625c0dbd2a2e0ce35f4d5c7e310bea6357f1043517"
+    },
+    {
+      "path": "properties/cross_1.properties",
+      "sha256": "4c0a59bfb1c8ee475987160176a0a549cbfc38b874749fed0be162d88c130ef7"
+    },
+    {
+      "path": "properties/customstyle_defaults.json",
+      "sha256": "800c333c69453065672752e3d2c324033e9ab51b58fee1dd7099f9dc4638bb6f"
+    },
+    {
+      "path": "properties/damage_map.json",
+      "sha256": "ca237cd1527cd098ae763a52752320c1c8cf2373809f784521c85dd8a71f6400"
+    },
+    {
+      "path": "properties/default_stamina_settings.json",
+      "sha256": "673680c0baae6c626774369848dc06927dd78ce81d3746c08cc6d968e1e13b0c"
+    },
+    {
+      "path": "properties/down_body.json",
+      "sha256": "5d44899e39d98636b5a1fc26c4a172c82391d94b8df16e7af3dd52a6565624c5"
+    },
+    {
+      "path": "properties/down_head.json",
+      "sha256": "e6f6ee941db9fc3c432990a301d6daebae126a384b63010dcfc04b1b7a097ed7"
+    },
+    {
+      "path": "properties/fall_from_head_punch.json",
+      "sha256": "017e701df6f957e9777d308eb9f155af920c14934cfba6e2bf544564e25dc767"
+    },
+    {
+      "path": "properties/gameplay_settings.properties",
+      "sha256": "ed77be151a744df35c90eca247cc45ff7d9ede8ac24afe3a1d36ca6ca80dea4d"
+    },
+    {
+      "path": "properties/game_6.0_1795342549.zip",
+      "sha256": "062d37328883fda6afbe8d44f5a92c340abca1d31bf9c13b4f7132df27375f4f"
+    },
+    {
+      "path": "properties/getup.json",
+      "sha256": "79f90c8714d63308e5a47cf9ed4510f66c984d3ea2bfe0515262d92ca6279bbb"
+    },
+    {
+      "path": "properties/grap_1.json",
+      "sha256": "8d5184066dd2ccfcf32f87879cab41fa6ebc1d227308689838169760d136e714"
+    },
+    {
+      "path": "properties/head_energy.properties",
+      "sha256": "a1220a190f47ce7842e1895845f20aa2eef2aee6e8376038c43b91c1c3a07c6d"
+    },
+    {
+      "path": "properties/heavybag.properties",
+      "sha256": "b85813ac9330570f6eda7c39866cb93f52e27c99d14183f6f9694a59892f8249"
+    },
+    {
+      "path": "properties/hooks.json",
+      "sha256": "64d63d07ef21b2b7fa3210d1c1acfc3961989dcfbb758468a3668a25575db5af"
+    },
+    {
+      "path": "properties/hooks_legacy.json",
+      "sha256": "d978d359bbab34e4148ab110be3ad0f5e168724cb1e2bf10d1c280b100f3bfa7"
+    },
+    {
+      "path": "properties/jab_1.properties",
+      "sha256": "552f254d11c14c4175c29ae27e4b2f8db00074b3d863f9116a9b84d0d2e818c9"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_cross.properties",
+      "sha256": "5b7c5a91cbb7c9060c504d446c361cd3c693c89e3c16c30355d3caf43a49705f"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_jab.properties",
+      "sha256": "d9f8f73400f56d6b8cd3c19ec5f793d60c1be5b85a2f457ca7244073bc05bcf1"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_left_hook.properties",
+      "sha256": "293fb34316af3e6cd49d47e00d08596ea2edce6ee6bf6145067bdfa0608dbbfb"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_left_uppercut.properties",
+      "sha256": "190fb7a423f95472fc662439a71aa5364079728bd42d50cf0816d6fb33fa11b3"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_no_punches.properties",
+      "sha256": "a6349537b48ac6c98e4b9100169b55faff0c3be606bf6d90d08779aad24c4d75"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_right_hook.properties",
+      "sha256": "74bfd308f319cf82e12ee653fddbb5adfb3c93c302b79b1cecbf10dc80e82b3e"
+    },
+    {
+      "path": "properties/keyboard_bob_weave_right_uppercut.properties",
+      "sha256": "5294b7a8233d31df88f0e4f50d06c440f6212a8aec28c141bd22e60cd9165d84"
+    },
+    {
+      "path": "properties/left_hook_0.properties",
+      "sha256": "2640fe1620414a4db36ba7ab9728605cd19d5674512bd6e361da1658b8da7424"
+    },
+    {
+      "path": "properties/left_hook_1.properties",
+      "sha256": "8b412facfb32da4988f5ebd08ef19177a213175ff967d9f02a1b9e5642a34306"
+    },
+    {
+      "path": "properties/left_uppercut_0.properties",
+      "sha256": "00ac555e4d7db4ba91eb3a19ce5142424ffc66b950c6c37c9da69aab712ef55f"
+    },
+    {
+      "path": "properties/left_uppercut_1.properties",
+      "sha256": "9e7e98938ec69cedb3800816f7caa3be26f56e3ca59be3b7e651d274cfabb100"
+    },
+    {
+      "path": "properties/materials.json",
+      "sha256": "af04d8bf6b7ed73584e1815df567508c928424f43f5b2991ce8641d5d6a35582"
+    },
+    {
+      "path": "properties/mixed_ai_settings.json",
+      "sha256": "498ad383625749573a9f744c5313081dd2c5d1408ecfa1ac9e3a99fb7a3fd936"
+    },
+    {
+      "path": "properties/new_cross_0.properties",
+      "sha256": "38493a6957c7536bc9cc21221c7de6f2be5c9a43f56561b029c148336b28ac4e"
+    },
+    {
+      "path": "properties/new_cross_1.properties",
+      "sha256": "b22dcacce0c4e75446728cff1ad1fe2e594b049d1338d398c8f50d6f083d083d"
+    },
+    {
+      "path": "properties/new_jab_0.properties",
+      "sha256": "3be40b935a2a5dffc79a02145fc414cccac9c98cdf3db9c0b98528230551d5a8"
+    },
+    {
+      "path": "properties/new_jab_1.properties",
+      "sha256": "a62027a2b17082baa666825095f27fb1e88411de6e8093ed142ffe30b08ce037"
+    },
+    {
+      "path": "properties/normal_stance_animation_settings.json",
+      "sha256": "785241b4bae8687285b2f556d7be6f6f9d505defe5f28cdff018b4258281c7eb"
+    },
+    {
+      "path": "properties/physics_settings.properties",
+      "sha256": "b1df85ecab3a580bc1abdfa628f98e1bb5e8226dcad489da42f0ce0fd464a601"
+    },
+    {
+      "path": "properties/pivot.json",
+      "sha256": "06d64ae226ff0035dc005638c4049d0d20c63fba5a67ebcc36ade40472e69bed"
+    },
+    {
+      "path": "properties/pose_shape_functions_settings.json",
+      "sha256": "35fe4161b1012354640a5f150d6fd9e100c4559b74672e4f069a3b8058be36df"
+    },
+    {
+      "path": "properties/present_weight_info.properties",
+      "sha256": "2cbc324fc0ec0b2157b9a0e39adf0548f8a751ff8bafdb922fb2b94ce8247265"
+    },
+    {
+      "path": "properties/proportional_edit.json",
+      "sha256": "03b4c57e31c42e566b9b2a08cc187a51f2af2e998f7d79a5ebded5c7c2641d22"
+    },
+    {
+      "path": "properties/punching_power_settings.json",
+      "sha256": "a388f2e6e4e47c6b83b3ecf7a27f3f55d40f1eea0e5ba5c3c94d72a629544c0c"
+    },
+    {
+      "path": "properties/punching_power_settings_.json",
+      "sha256": "2eebf7f5b608fdc58e38081ff7192d837f82ddded90a8efebec70d8f2a6f80b8"
+    },
+    {
+      "path": "properties/punching_power_settings_2.json",
+      "sha256": "a1d7c3f46d9276e46a2f941f9cea6731019de757211c73fba70c24a3f94f963a"
+    },
+    {
+      "path": "properties/punching_power_settings_org.json",
+      "sha256": "caa28a440e7569e2c6a26487c978e3753f5a826468f5aecce99a705b9d9e10a9"
+    },
+    {
+      "path": "properties/punching_power_settings_pow_0.5.json",
+      "sha256": "0614ad22eb159a607647b86a552e50af52e1463cd1dffdcf1ae63c29214bec7e"
+    },
+    {
+      "path": "properties/punching_power_settings_pow_2.json",
+      "sha256": "1e9f8b85b3d1d0a544dc4628c5099c1b8984bbd243153e092008d27ace0cecc9"
+    },
+    {
+      "path": "properties/punchipunching_power_settings_pow_0.5.json",
+      "sha256": "6fef7068b1a05976fe147081a7e2e52a7b7b0983cf76414dd50394052ef2fc52"
+    },
+    {
+      "path": "properties/punch_finished_solver_settings.json",
+      "sha256": "f33ec2744985821e687a85f0ed6797301920eb272e69b400be54ccddbb7f5c68"
+    },
+    {
+      "path": "properties/p_settings.json",
+      "sha256": "1d2337fe3ce2ff75a7839279902f9aa3622bf3c6fe87a7b50503caa2ca0e50ee"
+    },
+    {
+      "path": "properties/right_hook_0.properties",
+      "sha256": "6173572f35345441babad4c5d5ddb336425903a8057a9154fd0c3cb24a46a5ca"
+    },
+    {
+      "path": "properties/right_hook_1.properties",
+      "sha256": "4c887c0352f50ff576c2f5cd8ff7ed23a79138acc12124dd50d2e2e66c268bec"
+    },
+    {
+      "path": "properties/right_uppercut_0.properties",
+      "sha256": "d5bac51f1bd68fe9dc63030e70be658b73a60116466a6359b67e778344651864"
+    },
+    {
+      "path": "properties/right_uppercut_1.properties",
+      "sha256": "64c8e35f795893977aa26cdfba43c1c9d97cd9e35e1c6407a7798a999aa7eee2"
+    },
+    {
+      "path": "properties/runner_ai.json",
+      "sha256": "8e1d794b49e35ea828279c6a8c95282bbb9a0787cf5c9385256c2cc9d17baeb7"
+    },
+    {
+      "path": "properties/skeleton_info.properties",
+      "sha256": "86329d446137cb9bd93d6f6980d367a94c05f4d4c167da01ccb4529a7510f5c5"
+    },
+    {
+      "path": "properties/slugger_ai.json",
+      "sha256": "63b39dc57c8daabd66c7e50139bc900a667396569f673c58bbe1969cfe81defc"
+    },
+    {
+      "path": "properties/sound_volumes.properties",
+      "sha256": "c5f48b497d1223ebc55b06e9b8c04a9f119f02e90244b3c17220d87c15ae0f4d"
+    },
+    {
+      "path": "properties/spring_damper.properties",
+      "sha256": "08acbeeb518355f98b41dbfebe0bd4c1312884c8777f6851764ded780268e67b"
+    },
+    {
+      "path": "properties/spring_damper_cross_1.properties",
+      "sha256": "7b5eeda9d3515a09eef3a8a5f5e452e90ea130da1ca242bacfa0a56e632b5094"
+    },
+    {
+      "path": "properties/spring_damper_down_1.json",
+      "sha256": "8f6262afee6f41d870a2dcdec106993b097f3c6501a03f8a6aa3cac637f4c176"
+    },
+    {
+      "path": "properties/spring_damper_fall_1.json",
+      "sha256": "b6a5d3eda6f8023a38f3776d7d96d959d01cac86bc83fdd688c3418809c7966e"
+    },
+    {
+      "path": "properties/spring_damper_fall_2.json",
+      "sha256": "d23205e6725f52514fbb708f3d76d99966a2067f369f8e261e59a69cbd1143ea"
+    },
+    {
+      "path": "properties/spring_damper_jab_1.properties",
+      "sha256": "e2b144b1f6846df1ad11045853afe1e5496e04c1f92bd9cd6f49e7519fb755b1"
+    },
+    {
+      "path": "properties/spring_damper_straight_0.properties",
+      "sha256": "6c320171d9aa685f97f7c2a2b1196d6edf1b630216c5de174dd012679a16434f"
+    },
+    {
+      "path": "properties/stamina.properties",
+      "sha256": "95fd76d115b1da39644423bf627830f4744166802139e58912f5982273771df4"
+    },
+    {
+      "path": "properties/straight_punches.json",
+      "sha256": "22348f8331f6778343da82b799df9ad1b4040d55663bae072e7ba3cb95872aad"
+    },
+    {
+      "path": "properties/stunned_body_settings.json",
+      "sha256": "6659db7e50e1052bb69aab9ace8809e292f8f3c2ee1900db50ed932acc379aeb"
+    },
+    {
+      "path": "properties/stunned_head_settings.json",
+      "sha256": "ee2d318c2ec30080a83d77aeb2ad9f2cdda2c4366a1d8124336a0b6e67a35ad0"
+    },
+    {
+      "path": "properties/target.properties",
+      "sha256": "6f3378cb97ba8fec059db8ce072acd1c9388c06182b5268bae215865c96a7ce8"
+    },
+    {
+      "path": "properties/test.txt",
+      "sha256": "7d05f9ad3ea639221a1eb619e0b2e34f5889133b3da5898247cc2bc532dedc4f"
+    },
+    {
+      "path": "properties/tmp.properties",
+      "sha256": "34901d29a29e1af95140c61d76e208ce8970e670338369a6f76e0489a083cd7f"
+    },
+    {
+      "path": "properties/uppercuts.json",
+      "sha256": "74e53b1dcaa9068c0ce98de23fd24b605ce7ee906d0693ef9429ee736d201bc9"
+    },
+    {
+      "path": "properties/walk.json",
+      "sha256": "8d3a1a5f60760ba85bb190516201ee0aaaf10957f2e5c7b8cf0bbf18f3f8e7ca"
+    },
+    {
+      "path": "properties/walk_1_pose.json",
+      "sha256": "ffb2527d0c2d0df41a181a327bf9dc941e8f93c1f3fa593ca1a30710a8fc911a"
+    },
+    {
+      "path": "properties/weight_info.properties",
+      "sha256": "06fc794f2063a2cf45162feae3e2d5448df722a2b964637b5921dcdee51935e8"
+    },
+    {
+      "path": "config/controls/gamepad_config.json_Player1",
+      "sha256": "85534671aef378571456d78942d565905c7ced377beed78985fd5c620223a275"
+    },
+    {
+      "path": "config/controls/keyboard_config.json_Player1",
+      "sha256": "ea7248f0eccf4d3b9ea17f61eab318a261585cc3ab1e01dd0b4afa31031f749a"
+    },
+    {
+      "path": "assets/images/c64.png",
+      "sha256": "6b63e775de6657c9c9e8bd95fdcd6498a468f946412f50693968361de0f535a1"
+    },
+    {
+      "path": "assets/sounds/sounds_v2/round_end.wav",
+      "sha256": "9dbed6f82e0aa36c71cff6a07f43f66a6d70e450b713bae224f9ef31618ac209"
+    },
+    {
+      "path": "assets/sounds/sounds_v2/round_start.wav",
+      "sha256": "696ef1034414d476cc3b6c903bb99fd1d8f642ce23242e33f5a5e1ca085c47a9"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "game": "ring",
+  "version": "0.1.7",
+  "baseVersion": "0.1.6",
+  "baseSha256": "17ec5ff96cc8ec78eed3aec3c741f12adb9fea77b2f852d0637f5c90ba6a229b",
+  "bytes": 357785671,
+  "sha256": "bf41944036e3edebb0fc1c1f795783c6d9077bd0c5deb87d4e8c7de19013f309",
+  "changedArchiveEntries": [
+    "resources/app/src/match-core.cjs",
+    "resources/app/src/audience-queue.cjs",
+    "resources/app/src/desktop-controller.cjs",
+    "resources/app/desktop/index.html",
+    "resources/app/spectator/renderer.js",
+    "resources/app/spectator/style.css",
+    "resources/app/src/widgets/view.html",
+    ".tikmng-package.json",
+    "resources/app/package.json",
+    "resources/app/runtime/native-patch/manifest.json"
+  ],
+  "testsRun": false,
+  "nativeGameOpened": false,
+  "scope": [
+    "blue TikTok / red Rose",
+    "nickname under profiles",
+    "profile label font 16px to 19px"
+  ]
+}
