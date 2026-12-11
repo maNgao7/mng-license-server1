@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Gönderi VS · Yayın Widget'ı</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./post-styles.css">
+  <link rel="stylesheet" href="./tournament.css">
+  <link rel="stylesheet" href="./tournament-ko.css">
+  <link rel="stylesheet" href="./tournament-winners.css">
+  <link rel="stylesheet" href="./join-queue.css">
+</head>
+<body class="widget-page">
+  <main class="duel-stage" id="duel-stage" aria-label="Gönderi VS karşılaşması">
+    <section class="duelist duelist-left" aria-label="Sol oyuncu">
+      <div class="gift-chip" id="left-gift"><img alt="" hidden><span>GÜL · 1 COIN</span></div>
+      <div class="portrait-wrap"><img class="portrait" id="left-avatar" alt="Sol oyuncunun profil fotoğrafı" hidden><span class="portrait-fallback" id="left-fallback">+</span></div>
+      <div class="player-caption"><strong id="left-name" hidden>Bir oyuncu seç</strong><span class="user-handle" id="left-handle">Bir oyuncu seç</span><span class="fps-received" aria-label="Alınan FPS"><strong class="score" id="left-score">0</strong><span class="score-label">FPS</span></span></div>
+      <div class="score-track"><span id="left-track"></span></div>
+    </section>
+
+    <section class="versus-column" aria-label="Karşılaşma saati">
+      <div class="timer-label">KALAN SÜRE</div>
+      <time id="timer">02:00</time>
+      <div class="phase-label" id="phase" role="status">HAZIR</div>
+    </section>
+
+    <section class="duelist duelist-right" aria-label="Sağ oyuncu">
+      <div class="gift-chip" id="right-gift"><img alt="" hidden><span>TIKTOK · 1 COIN</span></div>
+      <div class="portrait-wrap"><img class="portrait" id="right-avatar" alt="Sağ oyuncunun profil fotoğrafı" hidden><span class="portrait-fallback" id="right-fallback">+</span></div>
+      <div class="player-caption"><strong id="right-name" hidden>Bir oyuncu seç</strong><span class="user-handle" id="right-handle">Bir oyuncu seç</span><span class="fps-received" aria-label="Alınan FPS"><strong class="score" id="right-score">0</strong><span class="score-label">FPS</span></span></div>
+      <div class="score-track"><span id="right-track"></span></div>
+    </section>
+    <div class="gift-flash" id="gift-flash" aria-live="polite"></div>
+  </main>
+  <main class="tournament-stage" id="tournament-stage" aria-label="Gönderi VS turnuvası" hidden>
+    <svg class="arena-symbols" width="0" height="0" aria-hidden="true">
+      <defs>
+        <linearGradient id="crown-metal" x2="0" y2="100%">
+          <stop stop-color="#fff6bf"/><stop offset=".32" stop-color="#ffd873"/><stop offset=".68" stop-color="#e18038"/><stop offset="1" stop-color="#ffcb62"/>
+        </linearGradient>
+      </defs>
+      <symbol id="arena-shield" viewBox="0 0 100 100">
+        <path d="M50 4 93 18v28c0 23-14 38-43 50C21 84 7 69 7 46V18L50 4Z" fill="#418cf414" stroke="#50aaff" stroke-width="4.2"/>
+        <path d="M50 4 93 18v28c0 23-14 38-43 50C21 84 7 69 7 46V18L50 4Z" fill="none" stroke="#c3f7ff" stroke-width="1.45"/>
+      </symbol>
+      <symbol id="arena-crown" viewBox="0 0 112 78">
+        <path fill="#29112c" stroke="#0d0b1e" stroke-width="6" stroke-linejoin="round" d="m6 22 11 3 12 13 9-3L53 9h6l15 26 9 3 12-13 11-3-9 43-7 9H22l-7-9Z"/>
+        <path fill="url(#crown-metal)" stroke="#fff09e" stroke-width="2" stroke-linejoin="round" d="m8 23 9 4 12 12 10-3L54 10h4l15 26 10 3 12-12 9-4-10 41-6 7H24l-6-7Z"/>
+        <path fill="none" stroke="#fffbe2" stroke-width="2.5" stroke-linejoin="round" d="m17 33 11 10 13-4L56 15l15 24 13 4 10-10M24 61h64"/>
+        <path fill="#912e49" d="M18 63h76l-5 8H23Z"/>
+        <path fill="#ffd57d" d="M30 65h52v3H30Z"/>
+        <path fill="#ff7fa1" stroke="#783149" stroke-width="2" d="m56 34 10 11-10 12-10-12Z"/>
+        <path fill="#fff2e8" d="m56 37 4 5-4 4-4-4Z"/>
+        <path fill="#c3fbff" stroke="#814c44" stroke-width="2" d="m32 45 5 5-5 6-5-6Zm48 0 5 5-5 6-5-6Z"/>
+        <path fill="#ffed9d" stroke="#915147" stroke-width="1.5" d="m56 2 5 5-5 5-5-5ZM8 16l5 5-5 5-5-5Zm96 0 5 5-5 5-5-5Z"/>
+      </symbol>
+      <symbol id="arena-lobby-fist" viewBox="0 0 32 32">
+        <path fill="#14253f" d="M6 9h3V6h15v3h4v13h-4v6H11v-4H7v-4H4v-8h2Z"/>
+        <path fill="#f19b80" d="M7 12h4V8h13v3h2v10h-4v5H12v-4H8v-4H6v-4h1Z"/>
+        <path fill="#ffe2a8" d="M11 8h13v3h2v6h-4v-4h-2v4h-3v-5h-2v5h-4Z"/>
+        <path fill="#be5866" d="M8 17h5v3h8v4h-3v2h-6v-4H8Z"/>
+        <path fill="#fff4d3" d="M12 8h3v4h-3Zm5 0h3v4h-3Zm5 0h2v4h-2Z"/>
+      </symbol>
+      <symbol id="arena-lobby-sword" viewBox="0 0 32 32">
+        <path fill="#162741" d="M24 3h6v7h-3v4h-4v4h-4v4h-3v4h-4v-2H9v5H4v-5h4v-4H6v-4h4v3h4v-4h4v-4h4V7h2Z"/>
+        <path fill="#7cf3e3" d="M25 5h3v4h-3v4h-4v4h-4v4h-3v-3h3v-4h4v-4h4Z"/>
+        <path fill="#e6ffec" d="M25 5h3v2h-3v4h-4v4h-4v3h-2v-3h4v-4h4V8h2Z"/>
+        <path fill="#f5bf6d" d="M8 18h3v3h3v3h-2v-2H9v4H6v-2h2v-3H6v-2h2Z"/>
+      </symbol>
+    </svg>
+    <div class="tournament-card">
+      <section class="tournament-lobby" id="tournament-lobby">
+        <div class="tournament-lobby-line">
+          <svg class="lobby-emblem lobby-emblem-fist" aria-hidden="true"><use href="#arena-lobby-fist"/></svg>
+          <div class="lobby-title-group">
+            <h2>TURNUVA</h2>
+            <p class="arena-join"><span>Yoruma</span> <b>KATIL</b> <span>yaz</span></p>
+            <p class="arena-join-closed">Katılım kapalı</p>
+            <p class="lobby-invitation">Sıraya gir, profilini kapıştır!</p>
+          </div>
+          <svg class="lobby-emblem lobby-emblem-sword" aria-hidden="true"><use href="#arena-lobby-sword"/></svg>
+        </div>
+        <div class="lobby-roster-label"><span>KATILIM SIRASI</span><strong id="tournament-lobby-status" role="status"></strong></div>
+        <div class="tournament-slots" id="tournament-slots" role="list" aria-label="Katılım sırası"></div>
+        <p id="tournament-connection-status" role="status" hidden>Yayın verisi bekleniyor</p>
+      </section>
+      <section class="tournament-fight" id="tournament-fight" hidden>
+        <div class="fight-title"><b id="tournament-round"></b><strong id="tournament-alive"></strong><time id="fight-clock" aria-label="Maç süresi">—</time></div>
+        <div class="fight-meters">
+          <div class="fighter-meter t-left">
+            <div class="fighter-stats"><span><b id="fighter-left-points">0</b> PUAN</span><strong class="fighter-vote-prompt">1 YAZ</strong></div>
+            <div class="fighter-hp"><span class="hp-trail" id="fighter-left-hp-trail"></span><span class="hp-fill" id="fighter-left-hp-fill"></span><b><span id="fighter-left-hp-bar">100</span><small>CAN</small></b><strong class="hp-gain" id="fighter-left-hp-gain"></strong></div>
+            <div class="fighter-choice"><strong>P1</strong><img id="fighter-left-gift" alt="" hidden><b class="fighter-gift-points" id="fighter-left-gift-points" aria-hidden="true"></b></div>
+          </div>
+          <div class="fighter-meter t-right">
+            <div class="fighter-stats"><span><b id="fighter-right-points">0</b> PUAN</span><strong class="fighter-vote-prompt">2 YAZ</strong></div>
+            <div class="fighter-hp"><span class="hp-trail" id="fighter-right-hp-trail"></span><span class="hp-fill" id="fighter-right-hp-fill"></span><b><span id="fighter-right-hp-bar">100</span><small>CAN</small></b><strong class="hp-gain" id="fighter-right-hp-gain"></strong></div>
+            <div class="fighter-choice"><strong>P2</strong><img id="fighter-right-gift" alt="" hidden><b class="fighter-gift-points" id="fighter-right-gift-points" aria-hidden="true"></b></div>
+          </div>
+        </div>
+        <div class="fighters">
+          <article class="fighter t-left" id="fighter-left">
+            <div class="fighter-photo"><span id="fighter-left-fallback">?</span><img id="fighter-left-avatar" alt="" hidden>
+              <i class="fighter-shimmer" aria-hidden="true"></i>
+              <b class="fighter-heal" aria-hidden="true"></b>
+              <b class="fighter-damage" id="fighter-left-damage" aria-hidden="true"></b>
+              <div class="arena-voter-layer" aria-hidden="true"></div>
+              <i class="fighter-impact" aria-hidden="true"></i><div class="shield-badge" aria-hidden="true"><span><svg viewBox="0 0 32 36" fill="none"><path d="M16 3 28 8v9c0 7-5 12-12 16C9 29 4 24 4 17V8l12-5Z" stroke="currentColor" stroke-width="2.6"/><path d="m11 18 4 4 7-9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b></b></span></div>
+            </div><div class="fighter-combo-slot"><strong class="fighter-combo" id="fighter-left-combo" hidden></strong></div>
+            <i class="trophy-crown" aria-hidden="true"><svg><use href="#arena-crown"/></svg></i>
+          </article>
+          <article class="fighter t-right" id="fighter-right">
+            <div class="fighter-photo"><span id="fighter-right-fallback">?</span><img id="fighter-right-avatar" alt="" hidden>
+              <i class="fighter-shimmer" aria-hidden="true"></i>
+              <b class="fighter-heal" aria-hidden="true"></b>
+              <b class="fighter-damage" id="fighter-right-damage" aria-hidden="true"></b>
+              <div class="arena-voter-layer" aria-hidden="true"></div>
+              <i class="fighter-impact" aria-hidden="true"></i><div class="shield-badge" aria-hidden="true"><span><svg viewBox="0 0 32 36" fill="none"><path d="M16 3 28 8v9c0 7-5 12-12 16C9 29 4 24 4 17V8l12-5Z" stroke="currentColor" stroke-width="2.6"/><path d="m11 18 4 4 7-9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b></b></span></div>
+            </div><div class="fighter-combo-slot"><strong class="fighter-combo" id="fighter-right-combo" hidden></strong></div>
+            <i class="trophy-crown" aria-hidden="true"><svg><use href="#arena-crown"/></svg></i>
+          </article>
+          <div class="fight-center"><span class="fight-vs" aria-hidden="true">VS</span></div>
+          <div class="arena-gift-flight" aria-hidden="true"><img alt=""></div>
+          <b class="arena-entry-spark" id="arena-entry-spark" aria-hidden="true"></b>
+          <div class="fight-countdown" id="fight-countdown" hidden><span id="countdown-title">SIRADAKİ MAÇ</span><b id="countdown-count"></b></div>
+          <div class="ko-vfx" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="ko-egg-volley" aria-hidden="true"></div>
+          <div class="ko-monster" aria-hidden="true">
+            <svg class="monster-back" viewBox="0 0 160 150">
+              <path fill="#703562" stroke="#221525" stroke-width="5" d="m20 75-15-8 12 24-9 8 19 7q9 32 53 34t56-34l17-7-11-9 12-23-17 6-5-25 6-34q-17 4-29 23-28-8-54 0Q42 16 23 12l7 34Z"/>
+              <path fill="#352035" d="m28 20 8 22 12-3Zm104 1-18 18 11 4Z"/>
+              <path fill="#2b132b" stroke="#ed7596" stroke-width="6" d="M26 86q0-36 54-36t54 36q0 39-55 43T26 86Z"/>
+              <path fill="#be4877" d="M46 115q14-24 33-7 16-21 35 3-31 25-68 4Z"/>
+              <g fill="#ffc76a" stroke="#201524" stroke-width="4"><path d="m34 40 32 7q-5 17-20 12-11-4-12-19Z"/><path d="m126 40-32 7q5 17 20 12 11-4 12-19Z"/></g>
+              <path stroke="#291727" stroke-width="5" d="m54 47 1 8m50-8-1 8"/>
+            </svg>
+            <svg class="monster-jaws" viewBox="0 0 160 150">
+              <g class="upper-jaw" fill="#fff0cd" stroke="#411e3a" stroke-width="2.5"><path d="m29 72 15-9-3 27Zm20-10 13-4-5 15Zm51-4 13 4-7 12Zm15 6 15 9-12 17Z"/></g>
+              <g class="lower-jaw" fill="#ffddbb" stroke="#411e3a" stroke-width="2.5"><path d="m34 104 10-9 2 19Zm19 14 5-12 6 16Zm44 4 6-15 5 11Zm19-8 2-19 10 10Z"/></g>
+            </svg>
+          </div>
+        </div>
+        <section id="western-finale" class="western-finale" aria-label="Kovboy finali" hidden>
+          <div class="western-round-name">SON DÜELLO</div>
+          <div class="western-horizon" aria-hidden="true"></div>
+          <div class="western-cast" aria-hidden="true">
+            <div class="western-cowboy western-left">
+              <div class="western-head"><i></i><b id="western-left-fallback"></b><img id="western-left-avatar" alt="" hidden></div>
+              <div class="western-coat"></div><div class="western-arm"><i></i></div><i class="western-boots"></i>
+            </div>
+            <div class="western-cowboy western-right">
+              <div class="western-head"><i></i><b id="western-right-fallback"></b><img id="western-right-avatar" alt="" hidden></div>
+              <div class="western-coat"></div><div class="western-arm"><i></i></div><i class="western-boots"></i>
+            </div>
+          </div>
+          <div class="western-verdict">
+            <div class="western-champion-photo"><span id="western-champion-fallback"></span><img id="western-champion-avatar" alt="" hidden></div>
+            <div class="western-champion-label"><svg aria-hidden="true"><use href="#arena-crown"/></svg><strong>ŞAMPİYON</strong></div>
+          </div>
+        </section>
+        <div class="ko-screen" id="ko-screen" hidden><strong id="ko-winner"></strong><span id="ko-loser"></span></div>
+        <div class="arena-announcement" id="arena-announcement" hidden></div>
+        <div class="arena-footer">
+          <div class="arena-join-notices" id="arena-join-notices" role="status"></div>
+          <div class="arena-queue"><strong id="arena-queue-count">SIRADA 0</strong><div id="arena-queue-faces"></div></div>
+          <p class="arena-join"><b>KATIL</b> <span>yaz, sıraya gir</span></p>
+          <p class="arena-join-closed">Katılım kapalı</p>
+          <div class="arena-advancing" id="arena-advancing" hidden><strong id="arena-advancing-label">ÜST TURA ÇIKANLAR</strong><div id="arena-advancing-faces"></div></div>
+        </div>
+        <p class="arena-status" id="arena-status" hidden></p>
+      </section>
+      <section class="tournament-champion" id="tournament-champion" hidden>
+        <canvas id="champion-confetti" aria-hidden="true"></canvas>
+        <div class="champion-medal"><span class="trophy-crown" aria-hidden="true"><svg><use href="#arena-crown"/></svg></span><div class="champion-photo"><span id="champion-fallback"></span><img id="champion-avatar" alt="" hidden></div></div>
+        <h2>ŞAMPİYON</h2>
+      </section>
+    </div>
+  </main>
+  <script type="module" src="./widget.mjs"></script>
+</body>
+</html>

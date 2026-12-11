@@ -1,0 +1,175 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {createRequire} from 'node:module';
+import {fileURLToPath} from 'node:url';
+
+const require = createRequire(import.meta.url);
+const web = fileURLToPath(new URL('../web/', import.meta.url));
+const policy = "default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src data:; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'";
+export const versionedPortrait = /^portrait-[a-f0-9-]{36}\.png$/;
+const pngSignature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
+const tournamentViews = ['tournament', 'tournament-winners', 'tournament-leaders'];
+
+export function portraitContentType(bytes) {
+  if (!Buffer.isBuffer(bytes) || bytes.length > 5 * 1024 * 1024) return '';
+  if (bytes.subarray(0, 8).equals(pngSignature)) return 'image/png';
+  if (bytes[0] === 255 && bytes[1] === 216 && bytes[2] === 255) return 'image/jpeg';
+  if (bytes.subarray(0, 4).toString() === 'RIFF' && bytes.subarray(8, 12).toString() === 'WEBP') return 'image/webp';
+  return '';
+}
+
+let document;
+export function broadcastDocument() {
+  if (document) return document;
+  const prepared = path.join(web, 'broadcast-document.html');
+  if (fs.existsSync(prepared)) return document = fs.readFileSync(prepared, 'utf8');
+  const {buildSync} = require('esbuild');
+  const bundled = buildSync({entryPoints:[path.join(web, 'broadcast.mjs')], bundle:true,
+    write:false, format:'iife', platform:'browser', target:'chrome90'}).outputFiles[0].text;
+  const logo = 'data:image/png;base64,' + fs.readFileSync(path.join(web,'brand-logo.png')).toString('base64');
+  const script = bundled.replaceAll('./brand-logo.png',logo);
+  const pixelFont = 'data:font/ttf;base64,' + fs.readFileSync(path.join(web, 'vendor', 'PressStart2P-Regular.ttf')).toString('base64');
+  const styles = ['styles.css', 'post-styles.css', 'tournament.css', 'tournament-ko.css', 'tournament-winners.css', 'join-queue.css']
+    .map(name => fs.readFileSync(path.join(web, name), 'utf8')).join('\n')
+    .replaceAll('./vendor/PressStart2P-Regular.ttf', pixelFont);
+  document = fs.readFileSync(path.join(web, 'widget.html'), 'utf8')
+    .replace(/<link rel="stylesheet"[^>]+>/g, '')
+    .replace('</head>', () => '<style>' + styles + '</style></head>')
+    .replace('<script type="module" src="./widget.mjs"></script>', () => '<script>' + script.replace(/<\/script/gi, '<\\/script') + '</script>');
+  return document;
+}
+
+export function createBroadcast({project, getPortrait, getGiftImage}) {
+  const images = new Map();
+  const anonymousKey = crypto.randomBytes(32);
+  function image(value, username) {
+    if (typeof value !== 'string' || !value) return '';
+    if (/^https:\/\//.test(value)) return value;
+    const url = new URL(value, 'http://127.0.0.1');
+    if (url.pathname === '/api/portrait' && username) {
+      const version = url.searchParams.get('v');
+      if (!versionedPortrait.test(version || '')) return '';
+      const id = 'postvs-' + crypto.createHash('sha256').update(username + '|' + version).digest('hex');
+      images.set(id, {username, version});
+      while (images.size > 2048) images.delete(images.keys().next().value);
+      return '/widget/gift-assets/' + id + '.png';
+    }
+    const gift = /^\/(?:gifts|api\/gift-image)\/(\d{1,12})(?:\.png)?$/.exec(url.pathname);
+    if (url.pathname === '/api/gift-image' && /^\d{1,12}$/.test(url.searchParams.get('id') || ''))
+      return '/widget/gift-assets/' + url.searchParams.get('id') + '.png';
+    return gift ? '/widget/gift-assets/' + gift[1] + '.png' : '';
+  }
+  function state(snapshot, view, prefix) {
+    const result = project(snapshot, view);
+    const scopedImage = (value, username) => {
+      const source = image(value, username);
+      return source.startsWith('/') ? prefix + source : source;
+    };
+    const player = profile => profile && {...profile,
+      avatarUrl:scopedImage(profile.avatarUrl, profile.username),
+      avatarFallbackUrl:scopedImage(profile.avatarFallbackUrl, profile.username)};
+    const anonymousPlayer = profile => profile && {
+      username: crypto.createHmac('sha256', anonymousKey).update(profile.username).digest('base64url'),
+      avatarUrl: scopedImage(profile.avatarUrl, profile.username),
+      avatarFallbackUrl: scopedImage(profile.avatarFallbackUrl, profile.username),
+      avatarWidth: profile.avatarWidth,
+    };
+    if (view === 'queue') return { enabled: result.enabled, capacity: result.capacity,
+      entries: result.entries.map(entry => ({ profile: anonymousPlayer(entry.profile), joinedAt: entry.joinedAt })) };
+    if (view === 'profiles') return {...result, owner:player(result.owner), opponent:player(result.opponent),
+      ...(result.lastResult ? {lastResult:{...result.lastResult,
+        winner:player(result.lastResult.winner), loser:player(result.lastResult.loser)}} : {})};
+    if (view === 'tournament-winners') return {
+      winners: result.winners.map(row => ({ ...row, profile: anonymousPlayer(row.profile) })),
+      advancing: result.advancing.map(anonymousPlayer),
+      phase: result.phase,
+      champion: anonymousPlayer(result.champion),
+    };
+    if (view === 'tournament-leaders') return {
+      enabled: result.enabled,
+      winners: result.winners.map(({ profile, wins }) => ({ profile: anonymousPlayer(profile), wins })),
+    };
+    if (view === 'tournament') {
+      const scope = value => {
+        if (Array.isArray(value)) return value.map(scope);
+        if (!value || typeof value !== 'object') return value;
+        if (typeof value.username === 'string') return anonymousPlayer(value);
+        return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, scope(item)]));
+      };
+      const { owner, ...publicState } = result;
+      const projected = scope(publicState);
+      const impact = projected.currentMatch?.impact;
+      if (impact?.giftRainUnits && /^\d{1,12}$/.test(impact.giftId))
+        impact.giftRainImage = scopedImage('/api/gift-image?id=' + impact.giftId);
+      if (result.giftConfig) {
+        const giftImage = (key, fallback) => scopedImage(result.giftConfig[key + 'GiftImage']
+          || './gifts/' + (result.giftConfig[key + 'GiftIds']?.[0] || fallback) + '.png');
+        projected.giftConfig.roseGiftImage = giftImage('rose', '5655');
+        projected.giftConfig.tiktokGiftImage = giftImage('tiktok', '5269');
+      }
+      return projected;
+    }
+    if (view === 'bar') return {...result, giftConfig:{...result.giftConfig,
+      roseGiftImage:scopedImage(result.giftConfig?.roseGiftImage || './gifts/5655.png'),
+      tiktokGiftImage:scopedImage(result.giftConfig?.tiktokGiftImage || './gifts/5269.png')},
+      activity:result.activity?.map(item => ({...item, giftImage:scopedImage(item.giftImage)}))};
+    return result;
+  }
+  function send(req, res, status, bytes, type, cacheControl = 'no-store') {
+    res.writeHead(status, {'Content-Type':type, 'Content-Length':bytes.length,
+      'Cache-Control':cacheControl,
+      'Content-Security-Policy':policy, 'X-Content-Type-Options':'nosniff', 'Referrer-Policy':'no-referrer'});
+    res.end(req.method === 'HEAD' ? undefined : bytes);
+  }
+  async function handle(req, res, url, {authorized, snapshot, subscribe}) {
+    const asset = /^\/widget\/gift-assets\/(postvs-[a-f0-9]{64}|\d{1,12})\.png$/.exec(url.pathname);
+    const page = ['/widget/view/post-vs', '/widget/overlay'].includes(url.pathname);
+    const data = url.pathname === '/widget/state' && url.searchParams.get('type') === 'post-vs';
+    if (!asset && !page && !data) return false;
+    if (!authorized) { send(req,res,403,Buffer.from('Yayın oturumu doğrulanamadı.'),'text/plain'); return true; }
+    if (!['GET','HEAD'].includes(req.method)) { send(req,res,405,Buffer.alloc(0),'text/plain'); return true; }
+    if (asset) {
+      const entry = images.get(asset[1]);
+      let bytes = entry ? await getPortrait(entry.username, entry.version) : /^\d+$/.test(asset[1]) ? await getGiftImage(asset[1]) : null;
+      if (!bytes && /^\d+$/.test(asset[1])) {
+        try { bytes = fs.readFileSync(path.join(web, 'gifts', asset[1] + '.png')); } catch {}
+      }
+      const type = entry ? portraitContentType(bytes) : bytes && 'image/png';
+      if (!type) send(req, res, 404, Buffer.alloc(0), 'text/plain');
+      else send(req, res, 200, bytes, type, entry ? 'private, max-age=300, immutable' : 'private, max-age=300');
+      return true;
+    }
+    if (page) { send(req,res,200,Buffer.from(broadcastDocument()),'text/html; charset=utf-8'); return true; }
+    const view = ['bar', 'votes', 'queue', ...tournamentViews].includes(url.searchParams.get('view')) ? url.searchParams.get('view') : 'profiles';
+    const supplied = req.headers['x-tikmng-overlay-base'] || '';
+    const prefix = /^\/overlays\/[A-Za-z0-9_-]{43}$/.test(supplied) ? supplied : '';
+    if (url.searchParams.get('transport') !== 'events' || req.method === 'HEAD') {
+      send(req,res,200,Buffer.from(JSON.stringify(state(snapshot, view, prefix))),'application/json');
+      return true;
+    }
+    res.writeHead(200, {'Content-Type':'text/event-stream', 'Cache-Control':'no-cache', 'X-Accel-Buffering':'no'});
+    let lastTournament = undefined;
+    let lastQueue = undefined;
+    const publish = next => {
+      if (view === 'queue') {
+        const queue = next?.joinQueue || null;
+        if (queue === lastQueue) return;
+        lastQueue = queue;
+      }
+      if (tournamentViews.includes(view)) {
+        const tournament = next?.tournament || null;
+        if (tournament === lastTournament) return;
+        lastTournament = tournament;
+      }
+      res.write('data: ' + JSON.stringify(state(next, view, prefix)) + '\n\n');
+    };
+    publish(snapshot);
+    const unsubscribe = subscribe(publish);
+    const heartbeat = setInterval(() => res.write(': ping\n\n'), 15000);
+    heartbeat.unref?.();
+    res.once('close', () => {clearInterval(heartbeat); unsubscribe();});
+    return true;
+  }
+  return {handle, close(){images.clear();}};
+}

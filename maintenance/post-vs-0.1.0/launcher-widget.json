@@ -1,0 +1,18 @@
+{
+  "id": "tikmng.post-vs",
+  "name": "Gönderi VS",
+  "version": "0.1.0",
+  "type": "live-widget-game",
+  "entry": "./src/launcher-entry.mjs",
+  "previewOverlay": "./web/widget.html",
+  "hostRenderer": "./web/widget-view.mjs",
+  "preview": "./web/index.html",
+  "sessionOwner": "host-launcher",
+  "portraitSource": "host-profile-cache",
+  "views": {
+    "profiles": "Gönderiler ve süre",
+    "bar": "Hediye barı",
+    "votes": "1–2 sohbet oylaması",
+    "queue": "Katılım sırası"
+  }
+}

@@ -1,0 +1,661 @@
+import { mergeProfile } from './launcher-adapter.mjs';
+import { chooseTournamentKoStyle } from '../web/tournament-ko-style.mjs';
+
+const STARTING_HP = 100;
+const COMBO_THRESHOLD = 5;
+const COMBO_DAMAGE = 5;
+const COUNTDOWN_MS = 3_000;
+const LAST_CHANCE_MS = 8_000;
+const KNOCKOUT_PAUSE_MS = 3_000;
+const MAX_EVENT_IDS = 30_000;
+const ORIGINAL_PORTRAIT_WIDTH = 512;
+const GIFT_RAIN_BATCH = 50;
+const GIFT_RAIN_UNIT_COINS = 100;
+
+export const DEFAULT_MATCH_SECONDS = 15;
+export const isTournamentCapacity = count => Number.isInteger(count) && count >= 4 && count <= 256;
+export const isTournamentMatchSeconds = seconds => Number.isInteger(seconds) && seconds >= 5 && seconds <= 180;
+export const tournamentRules = Object.freeze({
+  gifts: 'Her hediye birimi eşlendiği tarafa 1 puan kazandırır ve rakibe 1 hasar verir. Canı düşük olan veya kalkanı açık olan kendi tarafına birim başına 1 can kazandırır.',
+  shield: 'Her taraf son şans kalkanını bir kez, maç bitimine kadar en çok 8 saniye kullanabilir. Kalkanlı taraf destekle hem can kazanır hem hasar verir. Kalkan karşı taraftan gelen hediyenin hasarını engeller, hediye puanı yazılır.',
+});
+
+function usernameOf(value) {
+  const raw = value?.username || value?.uniqueId || value?.unique_id || value?.displayId || value?.display_id;
+  const username = String(raw || '').trim().replace(/^@/, '').toLowerCase();
+  return /^[a-z0-9_.]{1,64}$/.test(username) ? username : '';
+}
+
+function portraitCandidate(person, keys) {
+  for (const key of keys) {
+    const value = person[key];
+    const urls = value?.urlList ?? value?.url_list ?? value;
+    const avatarUrl = (Array.isArray(urls) ? urls.slice(0, 8) : [urls])
+      .find(url => typeof url === 'string' && /^(?:https:\/\/|\.?\/[^/])/i.test(url));
+    if (!avatarUrl) continue;
+    const width = value?.width ?? person[`${key}Width`] ?? (key === 'avatarUrl' ? person.avatarWidth : 0);
+    return { avatarUrl, avatarWidth: Number(width) || 0 };
+  }
+  return null;
+}
+
+function profileOf(event) {
+  const raw = { ...event?.userDetails, ...event?.profile, ...(event?.userInfo ?? event?.user) };
+  const username = usernameOf(raw) || usernameOf(event);
+  if (!username) return null;
+  const priorities = [
+    ['avatarLarger', 'avatarLarge', 'avatar_larger', 'avatar_large'],
+    ['avatarMedium', 'avatar_medium'],
+    ['avatarUrl', 'profilePictureUrl', 'profilePicture', 'avatar', 'profilePictureUrls', 'profile_picture_urls'],
+    ['avatarThumb', 'avatar_thumb'],
+  ];
+  let portrait;
+  for (const keys of priorities) {
+    portrait = portraitCandidate(raw, keys) || portraitCandidate(event, keys);
+    if (portrait) break;
+  }
+  const fallback = portraitCandidate(raw, priorities.at(-1)) || portraitCandidate(event, priorities.at(-1));
+  const profile = mergeProfile(null, {
+    username,
+    nickname: raw?.nickname ?? raw?.nickName ?? event?.nickname ?? username,
+    ...(portrait || { avatarUrl: '', avatarWidth: 0 }),
+  });
+  if (fallback && fallback.avatarUrl !== profile.avatarUrl) profile.avatarFallbackUrl = fallback.avatarUrl;
+  return profile;
+}
+
+function mergeTournamentProfile(profile, cached, username = profile.username) {
+  const next = { ...cached, username };
+  const hasPortrait = profile.avatarUrl && !/^(?:\.?\/)api\/portrait\?(?:[^#]*&)?v=0(?:[&#]|$)/.test(profile.avatarUrl);
+  if (hasPortrait && next.avatarUrl !== profile.avatarUrl && !(next.avatarWidth >= ORIGINAL_PORTRAIT_WIDTH)) {
+    delete next.avatarUrl;
+    delete next.avatarWidth;
+  }
+  const result = mergeProfile(profile, next);
+  const fallback = [cached?.avatarUrl, profile.avatarFallbackUrl, profile.avatarUrl]
+    .find(url => url && url !== result.avatarUrl && !/[?&]v=0(?:[&#]|$)/.test(url));
+  if (fallback) result.avatarFallbackUrl = fallback;
+  else delete result.avatarFallbackUrl;
+  return result;
+}
+
+function chatText(event) {
+  const value = event?.content ?? event?.text ?? event?.comment ?? event?.message;
+  return typeof value === 'string' ? value : '';
+}
+
+function isJoinMessage(value) {
+  const normalized = value.normalize('NFKC').toLocaleLowerCase('tr-TR').replace(/ı/g, 'i');
+  const words = normalized.match(/[\p{L}\p{M}\p{N}_]+/gu) || [];
+  return words.some(word => /^katil(?:in|im|iyorum|mak|alim|ayim)?$/.test(word));
+}
+
+export function joinProfileFor(event) {
+  return isJoinMessage(chatText(event)) ? profileOf(event) : null;
+}
+
+function identifier(value) {
+  if (typeof value !== 'string' && typeof value !== 'bigint' && !Number.isSafeInteger(value)) return '';
+  const id = String(value).trim();
+  return id && id !== '0' && id.length <= 256 ? id : '';
+}
+
+function eventIds(event, isDelta = false) {
+  if (isDelta && identifier(event.eventId)) return [identifier(event.eventId)];
+  const ids = [event.eventId, event.msgId, event.msg_id, event.common?.msgId, event.common?.msg_id,
+    ...(Array.isArray(event.eventAliases) ? event.eventAliases : [])].map(identifier).filter(Boolean);
+  // Legacy SDK gift details can supply the catalog's id alongside a real message ID.
+  return ids.length ? ids : [identifier(event.id)].filter(Boolean);
+}
+
+function giftSideFor(giftId, config) {
+  if (!giftId) return null;
+  const leftIds = config?.roseGiftIds?.length ? config.roseGiftIds : ['5655'];
+  const rightIds = config?.tiktokGiftIds?.length ? config.tiktokGiftIds : ['5269'];
+  if (leftIds.some(id => String(id) === giftId)) return 'left';
+  if (rightIds.some(id => String(id) === giftId)) return 'right';
+  return null;
+}
+
+function roundTitle(count) {
+  if (count === 8) return 'ÇEYREK FİNAL';
+  if (count === 4) return 'YARI FİNAL';
+  if (count === 2) return 'BÜYÜK FİNAL';
+  return `SON ${count}`;
+}
+
+function shuffle(values) {
+  const result = [...values];
+  for (let index = result.length - 1; index > 0; index--) {
+    const swap = Math.floor(Math.random() * (index + 1));
+    [result[index], result[swap]] = [result[swap], result[index]];
+  }
+  return result;
+}
+
+function makeMatch(left, right, index) {
+  return { id: `match-${index + 1}`, left, right, hp: { left: STARTING_HP, right: STARTING_HP },
+    points: { left: 0, right: 0 }, lastChanceUsed: { left: false, right: false },
+    combo: { left: 0, right: 0 }, impact: null,
+    winner: null, loser: null, startsAt: 0, endsAt: 0 };
+}
+
+function makeRound(players, matchCount = Math.floor(players.length / 2)) {
+  return {
+    title: roundTitle(players.length),
+    matches: Array.from({ length: matchCount }, (_, index) => makeMatch(players[index * 2], players[index * 2 + 1], index)),
+    byes: players.slice(matchCount * 2),
+  };
+}
+
+function roundSurvivors({ matches, byes }) {
+  return [...matches.map(match => match.winner).filter(Boolean), ...byes];
+}
+
+const opposite = side => side === 'left' ? 'right' : 'left';
+
+export function createTournamentController({ channel, subscribe, getProfile = () => null,
+  getGiftConfig = () => ({}), getGiftCoins = () => 0, onChange = () => {}, now: wallNow = Date.now,
+  capacity = 16, autoStart = true, advanceWinners = true, chatJoinOpen = true, matchSeconds = DEFAULT_MATCH_SECONDS } = {}) {
+  const owner = String(channel || '').trim().replace(/^@/, '').toLowerCase();
+  if (!/^[a-z0-9_.]{1,64}$/.test(owner)) throw new TypeError('Turnuva yayın hesabı geçersiz.');
+  if (typeof subscribe !== 'function') throw new TypeError('Turnuva ortak yayın akışı gerekli.');
+  if (!isTournamentCapacity(capacity) || typeof autoStart !== 'boolean' || typeof advanceWinners !== 'boolean'
+    || typeof chatJoinOpen !== 'boolean' || !isTournamentMatchSeconds(matchSeconds))
+    throw new TypeError('Turnuva ayarı geçersiz.');
+  let pausedAt = null;
+  let pausedTotal = 0;
+  const now = () => (pausedAt ?? wallNow()) - pausedTotal;
+
+  const state = {
+    schema: 1, owner, phase: 'lobby', entrants: [], nextEntrants: [], rounds: [], roundIndex: -1, matchIndex: -1,
+    currentMatch: null, eliminated: [], champion: null, shield: null, shieldSecond: -1,
+    lastKO: null, lastRemoval: null, advanceAt: 0, revision: 0,
+  };
+  const seenEvents = new Set();
+  const groups = new Map();
+  const voters = new Set();
+  let matchSecond = -1;
+  let previousKoStyle;
+  let roomId = '';
+  let closed = false;
+
+  function publicSnapshot() {
+    const round = state.rounds[state.roundIndex];
+    const time = now();
+    const match = state.currentMatch;
+    const shieldUntil = state.shield ? Math.min(state.shield.until, match.endsAt) : 0;
+    const roundWinners = round?.matches.map(match => match.winner).filter(Boolean) ?? [];
+    const resultPosted = state.phase === 'ko' || state.phase === 'champion';
+    const remainingInRound = round ? round.matches.length - state.matchIndex - Number(resultPosted) : 0;
+    const projectedSurvivors = remainingInRound + roundWinners.length + (round?.byes.length ?? 0);
+    return {
+      schema: state.schema,
+      owner: state.owner,
+      phase: state.phase,
+      capacity,
+      autoStart,
+      advanceWinners,
+      chatJoinOpen,
+      matchSeconds,
+      bracketCount: round ? state.entrants.length : 0,
+      matchesLeft: remainingInRound + (advanceWinners ? Math.max(0, projectedSurvivors - 1) : 0),
+      rules: tournamentRules,
+      paused: pausedAt !== null,
+      entrants: state.entrants.map(item => ({ ...item, profile: { ...item.profile } })),
+      nextEntrants: state.nextEntrants.map(item => ({ ...item.profile })),
+      lastRemoval: state.lastRemoval && { ...state.lastRemoval, profile: { ...state.lastRemoval.profile } },
+      rounds: state.rounds.map(({ title, matches, byes }) => ({
+        title,
+        byes: byes.map(profile => ({ ...profile })),
+        matches: matches.map(match => ({
+          id: match.id,
+          left: match.left && { ...match.left },
+          right: match.right && { ...match.right },
+          winner: match.winner && { ...match.winner },
+          loser: match.loser && { ...match.loser },
+        })),
+      })),
+      roundIndex: state.roundIndex,
+      roundTitle: round?.title || 'SIRAYA KATIL',
+      advancing: advanceWinners && round && !state.lastKO?.final && state.phase !== 'champion'
+        ? roundWinners.map(winner => ({ ...winner })) : [],
+      matchIndex: state.matchIndex,
+      currentMatch: state.currentMatch && {
+        id: state.currentMatch.id,
+        left: state.currentMatch.left && { ...state.currentMatch.left },
+        right: state.currentMatch.right && { ...state.currentMatch.right },
+        hp: { ...state.currentMatch.hp },
+        points: { ...state.currentMatch.points },
+        impact: match.impact && {
+          ...match.impact,
+          ...(match.impact.heal && { heal: { ...match.impact.heal } }),
+          ...(match.impact.voter && { voter: { ...match.impact.voter } }),
+        },
+        combo: Object.fromEntries(['left', 'right'].map(side => {
+          const count = match.combo[side];
+          return [side, { count, active: count >= COMBO_THRESHOLD, remainingMs: 0, bonus: COMBO_DAMAGE, damage: COMBO_DAMAGE }];
+        })),
+        startsAt: match.startsAt,
+        countdownRemainingMs: Math.max(0, match.startsAt - time),
+        endsAt: match.endsAt,
+        remainingMs: Math.max(0, match.endsAt - Math.max(match.startsAt, state.lastKO?.at ?? time)),
+        winner: state.currentMatch.winner && { ...state.currentMatch.winner },
+        loser: state.currentMatch.loser && { ...state.currentMatch.loser },
+      },
+      eliminated: state.eliminated.map(item => ({ ...item, profile: { ...item.profile } })),
+      champion: state.champion && { ...state.champion },
+      shield: state.shield && { ...state.shield, until: shieldUntil, remainingMs: Math.max(0, shieldUntil - time) },
+      lastKO: state.lastKO && {
+        ...state.lastKO,
+        winner: state.lastKO.winner && { ...state.lastKO.winner },
+        loser: state.lastKO.loser && { ...state.lastKO.loser },
+        champion: state.lastKO.champion && { ...state.lastKO.champion },
+        until: state.advanceAt,
+      },
+      revision: state.revision,
+      time,
+    };
+  }
+
+  function notify() {
+    if (closed) return;
+    state.revision++;
+    onChange(publicSnapshot());
+  }
+
+  function startBracket() {
+    const count = state.entrants.length;
+    if (closed || pausedAt !== null || state.phase !== 'lobby' || count < 2) return false;
+    const shuffled = shuffle(state.entrants.map(item => item.profile));
+    const nextRoundSize = 2 ** (Math.ceil(Math.log2(count)) - 1);
+    const firstRound = advanceWinners ? makeRound(shuffled, count - nextRoundSize) : makeRound(shuffled);
+    if (!advanceWinners) firstRound.title = 'EŞLEŞMELER';
+    state.rounds = [firstRound];
+    state.roundIndex = 0;
+    state.matchIndex = 0;
+    beginMatch(firstRound.matches[0]);
+    return true;
+  }
+
+  function beginMatch(match) {
+    state.currentMatch = match;
+    match.startsAt = now() + COUNTDOWN_MS;
+    match.endsAt = match.startsAt + matchSeconds * 1000;
+    matchSecond = COUNTDOWN_MS / 1000;
+    voters.clear();
+    state.phase = 'countdown';
+    warmMatch(match, { forceRefresh: true, selectedPortrait: true, visiblePortrait: true, matchPortrait: true });
+    const following = state.rounds[state.roundIndex].matches[state.matchIndex + 1];
+    if (following) warmMatch(following, { forceRefresh: true, visiblePortrait: true, nextMatchPortrait: true });
+    notify();
+  }
+
+  function warmMatch({ left, right }, options) {
+    for (const { username } of [left, right]) {
+      try { getProfile(username, options); } catch {}
+    }
+  }
+
+  function add(profile, source = 'manual') {
+    if (closed) return { ok: false, reason: 'Turnuva kapalı.' };
+    if (source === 'chat' && !chatJoinOpen) return { ok: false, reason: 'Sohbetten katılım kapalı.' };
+    const queued = state.phase !== 'lobby';
+    const roster = queued ? state.nextEntrants : state.entrants;
+    const username = usernameOf(profile) || usernameOf({ username: profile?.id });
+    if (!username) return { ok: false, reason: 'Geçerli bir kullanıcı adı gerekli.' };
+    const existing = roster.find(item => item.profile.username === username);
+    if (existing) return { ok: true, duplicate: true, entrant: existing, count: roster.length };
+    if (roster.length >= capacity) return { ok: false, reason: queued ? 'Sonraki turnuva sırası doldu.' : 'Turnuva sırası doldu.' };
+    let cached;
+    try { cached = getProfile(username, { forceRefresh: true, visiblePortrait: true, entrantPortrait: true }); } catch {}
+    const resolved = mergeTournamentProfile(profile, cached, username);
+    const entrant = { profile: resolved, source, joinedAt: now() };
+    roster.push(entrant);
+    if (!queued && autoStart && roster.length === capacity) {
+      notify();
+      startBracket();
+    } else notify();
+    return { ok: true, entrant, count: roster.length, ...(queued && { queued: true }) };
+  }
+
+  function advanceMatch() {
+    const final = state.lastKO.final;
+    state.advanceAt = 0;
+    state.lastKO = null;
+    if (final) {
+      state.currentMatch = null;
+      state.phase = 'champion';
+      notify();
+      return;
+    }
+    const round = state.rounds[state.roundIndex];
+    const { matches } = round;
+    if (state.matchIndex + 1 < matches.length) {
+      state.matchIndex++;
+      beginMatch(matches[state.matchIndex]);
+      return;
+    }
+    state.roundIndex++;
+    state.matchIndex = 0;
+    const nextRound = makeRound(shuffle(roundSurvivors(round)));
+    state.rounds[state.roundIndex] = nextRound;
+    beginMatch(nextRound.matches[0]);
+  }
+
+  // Receipts belong to this room's subscription, including across bracket resets.
+  // Learn aliases even on a replay and never evict a live receipt to score new input.
+  function claim(type, ids, count = null) {
+    const keys = [...new Set(ids.map(id => JSON.stringify([type, id, count])))];
+    const fresh = keys.filter(key => !seenEvents.has(key));
+    if (seenEvents.size + fresh.length > MAX_EVENT_IDS) return { ok: false, reason: 'Olay kayıtları doldu.' };
+    for (const key of fresh) seenEvents.add(key);
+    return fresh.length < keys.length ? { ok: false, duplicate: true, reason: 'Tekrarlanan olay.' } : null;
+  }
+
+  function applySupport(attacker, units, { voter, giftId, giftRainUnits }) {
+    if (pausedAt !== null) return { ok: false, reason: 'Turnuva duraklatıldı.' };
+    if (state.phase !== 'fighting' && state.phase !== 'shield') return { ok: false, reason: 'Turnuva maçı etkin değil.' };
+    const match = state.currentMatch;
+    const target = opposite(attacker);
+    if (voter && voters.has(voter.username)) return { ok: false, duplicate: true, reason: 'Bu maçta oy kullanıldı.' };
+    const recovering = state.shield?.side === attacker;
+    const blocked = Boolean(state.shield && !recovering);
+    if (blocked && !giftId)
+      return { ok: false, reason: 'Son şans kalkanı etkin. Bu sürede yalnızca kalkanlı taraf destek alabilir.' };
+    if (voter) voters.add(voter.username);
+    match.points[attacker] += units;
+    const source = giftId ? 'gift' : 'vote';
+    const support = { attacker, source, ...(giftId && { giftId, giftPoints: units }), ...(giftRainUnits && { giftRainUnits }) };
+    if (voter) {
+      let cached;
+      try { cached = getProfile(voter.username, { cacheOnly: true }); } catch { /* A vote does not wait for a portrait. */ }
+      const { avatarUrl, avatarWidth } = mergeTournamentProfile(voter, cached);
+      support.voter = { username: voter.username, avatarUrl, avatarWidth };
+    }
+    const healing = giftId ? Math.min(units, STARTING_HP - match.hp[attacker]) : 0;
+    match.hp[attacker] += healing;
+    const heal = healing ? { heal: { side: attacker, amount: healing } } : {};
+    if (blocked) {
+      match.impact = { id: state.revision + 1, side: target, kind: 'blocked', amount: 0, ...support, ...heal };
+      notify();
+      return { ok: true, kind: 'blocked', side: target, amount: 0 };
+    }
+    let count = 0;
+    if (voter) {
+      match.combo[target] = 0;
+      count = ++match.combo[attacker];
+    }
+    const bonusDamage = count >= COMBO_THRESHOLD ? COMBO_DAMAGE - 1 : 0;
+    const rawDamage = units + bonusDamage;
+    const canRaiseShield = !match.lastChanceUsed[target] && !recovering;
+    const damage = Math.min(rawDamage, match.hp[target] - Number(recovering || canRaiseShield));
+    match.impact = {
+      id: state.revision + 1, side: target, amount: damage,
+      bonusDamage,
+      comboCount: count,
+      kind: bonusDamage ? 'combo' : voter ? 'strike' : units >= 3 ? 'bomb' : 'sword',
+      ...support,
+      ...heal,
+    };
+    match.hp[target] = Math.max(0, match.hp[target] - damage);
+    if (match.hp[target] > (canRaiseShield ? 1 : 0)) {
+      notify();
+      return { ok: true, kind: 'damage', side: target, amount: damage };
+    }
+    if (canRaiseShield) {
+      match.lastChanceUsed[target] = true;
+      const time = now();
+      state.shield = { side: target, until: time + LAST_CHANCE_MS };
+      state.phase = 'shield';
+      state.shieldSecond = Math.ceil(Math.min(LAST_CHANCE_MS, match.endsAt - time) / 1000);
+      notify();
+      return { ok: true, kind: 'shield', side: target, amount: damage };
+    }
+    finishMatch(match, target, attacker);
+    return { ok: true, kind: 'knockout', side: target, amount: damage };
+  }
+
+  function finishMatch(match, loserSide, winnerSide, reason = 'knockout', label = 'Nakavt') {
+    const loser = loserSide ? match[loserSide] : null;
+    const winner = winnerSide ? match[winnerSide] : null;
+    const eliminated = loser ? [loser] : [match.left, match.right];
+    const at = now();
+    if (reason === 'knockout') match.hp[loserSide] = 0;
+    match.winner = winner;
+    match.loser = loser;
+    const place = state.entrants.length - state.eliminated.length - eliminated.length + 1;
+    state.eliminated.unshift(...eliminated.map(profile => ({ profile, round: state.roundIndex, place, eliminatedAt: at })));
+    const round = state.rounds[state.roundIndex];
+    const survivors = state.matchIndex === round.matches.length - 1 ? (advanceWinners ? roundSurvivors(round) : []) : null;
+    const final = survivors !== null && survivors.length <= 1;
+    if (final) state.champion = survivors[0] ?? null;
+    if (winner) previousKoStyle = chooseTournamentKoStyle(previousKoStyle);
+    state.lastKO = { winner, loser, at, reason, label, style: winner ? previousKoStyle : null, final, champion: state.champion };
+    state.phase = 'ko';
+    state.shield = null;
+    state.advanceAt = at + KNOCKOUT_PAUSE_MS;
+    notify();
+  }
+
+  function applyGift(event, isDelta) {
+    const gift = event.gift || {};
+    const giftId = identifier(event.giftId ?? event.gift_id ?? gift.id ?? gift.giftId ?? gift.gift_id ?? event.giftDetails?.id ?? event.extendedGiftInfo?.id);
+    const attacker = giftSideFor(giftId, getGiftConfig() || {});
+    if (!attacker) return { ok: false, reason: 'Turnuva için eşleşen hediye değil.' };
+    const count = Number(event.repeatCount ?? event.repeat_count ?? gift.repeat_count ?? event.giftCount ?? event.count ?? 1);
+    if (!Number.isSafeInteger(count) || count < 1) return { ok: false, reason: 'Hediye adedi geçersiz.' };
+    const giftType = event.giftType ?? event.gift_type ?? event.giftDetails?.giftType ?? gift.type ?? gift.giftType
+      ?? gift.gift_type ?? event.extendedGiftInfo?.giftType;
+    const group = [event.groupId, event.group_id, event.comboId, event.combo_id, event.streakId].map(identifier).find(Boolean);
+    const streak = !isDelta && (Number(giftType) === 1 || (giftType == null && group));
+    const ids = eventIds(event, isDelta);
+    if (streak && group) {
+      // Use transport identifiers only for cumulative gift receipts. Handles
+      // and portraits are irrelevant to gift processing, including deduplication.
+      const senderId = [event.userIdStr, event.userId, event.user_id, event.user?.userId,
+        event.user?.user_id, event.user?.id, event.user?.idStr].map(identifier).find(id=>/^\d+$/.test(id)) || '';
+      const key = JSON.stringify([senderId, giftId, group]);
+      const previous = groups.get(key);
+      const error = claim('gift', ids, count);
+      if (error) return error;
+      if (!previous && groups.size >= MAX_EVENT_IDS) return { ok: false, reason: 'Seri kayıtları doldu.' };
+      if (previous && count <= previous.count) return { ok: false, duplicate: true, reason: 'Tekrarlanan hediye serisi.' };
+      const active = state.phase === 'fighting' || state.phase === 'shield' ? state.currentMatch : null;
+      const match = previous ? previous.match : active;
+      groups.set(key, { match, count });
+      if (!match || match !== active) return { ok: false, reason: 'Hediye serisi bu maçta başlamadı.' };
+      const priorCount = previous?.count || 0;
+      const units = count - priorCount;
+      const crossedBatch = (priorCount < GIFT_RAIN_BATCH && count >= GIFT_RAIN_BATCH) || (priorCount < 100 && count >= 100);
+      return applySupport(attacker, units, { giftId, giftRainUnits: giftRain(giftId, units, crossedBatch ? count : 0) });
+    }
+    if (streak && ![true, 1, '1', 'true'].includes(event.repeatEnd ?? event.repeat_end ?? gift.repeat_end))
+      return { ok: false, reason: 'Hediye serisinin tamamlanması bekleniyor.' };
+    if (!ids.length) return { ok: false, reason: 'Tekil hediye olay kimliği yok.' };
+    return claim('gift', ids) || applySupport(attacker, count, { giftId, giftRainUnits: giftRain(giftId, count) });
+  }
+
+  function giftRain(giftId, units, crossedBatch = 0) {
+    if (!/^\d{1,12}$/.test(giftId)) return 0;
+    if (units >= GIFT_RAIN_BATCH || crossedBatch) return Math.max(units, crossedBatch);
+    try { return getGiftCoins(giftId) >= GIFT_RAIN_UNIT_COINS ? units : 0; } catch { return 0; }
+  }
+
+  function receive(type, event, metadata = {}) {
+    if (closed || !event || typeof event !== 'object') return { ok: false, reason: 'Geçersiz olay.' };
+    const eventRoom = identifier(event.roomId ?? event.room_id ?? event.common?.roomId ?? event.common?.room_id);
+    const sourceRoom = identifier(metadata.roomId) || eventRoom;
+    if ((metadata.channel && usernameOf({ username: metadata.channel }) !== owner)
+      || (sourceRoom && roomId && roomId !== sourceRoom) || (eventRoom && eventRoom !== sourceRoom))
+      return { ok: false, reason: 'Farklı yayın odası.' };
+    if (sourceRoom) roomId = sourceRoom;
+    tick();
+    if (type === 'chat' || type === 'comment') {
+      const vote = chatText(event).trim();
+      const voting = vote === '1' || vote === '2';
+      const profile = voting ? profileOf(event) : joinProfileFor(event);
+      if (!profile) return { ok: false, reason: 'Geçerli turnuva mesajı değil.' };
+      const ids = eventIds(event);
+      if (voting && !ids.length) return { ok: false, reason: 'Tekil oy kimliği yok.' };
+      const duplicate = claim('chat', ids);
+      if (duplicate) return duplicate;
+      return voting ? applySupport(vote === '1' ? 'left' : 'right', 1, { voter: profile }) : add(profile, 'chat');
+    }
+    if (type === 'gift') return applyGift(event, event.isDelta === true || metadata.isDelta === true);
+    return { ok: false, reason: 'Turnuva olayı değil.' };
+  }
+
+  function refreshProfiles(changedUsername) {
+    if (closed) return false;
+    const cache = new Map();
+    for (const item of [...state.entrants, ...state.nextEntrants]) {
+      const username = item.profile.username;
+      if (changedUsername && username !== changedUsername) continue;
+      let cached;
+      try { cached = getProfile(username, { cacheOnly: true }); } catch {}
+      if (cached) cache.set(username, mergeTournamentProfile(item.profile, cached, username));
+    }
+    if (!cache.size) return false;
+    let changed = false;
+    const update = profile => {
+      if (!profile || !cache.has(profile.username)) return profile;
+      const next = cache.get(profile.username);
+      if (next.avatarUrl !== profile.avatarUrl || next.avatarWidth !== profile.avatarWidth ||
+          next.avatarFallbackUrl !== profile.avatarFallbackUrl || next.nickname !== profile.nickname) changed = true;
+      return next;
+    };
+    for (const item of [...state.entrants, ...state.nextEntrants]) item.profile = update(item.profile);
+    for (const item of state.eliminated) item.profile = update(item.profile);
+    for (const round of state.rounds) {
+      round.byes = round.byes.map(update);
+      for (const match of round.matches) {
+        match.left = update(match.left); match.right = update(match.right);
+        match.winner = update(match.winner); match.loser = update(match.loser);
+      }
+    }
+    if (state.champion) state.champion = update(state.champion);
+    if (state.lastKO) {
+      state.lastKO.winner = update(state.lastKO.winner);
+      state.lastKO.loser = update(state.lastKO.loser);
+      state.lastKO.champion = update(state.lastKO.champion);
+    }
+    if (changed) notify();
+    return changed;
+  }
+
+  function tick() {
+    if (closed || pausedAt !== null || !state.currentMatch) return;
+    const time = now();
+    if (state.phase === 'ko') {
+      if (time >= state.advanceAt) advanceMatch();
+      return;
+    }
+    const match = state.currentMatch;
+    let changed = false;
+    if (state.phase === 'countdown' && time >= match.startsAt) {
+      state.phase = 'fighting';
+      changed = true;
+    }
+    if (state.shield) {
+      const { side, until } = state.shield;
+      const seconds = Math.ceil((Math.min(until, match.endsAt) - time) / 1000);
+      if (until < match.endsAt && time >= until) {
+        if (match.hp[side] === 1) {
+          match.impact = null;
+          finishMatch(match, side, opposite(side));
+          return;
+        }
+        state.shield = null;
+        state.phase = 'fighting';
+        changed = true;
+      } else if (seconds !== state.shieldSecond) {
+        state.shieldSecond = seconds;
+        changed = true;
+      }
+    }
+    if (time >= match.endsAt) {
+      match.impact = null;
+      if (match.hp.left === STARTING_HP && match.hp.right === STARTING_HP && !match.points.left && !match.points.right) {
+        finishMatch(match, null, null, 'inactive-draw', 'Destek gelmedi · İki taraf da elendi');
+        return;
+      }
+      const hp = match.hp.left - match.hp.right;
+      const points = match.points.left - match.points.right;
+      const margin = hp || points;
+      const winner = margin ? (margin > 0 ? 'left' : 'right') : (Math.random() < 0.5 ? 'left' : 'right');
+      finishMatch(match, opposite(winner), winner, margin ? 'timeout' : 'draw-tiebreak',
+        hp ? 'Can üstünlüğü' : points ? 'Puan üstünlüğü' : 'Beraberlik kurası');
+      return;
+    }
+    const deadline = state.phase === 'countdown' ? match.startsAt : match.endsAt;
+    const seconds = Math.max(0, Math.ceil((deadline - time) / 1000));
+    if (seconds !== matchSecond || changed) {
+      matchSecond = seconds;
+      notify();
+    }
+  }
+
+  const unsubscribe = subscribe(receive);
+  return {
+    snapshot: publicSnapshot,
+    start() {
+      if (startBracket()) return { ok: true };
+      return { ok: false, reason: state.phase === 'lobby' ? 'En az 2 katılımcı gerekli.' : 'Turnuva zaten başladı.' };
+    },
+    configure(settings = {}) {
+      const nextCapacity = settings.capacity ?? capacity;
+      const nextAutoStart = settings.autoStart ?? autoStart;
+      const nextAdvanceWinners = settings.advanceWinners ?? advanceWinners;
+      const nextChatJoinOpen = settings.chatJoinOpen === undefined ? chatJoinOpen : settings.chatJoinOpen;
+      const nextMatchSeconds = settings.matchSeconds ?? matchSeconds;
+      if (typeof nextChatJoinOpen !== 'boolean')
+        return { ok: false, reason: 'Sohbetten katılım ayarı açık veya kapalı olmalı.' };
+      if (!isTournamentCapacity(nextCapacity) || typeof nextAutoStart !== 'boolean')
+        return { ok: false, reason: 'Katılımcı sayısı 4–256 arasında tam sayı olmalı ve otomatik başlatma açık veya kapalı olmalı.' };
+      if (!isTournamentMatchSeconds(nextMatchSeconds))
+        return { ok: false, reason: 'Maç süresi 5–180 saniye arasında tam sayı olmalı.' };
+      if (typeof nextAdvanceWinners !== 'boolean' || (nextAdvanceWinners !== advanceWinners && state.phase !== 'lobby'))
+        return { ok: false, reason: 'Üst tur ayarı yalnız katılım ekranında değiştirilebilir.' };
+      if (nextCapacity !== capacity && (state.phase !== 'lobby' || state.entrants.length > nextCapacity))
+        return { ok: false, reason: 'Katılımcı sayısını boş yer varken, turnuva başlamadan değiştirin.' };
+      capacity = nextCapacity; autoStart = nextAutoStart; advanceWinners = nextAdvanceWinners; matchSeconds = nextMatchSeconds;
+      chatJoinOpen = nextChatJoinOpen;
+      if (!(autoStart && state.entrants.length === capacity && startBracket())) notify();
+      return { ok: true };
+    },
+    pause() {
+      if (closed || pausedAt !== null || !state.currentMatch) return { ok: false, reason: 'Etkin turnuva yok.' };
+      tick();
+      if (!state.currentMatch) return { ok: false, reason: 'Etkin turnuva yok.' };
+      pausedAt = wallNow(); notify(); return { ok: true };
+    },
+    resume() {
+      if (closed || pausedAt === null) return { ok: false, reason: 'Turnuva duraklatılmadı.' };
+      pausedTotal += wallNow() - pausedAt; pausedAt = null; notify(); return { ok: true };
+    },
+    addManual: profile => add(profile, 'manual'),
+    remove(username, queue = 'current') {
+      const name = String(username || '').trim().replace(/^@/, '').toLowerCase();
+      const next = queue === 'next';
+      if (next === (state.phase === 'lobby')) return { ok: false, reason: 'Sıra değişti. Güncel katılım listesini kullanın.' };
+      const roster = next ? state.nextEntrants : state.entrants;
+      const index = roster.findIndex(item => item.profile.username === name);
+      if (index < 0) return { ok: false, count: roster.length, reason: 'Bu profil sırada yok.' };
+      const [removed] = roster.splice(index, 1);
+      state.lastRemoval = { id: state.revision + 1, queue: next ? 'next' : 'current', profile: removed.profile };
+      notify();
+      return { ok: true, count: roster.length };
+    },
+    reset() {
+      if (pausedAt !== null) { pausedTotal += wallNow() - pausedAt; pausedAt = null; }
+      state.phase = 'lobby'; state.entrants = state.nextEntrants; state.nextEntrants = [];
+      state.rounds = []; state.roundIndex = -1; state.matchIndex = -1;
+      state.currentMatch = null; state.eliminated = []; state.champion = null; state.shield = null;
+      state.shieldSecond = -1; state.lastKO = null; state.lastRemoval = null; state.advanceAt = 0; voters.clear(); notify();
+    },
+    refreshProfiles,
+    tick,
+    close() { if (closed) return; closed = true; unsubscribe?.(); }
+  };
+}

@@ -1,0 +1,195 @@
+html:has(.tournament-winners-view) { background: transparent; }
+
+.widget-page.tournament-winners-view {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: start center;
+  min-height: 100dvh;
+  padding: clamp(4px, 2vmin, 10px);
+  overflow: hidden auto;
+  background: transparent;
+}
+
+.tournament-winners-view :is(#duel-stage, #tournament-stage) { display: none !important; }
+.widget-page.tournament-winners-view.standings-preview { min-height: 0; padding: 0; }
+
+.winners-panel {
+  --winners-cyan: #49e6ff;
+  --winners-coral: #ff6d94;
+  --winners-gold: #ffd46b;
+  --winners-muted: #a7bfd8;
+  --winners-thumb: clamp(36px, min(23vw, calc(20dvh - 24px)), 72px);
+  --winners-gap: clamp(4px, 1.6vw, 7px);
+  --winners-rank-width: clamp(24px, 9vw, 36px);
+  --winners-side: clamp(3px, 1.4vw, 7px);
+  --winners-columns: var(--winners-rank-width) var(--winners-thumb) max-content;
+  width: fit-content;
+  max-width: 100%;
+  min-width: 0;
+  padding: clamp(5px, 2vw, 10px);
+  border: 1px solid #49e6ff57;
+  border-top-color: #49e6ff9c;
+  border-radius: 2px;
+  background: linear-gradient(145deg, #102844ed, #09182ded 45%, #080f25ed);
+  box-shadow: inset 0 1px #49e6ff26, 0 4px 12px #03071880;
+  color: #edf6ff;
+  font:400 clamp(8px,3.3vw,12px)/1.45 ArenaPixel,monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.winners-panel [hidden] { display: none; }
+
+.standings-preview .winners-panel { --winners-thumb: clamp(42px, 23vw, 72px); }
+
+.winners-panel > header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--winners-gap);
+  padding-bottom: 6px;
+  border-bottom: 1px solid #49e6ff40;
+}
+
+.winners-title h1 {
+  margin: 0;
+  font-size: clamp(12px, 7vw, 23px);
+  font-weight:400;
+  line-height:1.45;
+  color:var(--winners-gold);
+}
+
+.winners-limit {
+  padding: 3px clamp(4px, 1.5vw, 7px);
+  border: 1px solid #ff6d9466;
+  border-radius: 4px;
+  background: #ff6d941a;
+  color: var(--winners-coral);
+  font-size: clamp(8px, 2.6vw, 11px);
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.winners-columns,
+.winners-row {
+  display: grid;
+  grid-template-columns: var(--winners-columns);
+  align-items: center;
+  column-gap: var(--winners-gap);
+  padding-inline: var(--winners-side);
+  border: 1px solid transparent;
+}
+
+.winners-columns {
+  margin: 5px 0 3px;
+  color: var(--winners-muted);
+  font-size: clamp(6px, 2.5vw, 9px);
+  font-weight: 750;
+  letter-spacing: .065em;
+  text-transform: uppercase;
+}
+
+.winners-columns > :first-child { text-align: right; }
+.winners-columns > :nth-child(2) { text-align: center; }
+
+.winners-panel ol {
+  display: grid;
+  gap: 3px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.winners-row {
+  --winners-row-accent: var(--winners-muted);
+  padding-block: 2px;
+  border-color: #749bc638;
+  border-radius: 1px;
+  background: #122843b3;
+}
+
+.winners-row:first-child {
+  --winners-row-accent: var(--winners-gold);
+  border-color: #ffd46b80;
+  background: linear-gradient(95deg, #ffd46b2b, #122843b3 76%);
+}
+.winners-panel[data-champion=true] .winners-row{border-color:#ffe294;background:#62431c65}
+.winners-panel .winners-empty{line-height:1.7}
+
+.winners-row:nth-child(2) {
+  --winners-row-accent: var(--winners-cyan);
+  border-color: #49e6ff66;
+  background: linear-gradient(95deg, #49e6ff26, #122843b3 76%);
+}
+
+.winners-row:nth-child(3) {
+  --winners-row-accent: var(--winners-coral);
+  border-color: #ff6d9466;
+  background: linear-gradient(95deg, #ff6d9426, #122843b3 76%);
+}
+
+.winners-rank {
+  color: var(--winners-row-accent);
+  font-size: clamp(10px, 3.7vw, 15px);
+  font-weight: 850;
+  text-align: right;
+}
+
+.winners-face {
+  position: relative;
+  display: grid;
+  justify-self: center;
+  place-items: center;
+  width: var(--winners-thumb);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #7096be80;
+  border-radius: 5px;
+  background: #17324e;
+  color: var(--winners-row-accent);
+  font-weight: 800;
+}
+
+.winners-row:nth-child(-n+3) .winners-face { border-color: var(--winners-row-accent); }
+
+.winners-face img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.winners-face:has(img:not([hidden])) > span { visibility: hidden; }
+
+.winners-result {
+  display: grid;
+  justify-items: start;
+  white-space: nowrap;
+}
+
+.winners-status { color: var(--winners-muted); font-size: clamp(6px, 2.5vw, 9px); }
+
+.winners-total {
+  color: var(--winners-gold);
+  font-size: clamp(13px, 4.6vw, 19px);
+  font-weight: 850;
+}
+
+.winners-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.winners-empty {
+  max-width: 24ch;
+  margin: 8px 0 0;
+  padding: clamp(9px, 3vw, 15px) 8px;
+  border: 1px dashed #49e6ff57;
+  border-radius: 5px;
+  color: var(--winners-muted);
+  text-align: center;
+}

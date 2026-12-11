@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101419">
+  <title>Gönderi VS · Oyun kontrolü</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./post-styles.css">
+  <script type="module" src="./launcher-control.mjs"></script>
+</head>
+<body class="control-page post-control">
+  <main class="control-shell">
+    <header class="control-header">
+      <div class="brand-mark"><img src="./brand-logo.png" alt="TikMnG"></div>
+      <div><p class="eyebrow">TIKMNG · YAYIN OYUNU</p><h1>Gönderi VS</h1></div>
+      <span class="live-status" id="connection-status">Yayın kontrol ediliyor</span>
+      <a class="widget-link button-primary" id="tournament-mode-link" href="./tournament" hidden>Turnuva moduna geç →</a>
+    </header>
+    <section class="notice" role="status"><span class="notice-dot"></span><p><strong id="live-state">Ortak yayın bağlantısı kullanılıyor</strong><br>Gönderi profillerini elle seçin. Turun kazananını ücretsiz sohbet oyları belirler.</p></section>
+    <section class="live-connect" aria-label="Yayın hesabını seç"><label>Yayın hesabı <span><input id="live-username" autocomplete="off" spellcheck="false" placeholder="@kullaniciadi"><button class="button button-primary" id="connect-live" type="button">Yayına bağlan</button><button class="button button-quiet" id="disconnect-live" type="button" disabled>Bağlantıyı kes</button></span></label><small>Oyun açıldığında profil otomatik seçilmez. Bağlandıktan sonra oyuncuları fotoğraflı listeden sağa ve sola seçin.</small></section>
+    <details id="game-license"><summary>Oyun lisansı</summary><label>Lisans kodu <input id="game-license-code" type="password" autocomplete="off" maxlength="128"></label> <button id="game-activate" class="button" type="button">Etkinleştir</button> <output id="game-license-status" aria-live="polite"></output></details>
+    <div class="live-receipts" role="status"><span id="chat-receipts">0 sohbet oyu</span><span id="chat-limit-warning" hidden></span></div>
+    <section class="setup-panel">
+      <div class="section-title"><span>01</span><h2>Karşılaşma</h2></div>
+      <input id="owner-name" type="hidden"><input id="opponent-name" type="hidden">
+      <div class="round-controls"><div class="duration-control"><label for="duration">Tur süresi</label><span><input id="duration" type="number" min="10" max="3600" step="1" value="120" required><select id="duration-unit" aria-label="Süre birimi"><option value="seconds">Saniye</option><option value="minutes">Dakika</option></select></span></div><button class="button button-primary" id="start-round" type="button">Turu başlat</button><button class="button button-quiet" id="pause-round" type="button" disabled>Duraklat</button><button class="button button-quiet" id="reset-timer" type="button">Süreyi sıfırla</button><button class="button button-quiet" id="next-round" type="button" disabled>Sonraki rakip</button><button class="button button-quiet" id="reset-round" type="button">Skoru sıfırla</button></div>
+    </section>
+    <section class="preview-panel">
+      <div class="section-title"><span>02</span><h2>Yayın görünümü</h2><a class="widget-link" href="./widget?view=profiles" target="_blank" rel="noopener">Widget'ı aç ↗</a></div>
+      <div class="preview-frame"><iframe data-profile-editor title="Gönderi VS yayın widget ön izlemesi" src="./widget" loading="eager"></iframe></div>
+      <div class="widget-sources" aria-label="Yayın widget bağlantıları">
+        <section class="widget-source" aria-labelledby="profile-link-title">
+          <h3 id="profile-link-title">Gönderiler ve süre</h3>
+          <p>İki gönderi kartı ve ortadaki sayaç. Hediye ve oy puanları bu görüntüde bulunmaz.</p>
+          <div class="widget-url-row"><code id="widget-url" role="status">Widget bağlantısı kontrol ediliyor…</code><a class="widget-link" href="./widget?view=profiles" target="_blank" rel="noopener" aria-label="Gönderi widget'ını aç">Ön izle ↗</a><button id="copy-url" class="button button-quiet" type="button" disabled>Gönderi bağlantısını kopyala</button></div>
+        </section>
+        <section class="widget-source widget-source-bar" aria-labelledby="bar-link-title">
+          <h3 id="bar-link-title">Hediye barı · Teke Tek ile aynı</h3>
+          <label class="voting-toggle"><input id="gifts-enabled" type="checkbox" checked disabled>Hediye puanlaması ve hediye barı açık</label>
+          <p id="gift-bar-status" role="status">Kapatıldığında hediye puanı toplama durur ve yayın barı gizlenir.</p>
+          <p>Hediye görselleri ve aslanlı bar. Buradaki puanlar gönderi sonucuna katılmaz.</p>
+          <div class="widget-url-row"><code id="bar-widget-url" role="status">Widget bağlantısı kontrol ediliyor…</code><a class="widget-link" href="./widget?view=bar" target="_blank" rel="noopener" aria-label="Hediye widget'ını aç">Ön izle ↗</a><button id="copy-bar-url" class="button button-primary" type="button" disabled>Bar bağlantısını kopyala</button></div>
+          <iframe class="bar-preview source-preview" data-bar-preview title="Bar widget ön izlemesi" src="./widget?view=bar&amp;preview=1" loading="eager"></iframe>
+        </section>
+        <section class="widget-source" aria-labelledby="votes-link-title">
+          <h3 id="votes-link-title">1–2 sohbet oylaması · ayrı bar</h3>
+          <p>Ücretsiz sohbet oyları kalpleri hareket ettirir. Bu barı istediğin zaman aç veya kapat.</p>
+          <iframe class="source-preview votes-preview" data-bar-preview title="Sohbet oylaması barı ön izlemesi" src="./widget?view=votes&amp;preview=1" loading="eager"></iframe>
+          <div class="widget-url-row"><code id="votes-widget-url" role="status">Widget bağlantısı hazırlanıyor…</code><a class="widget-link" href="./widget?view=votes" target="_blank" rel="noopener" aria-label="Sohbet widget'ını aç">Ön izle ↗</a><button id="copy-votes-url" class="button button-quiet" type="button" disabled>Oy barını kopyala</button></div>
+        </section>
+        <section class="widget-source" aria-labelledby="queue-link-title">
+          <h3 id="queue-link-title">Katılım sırası</h3>
+          <label class="voting-toggle"><input id="queue-enabled" type="checkbox" checked disabled>Katılım ve sıra widget’ı açık</label>
+          <p id="queue-status" role="status">Sohbete katıl yazanlar sıraya girer. Kapalıyken yeni katılım alınmaz ve widget gizlenir.</p>
+          <iframe class="source-preview join-queue-preview" data-join-queue-preview title="Katılım sırası ön izlemesi" src="./widget?view=queue&amp;preview=1" loading="eager"></iframe>
+          <div class="widget-url-row"><code id="queue-widget-url" role="status">Widget bağlantısı hazırlanıyor…</code><a class="widget-link" href="./widget?view=queue" target="_blank" rel="noopener" aria-label="Katılım sırası widget’ını aç">Ön izle ↗</a><button id="copy-queue-url" class="button button-quiet" type="button" disabled>Katılım bağlantısını kopyala</button></div>
+          <label class="queue-search-label">Katılanlarda ara<input id="queue-search" type="search" placeholder="Kullanıcı adı" autocomplete="off"></label>
+          <ol id="join-queue-admin-list" class="join-queue-admin-list"></ol>
+        </section>
+      </div>
+    </section>
+    <section class="gift-settings" id="voting-settings" aria-labelledby="voting-title">
+      <h2 id="voting-title">Sohbetten oy verme</h2>
+      <label class="voting-toggle"><input id="votes-enabled" type="checkbox" checked>1–2 oylaması ve oy barı açık</label>
+      <p class="vote-hint">Her izleyici bir turda bir kez oy verir. Oylar hediye barına eklenmez. Kapatıldığında oy toplama durur ve oy barı gizlenir.</p>
+      <div class="vote-options"><label>Sol barın kelimesi<input id="left-keyword" maxlength="24" value="1" autocomplete="off"></label><label>Sağ barın kelimesi<input id="right-keyword" maxlength="24" value="2" autocomplete="off"></label><label>Her oy kaç puan?<input id="vote-points" type="number" min="1" max="1000" step="1" value="1"></label><button id="save-voting" class="button button-quiet" type="button">Oy ayarlarını kaydet</button></div><span class="vote-setting-status" id="vote-settings-status" role="status"></span>
+    </section>
+    <section class="gift-settings" aria-labelledby="score-sounds-title"><h2 id="score-sounds-title">Puan sesleri</h2><div class="vote-options"><label class="voting-toggle"><input id="score-sounds-enabled" type="checkbox" checked>Tatlı puan sesleri açık</label><label>Ses düzeyi <span id="score-volume-label">%25</span><input id="score-volume" type="range" min="0" max="100" step="1" value="25"></label></div><p class="vote-hint">Ses bu oyun penceresinden çalar. Önizlemeler ve widget bağlantıları aynı sesi tekrar çalmaz.</p></section>
+    <section class="gift-settings" aria-labelledby="gift-settings-title">
+      <h2 id="gift-settings-title">Hediyeleri seç</h2>
+      <p>Sol ve sağ taraf için birer hediye seçin. Oyuncular değişse de tarafın hediyesi aynı kalır. Hediye başına puan, tamamlanan serideki hediye sayısıyla çarpılır. Alanı boş bırakırsanız toplam coin değeri kullanılır.</p>
+      <div class="gift-settings-grid">
+        <div class="gift-settings-slot">
+          <button class="gift-choice gift-choice-left" data-gift-slot="left" type="button" aria-haspopup="dialog" disabled><span class="gift-choice-art" aria-hidden="true">🎁</span><span class="gift-choice-copy"><small>SOL TARAF</small><strong>Hediye seç</strong><span>Katalogdan değiştir ↗</span></span></button>
+          <label>Sol taraf · Hediye başına puan<input data-gift-points="left" type="number" min="1" max="9007199254740991" step="1" placeholder="Coin değeri" disabled></label>
+        </div>
+        <div class="gift-settings-slot">
+          <button class="gift-choice gift-choice-right" data-gift-slot="right" type="button" aria-haspopup="dialog" disabled><span class="gift-choice-art" aria-hidden="true">🎁</span><span class="gift-choice-copy"><small>SAĞ TARAF</small><strong>Hediye seç</strong><span>Katalogdan değiştir ↗</span></span></button>
+          <label>Sağ taraf · Hediye başına puan<input data-gift-points="right" type="number" min="1" max="9007199254740991" step="1" placeholder="Coin değeri" disabled></label>
+        </div>
+      </div>
+      <button class="button button-quiet" id="save-gifts" type="button" disabled>Hediye seçimlerini kaydet</button><span id="settings-status" role="status"></span>
+    </section>
+    <section class="test-panel" id="synthetic-panel" hidden>
+      <div class="section-title"><span>03</span><h2>Sentetik olay testi</h2><span class="test-tag">SADECE YÖNETİCİ ÖN İZLEMESİ</span></div>
+      <p>Bu düğmeler yerel ön izlemede sentetik hediye gönderir. Girilen sayı hem toplam coin hem tekrar adedi olarak kullanılır.</p>
+      <div class="test-actions"><label>Test coin / tekrar<input id="test-coins" type="number" min="1" max="1000000" value="100"></label><button class="gift-test rose-test" data-side="left" type="button">Gül · sol</button><button class="gift-test other-test" data-side="right" type="button">TikTok hediyesi · sağ</button></div>
+    </section>
+    <section class="test-panel" id="chat-test-panel" hidden><h2>Yerel sohbet testi</h2><p class="vote-hint" id="chat-test-hint" role="status">Oyun durumu yükleniyor; biraz sonra tekrar deneyin.</p><div class="vote-test-actions"><button type="button" class="button button-quiet" data-test-vote="left" aria-describedby="chat-test-hint">1 · Sol bara oy</button><button type="button" class="button button-quiet" data-test-vote="right" aria-describedby="chat-test-hint">2 · Sağ bara oy</button></div></section>
+    <output id="test-result" aria-live="polite"></output>
+    <footer>Gösterilmeyen profil fotoğrafları uydurulmaz; mevcut güvenli profil önbelleği kullanılır.</footer>
+  </main>
+</body>
+</html>

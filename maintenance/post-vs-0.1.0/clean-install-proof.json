@@ -1,0 +1,28 @@
+{
+  "installed": {
+    "installed": true,
+    "installedVersion": "0.1.0",
+    "availableVersion": "0.1.0",
+    "updateAvailable": false,
+    "path": "D:\\TikMnG-PostVS-Release-20261211\\clean-install-qa-4bad49a4-d1f8-4c15-9b5f-65ea227ec5d0\\games\\.game-library\\post-vs\\versions\\a1100ae8-702b-4f53-929d-52ba0dabc047"
+  },
+  "manifestFiles": 77,
+  "allFileHashesMatch": true,
+  "downloads": 1,
+  "noBuildTools": true,
+  "realElectronOpening": true,
+  "ready": "Gönderi VS hazır.",
+  "documentProof": {
+    "title": "Gönderi VS · Oyun kontrolü",
+    "heading": "Gönderi VS",
+    "iframeCount": 4,
+    "startVisible": true,
+    "tournamentLink": false
+  },
+  "sharedOwnerSubscriptions": 1,
+  "joinSpellingsAccepted": 2,
+  "duplicateVoteCount": 1,
+  "publicPortraitSize": 640,
+  "publicPortraitsDecoded": 2,
+  "source": "local synthetic shared LIVE server; no real TikTok events sent"
+}

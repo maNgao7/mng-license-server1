@@ -1,8 +1,19 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121002,
-  "publishedAt": "2026-12-10T16:44:30.716Z",
+  "revision": 2026121101,
+  "publishedAt": "2026-12-11T20:45:44.145Z",
   "games": [
+    {
+      "id": "post-vs",
+      "title": "Gönderi VS",
+      "version": "0.1.0",
+      "description": "İki gönderiyi seç; kazananı ücretsiz 1/2 sohbet oyları belirler. Hediye barı ayrıdır; hediye gönderen kimliği profil veya kullanıcı adına eşlenmez, hediyeler kazananı belirlemez. Profiller, hediye barı, oylar ve sıra için dört ayrı widget bulunur.",
+      "requirements": "Windows 10/11 64 bit. Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri ve HTTPS widget bağlantıları için internet ve TikMnG Launcher 8.0.23 veya üzeri gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.0/post-vs.zip",
+      "sha256": "66b91d150511aaa43af3bd181578b5ac027fee52406e0ba0f1649e9c60f3e6ce",
+      "bytes": 913956
+    },
     {
       "id": "korku-seansi",
       "title": "Korku Seansı",
@@ -2713,10 +2724,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.22",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.22/TikMnG-Setup-8.0.22.exe",
-    "changelog": "TikTok oda doğrulamasında ikinci kaynak kullanılır. Steam modları açılışta otomatik güncellenir.",
-    "bytes": 312211478,
-    "sha256": "f2549e1df78029667b7b03b236ea98b6e26e64c5f6170cae09d63cc73096ae73"
+    "version": "8.0.23",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.23/TikMnG-Setup-8.0.23.exe",
+    "changelog": "Yeni oyun: Gönderi VS. HD gönderi kartları, katıl yazarak sıra, bağımsız hediye barı ve ücretsiz 1/2 sohbet oylaması. Gönderi kazananını sohbet oyları belirler. Katılım, gönderiler, hediye ve sohbet için dört HTTPS yayın kaynağı; Turnuva bu yayına dahil değildir. Yeni turlar ayrıca sıfırlama gerektirmeden başlatılır. Mevcut oyunlar ve kayıtlı ayarlar korunur.",
+    "bytes": 312429432,
+    "sha256": "90eb13fc947975ea4c5183cfebf10c3bee615e024d478a5f8a17e36dc75d4c1e"
   }
 }

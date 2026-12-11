@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Turnuva · Oyun kontrolü</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./post-styles.css">
+  <link rel="stylesheet" href="./tournament.css">
+  <link rel="stylesheet" href="./tournament-control.css">
+  <script type="module" src="./tournament-control.mjs"></script>
+</head>
+<body class="control-page tournament-control">
+  <main class="control-shell">
+    <header class="control-header">
+      <div class="brand-mark"><img src="./brand-logo.png" alt="TikMnG"></div>
+      <div><p class="eyebrow">TIKMNG · YAYIN OYUNU</p><h1>Turnuva</h1></div>
+      <a class="widget-link" id="duel-mode-link" href="./control" hidden>← Normal moda dön</a>
+    </header>
+    <form id="tournament-live-form" class="tournament-live-form" aria-labelledby="tournament-live-title" novalidate>
+      <div>
+        <h2 id="tournament-live-title">TikTok LIVE</h2>
+        <p id="tournament-live" role="status">Yayın durumu kontrol ediliyor…</p>
+        <p id="tournament-live-feedback" role="alert"></p>
+      </div>
+      <div class="tournament-live-account">
+        <label for="tournament-live-username">Yayın hesabı</label>
+        <div class="tournament-live-actions">
+          <input id="tournament-live-username" maxlength="33" placeholder="@kullaniciadi" autocomplete="off" autocapitalize="none" spellcheck="false" required aria-describedby="tournament-live-feedback">
+          <button class="button button-primary" id="tournament-connect-live" type="submit">Yayına bağlan</button>
+          <button class="button button-quiet" id="tournament-disconnect-live" type="button" disabled>Bağlantıyı kes</button>
+        </div>
+      </div>
+    </form>
+    <div class="tournament-admin-layout">
+      <section class="tournament-preview-source" aria-labelledby="tournament-source-title">
+        <div class="tournament-panel-heading tournament-preview-heading">
+          <div><h2 id="tournament-source-title">Turnuva yayın widget’ı</h2><p>Katılım, maçlar ve sonuçlar aynı bağlantıda.</p></div>
+          <div class="tournament-preview-links">
+            <a class="widget-link" id="tournament-animation-preview" href="./widget?view=tournament&amp;preview=1" target="_blank" rel="noopener">Animasyonları dene</a>
+            <a class="widget-link" href="./widget?view=tournament" target="_blank" rel="noopener">Pencerede aç ↗</a>
+          </div>
+        </div>
+        <div class="tournament-actions">
+          <button class="button button-primary" id="tournament-start" type="button" disabled>Turnuvayı başlat</button>
+          <button class="button button-quiet" id="tournament-chat-join" type="button" disabled>Katılımı kapat</button>
+          <label class="tournament-duration" for="tournament-duration">Maç süresi <input form="tournament-settings" id="tournament-duration" type="number" min="5" max="180" step="1" required value="15"> sn</label>
+          <button class="button button-quiet" id="tournament-pause" type="button" disabled>Duraklat</button>
+          <button class="button button-primary" id="tournament-resume" type="button" disabled>Devam et</button>
+          <button class="button button-quiet" id="tournament-audio" type="button" aria-pressed="false">Efekt sesini aç</button>
+          <label class="tournament-volume" for="tournament-volume">Ses <input id="tournament-volume" type="range" min="0" max="100" step="1" value="100"><output id="tournament-volume-value" for="tournament-volume">%100</output></label>
+          <button class="button button-quiet" id="tournament-reset" type="button" disabled>Yeni turnuva</button>
+        </div>
+        <iframe class="tournament-preview" title="Turnuva widget önizlemesi" src="./widget?view=tournament"></iframe>
+        <div class="widget-url-row"><span class="tournament-widget-scope" id="tournament-widget-scope" hidden>Yerel bağlantı</span><code id="tournament-widget-url" role="status">Widget bağlantısı hazırlanıyor…</code><button id="copy-tournament-url" class="button button-primary" type="button" disabled>Turnuva bağlantısını kopyala</button></div>
+        <div class="tournament-standings-sources">
+          <section aria-labelledby="tournament-winners-title">
+            <div class="tournament-panel-heading">
+              <h2 id="tournament-winners-title">Kazananlar</h2>
+              <a class="widget-link" id="open-tournament-winners" href="./widget?view=tournament-winners" target="_blank" rel="noopener" aria-label="Kazananlar penceresini aç">Pencerede aç ↗</a>
+            </div>
+            <iframe class="tournament-winners-preview" title="Kazananlar widget önizlemesi" src="./widget?view=tournament-winners"></iframe>
+            <div class="widget-url-row"><span class="tournament-widget-scope" id="tournament-winners-widget-scope" hidden>Yerel bağlantı</span><code id="tournament-winners-widget-url" role="status">Widget bağlantısı hazırlanıyor…</code><button id="copy-tournament-winners-url" class="button button-primary" type="button" disabled>Kazananlar bağlantısını kopyala</button></div>
+            <div class="tournament-standing-setting">
+              <p id="tournament-advance-label">Kazananlar otomatik olarak üst tura çıkar.</p>
+            </div>
+            <details class="tournament-standing-editor" data-standings="winners">
+              <summary>Galibiyetleri düzenle</summary>
+              <p class="tournament-standing-status" role="status"></p>
+              <p class="tournament-standing-empty">Henüz maç galibiyeti yok.</p>
+              <fieldset disabled><ul></ul></fieldset>
+            </details>
+          </section>
+          <section aria-labelledby="tournament-leaders-title">
+            <div class="tournament-panel-heading">
+              <h2 id="tournament-leaders-title">Şampiyonlar</h2>
+              <a class="widget-link" id="open-tournament-leaders" href="./widget?view=tournament-leaders" target="_blank" rel="noopener" aria-label="Şampiyonlar penceresini aç">Pencerede aç ↗</a>
+            </div>
+            <iframe class="tournament-leaders-preview" title="Şampiyonlar widget önizlemesi" src="./widget?view=tournament-leaders"></iframe>
+            <div class="widget-url-row"><span class="tournament-widget-scope" id="tournament-leaders-widget-scope" hidden>Yerel bağlantı</span><code id="tournament-leaders-widget-url" role="status">Widget bağlantısı hazırlanıyor…</code><button id="copy-tournament-leaders-url" class="button button-primary" type="button" disabled>Şampiyonlar bağlantısını kopyala</button></div>
+            <div class="tournament-standing-setting">
+              <label for="tournament-champions-enabled"><input id="tournament-champions-enabled" type="checkbox" role="switch" disabled aria-describedby="tournament-champions-hint"><span>Şampiyonlukları say</span><strong id="tournament-champions-label" aria-hidden="true">KAPALI</strong></label>
+              <p id="tournament-champions-hint">Açıkken yalnızca turnuva şampiyonu puan alır. İlk 5 profil yayında görünür.</p>
+              <p id="tournament-champions-status" class="tournament-standing-status" role="status"></p>
+            </div>
+            <details class="tournament-standing-editor" data-standings="champions">
+              <summary>Şampiyonlukları düzenle</summary>
+              <p class="tournament-standing-status" role="status"></p>
+              <p class="tournament-standing-empty">Henüz turnuva şampiyonluğu yok.</p>
+              <fieldset disabled><ul></ul></fieldset>
+            </details>
+          </section>
+        </div>
+      </section>
+      <div class="tournament-admin-main">
+        <section class="tournament-queue-panel" aria-labelledby="queue-title">
+          <div class="tournament-panel-heading">
+            <div><h2 id="queue-title" tabindex="-1">Katılım sırası</h2><p id="chat-join-status" role="status"></p></div>
+            <strong id="tournament-count">0 / 16</strong>
+          </div>
+          <form id="tournament-settings" class="tournament-settings">
+            <div class="tournament-capacity-field">
+              <label for="tournament-capacity">Sıra kapasitesi</label>
+              <div class="tournament-capacity-stepper">
+                <button class="button button-quiet" type="button" data-capacity-step="-5" aria-label="Katılımcı sayısını 5 azalt" disabled>−5</button>
+                <input id="tournament-capacity" type="number" inputmode="numeric" min="4" max="256" step="1" value="16" required disabled>
+                <button class="button button-quiet" type="button" data-capacity-step="5" aria-label="Katılımcı sayısını 5 artır" disabled>+5</button>
+              </div>
+            </div>
+            <button class="button button-quiet" type="submit" id="tournament-save-settings">Ayarları kaydet</button>
+          </form>
+          <div id="tournament-admin-status" class="tournament-admin-status" role="status"></div>
+          <ol class="tournament-admin-entrants" id="tournament-admin-entrants"></ol>
+          <div class="tournament-queue-footer">
+            <span id="tournament-phase-text" aria-live="polite">En az 2 oyuncu gerektiğinde turnuvayı başlatabilirsin.</span>
+          </div>
+        </section>
+        <section class="tournament-queue-panel" id="next-tournament" aria-labelledby="next-tournament-title" hidden>
+          <div class="tournament-panel-heading"><div><h2 id="next-tournament-title">Sonraki turnuvaya katılanlar</h2><p>Turnuva sırasında sohbete <b>katıl</b> yazanlar ve elle eklenenler burada görünür.</p></div><strong id="next-tournament-count">0 / 16</strong></div>
+          <ol class="tournament-admin-entrants" id="next-tournament-entrants"></ol>
+        </section>
+        <section class="tournament-queue-panel" aria-labelledby="tournament-rules-title">
+          <h2 id="tournament-rules-title">Maç kuralları</h2>
+          <p>3–2–1 geri sayımından sonra iki taraf 100 canla başlar. Sohbette <b>1</b> solu, <b>2</b> sağı destekler. Her izleyicinin maç başına bir oyu vardır. Süre bittiğinde canı yüksek olan taraf ilerler.</p>
+          <p>İlk kez 1 cana düşen tarafın 8 saniyelik kalkanı açılır. Sohbet oyları hasar verir. Yalnızca hediyeler can doldurur.</p>
+          <p>Her sohbet oyu 1 can götürür. Aynı sayıyı art arda yazan beşinci farklı izleyici seriyi açar. Seri sürdükçe her oy 5 can götürür.</p>
+          <label class="tournament-gifts-toggle"><input id="tournament-gifts" type="checkbox" role="switch" aria-describedby="tournament-gift-names" disabled>Hediye etkisi <strong id="tournament-gifts-state" aria-hidden="true">Kontrol ediliyor…</strong></label>
+          <p id="tournament-gift-names">Hediyeler maçtaki sol veya sağ tarafa atanır. Oyuncular değişse de tarafın hediyesi aynı kalır. Her hediye o tarafa 1 puan yazar, eksik canını 100'e kadar doldurur ve rakibe 1 hasar verir. Kalkan hasarı sınırlayabilir.</p>
+          <div class="tournament-gift-choices">
+            <button type="button" class="gift-choice gift-choice-left" data-gift-slot="left" aria-haspopup="dialog" disabled>Sol taraf için hediye seç</button>
+            <button type="button" class="gift-choice gift-choice-right" data-gift-slot="right" aria-haspopup="dialog" disabled>Sağ taraf için hediye seç</button>
+          </div>
+          <input data-gift-points="left" type="number" hidden><input data-gift-points="right" type="number" hidden>
+          <button class="button button-quiet" id="tournament-save-gifts" type="button" disabled>Hediyeleri kaydet</button>
+          <p class="tournament-admin-status" id="tournament-gift-feedback" role="status"></p>
+        </section>
+        <section class="tournament-queue-panel" id="tournament-results" aria-labelledby="tournament-results-title" hidden>
+          <h2 id="tournament-results-title">Turnuva sıralaması</h2><ol id="tournament-results-list"></ol>
+        </section>
+      </div>
+    </div>
+  </main>
+  <dialog id="tournament-add-panel" class="tournament-add-panel" aria-labelledby="tournament-add-title">
+    <div class="tournament-panel-heading">
+      <h2 id="tournament-add-title">Sıraya profil ekle</h2>
+      <button class="button button-quiet" id="tournament-close-add" type="button" aria-label="Profil ekleme panelini kapat">×</button>
+    </div>
+    <form id="tournament-add-form" class="tournament-add-form">
+      <label for="tournament-username">TikTok kullanıcı adı</label>
+      <span><input id="tournament-username" maxlength="64" placeholder="@kullaniciadi" autocomplete="off" spellcheck="false" required><button class="button button-primary" type="submit">Sıraya ekle</button></span>
+    </form>
+    <div id="tournament-add-status" class="tournament-admin-status" role="status"></div>
+    <h3>Yayında görülen profiller</h3>
+    <p id="tournament-observed-status" role="status"></p>
+    <div id="tournament-observed-profiles" class="tournament-observed-profiles"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,344 @@
+import {createScoreSounds} from './score-sfx.mjs';
+import { mountGiftPicker } from './gift-picker.mjs';
+import { mountDurationControl } from './duration-control.mjs';
+import { render as renderVoting } from './voting-control.mjs';
+import { renderQueue } from './join-queue-control.mjs';
+
+let soundSettings={enabled:true,volume:.25};
+try{const saved=JSON.parse(localStorage.getItem('post-vs-score-sounds-v1')||'null');if(saved&&typeof saved.enabled==='boolean'&&Number.isFinite(saved.volume))soundSettings={enabled:saved.enabled,volume:Math.min(1,Math.max(0,saved.volume))};}catch{}
+const scoreSounds=createScoreSounds(soundSettings);
+const soundToggle=document.getElementById('score-sounds-enabled'),volumeControl=document.getElementById('score-volume'),volumeLabel=document.getElementById('score-volume-label');
+soundToggle.checked=soundSettings.enabled;volumeControl.value=Math.round(soundSettings.volume*100);volumeLabel.textContent='%'+volumeControl.value;
+function updateSoundSettings(){soundSettings={enabled:soundToggle.checked,volume:Number(volumeControl.value)/100};scoreSounds.configure(soundSettings);volumeLabel.textContent='%'+volumeControl.value;try{localStorage.setItem('post-vs-score-sounds-v1',JSON.stringify(soundSettings));}catch{}}
+soundToggle.addEventListener('change',updateSoundSettings);volumeControl.addEventListener('input',updateSoundSettings);
+document.addEventListener('pointerdown',()=>void scoreSounds.unlock(),{once:true,capture:true});document.addEventListener('keydown',()=>void scoreSounds.unlock(),{once:true,capture:true});
+const duration = mountDurationControl(document.getElementById('duration'), document.getElementById('duration-unit'));
+
+const key = new URL(location.href).searchParams.get('key') || '';
+const modeLink = document.getElementById('tournament-mode-link');
+modeLink.href = './tournament?key=' + encodeURIComponent(key);
+const endpoint = path => `${path}?key=${encodeURIComponent(key)}`;
+const status = document.getElementById('connection-status');
+const liveLabel = document.getElementById('live-state');
+const result = document.getElementById('test-result');
+const pause = document.getElementById('pause-round');
+const next = document.getElementById('next-round');
+const ownerInput = document.getElementById('owner-name');
+const opponentInput = document.getElementById('opponent-name');
+const widgetUrl = new URL('./widget', location.href); widgetUrl.search = '';
+const widgetAddress = document.getElementById('widget-url');
+const barWidgetAddress = document.getElementById('bar-widget-url');
+const copyButton = document.getElementById('copy-url');
+const copyBarButton = document.getElementById('copy-bar-url');
+const queueWidgetAddress = document.getElementById('queue-widget-url');
+const copyQueueButton = document.getElementById('copy-queue-url');
+const giftBarToggle = document.getElementById('gifts-enabled');
+const giftBarStatus = document.getElementById('gift-bar-status');
+let giftBarPending = false;
+const votesWidgetAddress=document.getElementById('votes-widget-url');
+const copyVotesButton=document.getElementById('copy-votes-url');
+const connectButton = document.getElementById('connect-live');
+const disconnectButton=document.getElementById('disconnect-live');
+const connectingText = 'Yayına bağlanılıyor, lütfen bekleyin…';
+let liveIsPending = false;
+
+function showLiveStatus(live = {}, participants = 0) {
+  const connected = live.status === 'connected';
+  liveIsPending = !connected && (connectButton.disabled || live.status === 'connecting'
+    || live.status === 'waiting' || Number.isFinite(live.nextRetryAt));
+  if (connected) {
+    const account = live.username ? '@' + live.username + ' yayınına bağlanıldı' : 'Yayın bağlantısı aktif';
+    liveLabel.textContent = account + (participants ? ' · ' + participants.toLocaleString('tr-TR') + ' katılımcı seçilebilir' : ' · İlk katılımcı bekleniyor');
+    if (result.textContent === connectingText) result.textContent = account + '.';
+    return;
+  }
+  if (live.status === 'error' && live.message) {
+    liveLabel.textContent = live.message;
+    if (result.textContent === connectingText) result.textContent = live.message;
+    return;
+  }
+  liveLabel.textContent = liveIsPending ? connectingText
+    : live.reason === 'broker-unavailable' ? 'Launcher yayın bağlantısı şu an hazır değil.'
+    : live.reason === 'stopped' ? 'Yayın bağlantısı kapalı.'
+    : 'Yayın hesabı bekleniyor.';
+}
+let broadcastUrl = null;
+let broadcastSupported = null;
+let snapshot = null;
+const barPreviews = [...document.querySelectorAll('iframe[data-bar-preview]')];
+function renderBarPreviews(state) {
+  if (!state) return;
+  for (const preview of barPreviews) {
+    const vote = new URL(preview.src,location.href).searchParams.get('view') === 'votes';
+    const projected = {phase:state.phase,revision:state.revision,
+      ...(vote ? {voting:state.voting} : {scores:state.scores,giftConfig:state.giftConfig,activity:state.activity})};
+    preview.contentWindow?.postMessage({type:'post-vs-bar-preview',state:projected},location.origin);
+  }
+}
+for (const preview of barPreviews) preview.addEventListener('load',()=>renderBarPreviews(snapshot));
+let eventNumber = 0;
+let savedGiftConfig = {};
+const saveGifts = document.getElementById('save-gifts');
+const settingsStatus = document.getElementById('settings-status');
+const giftPicker = mountGiftPicker({ endpoint, onChange: () => {
+  settingsStatus.textContent = 'Seçim değişti. Uygulamak için kaydedin.';
+} });
+
+function applyGiftConfig(config) {
+  savedGiftConfig = config;
+  giftPicker.setConfig(config);
+  for (const button of document.querySelectorAll('.gift-test[data-side]')) {
+    const left = button.dataset.side === 'left';
+    button.textContent = `${config[left ? 'roseGiftLabel' : 'tiktokGiftLabel'] || (left ? 'Gül' : 'TikTok')} · ${left ? 'sol' : 'sağ'}`;
+  }
+}
+const editorUrl = new URL('./widget', location.href); editorUrl.searchParams.set('key', key);
+document.querySelector('.preview-frame iframe').src = editorUrl.href;
+
+function renderBroadcastUrl() {
+  const changingAccount = connectButton.disabled && broadcastSupported;
+  const url = changingAccount ? null : broadcastUrl;
+  const message = url ? widgetViewUrl(url, 'profiles') : (broadcastSupported
+    ? 'HTTPS widget bağlantısı hazırlanıyor…'
+    : 'Widget bağlantısı kontrol ediliyor…');
+  if (widgetAddress.textContent !== message) widgetAddress.textContent = message;
+  const barMessage = url ? widgetViewUrl(url, 'bar') : message;
+  if (barWidgetAddress.textContent !== barMessage) barWidgetAddress.textContent = barMessage;
+  copyButton.disabled = !url;
+  copyBarButton.disabled = !url;
+  votesWidgetAddress.textContent=url?widgetViewUrl(url,'votes'):message;
+  copyVotesButton.disabled=!url;
+  queueWidgetAddress.textContent = url ? widgetViewUrl(url, 'queue') : message;
+  copyQueueButton.disabled = !url;
+}
+
+function widgetViewUrl(address, view) {
+  const url = new URL(address);
+  url.searchParams.set('view', view);
+  return url.href;
+}
+
+async function post(path, body = {}) {
+  const response = await fetch(endpoint(path), { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.error || data.result?.reason || 'İşlem tamamlanamadı.');
+  return data;
+}
+
+function render(state) {
+  renderVoting(state);
+  renderQueue(state?.joinQueue);
+  if (!state) return;
+  duration.sync(state.durationSeconds);
+  const previous = snapshot;
+  snapshot = state;
+  renderBarPreviews(state);
+  giftBarToggle.checked = state.giftConfig?.enabled !== false;
+  giftBarToggle.disabled = giftBarPending;
+  scoreSounds.update(state);
+  scoreSounds.updateQueue(state.joinQueue);
+  const phase = state.phase;
+  if (!previous || previous.owner?.username !== state.owner?.username) ownerInput.value = state.owner?.username || '';
+  if (!previous || previous.opponent?.username !== state.opponent?.username) opponentInput.value = state.opponent?.username || '';
+  document.getElementById('start-round').disabled = !['idle','finished'].includes(phase);
+  status.textContent = ({ idle: 'Hazır', running: 'Tur yayında', paused: 'Duraklatıldı', finished: 'Tur tamamlandı' })[phase] || 'Bağlanıyor';
+  pause.disabled = !['running', 'paused'].includes(phase);
+  pause.textContent = phase === 'paused' ? 'Devam et' : 'Duraklat';
+  next.disabled = phase !== 'finished';
+  if (phase === 'finished' && state.lastResult) {
+    result.textContent = state.lastResult.winner ? 'Sohbet oylarıyla kazanan: @' + state.lastResult.winner.username : 'Tur tamamlandı.';
+  }
+}
+
+let metaPending = false;
+let latestMetaRequest = 0;
+let lastMetaCheckAt = -Infinity;
+async function fetchLiveMeta() {
+  const requestId = ++latestMetaRequest;
+  lastMetaCheckAt = performance.now();
+  metaPending = true;
+  try {
+    const response = await fetch(endpoint('./api/meta'), { cache: 'no-store', signal: AbortSignal.timeout(8000) });
+    if (!response.ok) throw new Error('Oyun oturumu doğrulanamadı.');
+    const meta = await response.json();
+    if (requestId !== latestMetaRequest) return meta;
+    modeLink.hidden = meta.desktopMode === 'duel';
+    broadcastSupported = meta.broadcastUrlSupported === true;
+    broadcastUrl = broadcastSupported ? meta.broadcastUrl || null : widgetUrl.href;
+    renderBroadcastUrl();
+    const live = meta.live || {}, diagnostics = meta.diagnostics || {};
+    disconnectButton.disabled=live.status==='disconnected';
+    const usernameField = document.getElementById('live-username');
+    if (!usernameField.value && document.activeElement !== usernameField && meta.owner?.username && meta.owner.username !== 'tikmng_preview')
+      usernameField.value = '@' + meta.owner.username;
+    const count = value => Math.max(0, Number(value) || 0).toLocaleString('tr-TR');
+    showLiveStatus(live, Number(diagnostics.participants) || 0);
+    document.getElementById('chat-receipts').textContent=count(diagnostics.acceptedVotes)+' sohbet oyu';
+    const chatWarning=document.getElementById('chat-limit-warning');chatWarning.hidden=diagnostics.lastVoteReason!=='receipt-capacity';chatWarning.textContent='Bu oturumun güvenli oy limiti doldu. Oy toplamak için yeni oyun oturumu açın.';
+    return meta;
+  } finally { if (requestId === latestMetaRequest) metaPending = false; }
+}
+
+async function loadMeta() {
+  const meta = await fetchLiveMeta();
+  status.textContent = liveLabel.textContent;
+  document.getElementById('synthetic-panel').hidden = !meta.allowSyntheticTest;
+  applyGiftConfig(meta.giftConfig || {});
+  giftPicker.setDisabled(false); saveGifts.disabled = false;
+}
+
+async function refresh() {
+  try { const response = await fetch('./api/state', { cache: 'no-store' }); render(await response.json()); }
+  catch { status.textContent = 'Oyun bağlantısı yenileniyor'; }
+}
+
+document.getElementById('start-round').addEventListener('click', async () => {
+  try {
+    const data = await post('./api/live/start', { durationSeconds: duration.readSeconds() });
+    render(data.snapshot); result.textContent = 'Tur başladı. Seçili hediyeler ayarlarınıza göre puanlanır.';
+  } catch (error) { result.textContent = error.message; }
+});
+
+document.getElementById('game-activate')?.addEventListener('click', async event => {
+  const button=event.currentTarget, input=document.getElementById('game-license-code'), status=document.getElementById('game-license-status');
+  button.disabled=true;
+  try { await post('./api/live/activate',{code:input.value.trim()});input.value='';status.textContent='Lisans etkin. Yayına bağlanabilirsiniz.'; }
+  catch(error){status.textContent=error.message;} finally{button.disabled=false;}
+});
+connectButton.addEventListener('click', async () => {
+  const username = document.getElementById('live-username').value.trim();
+  if (!/^@?[a-z0-9_.]{2,32}$/i.test(username)) {
+    liveLabel.textContent = 'Geçerli bir TikTok kullanıcı adı girin.';
+    document.getElementById('live-username').focus();
+    return;
+  }
+  connectButton.disabled = true;
+  connectButton.textContent = 'Bağlanılıyor…';
+  connectButton.setAttribute('aria-busy', 'true');
+  liveLabel.textContent = result.textContent = connectingText;
+  liveIsPending = true;
+  renderBroadcastUrl();
+  try {
+    const data = await post('./api/live/connect', { username }); render(data.snapshot);
+    // Show a confirmed room immediately, even if widget metadata is still loading.
+    if (data.live?.status === 'connected' && data.live.roomId) showLiveStatus(data.live);
+    if (broadcastSupported) broadcastUrl = null;
+    await fetchLiveMeta();
+  } catch { result.textContent = liveLabel.textContent = 'Yayın bağlantısının durumu alınıyor…'; }
+  finally {
+    connectButton.disabled = false;
+    connectButton.textContent = 'Yayına bağlan';
+    connectButton.removeAttribute('aria-busy');
+    renderBroadcastUrl();
+  }
+});
+
+disconnectButton.addEventListener('click',async()=>{disconnectButton.disabled=true;try{await post('./api/live/disconnect');await fetchLiveMeta();result.textContent='Yayın bağlantısı kesildi; tur ve seçilen gönderiler korundu.';}catch(error){result.textContent=error.message;}finally{await fetchLiveMeta().catch(()=>{});}});
+
+pause.addEventListener('click', async () => {
+  try { const data = await post('./api/live/pause'); render(data.snapshot); }
+  catch (error) { result.textContent = error.message; }
+});
+
+next.addEventListener('click', async () => {
+  try {
+    const data = await post('./api/live/next');
+    render(data.snapshot);
+    result.textContent = 'Barlar yeni tur için hazır.';
+  }
+  catch (error) { result.textContent = error.message; }
+});
+
+document.getElementById('reset-round').addEventListener('click', async () => {
+  try { const data = await post('./api/live/reset'); render(data.snapshot); result.textContent = 'Skor ve tur sıfırlandı.'; }
+  catch (error) { result.textContent = error.message; }
+});
+
+document.getElementById('reset-timer').addEventListener('click',async()=>{
+  try {const data=await post('./api/live/reset-timer',{durationSeconds:duration.readSeconds()});render(data.snapshot);result.textContent='Süre sıfırlandı; puanlar ve profiller korundu.';}
+  catch(error){result.textContent=error.message;}
+});
+
+giftBarToggle.addEventListener('change', async () => {
+  if (giftBarPending) return;
+  giftBarPending = true;
+  giftBarToggle.disabled = true;
+  try {
+    const data = await post('./api/live/gifts-enabled', { enabled: giftBarToggle.checked });
+    savedGiftConfig = data.giftConfig;
+    render(data.snapshot);
+    giftBarStatus.textContent = data.giftConfig.enabled
+      ? 'Hediye puanlaması açık; hediye barı yayında.'
+      : 'Hediye puanlaması kapalı; hediye barı gizlendi.';
+  } catch (error) {
+    giftBarToggle.checked = snapshot?.giftConfig?.enabled !== false;
+    giftBarStatus.textContent = error.message;
+  } finally { giftBarPending = false; giftBarToggle.disabled = false; }
+});
+
+saveGifts.addEventListener('click', async () => {
+  if (saveGifts.disabled) return;
+  try {
+    const config = giftPicker.getSettings();
+    saveGifts.disabled = true; giftPicker.setDisabled(true); settingsStatus.textContent = 'Kaydediliyor…';
+    const data = await post('./api/live/settings', config);
+    applyGiftConfig(data.giftConfig || data.snapshot?.giftConfig || config);
+    render(data.snapshot); settingsStatus.textContent = 'Hediye seçimleri kaydedildi.';
+  } catch (error) { settingsStatus.textContent = error.message; }
+  finally { saveGifts.disabled = false; giftPicker.setDisabled(false); }
+});
+
+async function copyWidgetAddress(address) {
+  try { await navigator.clipboard.writeText(address); return true; }
+  catch {
+    const focus = document.activeElement;
+    const field = document.createElement('textarea');
+    field.readOnly = true;
+    field.className = 'clipboard-buffer';
+    field.value = address;
+    document.body.append(field);
+    field.select();
+    try { return document.execCommand('copy'); }
+    catch { return false; }
+    finally { field.remove(); focus?.focus(); }
+  }
+}
+for (const [button, view] of [[copyButton, 'profiles'], [copyBarButton, 'bar'], [copyVotesButton, 'votes'], [copyQueueButton, 'queue']]) {
+  const label = button.textContent;
+  let feedback;
+  button.addEventListener('click', async () => {
+    if (button.disabled || !broadcastUrl) return;
+    clearTimeout(feedback);
+    button.textContent = await copyWidgetAddress(widgetViewUrl(broadcastUrl, view)) ? 'Kopyalandı' : 'Adresi seçip kopyala';
+    feedback = setTimeout(() => { button.textContent = label; }, 1400);
+  });
+}
+
+document.querySelectorAll('.gift-test[data-side]').forEach(button => button.addEventListener('click', async () => {
+  const count = Math.max(1, Math.min(1000000, Math.trunc(Number(document.getElementById('test-coins').value)) || 1));
+  const side = button.dataset.side;
+  eventNumber++;
+  try {
+    const prefix = side === 'left' ? 'rose' : 'tiktok';
+    const eventId = `preview-${Date.now()}-${eventNumber}`;
+    const data = await post('./api/live/test-event', { eventId, giftId: savedGiftConfig[`${prefix}GiftIds`]?.[0], giftName: savedGiftConfig[`${prefix}GiftLabel`], coins: count, giftType: 1, repeatEnd: true, repeatCount: count });
+    const scored = data.snapshot?.activity.find(event => event.eventId === eventId);
+    render(data.snapshot);
+    result.textContent = scored ? `${scored.points} sentetik puan ön izlemeye eklendi.` : 'Sentetik hediye puanlanmadı.';
+  } catch (error) { result.textContent = error.message; }
+}));
+
+const events = new EventSource('./api/events');
+events.onmessage = event => { try { render(JSON.parse(event.data)); } catch {} };
+events.onerror = () => { status.textContent = 'Oyun bağlantısı yenileniyor'; };
+const metaTimer = setInterval(async () => {
+  if (metaPending || performance.now() - lastMetaCheckAt < (liveIsPending ? 700 : 3000)) return;
+  try { await fetchLiveMeta(); }
+  catch {
+    liveLabel.textContent = liveIsPending ? connectingText : 'Yayın durumu bekleniyor.';
+  }
+}, 750);
+window.addEventListener('pagehide', () => { events.close(); clearInterval(metaTimer); giftPicker.destroy(); scoreSounds.destroy(); }, { once: true });
+window.addEventListener('pageshow', event => { if (event.persisted) location.reload(); });
+void post('./api/play-mode', { mode: 'duel' }).catch(() => {});
+loadMeta().then(refresh).catch(error => { status.textContent = error.message; });

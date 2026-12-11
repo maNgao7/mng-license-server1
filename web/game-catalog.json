@@ -1,7 +1,22 @@
 {
-  "revision": 2026120805,
+  "revision": 2026121101,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
+    {
+      "id": "post-vs",
+      "title": "Gönderi VS",
+      "category": "İzleyici Oyunları",
+      "cover": "post-vs",
+      "isNew": true,
+      "tagline": "Gönderini seç. Sohbet karar versin.",
+      "description": "İki gönderiyi seç; kazananı ücretsiz 1/2 sohbet oyları belirler. Hediye barı ayrıdır; hediye gönderen kimliği profil veya kullanıcı adına eşlenmez, hediyeler kazananı belirlemez. Profiller, hediye barı, oylar ve sıra için dört ayrı widget bulunur.",
+      "features": [
+        "Hızlı HD gönderi kartları ve katılım sırası",
+        "Ücretsiz 1/2 sohbet oylarıyla tur kazananı",
+        "Bağımsız hediye barı ve dört HTTPS widget bağlantısı"
+      ],
+      "requirements": "Windows 10/11 64 bit. Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri ve HTTPS widget bağlantıları için internet ve TikMnG Launcher 8.0.23 veya üzeri gerekir."
+    },
     {
       "id": "korku-seansi",
       "title": "Korku Seansı",

@@ -1,0 +1,22 @@
+[
+  {
+    "viewport": 1440,
+    "trialTriggers": 0,
+    "catalogCards": 25,
+    "coverDecoded": {
+      "width": 475,
+      "height": 297,
+      "url": "http://127.0.0.1:51807/game-covers/post-vs-500.webp"
+    }
+  },
+  {
+    "viewport": 390,
+    "trialTriggers": 0,
+    "catalogCards": 25,
+    "coverDecoded": {
+      "width": 350,
+      "height": 219,
+      "url": "http://127.0.0.1:51807/game-covers/post-vs-500.webp"
+    }
+  }
+]

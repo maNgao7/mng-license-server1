@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lazer Köprü · Hediye Çubuğu</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent;color:#f0f7df;font-family:"Segoe UI",sans-serif}
+body{padding:12px}.bar{width:min(760px,100%);padding:18px 20px 16px;border:1px solid #b7c76b80;border-radius:20px;background:linear-gradient(120deg,#081f1aef,#061511f2);box-shadow:0 8px 28px #0005;overflow:hidden}
+.heading{display:flex;align-items:center;gap:12px}.mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid #bddc8680;border-radius:10px;color:#dfce84;font-size:23px;background:#a6e4a90b}
+.title{margin:0;font-size:19px;font-weight:750;letter-spacing:.03em}.subtitle{margin:3px 0 0;color:#a9c6b4;font-size:11px;letter-spacing:.15em;text-transform:uppercase}.percentage{margin-left:auto;font-size:24px;font-weight:750;color:#e4d28d;font-variant-numeric:tabular-nums}
+.track{height:9px;border-radius:9px;background:#ffffff0c;margin:16px 0 8px;overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,#6bd99f,#e4d28d);border-radius:inherit;box-shadow:0 0 14px #b4e89870;transition:width .45s ease}
+.totals{display:flex;justify-content:space-between;color:#9fbaab;font-size:12px}.totals strong{color:#f0f7df;font-weight:600;font-variant-numeric:tabular-nums}
+.gifts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:15px}.gift{display:flex;align-items:center;gap:8px;min-width:0;padding:8px;border:1px solid #c8dca61c;border-radius:11px;background:#d9eecc06}.icon{position:relative;display:grid;place-items:center;flex-shrink:0;width:36px;height:36px;color:#decf8d;font-size:21px}.icon img{position:absolute;width:100%;height:100%;object-fit:contain}.details{min-width:0}.name{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#c0d1bf}.count{margin-top:2px;font-size:16px;font-weight:700;color:#f2df9e;font-variant-numeric:tabular-nums}.empty{margin:14px 0 0;font-size:12px;color:#9fbaab}.empty[hidden],.gifts:empty{display:none}
+@media(max-width:520px){body{padding:6px}.bar{padding:14px}.gifts{grid-template-columns:repeat(2,minmax(0,1fr))}.title{font-size:16px}.percentage{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+</head>
+<body>
+<main class="bar" aria-label="Lazer Köprü hediye hedefi">
+  <header class="heading"><span class="mark" aria-hidden="true">✦</span><div><h1 class="title">LAZER KÖPRÜ</h1><p class="subtitle">Hediye hedefi</p></div><span class="percentage" id="percent">%0</span></header>
+  <div class="track" role="progressbar" aria-label="Hediye hedefi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress"><div class="fill" id="fill"></div></div>
+  <div class="totals"><span><strong id="total">0</strong> hediye</span><span>Hedef <strong id="target">100</strong></span></div>
+  <div class="gifts" id="gifts"></div><p class="empty" id="empty">Hediye bekleniyor</p>
+</main>
+<script>
+(()=>{
+  'use strict';
+  const el=id=>document.getElementById(id), format=value=>value.toLocaleString('tr-TR');
+  let previous='';
+  window.TikMnGNative.subscribeState(snapshot=>{
+    const state=snapshot.native?.messages?.find(message=>message.type==='laserGiftBar')?.state;
+    if(!state||state.type!=='laserGiftBar')return;
+    const signature=JSON.stringify(state);if(signature===previous)return;previous=signature;
+    const percent=Math.max(0,Math.min(100,Number(state.percent)||0));
+    el('percent').textContent='%'+format(Math.round(percent));
+    el('progress').setAttribute('aria-valuenow',String(percent));el('fill').style.width=percent+'%';
+    el('total').textContent=format(state.total);el('target').textContent=format(state.target);
+    const rows=[];
+    for(const gift of (state.gifts||[]).slice(0,32)){
+      const row=document.createElement('div');row.className='gift';
+      const icon=document.createElement('span');icon.className='icon';icon.textContent='✦';
+      const path='/widget/gift-assets/'+gift.giftId+'.png';
+      if(/^\d{1,12}$/.test(gift.giftId)&&gift.image===path){
+        const image=document.createElement('img');image.alt='';
+        image.src=window.TikMnGNative.image(path);image.onerror=()=>{image.hidden=true;};icon.append(image);
+      }
+      const details=document.createElement('div');details.className='details';
+      const name=document.createElement('div');name.className='name';name.textContent=gift.name;
+      const count=document.createElement('div');count.className='count';count.textContent='×'+format(gift.count);
+      details.append(name,count);row.append(icon,details);rows.push(row);
+    }
+    el('gifts').replaceChildren(...rows);el('empty').hidden=rows.length>0;
+  });
+})();
+</script>
+</body>
+</html>

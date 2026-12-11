@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "id": "post-vs",
+  "title": "Gönderi VS",
+  "version": "0.1.0",
+  "type": "tikmng-launcher-web-game",
+  "launcherMinimumVersion": "8.0.23",
+  "steamRequired": false,
+  "desktopMode": "duel",
+  "views": [
+    "profiles",
+    "bar",
+    "votes",
+    "queue"
+  ],
+  "runtime": "launcher-electron",
+  "entry": "src/server.mjs",
+  "files": [
+    {
+      "path": "src/broadcast.mjs",
+      "bytes": 10067,
+      "sha256": "46cbf00bbd0ff5b20226e94dfaee463173d839367dab5accc5e4ebeb7bb2dae8"
+    },
+    {
+      "path": "src/chat-votes.mjs",
+      "bytes": 6722,
+      "sha256": "521bcd14cda2d7db65e37f3a3d490e592b48bcee173efcda907019de83634faf"
+    },
+    {
+      "path": "src/core.mjs",
+      "bytes": 13709,
+      "sha256": "f4755208180f9a0b9f11fb963d768623bb649895c64770dc99472769b0cfb456"
+    },
+    {
+      "path": "src/join-queue.mjs",
+      "bytes": 6284,
+      "sha256": "4f4a8fef827ee4f324619e74123b0b57ee94d6e8774f85437104510802e219b3"
+    },
+    {
+      "path": "src/launcher-adapter.mjs",
+      "bytes": 11681,
+      "sha256": "2577680ef71941be2973b914ea45a3d8a610dacb8e1e07add7810ee36162d1d4"
+    },
+    {
+      "path": "src/launcher-entry.mjs",
+      "bytes": 1356,
+      "sha256": "2b2beb70b101ab68b4ead812a4a3f6c43f2174aba41ac9d6820b0ec52294a258"
+    },
+    {
+      "path": "src/server.mjs",
+      "bytes": 60264,
+      "sha256": "a0f8ee2b7a05f1dbb0e0287bd3de828dee6bf8d4a0553b6d6471527f4d99f29a"
+    },
+    {
+      "path": "src/tournament.mjs",
+      "bytes": 32568,
+      "sha256": "44b32859844e583dafb1ca75a541f102acc65d26ea37fdd50c61042ed588c65a"
+    },
+    {
+      "path": "tools/broadcast-relay.cjs",
+      "bytes": 2915,
+      "sha256": "096728c98f292656882a6f8d4148ce199322c5ab998f7fdcb8c8b92f4d6cfc6b"
+    },
+    {
+      "path": "tools/desktop-live.cjs",
+      "bytes": 22607,
+      "sha256": "da0a96aec4c93bad3858939b43161dccb4490bad1bbbf87048f311c64393ab72"
+    },
+    {
+      "path": "tools/desktop-portraits.cjs",
+      "bytes": 14890,
+      "sha256": "10e510ff8953e1d4997762164adcd1e823e6c2ae7c4dbe17f3190509ffe773f1"
+    },
+    {
+      "path": "tools/launcher-portraits.cjs",
+      "bytes": 2634,
+      "sha256": "000b8c412251fad498dc053f831c9496fc4d6159dc2731052dff619d3c2573de"
+    },
+    {
+      "path": "tools/licensed-signing.cjs",
+      "bytes": 1764,
+      "sha256": "1bb6fdf9265c621a698ddc64619f293958492ed160c073768fe29355e5c57eef"
+    },
+    {
+      "path": "tools/portrait-cache/SOURCE.json",
+      "bytes": 861,
+      "sha256": "3925769f1609c87af1bb498c28f0253681f1c28b0b47887d9bdebdafdfaed459"
+    },
+    {
+      "path": "tools/portrait-cache/desktop-sources.cjs",
+      "bytes": 9014,
+      "sha256": "d060f897ae9d3b239f0e0d25fac049a8f65cbb1074ea7ceabd1a3135644c8d5f"
+    },
+    {
+      "path": "tools/portrait-cache/portrait-identity.cjs",
+      "bytes": 1132,
+      "sha256": "ef6033de7655bc0813f0cc0456262c45f64d0f6641a2ef259f23c6bfd4bd741e"
+    },
+    {
+      "path": "tools/portrait-cache/widget-portraits.cjs",
+      "bytes": 16494,
+      "sha256": "2da4e8161f4a406469ee83608bb5f1b62df680d13ba761d04258b8a19aea5f44"
+    },
+    {
+      "path": "tools/runtime/lib/avatars.cjs",
+      "bytes": 11004,
+      "sha256": "8ac0bca1093f83e60a20379146e7ac9a9e7a18a09f2738aa846b79027d377aa4"
+    },
+    {
+      "path": "tools/runtime/lib/cinematic-assets.cjs",
+      "bytes": 3401,
+      "sha256": "d5d199bae19446d2285aa7c7bf621b6577f76d0caea27e907b3cf0369f7c5001"
+    },
+    {
+      "path": "tools/runtime/lib/license-server.cjs",
+      "bytes": 1697,
+      "sha256": "2db888b220233c6c74f71979475216ce5b36920564c7f926bc86cb9680d2d85a"
+    },
+    {
+      "path": "tools/runtime/lib/overlay-bridge.cjs",
+      "bytes": 15043,
+      "sha256": "c2bad2b758563cdc640d421613e0a80b7d3f5ac3e51219632570b35bc740ffb9"
+    },
+    {
+      "path": "tools/runtime/lib/portrait-engine.cjs",
+      "bytes": 356391,
+      "sha256": "2483b275f9bc568599e850b505d587dd60c69bac13c441c0fc436a78f2b0170f"
+    },
+    {
+      "path": "tools/runtime/lib/storage.cjs",
+      "bytes": 6227,
+      "sha256": "19e4e32c1c0007a2219780c548394cbe4f828ddfdf330c2e41fe313bc5115aff"
+    },
+    {
+      "path": "tools/runtime/lib/widget-document-route.cjs",
+      "bytes": 628,
+      "sha256": "2a6dd6bd78e3a8c99126d685bb3c865d87f06fcce6567bcfa961d2de330f0d02"
+    },
+    {
+      "path": "tools/runtime/shared/lib/dependencies.cjs",
+      "bytes": 112,
+      "sha256": "f643d38ccd33c4d3f15f5e2062695973ec2d3ce08d69658c6f7bc1a172984bbd"
+    },
+    {
+      "path": "tools/runtime/shared/lib/live.cjs",
+      "bytes": 14565,
+      "sha256": "ab3c30a923e58ac84898ecbe8a7861925f933c42505c7525c267a9328eb58ecc"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/game-live-client.cjs",
+      "bytes": 7266,
+      "sha256": "ed22988b417a60943a2c47b0c4c92438da10f3ff838d78550c132f1061416156"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/gift-normalizer.cjs",
+      "bytes": 4638,
+      "sha256": "107e48ba31b18af9ced1119a3c8b02260ee8460104d72c92830b40aca1a2c956"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/like-normalizer.cjs",
+      "bytes": 2358,
+      "sha256": "79d770dc24aaf51a73123098ec2684d148a4efc3701d1fb12bfd8e77d5999015"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/live-failure.cjs",
+      "bytes": 12283,
+      "sha256": "3bf21cfb587f6aa2acbf845c020bfa17e1e916ee6b477240bd6b1de6a715e557"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/live-session.cjs",
+      "bytes": 24648,
+      "sha256": "4a2e82ec90fc49af4bcaad525a75af8add2db5eb16882527f6e8c5c460aca82f"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/owner.cjs",
+      "bytes": 3310,
+      "sha256": "a4ac36fa31b0fcefa9e1a59a00b365f3555d93794ee109a77daa17e8bf8d67d1"
+    },
+    {
+      "path": "tools/runtime/shared/runtime/pk-profiles.cjs",
+      "bytes": 3295,
+      "sha256": "3d87facb02db3c9e7be56ff95e3650d1f14282a4bae132db41d0872094f5c156"
+    },
+    {
+      "path": "tools/tiktok-connection.cjs",
+      "bytes": 11320,
+      "sha256": "29bfe56427bddf6b4b31819f238b83147ec209103e744a428172a3dbcbd4fa41"
+    },
+    {
+      "path": "web/brand-icon.ico",
+      "bytes": 18774,
+      "sha256": "f129a07a0dd4fefdf0bfd6b6a561a7858615003f718e2c5e74d93518f6f56d26"
+    },
+    {
+      "path": "web/brand-logo.png",
+      "bytes": 35968,
+      "sha256": "93b87d1161161a8402a5025d37f18027b72d7ec88a1d702bd61cfe73288cfeba"
+    },
+    {
+      "path": "web/broadcast-document.html",
+      "bytes": 757965,
+      "sha256": "6f7a3cff88d84fd6b02ef8d3d9f6974f769fc75c48920c672b98cb452acd9066"
+    },
+    {
+      "path": "web/broadcast.mjs",
+      "bytes": 2978,
+      "sha256": "f39f72694f5f275830235ee388507d01752f938b55e2b4ce52257de338d3838c"
+    },
+    {
+      "path": "web/control.mjs",
+      "bytes": 5145,
+      "sha256": "ddc4dbcf7049422d17f65bfaf0126744aba069bf31a61fbccb493624d0d7207a"
+    },
+    {
+      "path": "web/duel-widget-view.mjs",
+      "bytes": 23358,
+      "sha256": "853fe1a3c895bf0bb03a917da04bc77c5890a23e4610e94d3ad74fdc51ed27be"
+    },
+    {
+      "path": "web/duration-control.mjs",
+      "bytes": 1514,
+      "sha256": "56d65677fa6847418afab95c71b8f281e84edf6d8bfe3bcfba60378552864f8e"
+    },
+    {
+      "path": "web/gift-picker.mjs",
+      "bytes": 10008,
+      "sha256": "c20729c3156a6410dfd62dbb1d20655cf1fa6a6b4c95c7ae46b08358f6dc3c00"
+    },
+    {
+      "path": "web/gifts/5269.png",
+      "bytes": 26718,
+      "sha256": "2a539c8387e34291b26fc2b80cf3b4e843d09eb08f0db28e20af8da1d9d83272"
+    },
+    {
+      "path": "web/gifts/5655.png",
+      "bytes": 43648,
+      "sha256": "453dc4c2289325af6098366c20446d7fd4597488f565df0904ae01066b2eb080"
+    },
+    {
+      "path": "web/index.html",
+      "bytes": 4526,
+      "sha256": "c36ddc7a3ac945534aa38b7c715a5528f637e72d818ae07a2c83c0e69f2d5676"
+    },
+    {
+      "path": "web/join-queue-control.mjs",
+      "bytes": 5266,
+      "sha256": "61b1b8c8c2358fe19ab5f5952e85c92fbe4554cfd2d75190cf98e519e6717f28"
+    },
+    {
+      "path": "web/join-queue-widget.mjs",
+      "bytes": 7667,
+      "sha256": "bae6737a12a5839f4d00b29d23c2a24d9d52495af52b24a6b4ab7c4ae3321551"
+    },
+    {
+      "path": "web/join-queue.css",
+      "bytes": 2108,
+      "sha256": "1d8a6438c2ff788a1795b493faf6054034bb523caafd6b96930b58091c347f79"
+    },
+    {
+      "path": "web/launcher-control.mjs",
+      "bytes": 18808,
+      "sha256": "375f93f858d49eff0a61a14d5ac8f9de4e377fce3ba2168a46725b5f01b6d509"
+    },
+    {
+      "path": "web/launcher.html",
+      "bytes": 12294,
+      "sha256": "cd0e4539b637720bc32a36517b73ec824a1de0b04beea0de96963fe0b71429e3"
+    },
+    {
+      "path": "web/post-finish.mjs",
+      "bytes": 5676,
+      "sha256": "c5b14f4e9ae716b843a0b9d1f756816be195df84e1b1b2a6635895df478d3b98"
+    },
+    {
+      "path": "web/post-styles.css",
+      "bytes": 18727,
+      "sha256": "7cc326dc3140141dada710e521fc8c568aaa9a4d86a6703117033e7fa3d6aed4"
+    },
+    {
+      "path": "web/post-widget-view.mjs",
+      "bytes": 11367,
+      "sha256": "c19301bb8ee02dca7cb1c1467fabe9145a266b5af877aa874ea4f0f696951032"
+    },
+    {
+      "path": "web/profile-picker.mjs",
+      "bytes": 15573,
+      "sha256": "0192ded866bf8818ea2dfa6be5f49ec61b5ef962dae8545a1d83880550cf37e0"
+    },
+    {
+      "path": "web/score-sfx.mjs",
+      "bytes": 9409,
+      "sha256": "06eddd257ba8821a6aacfb807cf1fa5ccbce419669b23e7b943f0f4171ce23f4"
+    },
+    {
+      "path": "web/styles.css",
+      "bytes": 148299,
+      "sha256": "c2d4458bdb9abbe78b054bcf7ca8f60cc28eda66fd40fd432525a61d69798c3a"
+    },
+    {
+      "path": "web/tournament-control.css",
+      "bytes": 10539,
+      "sha256": "7a8c6dffb31e68065b9aa0166dce38f999774d848474405b4b37800e073b07ad"
+    },
+    {
+      "path": "web/tournament-control.html",
+      "bytes": 13185,
+      "sha256": "bafb7a4ee82e254b28a962f207a5834c6b425e4da102c4770e53213c965c9726"
+    },
+    {
+      "path": "web/tournament-control.mjs",
+      "bytes": 29086,
+      "sha256": "6db4e0493a8a0a0b43b37443f2a43f904439a1eb560cc39ccb63cf891fbd5313"
+    },
+    {
+      "path": "web/tournament-ko-style.mjs",
+      "bytes": 546,
+      "sha256": "44fa679243042de747588d62bfc86ff14654508e357d38a469e5e091ff2f35a8"
+    },
+    {
+      "path": "web/tournament-ko.css",
+      "bytes": 25648,
+      "sha256": "adad8997e962bd5253b4f1fd2947697f98ada064280c8e94e133e1e71f8d67a2"
+    },
+    {
+      "path": "web/tournament-rehearsal.mjs",
+      "bytes": 6923,
+      "sha256": "498e8b6ce169fc2f6538026e654de85ab9ac1cb91473f568b96c784a8fb9dd94"
+    },
+    {
+      "path": "web/tournament-seat-effect.mjs",
+      "bytes": 1247,
+      "sha256": "ebf7fcc0ae62db5c7d88e388a313bbb0e172a8bb38a3586edf9dc24f08d53d4f"
+    },
+    {
+      "path": "web/tournament-sfx.mjs",
+      "bytes": 21490,
+      "sha256": "48bb8957a049ea5be1f9178d66849c3bd82cfbfafa25ac664b09fa33a834311e"
+    },
+    {
+      "path": "web/tournament-widget.mjs",
+      "bytes": 37783,
+      "sha256": "dc6765b0747c57ed98c573347a395b51bb17eab2824f63168def80ccbf33503c"
+    },
+    {
+      "path": "web/tournament-winners.css",
+      "bytes": 4796,
+      "sha256": "a1947b41064bbf0853dad8ad8d41403787b2d4fca070eae2ac60d5094a38d796"
+    },
+    {
+      "path": "web/tournament-winners.mjs",
+      "bytes": 6217,
+      "sha256": "354f93afe71246967ea9637676bc1775717a7239c796e349ed39b1c435a1cd68"
+    },
+    {
+      "path": "web/tournament.css",
+      "bytes": 35032,
+      "sha256": "3ef1e262874dec1e4a81fe248d9f1ee32c9313d17c285d98691195b0595530d3"
+    },
+    {
+      "path": "web/vendor/PressStart2P-OFL.txt",
+      "bytes": 4413,
+      "sha256": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0"
+    },
+    {
+      "path": "web/vendor/PressStart2P-Regular.ttf",
+      "bytes": 118204,
+      "sha256": "034c77f1f05ec89421e4a63f0e3a4ca1ecf852cc6d2bf611f126f275728e017d"
+    },
+    {
+      "path": "web/vendor/canvas-confetti-1.9.3.mjs",
+      "bytes": 25778,
+      "sha256": "0305c8dc5f5f46a52a57ae0e87d9da3c5e7042875047c769e9460b8ee46efa5a"
+    },
+    {
+      "path": "web/vendor/zzfx-1.4.0.mjs",
+      "bytes": 10301,
+      "sha256": "43f321101a935892c112a291e2e943b4da33159b43fcd4a21f3eae710f4a27ff"
+    },
+    {
+      "path": "web/vendor/zzfx-LICENSE.txt",
+      "bytes": 1089,
+      "sha256": "8917d3dfd55d69fb08e7786d4ac5bf01a4f7eb89c6008713bb4e48c3016ce537"
+    },
+    {
+      "path": "web/voting-control.mjs",
+      "bytes": 4709,
+      "sha256": "449a658038e5ada4fba0d072f77854002fc0f741b32e99fd718bd9963e8d3d2c"
+    },
+    {
+      "path": "web/widget-view.mjs",
+      "bytes": 59,
+      "sha256": "f5a32c9bbabb7d7e8cd9bf6ce130073a20bb8c786be822680556be840de6907b"
+    },
+    {
+      "path": "web/widget.html",
+      "bytes": 14804,
+      "sha256": "1b96ffc2b8113734a793ca29243b3932998996c70230b822a8c838ac1dc7966c"
+    },
+    {
+      "path": "web/widget.mjs",
+      "bytes": 4027,
+      "sha256": "444b00744b716c0bb6188dc2b0dd7f237410052d92a9cc79c1de5e057db82539"
+    }
+  ]
+}

@@ -3,7 +3,8 @@ import { randomBytes } from "node:crypto";
 export const promoLicense = Object.freeze({
     code: "MNG-DENEME-C9A67D3E",
     days: process.env.TIKMNG_TRIAL_DAYS === "14" ? 14 : 7,
-    enabled: process.env.TIKMNG_TRIAL_ENABLED !== "false",
+    // The public trial campaign has ended. Existing device records remain valid until expiry.
+    enabled: false,
 });
 
 export const promoRecordCode = /^MNGTR-[0-9A-F]{20}$/;

@@ -257,19 +257,32 @@ test('an unreadable changed backup is never overwritten and a later verified bac
     assert.equal(rows.some(r=>r.musteri_adi==='Rejected test'),false);
 });
 
-test("one public trial code starts separate, durable periods for each launcher device", async t => {
+test("retired public trial rejects new devices despite opt-in while existing periods expire unchanged", async t => {
     const { base, start, stop, post, file, root } = await createLedgerFixture(t);
     const day = 86_400_000;
     const a = "a".repeat(32), b = "b".repeat(32), unused = "c".repeat(32);
-    const clientVersion = "7.0.26";
-    await start({ salesEnabled: false });
+    const clientVersion = "8.0.23";
+    const code = "MNG-DENEME-C9A67D3E";
+    const now = Date.now();
+    // These periods began before retirement; never bootstrap them through the closed campaign.
+    const seed = deploymentBackup(0);
+    seed.licenses = [a, b].map((deviceId, index) => {
+        const activatedAt = now - (4 - 2 * index) * day;
+        const recordCode = "MNGTR-" + String(index + 1).repeat(20);
+        return { id: recordCode, kod: recordCode, promo_code: code, tip: "tekil", max_cihaz: 1,
+            cihaz_kimlik: deviceId, sure_birim: "gun", sure_miktar: 7, durum: "aktif",
+            olusturma_zamani: activatedAt, aktivasyon_zamani: activatedAt,
+            bitis_zamani: activatedAt + 7 * day, notlar: "Existing trial fixture" };
+    });
+    await file("github", { sha: "existing-trial-periods", content: encryptedBackup(seed) });
+    await start({ salesEnabled: false, trialEnabled: true, trialDays: 14 });
+    const ledgerPath = path.join(root, "github.json");
+    const before = await readFile(ledgerPath, "utf8");
     const offer = await fetch(base + "/api/promo-license");
-    assert.equal(offer.status, 200);
+    assert.equal(offer.status, 404);
     assert.equal(offer.headers.get("cache-control"), "no-store");
-    const { code, days } = await offer.json();
-    assert.match(code, /^MNG-DENEME-[A-F0-9]{8}$/);
-    assert.equal(days, 7);
-    const verifyTrial = (deviceId, status = 200) => post("/api/license/verify", { code, deviceId, clientVersion }, status);
+    assert.deepEqual(await offer.json(), { available: false });
+    const verifyTrial = deviceId => post("/api/license/verify", { code, deviceId, clientVersion });
     const checkTrial = (deviceId, proof = {}) => post("/api/license/check", { code, deviceId, clientVersion, ...proof });
     const overlayInput = deviceId => ({ licenseCode: code, deviceId,
         installationId: "trial-fixture", channel: "test-channel" });
@@ -277,29 +290,29 @@ test("one public trial code starts separate, durable periods for each launcher d
         const result = await post("/api/overlay/session", overlayInput(deviceId));
         return JSON.parse(Buffer.from(result.ticket.split(".")[0], "base64url")).ownerId;
     };
-    assert.equal((await checkTrial(a)).valid, false);
+    const rejected = await verifyTrial(unused);
+    assert.equal(rejected.valid, false);
+    assert.equal(rejected.reason, "invalid_license");
+    assert.equal((await checkTrial(unused)).valid, false);
     const unavailable = await fetch(base + "/api/overlay/session", {
-        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(overlayInput(a)),
+        method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(overlayInput(unused)),
     });
     assert.equal(unavailable.status, 403);
-    await file("reject-write", true);
-    await verifyTrial(a, 503);
-    await rm(path.join(root, "reject-write.json"));
-    assert.equal((await checkTrial(a)).valid, false);
+    assert.equal(await readFile(ledgerPath, "utf8"), before, "closed enrollment must not create a ledger record");
     const [first, repeat] = await Promise.all([verifyTrial(a), verifyTrial(a)]);
     assert.equal(first.valid, true, JSON.stringify(first));
-    assert.equal(first.remainingDays, 7);
+    assert.equal(first.remainingDays, 3);
+    assert.equal(first.expiresAt, seed.licenses[0].bitis_zamani);
     assert.equal(repeat.expiresAt, first.expiresAt);
     assert.equal(repeat.activationToken, first.activationToken);
     const ownerA = await overlaySession(a);
-
-    await stop();
-    await start({ salesEnabled: false, clockOffset: 2 * day });
     const later = await verifyTrial(b);
-    assert.equal(later.remainingDays, 7);
-    assert.ok(later.expiresAt >= first.expiresAt + 2 * day);
+    assert.equal(later.valid, true);
+    assert.equal(later.remainingDays, 5);
+    assert.equal(later.expiresAt, seed.licenses[1].bitis_zamani);
     const checked = await checkTrial(a);
-    assert.equal(checked.remainingDays, 5);
+    assert.equal(checked.valid, true);
+    assert.equal(checked.remainingDays, 3);
     assert.equal(checked.expiresAt, first.expiresAt);
     assert.equal((await checkTrial(unused, { expiresAt: first.expiresAt, activationToken: first.activationToken })).valid, false);
     const ownerB = await overlaySession(b);
@@ -307,16 +320,39 @@ test("one public trial code starts separate, durable periods for each launcher d
     assert.notEqual(ownerA, ownerB);
 
     await stop();
-    await start({ salesEnabled: false, clockOffset: 7 * day, trialEnabled: false, trialDays: 14 });
+    await start({ salesEnabled: false, clockOffset: 4 * day, trialEnabled: false });
     assert.equal((await fetch(base + "/api/promo-license")).status, 404);
-    assert.equal((await verifyTrial(a)).reason, "expired");
-    assert.equal((await checkTrial(b)).expiresAt, later.expiresAt);
+    for (const result of [await verifyTrial(a), await checkTrial(a)]) {
+        assert.equal(result.valid, false);
+        assert.equal(result.reason, "expired");
+    }
+    const remaining = await checkTrial(b);
+    assert.equal(remaining.valid, true);
+    assert.equal(remaining.remainingDays, 1);
+    assert.equal(remaining.expiresAt, later.expiresAt);
     assert.equal((await verifyTrial(unused)).valid, false);
 
     await stop();
-    await start({ salesEnabled: false, clockOffset: 7 * day, trialDays: 14 });
-    assert.equal((await verifyTrial(unused)).remainingDays, 14);
-    assert.equal((await verifyTrial(a)).reason, "expired");
+    await start({ salesEnabled: false, clockOffset: 6 * day, trialEnabled: true, trialDays: 14 });
+    assert.equal((await fetch(base + "/api/promo-license")).status, 404);
+    assert.equal((await verifyTrial(unused)).valid, false);
+    for (const deviceId of [a, b]) {
+        for (const result of [await verifyTrial(deviceId), await checkTrial(deviceId)]) {
+            assert.equal(result.valid, false);
+            assert.equal(result.reason, "expired");
+        }
+    }
+    const admin = await adminLedgerClient(base);
+    const rows = await (await admin("/api/admin/lisanslar")).json();
+    assert.equal(rows.length, seed.licenses.length, "retirement must not create new trial records");
+    for (const original of seed.licenses) {
+        const retained = rows.find(row => row.kod === original.kod);
+        assert.equal(retained.cihaz_kimlik, original.cihaz_kimlik);
+        assert.equal(retained.aktivasyon_zamani, original.aktivasyon_zamani);
+        assert.equal(retained.bitis_zamani, original.bitis_zamani, "environment changes must not extend existing periods");
+        assert.equal(retained.sure_miktar, original.sure_miktar);
+        assert.equal(retained.durum, "suresi_doldu");
+    }
 });
 
 test("Shopier readiness requires admin login and checks all plans with live sales closed", async t => {
