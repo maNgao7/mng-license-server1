@@ -1,0 +1,2728 @@
+{
+  "schema": 1,
+  "target_build": "27311335",
+  "review_kind": "static ABI review only; in-session, not independent",
+  "status": "STATIC_NO_RAW_FIELD_OFFSET_CHANGE_REQUIRED",
+  "runtime_evidence": false,
+  "tests_run": false,
+  "build_run": false,
+  "game_launched": false,
+  "network_used": false,
+  "source_changes": [],
+  "scope": {
+    "report": "outputs/carrot-020-update/abi-review.json",
+    "source_files_read": [
+      "ActionToast.cs",
+      "Bootstrap.cs",
+      "CameraZoomRules.cs",
+      "CarrotGuideRules.cs",
+      "CarrotMapGlow.cs",
+      "CharacterCreationPrompt.cs",
+      "CheckpointFingerprint.cs",
+      "FartRules.cs",
+      "FreshStartStorage.cs",
+      "GameCheckpoint.cs",
+      "GameControl.cs",
+      "HandHarvestIndicator.cs",
+      "HarvestArea.cs",
+      "HelperPortraits.cs",
+      "HudInset.cs",
+      "ModRules.cs",
+      "NativeCarrotGuide.cs",
+      "NativeCreatures.cs",
+      "NativeEconomy.cs",
+      "NativeExit.cs",
+      "NativeFart.cs",
+      "NativeFartAudio.cs",
+      "NativeFieldCleanup.cs",
+      "NativeGameStart.cs",
+      "NativeHandHarvest.cs",
+      "NativeHarvestAim.cs",
+      "NativeHelpers.cs",
+      "NativeHubBrand.cs",
+      "NativeImages.cs",
+      "NativeMenu.cs",
+      "NativeMovement.cs",
+      "NativePauseUi.cs",
+      "NativePreviewIsolation.cs",
+      "NativePrison.cs",
+      "NativeReactions.cs",
+      "NativeRoundReset.cs",
+      "NativeRuntime.cs",
+      "NativeSectorCleanup.cs",
+      "NativeSpecialHarvest.cs",
+      "NativeToolUi.cs",
+      "NativeUi.cs",
+      "NativeViewerRabbits.cs",
+      "NearbyPlanting.cs",
+      "NearbyRemoval.cs",
+      "NoticeIdentity.cs",
+      "PendingPlantFlow.cs",
+      "PendingPlantUi.cs",
+      "PlanetPlanting.cs",
+      "PlantingOrder.cs",
+      "PrisonLatch.cs",
+      "PrisonRules.cs",
+      "RoundCountdown.cs",
+      "RoundFinish.cs",
+      "RoundPresentation.cs",
+      "RoundProgress.cs",
+      "RoundSettings.cs",
+      "RuntimeStartup.cs",
+      "SelectedFartSound.cs",
+      "TimedHelpers.cs",
+      "TitleBrand.cs",
+      "ToastFlow.cs",
+      "ToolProgression.cs",
+      "ViewerRabbitRules.cs",
+      "WorkJournal.cs",
+      "WorldSetup.cs"
+    ],
+    "parent_owned_excluded": [
+      "NativeRoundMode.cs",
+      "NativeSceneryCompatibility.cs",
+      "NativeToolProgression.cs"
+    ],
+    "installed_game_access": "read-only PE export table and SHA-256; DLL not loaded"
+  },
+  "metadata": {
+    "old": "inspection/previous-metadata.json",
+    "current": "inspection/metadata.json",
+    "old_engine": "6000.6.8f1",
+    "current_engine": "6000.6.8f1",
+    "old_version": 108,
+    "current_version": 108,
+    "current_input_sha256": {
+      "D:\\SteamLibrary\\steamapps\\common\\Carrot Planet Demo\\Game_Data\\il2cpp_data\\Metadata\\global-metadata.dat": "2eafce6173cb67fc3dbaaefc5df978bfc2e8f33ae4e240c771892fc42b0771dd",
+      "D:\\SteamLibrary\\steamapps\\common\\Carrot Planet Demo\\GameAssembly.dll": "bbeb670f305217eeb348c99f81d57c8b7dcd924eba82c14560e21eaa79834460"
+    }
+  },
+  "identity_method": "Each snapshot retains (index,image,full_name,declaring,byval). Cross-version indices change: pair only after verifying a unique image+full_name candidate in each snapshot. Plot and Layout share declaring type ID 15353 old / 15366 current; never index by nested short name alone.",
+  "type_field_comparisons": [
+    {
+      "old_identity": {
+        "index": 491,
+        "image": "CarrotPlanet.dll",
+        "full_name": "Plot",
+        "declaring": 15353,
+        "byval": 26299
+      },
+      "current_identity": {
+        "index": 495,
+        "image": "CarrotPlanet.dll",
+        "full_name": "Plot",
+        "declaring": 15366,
+        "byval": 26334
+      },
+      "old_field_count": 44,
+      "current_field_count": 44,
+      "changes": [],
+      "nonzero_current_fields": [
+        {
+          "name": "Id",
+          "type": "int",
+          "offset": 16
+        },
+        {
+          "name": "Sector",
+          "type": "int",
+          "offset": 20
+        },
+        {
+          "name": "First",
+          "type": "int",
+          "offset": 24
+        },
+        {
+          "name": "InCell",
+          "type": "int",
+          "offset": 28
+        },
+        {
+          "name": "Grid",
+          "type": "SlotGrid",
+          "offset": 32
+        },
+        {
+          "name": "Along",
+          "type": "UnityEngine.Vector3",
+          "offset": 88
+        },
+        {
+          "name": "Across",
+          "type": "UnityEngine.Vector3",
+          "offset": 100
+        },
+        {
+          "name": "Pos",
+          "type": "UnityEngine.Vector3[]",
+          "offset": 112
+        },
+        {
+          "name": "Hp",
+          "type": "byte[]",
+          "offset": 120
+        },
+        {
+          "name": "Soil",
+          "type": "byte[]",
+          "offset": 128
+        },
+        {
+          "name": "Kind",
+          "type": "byte[]",
+          "offset": 136
+        },
+        {
+          "name": "Void",
+          "type": "bool[]",
+          "offset": 144
+        },
+        {
+          "name": "Sparse",
+          "type": "bool[]",
+          "offset": 152
+        },
+        {
+          "name": "PulledAt",
+          "type": "float[]",
+          "offset": 160
+        },
+        {
+          "name": "Up",
+          "type": "UnityEngine.Vector3[]",
+          "offset": 168
+        },
+        {
+          "name": "Health",
+          "type": "float[]",
+          "offset": 176
+        },
+        {
+          "name": "Touched",
+          "type": "bool",
+          "offset": 184
+        },
+        {
+          "name": "Pinned",
+          "type": "bool",
+          "offset": 185
+        },
+        {
+          "name": "LastUse",
+          "type": "float",
+          "offset": 188
+        },
+        {
+          "name": "PulledIn",
+          "type": "int",
+          "offset": 192
+        },
+        {
+          "name": "Hovering",
+          "type": "int",
+          "offset": 196
+        },
+        {
+          "name": "TilledIn",
+          "type": "int",
+          "offset": 200
+        },
+        {
+          "name": "KindCount",
+          "type": "int[]",
+          "offset": 208
+        },
+        {
+          "name": "Golden",
+          "type": "int[]",
+          "offset": 216
+        },
+        {
+          "name": "Dirty",
+          "type": "bool",
+          "offset": 224
+        },
+        {
+          "name": "SoilDirty",
+          "type": "bool",
+          "offset": 225
+        },
+        {
+          "name": "AnimUntil",
+          "type": "float",
+          "offset": 228
+        },
+        {
+          "name": "SoilAnimUntil",
+          "type": "float",
+          "offset": 232
+        },
+        {
+          "name": "Bounds",
+          "type": "UnityEngine.Bounds",
+          "offset": 236
+        },
+        {
+          "name": "Near",
+          "type": "NearBuf",
+          "offset": 264
+        },
+        {
+          "name": "Drawn",
+          "type": "int[]",
+          "offset": 272
+        },
+        {
+          "name": "Risen",
+          "type": "int[]",
+          "offset": 280
+        },
+        {
+          "name": "LooseSlots",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 288
+        },
+        {
+          "name": "Loosened",
+          "type": "System.Collections.Generic.List`1<UnityEngine.Matrix4x4>[]",
+          "offset": 296
+        },
+        {
+          "name": "Moving",
+          "type": "System.Collections.Generic.List`1<Mover>",
+          "offset": 304
+        },
+        {
+          "name": "Ice",
+          "type": "bool",
+          "offset": 312
+        },
+        {
+          "name": "IceMask",
+          "type": "bool[]",
+          "offset": 320
+        },
+        {
+          "name": "IceAlong",
+          "type": "UnityEngine.Vector3",
+          "offset": 328
+        },
+        {
+          "name": "IceAcross",
+          "type": "UnityEngine.Vector3",
+          "offset": 340
+        },
+        {
+          "name": "IceM",
+          "type": "System.Collections.Generic.List`1<UnityEngine.Matrix4x4>",
+          "offset": 352
+        },
+        {
+          "name": "IceK",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 360
+        },
+        {
+          "name": "IceVersion",
+          "type": "int",
+          "offset": 368
+        },
+        {
+          "name": "Furrows",
+          "type": "System.Collections.Generic.List`1<UnityEngine.Matrix4x4>",
+          "offset": 376
+        },
+        {
+          "name": "SeenFrame",
+          "type": "int",
+          "offset": 384
+        }
+      ]
+    },
+    {
+      "old_identity": {
+        "index": 494,
+        "image": "CarrotPlanet.dll",
+        "full_name": "Layout",
+        "declaring": 15353,
+        "byval": 26294
+      },
+      "current_identity": {
+        "index": 498,
+        "image": "CarrotPlanet.dll",
+        "full_name": "Layout",
+        "declaring": 15366,
+        "byval": 26329
+      },
+      "old_field_count": 12,
+      "current_field_count": 12,
+      "changes": [],
+      "nonzero_current_fields": [
+        {
+          "name": "Id",
+          "type": "int",
+          "offset": 16
+        },
+        {
+          "name": "Sector",
+          "type": "int",
+          "offset": 20
+        },
+        {
+          "name": "InCell",
+          "type": "int",
+          "offset": 24
+        },
+        {
+          "name": "Grid",
+          "type": "SlotGrid",
+          "offset": 28
+        },
+        {
+          "name": "Along",
+          "type": "UnityEngine.Vector3",
+          "offset": 84
+        },
+        {
+          "name": "Across",
+          "type": "UnityEngine.Vector3",
+          "offset": 96
+        },
+        {
+          "name": "Pos",
+          "type": "UnityEngine.Vector3[]",
+          "offset": 112
+        },
+        {
+          "name": "Up",
+          "type": "UnityEngine.Vector3[]",
+          "offset": 120
+        },
+        {
+          "name": "Kind",
+          "type": "byte[]",
+          "offset": 128
+        },
+        {
+          "name": "Hp",
+          "type": "byte[]",
+          "offset": 136
+        },
+        {
+          "name": "Void",
+          "type": "bool[]",
+          "offset": 144
+        },
+        {
+          "name": "Sparse",
+          "type": "bool[]",
+          "offset": 152
+        }
+      ]
+    },
+    {
+      "old_identity": {
+        "index": 511,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.CarrotField",
+        "declaring": 65535,
+        "byval": 15353
+      },
+      "current_identity": {
+        "index": 515,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.CarrotField",
+        "declaring": 65535,
+        "byval": 15366
+      },
+      "old_field_count": 196,
+      "current_field_count": 196,
+      "changes": [
+        {
+          "field": "Uprooted",
+          "old": {
+            "type": "System.Action`1<int>",
+            "offset": 688
+          },
+          "current": {
+            "type": "System.Action`2<int, short>",
+            "offset": 688
+          }
+        }
+      ],
+      "nonzero_current_fields": [
+        {
+          "name": "<Count>k__BackingField",
+          "type": "int",
+          "offset": 32
+        },
+        {
+          "name": "<PerSector>k__BackingField",
+          "type": "int",
+          "offset": 36
+        },
+        {
+          "name": "_rows",
+          "type": "int",
+          "offset": 40
+        },
+        {
+          "name": "_cols",
+          "type": "int",
+          "offset": 44
+        },
+        {
+          "name": "_sectors",
+          "type": "int",
+          "offset": 48
+        },
+        {
+          "name": "_plotCount",
+          "type": "int",
+          "offset": 52
+        },
+        {
+          "name": "_plotSector",
+          "type": "int[]",
+          "offset": 56
+        },
+        {
+          "name": "_deckOf",
+          "type": "int[]",
+          "offset": 64
+        },
+        {
+          "name": "_rowSpacing",
+          "type": "float",
+          "offset": 72
+        },
+        {
+          "name": "_colSpacing",
+          "type": "float",
+          "offset": 76
+        },
+        {
+          "name": "_plots",
+          "type": "Plot[]",
+          "offset": 80
+        },
+        {
+          "name": "_built",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 88
+        },
+        {
+          "name": "_compact",
+          "type": "System.Collections.Generic.Dictionary`2<int, byte[]>",
+          "offset": 96
+        },
+        {
+          "name": "_layouts",
+          "type": "System.Collections.Generic.Dictionary`2<int, System.Threading.Tasks.Task`1<Layout>>",
+          "offset": 104
+        },
+        {
+          "name": "_ready",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 112
+        },
+        {
+          "name": "_grown",
+          "type": "int[]",
+          "offset": 120
+        },
+        {
+          "name": "_planted",
+          "type": "int[]",
+          "offset": 128
+        },
+        {
+          "name": "_out",
+          "type": "int[]",
+          "offset": 136
+        },
+        {
+          "name": "_cleared",
+          "type": "bool[]",
+          "offset": 144
+        },
+        {
+          "name": "_now",
+          "type": "float",
+          "offset": 152
+        },
+        {
+          "name": "_nextEvict",
+          "type": "float",
+          "offset": 156
+        },
+        {
+          "name": "_hitAt",
+          "type": "System.Collections.Generic.Dictionary`2<int, float>",
+          "offset": 160
+        },
+        {
+          "name": "_riseFrom",
+          "type": "System.Collections.Generic.Dictionary`2<int, float>",
+          "offset": 168
+        },
+        {
+          "name": "_hopAt",
+          "type": "System.Collections.Generic.Dictionary`2<int, float>",
+          "offset": 176
+        },
+        {
+          "name": "_loading",
+          "type": "bool",
+          "offset": 184
+        },
+        {
+          "name": "_fades",
+          "type": "System.Collections.Generic.Dictionary`2<int, Fade>",
+          "offset": 192
+        },
+        {
+          "name": "_expired",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 200
+        },
+        {
+          "name": "_pool",
+          "type": "System.Collections.Generic.Stack`1<NearBuf>",
+          "offset": 208
+        },
+        {
+          "name": "_patch",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 216
+        },
+        {
+          "name": "_nearBatch",
+          "type": "UnityEngine.Matrix4x4[][]",
+          "offset": 224
+        },
+        {
+          "name": "_nearCount",
+          "type": "int[]",
+          "offset": 232
+        },
+        {
+          "name": "_nearBounds",
+          "type": "UnityEngine.Bounds",
+          "offset": 240
+        },
+        {
+          "name": "_nearAny",
+          "type": "bool",
+          "offset": 264
+        },
+        {
+          "name": "_looseBatch",
+          "type": "UnityEngine.Matrix4x4[][]",
+          "offset": 272
+        },
+        {
+          "name": "_looseCount",
+          "type": "int[]",
+          "offset": 280
+        },
+        {
+          "name": "_looseBounds",
+          "type": "UnityEngine.Bounds",
+          "offset": 288
+        },
+        {
+          "name": "_looseAny",
+          "type": "bool",
+          "offset": 312
+        },
+        {
+          "name": "_iceBatch",
+          "type": "UnityEngine.Matrix4x4[]",
+          "offset": 320
+        },
+        {
+          "name": "_melt",
+          "type": "System.Collections.Generic.Dictionary`2<int, System.ValueTuple`2<float, float>>",
+          "offset": 328
+        },
+        {
+          "name": "_iceCount",
+          "type": "int",
+          "offset": 336
+        },
+        {
+          "name": "_iceBounds",
+          "type": "UnityEngine.Bounds",
+          "offset": 340
+        },
+        {
+          "name": "_near",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 368
+        },
+        {
+          "name": "_wanted",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 376
+        },
+        {
+          "name": "_seen",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 384
+        },
+        {
+          "name": "_planes",
+          "type": "UnityEngine.Plane[]",
+          "offset": 392
+        },
+        {
+          "name": "_fill",
+          "type": "int[]",
+          "offset": 400
+        },
+        {
+          "name": "_back",
+          "type": "int[]",
+          "offset": 408
+        },
+        {
+          "name": "_start",
+          "type": "int[]",
+          "offset": 416
+        },
+        {
+          "name": "_far",
+          "type": "Far[]",
+          "offset": 424
+        },
+        {
+          "name": "_farBuilt",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 432
+        },
+        {
+          "name": "_farDirty",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 440
+        },
+        {
+          "name": "_farJobs",
+          "type": "System.Collections.Generic.Dictionary`2<int, System.Threading.Tasks.Task`1<Far>>",
+          "offset": 448
+        },
+        {
+          "name": "_farNear",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 456
+        },
+        {
+          "name": "_farExpired",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 464
+        },
+        {
+          "name": "_farWant",
+          "type": "System.Collections.Generic.List`1<System.Collections.Generic.KeyValuePair`2<float, int>>",
+          "offset": 472
+        },
+        {
+          "name": "ByDistance",
+          "type": "System.Comparison`1<System.Collections.Generic.KeyValuePair`2<float, int>>",
+          "offset": 8
+        },
+        {
+          "name": "_farBatch",
+          "type": "UnityEngine.Matrix4x4[][][]",
+          "offset": 480
+        },
+        {
+          "name": "_farCount",
+          "type": "int[][]",
+          "offset": 488
+        },
+        {
+          "name": "_nextFarScan",
+          "type": "float",
+          "offset": 496
+        },
+        {
+          "name": "_farNext",
+          "type": "int",
+          "offset": 500
+        },
+        {
+          "name": "FieldLodId",
+          "type": "int",
+          "offset": 16
+        },
+        {
+          "name": "LooseFadeId",
+          "type": "int",
+          "offset": 20
+        },
+        {
+          "name": "GoldRevealId",
+          "type": "int",
+          "offset": 24
+        },
+        {
+          "name": "FieldBandId",
+          "type": "int",
+          "offset": 28
+        },
+        {
+          "name": "RootHideId",
+          "type": "int",
+          "offset": 32
+        },
+        {
+          "name": "IceFadeId",
+          "type": "int",
+          "offset": 36
+        },
+        {
+          "name": "_far1",
+          "type": "UnityEngine.MaterialPropertyBlock",
+          "offset": 504
+        },
+        {
+          "name": "_far2",
+          "type": "UnityEngine.MaterialPropertyBlock",
+          "offset": 512
+        },
+        {
+          "name": "FieldSlotsId",
+          "type": "int",
+          "offset": 40
+        },
+        {
+          "name": "CanopyDirty",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 520
+        },
+        {
+          "name": "_canopy",
+          "type": "CarrotPlanet.FieldCanopy",
+          "offset": 528
+        },
+        {
+          "name": "<IsServer>k__BackingField",
+          "type": "bool",
+          "offset": 536
+        },
+        {
+          "name": "_regrow",
+          "type": "System.Collections.Generic.Queue`1<int>",
+          "offset": 544
+        },
+        {
+          "name": "_reservedBy",
+          "type": "System.Collections.Generic.Dictionary`2<int, int>",
+          "offset": 552
+        },
+        {
+          "name": "_pending",
+          "type": "System.Collections.Generic.List`1<CarrotPlanet.CarrotDelta>",
+          "offset": 560
+        },
+        {
+          "name": "_pendingSoil",
+          "type": "System.Collections.Generic.List`1<CarrotPlanet.CarrotDelta>",
+          "offset": 568
+        },
+        {
+          "name": "_nextRegrowScan",
+          "type": "float",
+          "offset": 576
+        },
+        {
+          "name": "_plantedTotal",
+          "type": "int",
+          "offset": 580
+        },
+        {
+          "name": "_missing",
+          "type": "int",
+          "offset": 584
+        },
+        {
+          "name": "_layoutEmpty",
+          "type": "bool[]",
+          "offset": 592
+        },
+        {
+          "name": "_masterable",
+          "type": "int",
+          "offset": 600
+        },
+        {
+          "name": "_emptyScan",
+          "type": "System.Threading.Tasks.Task`1<bool[]>",
+          "offset": 608
+        },
+        {
+          "name": "_desertCorners",
+          "type": "UnityEngine.Vector4[]",
+          "offset": 48
+        },
+        {
+          "name": "_iceCorners",
+          "type": "UnityEngine.Vector4[]",
+          "offset": 56
+        },
+        {
+          "name": "_iceMasks",
+          "type": "System.Collections.Concurrent.ConcurrentDictionary`2<int, bool[]>",
+          "offset": 64
+        },
+        {
+          "name": "_gilt",
+          "type": "System.Collections.Generic.Dictionary`2<int, float>",
+          "offset": 616
+        },
+        {
+          "name": "_giltDone",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 624
+        },
+        {
+          "name": "_nextGiltCheck",
+          "type": "float",
+          "offset": 632
+        },
+        {
+          "name": "_goldSig",
+          "type": "long",
+          "offset": 640
+        },
+        {
+          "name": "_goldPlots",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 648
+        },
+        {
+          "name": "_goldWas",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 656
+        },
+        {
+          "name": "_gildPlots",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 664
+        },
+        {
+          "name": "SowGate",
+          "type": "System.Func`2<int, bool>",
+          "offset": 72
+        },
+        {
+          "name": "SectorCleared",
+          "type": "System.Action`2<int, short>",
+          "offset": 672
+        },
+        {
+          "name": "SectorEmptied",
+          "type": "System.Action`2<int, short>",
+          "offset": 680
+        },
+        {
+          "name": "Uprooted",
+          "type": "System.Action`2<int, short>",
+          "offset": 688
+        },
+        {
+          "name": "Sowed",
+          "type": "System.Action`2<int, short>",
+          "offset": 696
+        },
+        {
+          "name": "Melted",
+          "type": "System.Action`2<int, short>",
+          "offset": 704
+        },
+        {
+          "name": "SlotTouched",
+          "type": "System.Action`1<int>",
+          "offset": 80
+        },
+        {
+          "name": "<LastWasOut>k__BackingField",
+          "type": "bool",
+          "offset": 712
+        },
+        {
+          "name": "_growSoon",
+          "type": "System.Collections.Generic.List`1<System.ValueTuple`2<int, float>>",
+          "offset": 720
+        },
+        {
+          "name": "_autoSow",
+          "type": "System.Collections.Generic.Queue`1<System.ValueTuple`2<int, float>>",
+          "offset": 728
+        },
+        {
+          "name": "_sweep",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 736
+        },
+        {
+          "name": "_nextPedestalSweep",
+          "type": "float",
+          "offset": 744
+        },
+        {
+          "name": "_pedestalSig",
+          "type": "long",
+          "offset": 752
+        },
+        {
+          "name": "_along",
+          "type": "System.Collections.Generic.HashSet`1<int>",
+          "offset": 760
+        },
+        {
+          "name": "_alongQuery",
+          "type": "System.Collections.Generic.List`1<int>",
+          "offset": 768
+        },
+        {
+          "name": "_transition",
+          "type": "UnityEngine.Vector2",
+          "offset": 776
+        },
+        {
+          "name": "_transitionAltitude",
+          "type": "float",
+          "offset": 784
+        },
+        {
+          "name": "_aloft",
+          "type": "float",
+          "offset": 788
+        },
+        {
+          "name": "FilmTransition",
+          "type": "UnityEngine.Vector2",
+          "offset": 88
+        },
+        {
+          "name": "_viewPos",
+          "type": "UnityEngine.Vector3",
+          "offset": 792
+        }
+      ]
+    },
+    {
+      "old_identity": {
+        "index": 1265,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.Net.NetPlayer",
+        "declaring": 65535,
+        "byval": 20463
+      },
+      "current_identity": {
+        "index": 1283,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.Net.NetPlayer",
+        "declaring": 65535,
+        "byval": 20485
+      },
+      "old_field_count": 86,
+      "current_field_count": 92,
+      "changes": [
+        {
+          "field": "<Boomers>k__BackingField",
+          "old": {
+            "type": "bool",
+            "offset": 296
+          },
+          "current": {
+            "type": "bool",
+            "offset": 320
+          }
+        },
+        {
+          "field": "<Camera>k__BackingField",
+          "old": {
+            "type": "CarrotPlanet.PlayerCamera",
+            "offset": 704
+          },
+          "current": {
+            "type": "CarrotPlanet.PlayerCamera",
+            "offset": 728
+          }
+        },
+        {
+          "field": "<RecordId>k__BackingField",
+          "old": {
+            "type": "string",
+            "offset": 728
+          },
+          "current": {
+            "type": "string",
+            "offset": 752
+          }
+        },
+        {
+          "field": "<Tools>k__BackingField",
+          "old": {
+            "type": "CarrotPlanet.PlayerTools",
+            "offset": 696
+          },
+          "current": {
+            "type": "CarrotPlanet.PlayerTools",
+            "offset": 720
+          }
+        },
+        {
+          "field": "<Voice>k__BackingField",
+          "old": {
+            "type": "CarrotPlanet.PlayerVoice",
+            "offset": 712
+          },
+          "current": {
+            "type": "CarrotPlanet.PlayerVoice",
+            "offset": 736
+          }
+        },
+        {
+          "field": "NetworkInitialize___EarlyCarrotPlanet.Net.NetPlayerCarrotPlanet.dll_Excuted",
+          "old": {
+            "type": "bool",
+            "offset": 788
+          },
+          "current": {
+            "type": "bool",
+            "offset": 812
+          }
+        },
+        {
+          "field": "NetworkInitialize___LateCarrotPlanet.Net.NetPlayerCarrotPlanet.dll_Excuted",
+          "old": {
+            "type": "bool",
+            "offset": 789
+          },
+          "current": {
+            "type": "bool",
+            "offset": 813
+          }
+        },
+        {
+          "field": "_aim",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<UnityEngine.Vector3>",
+            "offset": 384
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<UnityEngine.Vector3>",
+            "offset": 408
+          }
+        },
+        {
+          "field": "_arcNear",
+          "old": {
+            "type": "System.Collections.Generic.List`1<int>",
+            "offset": 768
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<int>",
+            "offset": 792
+          }
+        },
+        {
+          "field": "_arcPoints",
+          "old": {
+            "type": "System.Collections.Generic.List`1<UnityEngine.Vector3>",
+            "offset": 776
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<UnityEngine.Vector3>",
+            "offset": 800
+          }
+        },
+        {
+          "field": "_arcs",
+          "old": {
+            "type": "System.Collections.Generic.List`1<System.ValueTuple`2<float, int>>",
+            "offset": 760
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<System.ValueTuple`2<float, int>>",
+            "offset": 784
+          }
+        },
+        {
+          "field": "_banked",
+          "old": {
+            "type": "bool",
+            "offset": 488
+          },
+          "current": {
+            "type": "bool",
+            "offset": 512
+          }
+        },
+        {
+          "field": "_body",
+          "old": {
+            "type": "CarrotPlanet.PlayerBody",
+            "offset": 504
+          },
+          "current": {
+            "type": "CarrotPlanet.PlayerBody",
+            "offset": 528
+          }
+        },
+        {
+          "field": "_bridgeFrom",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<sbyte>",
+            "offset": 440
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<sbyte>",
+            "offset": 464
+          }
+        },
+        {
+          "field": "_bridgeFromOwn",
+          "old": {
+            "type": "int",
+            "offset": 448
+          },
+          "current": {
+            "type": "int",
+            "offset": 472
+          }
+        },
+        {
+          "field": "_chair",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<int>",
+            "offset": 432
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<int>",
+            "offset": 456
+          }
+        },
+        {
+          "field": "_chatAt",
+          "old": {
+            "type": "float",
+            "offset": 740
+          },
+          "current": {
+            "type": "float",
+            "offset": 768
+          }
+        },
+        {
+          "field": "_chatCredit",
+          "old": {
+            "type": "float",
+            "offset": 736
+          },
+          "current": {
+            "type": "float",
+            "offset": 764
+          }
+        },
+        {
+          "field": "_crouchBlend",
+          "old": {
+            "type": "float",
+            "offset": 744
+          },
+          "current": {
+            "type": "float",
+            "offset": 772
+          }
+        },
+        {
+          "field": "_crouching",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 408
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 432
+          }
+        },
+        {
+          "field": "_expression",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<ushort>",
+            "offset": 392
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<ushort>",
+            "offset": 416
+          }
+        },
+        {
+          "field": "_expressions",
+          "old": {
+            "type": "CarrotPlanet.Characters.PlayerExpressions",
+            "offset": 528
+          },
+          "current": {
+            "type": "CarrotPlanet.Characters.PlayerExpressions",
+            "offset": 552
+          }
+        },
+        {
+          "field": "_firstVisit",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 320
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 344
+          }
+        },
+        {
+          "field": "_flame",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 360
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 384
+          }
+        },
+        {
+          "field": "_flying",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 416
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 440
+          }
+        },
+        {
+          "field": "_hits",
+          "old": {
+            "type": "System.Collections.Generic.List`1<int>",
+            "offset": 672
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<int>",
+            "offset": 696
+          }
+        },
+        {
+          "field": "_hose",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 368
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 392
+          }
+        },
+        {
+          "field": "_host",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 312
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 336
+          }
+        },
+        {
+          "field": "_inIntro",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 456
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 480
+          }
+        },
+        {
+          "field": "_introLeft",
+          "old": null,
+          "current": {
+            "type": "bool",
+            "offset": 762
+          }
+        },
+        {
+          "field": "_introPassed",
+          "old": null,
+          "current": {
+            "type": "bool",
+            "offset": 761
+          }
+        },
+        {
+          "field": "_introPending",
+          "old": null,
+          "current": {
+            "type": "bool",
+            "offset": 760
+          }
+        },
+        {
+          "field": "_lastLook",
+          "old": {
+            "type": "float",
+            "offset": 668
+          },
+          "current": {
+            "type": "float",
+            "offset": 692
+          }
+        },
+        {
+          "field": "_lastUse",
+          "old": {
+            "type": "float",
+            "offset": 656
+          },
+          "current": {
+            "type": "float",
+            "offset": 680
+          }
+        },
+        {
+          "field": "_linkKey",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<string>",
+            "offset": 304
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<string>",
+            "offset": 328
+          }
+        },
+        {
+          "field": "_load",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<int>",
+            "offset": 328
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<int>",
+            "offset": 352
+          }
+        },
+        {
+          "field": "_micOn",
+          "old": null,
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 296
+          }
+        },
+        {
+          "field": "_nextDeposit",
+          "old": {
+            "type": "float",
+            "offset": 660
+          },
+          "current": {
+            "type": "float",
+            "offset": 684
+          }
+        },
+        {
+          "field": "_nextGather",
+          "old": {
+            "type": "float",
+            "offset": 664
+          },
+          "current": {
+            "type": "float",
+            "offset": 688
+          }
+        },
+        {
+          "field": "_nextResync",
+          "old": {
+            "type": "float",
+            "offset": 784
+          },
+          "current": {
+            "type": "float",
+            "offset": 808
+          }
+        },
+        {
+          "field": "_pitch",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<sbyte>",
+            "offset": 400
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<sbyte>",
+            "offset": 424
+          }
+        },
+        {
+          "field": "_planetSeconds",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<double>",
+            "offset": 464
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<double>",
+            "offset": 488
+          }
+        },
+        {
+          "field": "_planetSecondsAt",
+          "old": {
+            "type": "float",
+            "offset": 472
+          },
+          "current": {
+            "type": "float",
+            "offset": 496
+          }
+        },
+        {
+          "field": "_poseAt",
+          "old": {
+            "type": "float",
+            "offset": 492
+          },
+          "current": {
+            "type": "float",
+            "offset": 516
+          }
+        },
+        {
+          "field": "_raked",
+          "old": {
+            "type": "System.Collections.Generic.Dictionary`2<int, float>",
+            "offset": 688
+          },
+          "current": {
+            "type": "System.Collections.Generic.Dictionary`2<int, float>",
+            "offset": 712
+          }
+        },
+        {
+          "field": "_raking",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 376
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 400
+          }
+        },
+        {
+          "field": "_recordSeconds",
+          "old": {
+            "type": "double",
+            "offset": 480
+          },
+          "current": {
+            "type": "double",
+            "offset": 504
+          }
+        },
+        {
+          "field": "_remoteGhost",
+          "old": {
+            "type": "CarrotPlanet.RemoteBuildGhost",
+            "offset": 536
+          },
+          "current": {
+            "type": "CarrotPlanet.RemoteBuildGhost",
+            "offset": 560
+          }
+        },
+        {
+          "field": "_remotePitch",
+          "old": {
+            "type": "float",
+            "offset": 496
+          },
+          "current": {
+            "type": "float",
+            "offset": 520
+          }
+        },
+        {
+          "field": "_replaced",
+          "old": {
+            "type": "bool",
+            "offset": 720
+          },
+          "current": {
+            "type": "bool",
+            "offset": 744
+          }
+        },
+        {
+          "field": "_seedArcs",
+          "old": {
+            "type": "System.Collections.Generic.List`1<System.ValueTuple`2<float, int>>",
+            "offset": 752
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<System.ValueTuple`2<float, int>>",
+            "offset": 776
+          }
+        },
+        {
+          "field": "_sentAt",
+          "old": {
+            "type": "float",
+            "offset": 652
+          },
+          "current": {
+            "type": "float",
+            "offset": 676
+          }
+        },
+        {
+          "field": "_sentBoomers",
+          "old": {
+            "type": "int",
+            "offset": 300
+          },
+          "current": {
+            "type": "int",
+            "offset": 324
+          }
+        },
+        {
+          "field": "_sentCrouch",
+          "old": {
+            "type": "bool",
+            "offset": 490
+          },
+          "current": {
+            "type": "bool",
+            "offset": 514
+          }
+        },
+        {
+          "field": "_sentFlying",
+          "old": {
+            "type": "bool",
+            "offset": 491
+          },
+          "current": {
+            "type": "bool",
+            "offset": 515
+          }
+        },
+        {
+          "field": "_sentKind",
+          "old": {
+            "type": "byte",
+            "offset": 545
+          },
+          "current": {
+            "type": "byte",
+            "offset": 569
+          }
+        },
+        {
+          "field": "_sentMic",
+          "old": null,
+          "current": {
+            "type": "int",
+            "offset": 304
+          }
+        },
+        {
+          "field": "_sentMode",
+          "old": {
+            "type": "CarrotPlanet.BuildPreviewMode",
+            "offset": 544
+          },
+          "current": {
+            "type": "CarrotPlanet.BuildPreviewMode",
+            "offset": 568
+          }
+        },
+        {
+          "field": "_sentPiece",
+          "old": {
+            "type": "CarrotPlanet.Piece",
+            "offset": 552
+          },
+          "current": {
+            "type": "CarrotPlanet.Piece",
+            "offset": 576
+          }
+        },
+        {
+          "field": "_sentPitch",
+          "old": {
+            "type": "sbyte",
+            "offset": 489
+          },
+          "current": {
+            "type": "sbyte",
+            "offset": 513
+          }
+        },
+        {
+          "field": "_sentPoint",
+          "old": {
+            "type": "UnityEngine.Vector3",
+            "offset": 640
+          },
+          "current": {
+            "type": "UnityEngine.Vector3",
+            "offset": 664
+          }
+        },
+        {
+          "field": "_sentValid",
+          "old": {
+            "type": "bool",
+            "offset": 546
+          },
+          "current": {
+            "type": "bool",
+            "offset": 570
+          }
+        },
+        {
+          "field": "_sessionStart",
+          "old": {
+            "type": "float",
+            "offset": 476
+          },
+          "current": {
+            "type": "float",
+            "offset": 500
+          }
+        },
+        {
+          "field": "_steamId",
+          "old": null,
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<ulong>",
+            "offset": 312
+          }
+        },
+        {
+          "field": "_throne",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 424
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 448
+          }
+        },
+        {
+          "field": "_tool",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<byte>",
+            "offset": 344
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<byte>",
+            "offset": 368
+          }
+        },
+        {
+          "field": "_vacSort",
+          "old": {
+            "type": "System.Collections.Generic.List`1<System.ValueTuple`2<float, int>>",
+            "offset": 680
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<System.ValueTuple`2<float, int>>",
+            "offset": 704
+          }
+        },
+        {
+          "field": "_vacuum",
+          "old": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 352
+          },
+          "current": {
+            "type": "FishNet.Object.Synchronizing.SyncVar`1<bool>",
+            "offset": 376
+          }
+        },
+        {
+          "field": "_value",
+          "old": {
+            "type": "double",
+            "offset": 336
+          },
+          "current": {
+            "type": "double",
+            "offset": 360
+          }
+        },
+        {
+          "field": "_view",
+          "old": {
+            "type": "CarrotPlanet.PlayerView",
+            "offset": 512
+          },
+          "current": {
+            "type": "CarrotPlanet.PlayerView",
+            "offset": 536
+          }
+        },
+        {
+          "field": "_vm",
+          "old": {
+            "type": "CarrotPlanet.ViewModel",
+            "offset": 520
+          },
+          "current": {
+            "type": "CarrotPlanet.ViewModel",
+            "offset": 544
+          }
+        }
+      ]
+    },
+    {
+      "old_identity": {
+        "index": 1295,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.Net.SaveSystem",
+        "declaring": 65535,
+        "byval": 22608
+      },
+      "current_identity": {
+        "index": 1314,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.Net.SaveSystem",
+        "declaring": 65535,
+        "byval": 22633
+      },
+      "old_field_count": 15,
+      "current_field_count": 17,
+      "changes": [
+        {
+          "field": "Saved",
+          "old": {
+            "type": "System.Action`2<System.Threading.Tasks.Task, bool>",
+            "offset": 80
+          },
+          "current": {
+            "type": "System.Action`2<System.Threading.Tasks.Task, bool>",
+            "offset": 88
+          }
+        },
+        {
+          "field": "Scratch",
+          "old": {
+            "type": "bool",
+            "offset": 88
+          },
+          "current": {
+            "type": "bool",
+            "offset": 97
+          }
+        },
+        {
+          "field": "_heldFresh",
+          "old": null,
+          "current": {
+            "type": "bool",
+            "offset": 96
+          }
+        },
+        {
+          "field": "_loaded",
+          "old": {
+            "type": "CarrotPlanet.Net.SaveData",
+            "offset": 48
+          },
+          "current": {
+            "type": "CarrotPlanet.Net.SaveData",
+            "offset": 56
+          }
+        },
+        {
+          "field": "_loadedSlot",
+          "old": {
+            "type": "int",
+            "offset": 40
+          },
+          "current": {
+            "type": "int",
+            "offset": 48
+          }
+        },
+        {
+          "field": "_notices",
+          "old": {
+            "type": "System.Collections.Generic.List`1<string>",
+            "offset": 72
+          },
+          "current": {
+            "type": "System.Collections.Generic.List`1<string>",
+            "offset": 80
+          }
+        },
+        {
+          "field": "_pending",
+          "old": {
+            "type": "System.Threading.Tasks.Task",
+            "offset": 56
+          },
+          "current": {
+            "type": "System.Threading.Tasks.Task",
+            "offset": 64
+          }
+        },
+        {
+          "field": "_savedFrame",
+          "old": {
+            "type": "int",
+            "offset": 64
+          },
+          "current": {
+            "type": "int",
+            "offset": 72
+          }
+        },
+        {
+          "field": "_transferredAt",
+          "old": null,
+          "current": {
+            "type": "string",
+            "offset": 40
+          }
+        }
+      ]
+    },
+    {
+      "old_identity": {
+        "index": 407,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.PlayerBody",
+        "declaring": 65535,
+        "byval": 21323
+      },
+      "current_identity": {
+        "index": 411,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.PlayerBody",
+        "declaring": 65535,
+        "byval": 21345
+      },
+      "old_field_count": 34,
+      "current_field_count": 34,
+      "changes": []
+    },
+    {
+      "old_identity": {
+        "index": 412,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.PlayerMotor",
+        "declaring": 65535,
+        "byval": 21358
+      },
+      "current_identity": {
+        "index": 416,
+        "image": "CarrotPlanet.dll",
+        "full_name": "CarrotPlanet.PlayerMotor",
+        "declaring": 65535,
+        "byval": 21380
+      },
+      "old_field_count": 89,
+      "current_field_count": 89,
+      "changes": []
+    }
+  ],
+  "raw_world_setup_offsets": [
+    {
+      "type": "CarrotField",
+      "field": "<PerSector>k__BackingField",
+      "source_offset": 36,
+      "metadata_offset": 36,
+      "matches": true,
+      "field_type": "int"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_rows",
+      "source_offset": 40,
+      "metadata_offset": 40,
+      "matches": true,
+      "field_type": "int"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_cols",
+      "source_offset": 44,
+      "metadata_offset": 44,
+      "matches": true,
+      "field_type": "int"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_plotCount",
+      "source_offset": 52,
+      "metadata_offset": 52,
+      "matches": true,
+      "field_type": "int"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_plots",
+      "source_offset": 80,
+      "metadata_offset": 80,
+      "matches": true,
+      "field_type": "Plot[]"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_grown",
+      "source_offset": 120,
+      "metadata_offset": 120,
+      "matches": true,
+      "field_type": "int[]"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_planted",
+      "source_offset": 128,
+      "metadata_offset": 128,
+      "matches": true,
+      "field_type": "int[]"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_out",
+      "source_offset": 136,
+      "metadata_offset": 136,
+      "matches": true,
+      "field_type": "int[]"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_plantedTotal",
+      "source_offset": 580,
+      "metadata_offset": 580,
+      "matches": true,
+      "field_type": "int"
+    },
+    {
+      "type": "CarrotField",
+      "field": "_missing",
+      "source_offset": 584,
+      "metadata_offset": 584,
+      "matches": true,
+      "field_type": "int"
+    },
+    {
+      "type": "Plot",
+      "field": "Pos",
+      "source_offset": 112,
+      "metadata_offset": 112,
+      "matches": true,
+      "field_type": "UnityEngine.Vector3[]"
+    },
+    {
+      "type": "Plot",
+      "field": "Hp",
+      "source_offset": 120,
+      "metadata_offset": 120,
+      "matches": true,
+      "field_type": "byte[]"
+    },
+    {
+      "type": "Plot",
+      "field": "Kind",
+      "source_offset": 136,
+      "metadata_offset": 136,
+      "matches": true,
+      "field_type": "byte[]"
+    },
+    {
+      "type": "Plot",
+      "field": "Void",
+      "source_offset": 144,
+      "metadata_offset": 144,
+      "matches": true,
+      "field_type": "bool[]"
+    },
+    {
+      "type": "Plot",
+      "field": "Health",
+      "source_offset": 176,
+      "metadata_offset": 176,
+      "matches": true,
+      "field_type": "float[]"
+    },
+    {
+      "type": "Plot",
+      "field": "Ice",
+      "source_offset": 312,
+      "metadata_offset": 312,
+      "matches": true,
+      "field_type": "bool"
+    },
+    {
+      "type": "Plot",
+      "field": "IceMask",
+      "source_offset": 320,
+      "metadata_offset": 320,
+      "matches": true,
+      "field_type": "bool[]"
+    },
+    {
+      "type": "Layout",
+      "field": "Hp",
+      "source_offset": 136,
+      "metadata_offset": 136,
+      "matches": true,
+      "field_type": "byte[]"
+    },
+    {
+      "type": "Layout",
+      "field": "Void",
+      "source_offset": 144,
+      "metadata_offset": 144,
+      "matches": true,
+      "field_type": "bool[]"
+    }
+  ],
+  "plot_layout_selection": {
+    "source": "WorldSetup.cs:104",
+    "current_methods": [
+      {
+        "name": "QueryRadius",
+        "parameter_count": 7,
+        "parameter_types": [
+          "UnityEngine.Vector3",
+          "float",
+          "System.Collections.Generic.List`1<int>",
+          "bool",
+          "bool",
+          "bool",
+          "bool"
+        ]
+      },
+      {
+        "name": "RegrowOf",
+        "parameter_count": 1,
+        "parameter_types": [
+          "Plot"
+        ]
+      }
+    ],
+    "selected_health_offset": 176,
+    "selected_ice_offset": 312,
+    "conclusion": "QueryRadius/7 and RegrowOf/1 select existing 176/312 branch. No offset update needed. Hp byte[], Health float[], Void bool[], Pos Vector3[] retain element sizes and offsets. Layout Hp/136 is distinct from materialized Plot Hp/120."
+  },
+  "net_player": {
+    "conclusion": "New mic/Steam fields shift many instance members by 24 bytes. Reviewed source uses N.RefField/ReadField or accessors, including _body 504 -> 528. No fixed NetPlayer offsets found in reviewed non-parent files. Parent-owned native RVA logic was excluded."
+  },
+  "save_system": {
+    "conclusion": "_transferredAt insertion shifts _loadedSlot/_loaded/_pending by 8; _heldFresh added. Reviewed save/checkpoint code resolves fields and methods by name. No numeric SaveSystem field offset migration needed. Private save root and Busy/pending-close gates preserved.",
+    "current_methods": [
+      {
+        "name": "get_Active",
+        "parameter_count": 0,
+        "parameter_types": []
+      },
+      {
+        "name": "get_Root",
+        "parameter_count": 0,
+        "parameter_types": []
+      },
+      {
+        "name": "SlotFolder",
+        "parameter_count": 1,
+        "parameter_types": [
+          "int"
+        ]
+      },
+      {
+        "name": "get_Busy",
+        "parameter_count": 0,
+        "parameter_types": []
+      },
+      {
+        "name": "Forget",
+        "parameter_count": 0,
+        "parameter_types": []
+      },
+      {
+        "name": "Save",
+        "parameter_count": 1,
+        "parameter_types": [
+          "bool"
+        ]
+      }
+    ]
+  },
+  "reflection": {
+    "source": "NativeRuntime.cs:102-109",
+    "conclusion": "Field(TypeOf(obj),name) uses il2cpp_class_get_field_from_name, then il2cpp_field_get_value/set_value or static equivalents. No copied numeric field offset is used by RefField/ReadField. Leave unchanged."
+  },
+  "startup_exports": {
+    "dll_sha256": "bbeb670f305217eeb348c99f81d57c8b7dcd924eba82c14560e21eaa79834460",
+    "matches_current_metadata_input": true,
+    "pe_optional_magic": "0x20b",
+    "required_native_runtime_exports": [
+      "il2cpp_array_new",
+      "il2cpp_assembly_get_image",
+      "il2cpp_class_from_name",
+      "il2cpp_class_get_field_from_name",
+      "il2cpp_class_get_method_from_name",
+      "il2cpp_class_get_methods",
+      "il2cpp_class_get_name",
+      "il2cpp_class_get_parent",
+      "il2cpp_domain_get",
+      "il2cpp_domain_get_assemblies",
+      "il2cpp_field_get_value",
+      "il2cpp_field_set_value",
+      "il2cpp_field_static_get_value",
+      "il2cpp_field_static_set_value",
+      "il2cpp_gchandle_free",
+      "il2cpp_gchandle_new",
+      "il2cpp_get_corlib",
+      "il2cpp_image_get_name",
+      "il2cpp_method_get_name",
+      "il2cpp_method_get_param_count",
+      "il2cpp_object_get_class",
+      "il2cpp_object_new",
+      "il2cpp_object_unbox",
+      "il2cpp_runtime_invoke",
+      "il2cpp_string_chars",
+      "il2cpp_string_new_utf16",
+      "il2cpp_thread_attach",
+      "mono_thread_get_main"
+    ],
+    "missing_exports": [],
+    "readiness_guards": "RuntimeStartup.AttachWhenReady checks corlib and mono_thread_get_main before domain_get/thread_attach; Bootstrap retries initialization and later logs timeout/failure. All referenced NativeRuntime exports present in inspected PE; export presence does not establish runtime readiness or calling-convention behavior."
+  },
+  "array_abi": {
+    "source_assumptions": "x64 IL2CPP array length at +24, first element at +32; pointer stride 8, int/float stride 4, byte/bool stride 1, Vector3 stride 12. MethodPointer reads first pointer of live MethodInfo.",
+    "static_evidence": "Same Unity engine 6000.6.8f1 and metadata version 108; relevant element types unchanged. Metadata does not independently prove runtime array header or MethodInfo memory layout."
+  },
+  "additional_field_change": {
+    "type": "CarrotPlanet.CarrotField",
+    "field": "Uprooted",
+    "old": "System.Action`1<int>",
+    "current": "System.Action`2<int, short>",
+    "offset": 688,
+    "source_references": [],
+    "conclusion": "No subscription/invocation found in reviewed source; no patch required in owned scope."
+  },
+  "raw_memory_sites": [
+    {
+      "file": "CarrotMapGlow.cs",
+      "line": 28,
+      "code": "if(Marshal.ReadInt32(grown,32+i*4)<=0)continue;var p=points[i];double facing=0;for(int k=0;k<3;k++){float v=BitConverter.ToSingle(p,k*4);facing+=v*(BitConverter.ToSingle(cam,k*4)-v);}if(facing<=0)continue;"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 143,
+      "code": "int count=(int)Marshal.ReadInt64(all,24);"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 147,
+      "code": "var definition=Marshal.ReadIntPtr(all,32+i*IntPtr.Size);"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 152,
+      "code": "if(selected>=0)N.Call(table,\"Open\",A.Ref(Marshal.ReadIntPtr(all,32+selected*IntPtr.Size)));"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 363,
+      "code": "if(regrow!=IntPtr.Zero)Marshal.Copy(new[]{0f},0,IntPtr.Add(regrow,32+k*4),1);"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 367,
+      "code": "int per=N.Int(N.Call(field,\"get_PerSector\"));if(per<1)return false;var plot=N.Call(field,\"Materialize\",A.I(index/per));int k=index%per;var hp=N.RefField(plot,\"Hp\");var invalid=N.RefField(plot,\"Void\");if(Marshal.ReadByte(hp,32+k)!=0||Marshal.ReadByte(invalid,32+k)!=0)return false;if(!WorldSetup.MarkPlantSelection(index))return false;"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 369,
+      "code": "byte kind=Marshal.ReadByte(N.RefField(plot,\"Kind\"),32+k);var nativeHealth=N.Static(Cl(\"Catalog\"),\"KindHealth\",A.I(kind));float max=BitConverter.ToSingle(N.CopyUnboxed(nativeHealth,4),0);Marshal.Copy(new[]{max},0,IntPtr.Add(health,32+k*4),1);"
+    },
+    {
+      "file": "GameControl.cs",
+      "line": 432,
+      "code": "if(player!=IntPtr.Zero&&field!=IntPtr.Zero){var levels=N.StaticRef(Cl(\"Team\"),\"Levels\");if(levels!=IntPtr.Zero){int n=checked((int)Marshal.ReadInt64(levels,24));if(n<0||n>4096)throw new Exception(\"Geliştirme sayacı geçersiz.\");for(int i=0;i<n;i++)upgradeLevelSum+=Marshal.ReadByte(levels,32+i);}var p=Position();playerPosition=new[]{BitConverter.ToSingle(p,0),BitConverter.ToSingle(p,4),BitConverter.ToSingle(p,8)};carried=N.Int(N.Call(player,\"get_Carried\"));bank=BitConverter.ToDouble(N.ReadStatic(Cl(\"Team\"),\"Bank\",8),0);double harvested=BitConverter.ToDouble(N.ReadStatic(Cl(\"Team\"),\"Harvested\",8),0);CollectedTotal=double.IsNaN(harvested)||double.IsInfinity(harvested)?0:(long)Math.Max(0,Math.Min(long.MaxValue,harvested));bagValue=N.Double(N.Call(player,\"get_CarriedValue\"));firstPerson=N.Bool(N.Call(N.Call(player,\"get_Camera\"),\"get_FirstPerson\"));cameraDistance=BitConverter.ToSingle(N.ReadField(N.Call(player,\"get_Camera\"),\"_distance\",4),0);cameraPitch=BitConverter.ToSingle(N.ReadField(N.Call(player,\"get_Camera\"),\"_pitch\",4),0);fov=BitConverter.ToSingle(N.CopyUnboxed(N.Static(Cl(\"GameSettings\"),\"get_Fov\"),4),0);grown=N.Int(N.Call(field,\"get_GrownCount\"));total=N.Int(N.Call(field,\"get_Count\"));tool=N.Byte(N.Call(N.Call(player,\"get_Tools\"),\"get_Tool\"));view=new View{CarrotText=WorldSetup.Ready?grown.ToString(\"N0\",CultureInfo.GetCultureInfo(\"tr-TR\")):\"Hazırlanıyor…\",BagText=carried.ToString(\"N0\",CultureInfo.GetCultureInfo(\"tr-TR\"))+\" / ∞\",ToolText=ToolName(tool)};}"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 68,
+      "code": "if(grown==IntPtr.Zero||parents==IntPtr.Zero||Marshal.ReadInt64(grown,24)!=plotCount||Marshal.ReadInt64(parents,24)!=plotCount)throw new InvalidOperationException(\"Havuç yönü dizileri doğrulanamadı.\");"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 74,
+      "code": "int parent=Marshal.ReadInt32(parents,32+centerAt*4);"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 92,
+      "code": "if(Marshal.ReadInt32(grown,32+id*4)<=0)continue;"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 102,
+      "code": "if(Marshal.ReadInt32(grown,32+id*4)<=0){plotAt++;slotAt=0;ReleasePlot();continue;}"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 106,
+      "code": "if(nativeHp==IntPtr.Zero||plotPos==IntPtr.Zero||Marshal.ReadInt64(nativeHp,24)!=per||Marshal.ReadInt64(plotPos,24)!=per)throw new InvalidOperationException(\"Havuç yönü konumları doğrulanamadı.\");"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 108,
+      "code": "Marshal.Copy(IntPtr.Add(nativeHp,32),hp,0,per);loaded=true;"
+    },
+    {
+      "file": "NativeCarrotGuide.cs",
+      "line": 112,
+      "code": "live++;var point=new float[3];Marshal.Copy(IntPtr.Add(plotPos,32+local*12),point,0,3);"
+    },
+    {
+      "file": "NativeEconomy.cs",
+      "line": 128,
+      "code": "taken=Marshal.ReadInt32(count.Pointer);originalValue=(double)Marshal.PtrToStructure(value.Pointer,typeof(double));"
+    },
+    {
+      "file": "NativeEconomy.cs",
+      "line": 137,
+      "code": "if(taken==0){taken=Marshal.ReadInt32(count.Pointer);originalValue=(double)Marshal.PtrToStructure(value.Pointer,typeof(double));}"
+    },
+    {
+      "file": "NativeFieldCleanup.cs",
+      "line": 94,
+      "code": "long count=Marshal.ReadInt64(array,24);"
+    },
+    {
+      "file": "NativeFieldCleanup.cs",
+      "line": 98,
+      "code": "var obj=Marshal.ReadIntPtr(array,32+i*IntPtr.Size);"
+    },
+    {
+      "file": "NativeFieldCleanup.cs",
+      "line": 120,
+      "code": "for(int i=0;i<count;i++){var look=Marshal.ReadIntPtr(cometArray,32+i*IntPtr.Size);if(look!=IntPtr.Zero)hidden+=Hide(N.RefField(look,\"Crater\"),root)+Hide(N.RefField(look,\"Rock\"),root);}"
+    },
+    {
+      "file": "NativeHubBrand.cs",
+      "line": 56,
+      "code": "static void ArraySet(IntPtr target,string setter,string element,byte[] bytes,int length){var a=arrayNew(Unity(element),(UIntPtr)(uint)length);var root=N.Keep(a);try{Marshal.Copy(bytes,0,IntPtr.Add(a,32),bytes.Length);N.Call(target,setter,A.Ref(a));}finally{N.Release(root);}}"
+    },
+    {
+      "file": "NativeHubBrand.cs",
+      "line": 68,
+      "code": "var a=arrayNew(N.Class(\"mscorlib.dll\",\"System\",\"Int32\"),(UIntPtr)6);var ar=N.Keep(a);try{Marshal.Copy(new[]{0,1,2,0,2,3},0,IntPtr.Add(a,32),6);N.Call(mesh,\"set_triangles\",A.Ref(a));}finally{N.Release(ar);}"
+    },
+    {
+      "file": "NativeHubBrand.cs",
+      "line": 125,
+      "code": "[StructLayout(LayoutKind.Sequential)] struct SpanBuffer {public IntPtr begin;public int length;}"
+    },
+    {
+      "file": "NativeHubBrand.cs",
+      "line": 266,
+      "code": "var span=new SpanBuffer{begin=IntPtr.Add(nativeBytes,32),length=bytes.Length};"
+    },
+    {
+      "file": "NativeImages.cs",
+      "line": 36,
+      "code": "[StructLayout(LayoutKind.Sequential)] struct SpanBuffer {public IntPtr begin;public int length;}"
+    },
+    {
+      "file": "NativeImages.cs",
+      "line": 168,
+      "code": "var span=new SpanBuffer{begin=IntPtr.Add(nativeBytes,32),length=bytes.Length};"
+    },
+    {
+      "file": "NativeReactions.cs",
+      "line": 45,
+      "code": "Marshal.WriteIntPtr(output,IntPtr.Zero);"
+    },
+    {
+      "file": "NativeReactions.cs",
+      "line": 48,
+      "code": "return N.Bool(N.Static(type,\"TryLoad\",A.Ref(output)))?Marshal.ReadIntPtr(output):IntPtr.Zero;"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 52,
+      "code": "for(int i=0;i<(int)count.ToUInt64();i++) { var img=imageGet(Marshal.ReadIntPtr(list,i*IntPtr.Size)); if(Marshal.PtrToStringAnsi(imageName(img))==assembly) {result=classGet(img,ns,name); if(result==IntPtr.Zero)break;classes[key]=result;return result;} }"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 58,
+      "code": "public static IntPtr MethodPointer(IntPtr type,string name,int count) { return Marshal.ReadIntPtr(Method(type,name,count)); }"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 64,
+      "code": "public static IntPtr ByteArray(byte[] data){var a=arrayNew(Class(\"mscorlib.dll\",\"System\",\"Byte\"),(UIntPtr)(uint)data.Length);Marshal.Copy(data,0,IntPtr.Add(a,32),data.Length);return a;}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 65,
+      "code": "public static IntPtr FloatArray(float[] data){var a=arrayNew(Class(\"mscorlib.dll\",\"System\",\"Single\"),(UIntPtr)(uint)data.Length);Marshal.Copy(data,0,IntPtr.Add(a,32),data.Length);return a;}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 70,
+      "code": "public static int Int(IntPtr p) {return p==IntPtr.Zero?0:Marshal.ReadInt32(unbox(p));}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 71,
+      "code": "public static int Byte(IntPtr p) {return p==IntPtr.Zero?0:Marshal.ReadByte(unbox(p));}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 72,
+      "code": "public static long Long(IntPtr p) {return p==IntPtr.Zero?0:Marshal.ReadInt64(unbox(p));}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 73,
+      "code": "public static double Double(IntPtr p) {return p==IntPtr.Zero?0:(double)Marshal.PtrToStructure(unbox(p),typeof(double));}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 74,
+      "code": "public static bool Bool(IntPtr p) {return p!=IntPtr.Zero&&Marshal.ReadByte(unbox(p))!=0;}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 79,
+      "code": "public static Arg Bytes(byte[] bytes) {var a=new Arg {Pointer=Marshal.AllocHGlobal(bytes.Length),owned=true};Marshal.Copy(bytes,0,a.Pointer,bytes.Length);return a;}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 99,
+      "code": "IntPtr pointers=IntPtr.Zero;try {if(args.Length>0){pointers=Marshal.AllocHGlobal(args.Length*IntPtr.Size);for(int i=0;i<args.Length;i++)Marshal.WriteIntPtr(pointers,i*IntPtr.Size,args[i].Pointer);}IntPtr error;var result=invoke(method,obj,pointers,out error);if(error!=IntPtr.Zero)throw new Exception(\"Oyun işlemi tamamlanamadı: \"+Marshal.PtrToStringAnsi(methodName(method))+\" (\"+ObjectName(error)+\")\");return result;}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 103,
+      "code": "public static IntPtr RefField(IntPtr obj,string name) {var p=Marshal.AllocHGlobal(8);try{getFieldValue(obj,Field(TypeOf(obj),name),p);return Marshal.ReadIntPtr(p);}finally{Marshal.FreeHGlobal(p);}}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 104,
+      "code": "public static IntPtr StaticRef(IntPtr type,string name) {var p=Marshal.AllocHGlobal(8);try{getStatic(Field(type,name),p);return Marshal.ReadIntPtr(p);}finally{Marshal.FreeHGlobal(p);}}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 105,
+      "code": "public static byte[] ReadStatic(IntPtr type,string name,int size) {var p=Marshal.AllocHGlobal(size);try{getStatic(Field(type,name),p);var b=new byte[size];Marshal.Copy(p,b,0,size);return b;}finally{Marshal.FreeHGlobal(p);}}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 106,
+      "code": "public static byte[] ReadField(IntPtr obj,string name,int size) {var p=Marshal.AllocHGlobal(size);try{getFieldValue(obj,Field(TypeOf(obj),name),p);var b=new byte[size];Marshal.Copy(p,b,0,size);return b;}finally{Marshal.FreeHGlobal(p);}}"
+    },
+    {
+      "file": "NativeRuntime.cs",
+      "line": 110,
+      "code": "public static byte[] CopyUnboxed(IntPtr obj,int count) {var data=new byte[count];Marshal.Copy(Unbox(obj),data,0,count);return data;}"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 18,
+      "code": "previous[sector]=Marshal.ReadInt32(N.RefField(field,\"_grown\"),32+sector*4);"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 26,
+      "code": "int sectors=checked((int)Marshal.ReadInt64(grown,24));"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 29,
+      "code": "trackedField=field;previous=new int[sectors];Marshal.Copy(IntPtr.Add(grown,32),previous,0,sectors);"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 36,
+      "code": "int left=Marshal.ReadInt32(grown,32+sector*4),before=previous[sector];previous[sector]=left;"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 41,
+      "code": "int remaining=Marshal.ReadInt32(grown,32+active*4);"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 46,
+      "code": "int local=index++;byte value=Marshal.ReadByte(hp,32+local);"
+    },
+    {
+      "file": "NativeSectorCleanup.cs",
+      "line": 53,
+      "code": "remaining=Marshal.ReadInt32(grown,32+active*4);"
+    },
+    {
+      "file": "NativeViewerRabbits.cs",
+      "line": 164,
+      "code": "for(int i=0;i<centers.Length;i++)if(Marshal.ReadInt32(grown,32+i*4)>0){"
+    },
+    {
+      "file": "NearbyPlanting.cs",
+      "line": 22,
+      "code": "for(int i=0;i<size&&result.Count<limit;i++){int index=Marshal.ReadInt32(items,32+i*4),k=index%per;var plot=N.Call(field,\"Materialize\",A.I(index/per));Marshal.Copy(IntPtr.Add(N.RefField(plot,\"Pos\"),32+k*12),xyz,0,3);float d=PlantingOrder.DistanceSquared(xyz[0],xyz[1],xyz[2],BitConverter.ToSingle(position,0),BitConverter.ToSingle(position,4),BitConverter.ToSingle(position,8));if(d<=PlantingOrder.Radius*PlantingOrder.Radius)result.Add(index);}"
+    },
+    {
+      "file": "NearbyPlanting.cs",
+      "line": 38,
+      "code": "while(readAt<size&&walked++<512&&watch.Elapsed.TotalMilliseconds<1.5){int index=Marshal.ReadInt32(items,32+(readAt++)*4);int id=index/per,k=index%per;"
+    },
+    {
+      "file": "NearbyPlanting.cs",
+      "line": 40,
+      "code": "if(Marshal.ReadByte(hp,32+k)!=0||Marshal.ReadByte(invalid,32+k)!=0)continue;"
+    },
+    {
+      "file": "NearbyPlanting.cs",
+      "line": 41,
+      "code": "Marshal.Copy(IntPtr.Add(pos,32+k*12),xyz,0,3);float d=PlantingOrder.DistanceSquared(xyz[0],xyz[1],xyz[2],center[0],center[1],center[2]);"
+    },
+    {
+      "file": "NearbyPlanting.cs",
+      "line": 50,
+      "code": "byte hp=Marshal.ReadByte(N.RefField(plot,\"Hp\"),32+k);bool blocked=Marshal.ReadByte(N.RefField(plot,\"Void\"),32+k)!=0;"
+    },
+    {
+      "file": "NearbyPlanting.cs",
+      "line": 51,
+      "code": "Marshal.Copy(IntPtr.Add(N.RefField(plot,\"Pos\"),32+k*12),xyz,0,3);float d=PlantingOrder.DistanceSquared(xyz[0],xyz[1],xyz[2],BitConverter.ToSingle(position,0),BitConverter.ToSingle(position,4),BitConverter.ToSingle(position,8));"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 25,
+      "code": "if(plotSector==IntPtr.Zero||grown==IntPtr.Zero||Marshal.ReadInt64(plotSector,24)!=count||Marshal.ReadInt64(grown,24)!=count)throw new Exception(\"Silme plot dizileri uyuşmuyor.\");"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 29,
+      "code": "for(int i=0;i<n;i++){int index=Marshal.ReadInt32(items,32+i*4),sector=index/per;if(sector!=prior){pos=N.RefField(N.Call(field,\"Materialize\",A.I(sector)),\"Pos\");prior=sector;}Marshal.Copy(IntPtr.Add(pos,32+(index%per)*12),xyz,0,3);float distance=0;for(int k=0;k<3;k++){float d=xyz[k]-BitConverter.ToSingle(origin,k*4);distance+=d*d;}local.Add(new Target{Index=index,Distance=distance});}"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 37,
+      "code": "int parent=Marshal.ReadInt32(plotSector,32+centerAt*4);if(parent<0||parent>=groundSectors)throw new Exception(\"Silme plot sektör eşlemesi geçersiz.\");"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 44,
+      "code": "var pos=N.RefField(plot,\"Pos\");if(pos==IntPtr.Zero||Marshal.ReadInt64(pos,24)<per)throw new Exception(\"Deck havuç konumları eksik.\");"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 45,
+      "code": "p=new byte[12];Marshal.Copy(IntPtr.Add(pos,32+(per/2)*12),p,0,12);"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 58,
+      "code": "if(Marshal.ReadInt32(grown,32+target.Index*4)>0){"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 61,
+      "code": "if(Marshal.ReadInt32(grown,32+target.Index*4)>0)activeSectors.Add(target);"
+    },
+    {
+      "file": "NearbyRemoval.cs",
+      "line": 81,
+      "code": "while(sectorAt<targets.Count&&scanned++<512&&watch.Elapsed.TotalMilliseconds<1.5){int sector=targets[sectorAt].Index;if(Marshal.ReadInt32(grown,32+sector*4)<=0){sectorAt++;indexAt=0;continue;}int candidate=sector*per+indexAt++;if(indexAt>=per){sectorAt++;indexAt=0;}if(N.Bool(N.Call(field,\"IsGrown\",A.I(candidate)))){index=candidate;return true;}}"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 25,
+      "code": "foreach(var array in new[]{parents,grown,planted})if(array==IntPtr.Zero||Marshal.ReadInt64(array,24)!=plots)throw new Exception(\"Ekim alanı dizileri uyuşmuyor.\");"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 34,
+      "code": "int parent=Marshal.ReadInt32(parents,32+centerAt*4);if(parent<0||parent>=ground)throw new Exception(\"Ekim sektör eşlemesi geçersiz.\");"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 39,
+      "code": "var positions=N.RefField(plot,\"Pos\");if(positions==IntPtr.Zero||Marshal.ReadInt64(positions,24)<per)throw new Exception(\"Ekim konumları eksik.\");"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 40,
+      "code": "positionAt=new byte[12];Marshal.Copy(IntPtr.Add(positions,32+(per/2)*12),positionAt,0,12);"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 53,
+      "code": "if(Marshal.ReadInt32(planted,32+sector*4)<=Marshal.ReadInt32(grown,32+sector*4)){sectorAt++;cellAt=0;continue;}"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 56,
+      "code": "if(Marshal.ReadByte(hp,32+k)==0&&Marshal.ReadByte(blocked,32+k)==0){"
+    },
+    {
+      "file": "PlanetPlanting.cs",
+      "line": 59,
+      "code": "var positions=N.RefField(N.Call(owner,\"Materialize\",A.I(sector)),\"Pos\");var xyz=new float[3];Marshal.Copy(IntPtr.Add(positions,32+k*12),xyz,0,3);"
+    },
+    {
+      "file": "TimedHelpers.cs",
+      "line": 285,
+      "code": "for(int i=0;i<centers.Length;i++){if(Marshal.ReadInt32(grown,32+i*4)<=0)continue;var p=centers[i];float a=x-p[0],b=y-p[1],c=z-p[2];nearest.Add(new KeyValuePair<float,int>(a*a+b*b+c*c,i));}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 69,
+      "code": "static int Length(IntPtr a){if(a==IntPtr.Zero)throw new Exception(\"Eksik yerel havuç dizisi.\");long n=Marshal.ReadInt64(a,24);if(n<0||n>20000000)throw new Exception(\"Yerel dizi boyutu geçersiz.\");return (int)n;}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 70,
+      "code": "static IntPtr Array(IntPtr owner,int offset,int length){var a=Marshal.ReadIntPtr(owner,offset);if(Length(a)!=length)throw new Exception(\"Yerel havuç dizisi boyutu uyuşmuyor.\");return a;}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 71,
+      "code": "static byte[] Bytes(IntPtr a,int length){if(Length(a)!=length)throw new Exception(\"Havuç alanı boyutu değişti.\");var bytes=new byte[length];Marshal.Copy(IntPtr.Add(a,32),bytes,0,length);return bytes;}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 86,
+      "code": "var shape=new byte[16];Buffer.BlockCopy(BitConverter.GetBytes(Radius),0,shape,0,4);Buffer.BlockCopy(BitConverter.GetBytes(20f),0,shape,4,4);Buffer.BlockCopy(BitConverter.GetBytes(.51f),0,shape,8,4);Buffer.BlockCopy(BitConverter.GetBytes(.355f),0,shape,12,4);Marshal.Copy(shape,0,IntPtr.Add(shapes,32),16);N.Static(wg,\"Forget\");"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 89,
+      "code": "fillMethod=N.Method(fieldType,\"FillPlot\",1);fillPlot=Bind<PlotFn>(Marshal.ReadIntPtr(fillMethod));"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 125,
+      "code": "plots=Marshal.ReadInt32(self,52);per=Marshal.ReadInt32(self,36);rows=Marshal.ReadInt32(self,40);cols=Marshal.ReadInt32(self,44);"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 160,
+      "code": "var p=Marshal.ReadIntPtr(resident,32+id*8);if(p==IntPtr.Zero)continue;"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 162,
+      "code": "for(int k=0;k<per;k++)if(selected[id][k]==0&&Marshal.ReadByte(v,32+k)==0){byte current=Marshal.ReadByte(hp,32+k);if(current!=0&&current!=255)originalHp(field,id*per+k,255,hpMethod);}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 172,
+      "code": "var array=Marshal.ReadIntPtr(layout,136);var hp=Bytes(array,per);var v=Bytes(Marshal.ReadIntPtr(layout,144),per);"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 176,
+      "code": "Marshal.Copy(hp,0,IntPtr.Add(array,32),per);"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 185,
+      "code": "if(p!=IntPtr.Zero){Marshal.WriteByte(p,plotIceOffset,0);ReconcileTotals();}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 204,
+      "code": "var a=Marshal.ReadIntPtr(self,80);if(a!=IntPtr.Zero){var p=Marshal.ReadIntPtr(a,32+(index/per)*8);if(p!=IntPtr.Zero){var h=Marshal.ReadIntPtr(p,120);if(h!=IntPtr.Zero)before=Marshal.ReadByte(h,32+index%per);}}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 212,
+      "code": "int id=index/per,k=index%per;var a=Array(self,80,plots);var p=Marshal.ReadIntPtr(a,32+id*8);"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 213,
+      "code": "if(p!=IntPtr.Zero&&Marshal.ReadByte(Array(p,120,per),32+k)==200&&Marshal.ReadByte(Array(p,144,per),32+k)==0&&selected[id][k]==0){selected[id][k]=1;selectionSlots++;selectionDirty=true;}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 240,
+      "code": "if(Marshal.ReadByte(Array(p,144,per),32+k)!=0||Marshal.ReadByte(Array(p,120,per),32+k)!=0)return false;"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 285,
+      "code": "for(int i=0;i<plots;i++){int pv=Marshal.ReadInt32(p,32+i*4),gv=Marshal.ReadInt32(g,32+i*4);if(pv<0||pv>per||gv<0||gv>pv)throw new Exception(\"Yerel havuç sayaçları geçersiz.\");ps+=pv;gs+=gv;}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 286,
+      "code": "Marshal.WriteInt32(field,580,checked((int)ps));Marshal.WriteInt32(field,584,checked((int)(ps-gs)));"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 301,
+      "code": "Marshal.WriteByte(p,plotIceOffset,0);auditedLayouts++;"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 340,
+      "code": "var hs=new float[per];Marshal.Copy(IntPtr.Add(health,32),hs,0,per);"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 341,
+      "code": "int planted=0,grown=0,outCount=0;bool ice=Marshal.ReadByte(p,plotIceOffset)!=0;"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 352,
+      "code": "if(Marshal.ReadInt32(Array(field,128,plots),32+id*4)!=planted||Marshal.ReadInt32(Array(field,120,plots),32+id*4)!=grown||Marshal.ReadInt32(Array(field,136,plots),32+id*4)!=outCount)throw new Exception(\"Gerçek HP ile alan sayaçları uyuşmuyor: \"+id);"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 355,
+      "code": "static bool CountersMatch(){return Marshal.ReadInt32(field,580)==actualPlanted&&Marshal.ReadInt32(field,584)==actualPlanted-actualGrown&&N.Int(N.Call(field,\"get_PlantedCount\"))==actualPlanted&&N.Int(N.Call(field,\"get_GrownCount\"))==actualGrown;}"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 360,
+      "code": "return new{schema=3,storageSchema=StorageSchema,initial=initial,resumed=resumed,templateCarrots=(long?)null,actualCarrots=actualGrown,actualFull=actualFull,invalid=actualInvalid,invalidHealth=actualHealthInvalid,frozen=actualIce,plots=plots,planted=actualPlanted,grown=actualGrown,outCount=actualOut,plantedTotal=Marshal.ReadInt32(field,580),missing=Marshal.ReadInt32(field,584),authorizedSelection=selectionSlots,nonVoidCapacity=actualNonVoid,radius=Radius,consistent=consistent,validLiveState=valid,exactInitialMillion=exact,passed=initial?exact:valid,blockedChanges=blockedChanges,emptyChanges=emptyChanges};"
+    },
+    {
+      "file": "WorldSetup.cs",
+      "line": 377,
+      "code": "N.Log(\"WORLD_ACTUAL_READY radius=\"+Radius+\" planted=\"+actualPlanted+\" grown=\"+actualGrown+\" full=\"+actualFull+\" missing=\"+Marshal.ReadInt32(field,584)+\" frozen=\"+actualIce+\" resumed=\"+resumed+\" elapsedMs=\"+(clock.ElapsedMilliseconds-startedAt));"
+    }
+  ],
+  "limitations": [
+    "Static findings only; no runtime/game/launch/build/test evidence.",
+    "Parent-owned NativeToolProgression.cs, NativeRoundMode.cs and NativeSceneryCompatibility.cs were not edited or audited here.",
+    "Parent owns 12 RVA patches and hash branch; those changes are outside this review.",
+    "Live session ownership and event idempotence paths unchanged; not exercised."
+  ]
+}

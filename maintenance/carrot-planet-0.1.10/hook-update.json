@@ -1,0 +1,91 @@
+{
+  "steamBuildId": "27311335",
+  "scope": "static-metadata-reading",
+  "runtimeTestPerformed": false,
+  "hooks": [
+    {
+      "file": "NativeToolProgression.cs",
+      "previous": "0x416a60",
+      "current": "0x4165d0",
+      "type": "CarrotPlanet.PlayerTools",
+      "signature": "void CarrotPlanet.PlayerTools.Update()"
+    },
+    {
+      "file": "NativeToolProgression.cs",
+      "previous": "0x44fdd0",
+      "current": "0x43e310",
+      "type": "CarrotPlanet.ViewModel",
+      "signature": "void CarrotPlanet.ViewModel.LateUpdate()"
+    },
+    {
+      "file": "NativeToolProgression.cs",
+      "previous": "0x42c110",
+      "current": "0x4323c0",
+      "type": "CarrotPlanet.ToolHold",
+      "signature": "void CarrotPlanet.ToolHold.LateUpdate()"
+    },
+    {
+      "file": "NativeToolProgression.cs",
+      "previous": "0x8f9890",
+      "current": "0x8fecd0",
+      "type": "CarrotPlanet.Net.NetPlayer",
+      "signature": "void CarrotPlanet.Net.NetPlayer.RpcLogic___CmdRake___2644746512(UnityEngine.Vector3 , UnityEngine.Vector3 , UnityEngine.Vector3 , UnityEngine.Vector3 , bool )"
+    },
+    {
+      "file": "NativeToolProgression.cs",
+      "previous": "0x8fb710",
+      "current": "0x900bb0",
+      "type": "CarrotPlanet.Net.NetPlayer",
+      "signature": "void CarrotPlanet.Net.NetPlayer.RpcLogic___CmdVacuum___828333146(UnityEngine.Vector3 , float , bool )"
+    },
+    {
+      "file": "NativeToolProgression.cs",
+      "previous": "0x88b9b0",
+      "current": "0x88f320",
+      "type": "CarrotPlanet.Net.NetContent",
+      "signature": "void CarrotPlanet.Net.NetContent.LauncherBlast(UnityEngine.Vector3 point, CarrotPlanet.Net.NetPlayer owner, bool bomblet, bool single)"
+    },
+    {
+      "file": "NativeRoundMode.cs",
+      "previous": "0x8a4a70",
+      "current": "0x8a8530",
+      "type": "CarrotPlanet.Net.NetContent",
+      "signature": "void CarrotPlanet.Net.NetContent.StoryCheck()"
+    },
+    {
+      "file": "NativeRoundMode.cs",
+      "previous": "0x693d70",
+      "current": "0x694b80",
+      "type": "CarrotPlanet.UI.DemoEndScreen",
+      "signature": "void CarrotPlanet.UI.DemoEndScreen.Show()"
+    },
+    {
+      "file": "NativeRoundMode.cs",
+      "previous": "0x6e2890",
+      "current": "0x725b30",
+      "type": "CarrotPlanet.UI.Guide",
+      "signature": "void CarrotPlanet.UI.Guide.Tick()"
+    },
+    {
+      "file": "NativeRoundMode.cs",
+      "previous": "0x6dd520",
+      "current": "0x7207c0",
+      "type": "CarrotPlanet.UI.GuideHud",
+      "signature": "bool CarrotPlanet.UI.GuideHud.get_Hidden()"
+    },
+    {
+      "file": "NativeSceneryCompatibility.cs",
+      "previous": "0x5b0390",
+      "current": "0x5ccd70",
+      "type": "CarrotPlanet.Scenery",
+      "signature": "void CarrotPlanet.Scenery.EnsureMounds()"
+    },
+    {
+      "file": "NativeSceneryCompatibility.cs",
+      "previous": "0x5b0f30",
+      "current": "0x5cd910",
+      "type": "CarrotPlanet.Scenery",
+      "signature": "void CarrotPlanet.Scenery.EnsureWild()"
+    }
+  ]
+}
