@@ -1,0 +1,1 @@
+Teke Tek profil fotoğrafları hızlandırıldı. Seçilen iki oyuncu için ayrı HD arama ve indirme kapasitesi ayrıldı. Hazır küçük fotoğraf beklemeden görünür; gerçek HD geldiğinde önizleme ve yayın widget’ı birlikte yenilenir. Geç gelen küçük görsel HD’yi düşürmez. Oynanış, hediye barları ve kayıtlı ayarlar korunur.

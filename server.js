@@ -1010,10 +1010,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.23";
+const EN_GUNCEL_SURUM = "8.0.24";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.23/TikMnG-Setup-8.0.23.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.23/TikMnG-8.0.23-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.24/TikMnG-Setup-8.0.24.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.24/TikMnG-8.0.24-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1028,6 +1028,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.24: Teke Tek profil fotoğrafları hızlandırıldı. Seçilen iki oyuncu için ayrı HD arama ve indirme kapasitesi ayrıldı. Hazır küçük fotoğraf beklemeden görünür; gerçek HD geldiğinde önizleme ve yayın widget’ı birlikte yenilenir. Geç gelen küçük görsel HD’yi düşürmez. Oynanış, hediye barları ve kayıtlı ayarlar korunur.",
     "v8.0.7: Yeni kurulumda yalnız son eklenen oyun duyurulur; eski duyuru kuyruğu ve tekrar gösterimler kaldırıldı.",
     "v8.0.5: TikTok VS ve Profil Yarışması ayrı profil ve hediye barı bağlantıları; yandan profil seçimi, logo örnekleri ve yenilenen web oyun kataloğu.",
     "v8.0.4: Havuç Gezegeni sayacının altında katılım yazısı; eylem bildirimleri iki saniye görünür. Kayıtlı ayarlar ve ilerleme korunur.",

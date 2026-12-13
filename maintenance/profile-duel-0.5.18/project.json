@@ -1,0 +1,34 @@
+{
+  "name": "profile-duel-0-5-18-checks",
+  "root": ".",
+  "targets": {
+    "portraits": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/nx.json",
+        "{projectRoot}/project.json",
+        "{projectRoot}/package.json",
+        "{projectRoot}/package-lock.json",
+        "{projectRoot}/src/core.mjs",
+        "{projectRoot}/src/launcher-adapter.mjs",
+        "{projectRoot}/src/server.mjs",
+        "{projectRoot}/tests/portrait-hd-priority.test.mjs",
+        "{projectRoot}/tests/portrait-start.test.mjs",
+        "{projectRoot}/tests/profile-photo-refresh.test.mjs",
+        "{projectRoot}/tests/participant-selection.test.mjs",
+        {
+          "runtime": "node -p \"JSON.stringify({node:process.version,platform:process.platform,arch:process.arch,nx:require('nx/package.json').version})\""
+        }
+      ],
+      "outputs": [],
+      "options": {
+        "parallel": false,
+        "commands": [
+          "node --test tests/portrait-hd-priority.test.mjs tests/portrait-start.test.mjs tests/participant-selection.test.mjs",
+          "node --test --test-name-pattern=same-size tests/profile-photo-refresh.test.mjs"
+        ]
+      }
+    }
+  }
+}

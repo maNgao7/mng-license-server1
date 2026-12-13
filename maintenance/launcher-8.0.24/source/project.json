@@ -1,0 +1,7 @@
+{
+  "name":"launcher-teke-tek-portrait-checks","root":".",
+  "targets":{"portraits":{"executor":"nx:run-commands","cache":true,
+    "inputs":["{projectRoot}/main.js","{projectRoot}/lib/teke-tek*.cjs","{projectRoot}/lib/selected-portrait-cache.cjs","{projectRoot}/lib/widget-portraits.cjs","{projectRoot}/lib/portrait*.cjs","{projectRoot}/lib/profile-duel-launch.cjs","{projectRoot}/tests/teke-tek-portraits.test.cjs","{projectRoot}/tests/widget-portrait-delivery.test.cjs","{projectRoot}/tools/nx-check.cjs","{projectRoot}/package-lock.json",{"runtime":"node tools/nx-check.cjs environment"}],
+    "outputs":["{projectRoot}/.checks/results/portraits.json"],
+    "options":{"command":"node tools/nx-check.cjs portraits"}}}
+}

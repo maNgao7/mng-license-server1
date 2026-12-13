@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121203,
-  "publishedAt": "2026-12-11T23:35:33.491Z",
+  "revision": 2026121401,
+  "publishedAt": "2026-12-13T21:15:30.586370Z",
   "games": [
     {
       "id": "post-vs",
@@ -143,10 +143,10 @@
       "id": "profile-duel",
       "title": "Teke Tek Profil",
       "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
-      "version": "0.5.17",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.17/profile-duel.zip",
-      "sha256": "f1b412d4402466d17b1cd42e1911d9c9106024d3e2f3828bb3a10f34ac2406b7",
-      "bytes": 208367,
+      "version": "0.5.18",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.18/profile-duel.zip",
+      "sha256": "2c4c919e1ebaa2576dc8493d29c8b48177a2c3f190b6a47f8f01fe3b5c6a0deb",
+      "bytes": 209751,
       "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
       "resources": []
     },
@@ -2724,10 +2724,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.23",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.23/TikMnG-Setup-8.0.23.exe",
-    "changelog": "Yeni oyun: Gönderi VS. HD gönderi kartları, katıl yazarak sıra, bağımsız hediye barı ve ücretsiz 1/2 sohbet oylaması. Gönderi kazananını sohbet oyları belirler. Katılım, gönderiler, hediye ve sohbet için dört HTTPS yayın kaynağı; Turnuva bu yayına dahil değildir. Yeni turlar ayrıca sıfırlama gerektirmeden başlatılır. Mevcut oyunlar ve kayıtlı ayarlar korunur.",
-    "bytes": 312429432,
-    "sha256": "90eb13fc947975ea4c5183cfebf10c3bee615e024d478a5f8a17e36dc75d4c1e"
+    "version": "8.0.24",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.24/TikMnG-Setup-8.0.24.exe",
+    "changelog": "Teke Tek profil fotoğrafları hızlandırıldı. Seçilen iki oyuncu için ayrı HD arama ve indirme kapasitesi ayrıldı. Hazır küçük fotoğraf beklemeden görünür; gerçek HD geldiğinde önizleme ve yayın widget’ı birlikte yenilenir. Geç gelen küçük görsel HD’yi düşürmez. Oynanış, hediye barları ve kayıtlı ayarlar korunur.",
+    "bytes": 312441189,
+    "sha256": "0f5a6f11e4ecdbb47958885e58c399a04824baf28b3bfdf743362e5b075b5517"
   }
 }

@@ -1,0 +1,22 @@
+{
+  "scopedTests": 12,
+  "gameScopedTests": 15,
+  "realPublicPortraitCheck": {
+    "scope": "Two existing low-resolution participant handles; cold public original lookup only, no LIVE connection or gifts",
+    "profiles": [
+      {
+        "profile": 1,
+        "width": 1080,
+        "bytes": 54763,
+        "coldMilliseconds": 4364
+      },
+      {
+        "profile": 2,
+        "width": 0,
+        "bytes": 0,
+        "coldMilliseconds": 18009
+      }
+    ]
+  },
+  "liveConnectionTested": false
+}
