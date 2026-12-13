@@ -94,6 +94,7 @@ const korku016Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap
 const ring017Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-ring-0.1.7.json", import.meta.url), "utf8"));
 const fetih018Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-fetih-0.1.8.json", import.meta.url), "utf8"));
 const launcher8024Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-launcher-8.0.24.json", import.meta.url), "utf8"));
+const carrot0110Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-carrot-0.1.10.json", import.meta.url), "utf8"));
 const clone = value => structuredClone(value);
 const fail = (message, status = 400) => { throw Object.assign(new Error(message), { status }); };
 
@@ -313,6 +314,7 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
     const upgraded = upgradedBootstrapState(state, catalogShape(launcher8024Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(carrot0110Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(fetih018Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(ring017Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(korku016Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })

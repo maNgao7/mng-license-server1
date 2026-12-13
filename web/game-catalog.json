@@ -1,5 +1,5 @@
 {
-  "revision": 2026121203,
+  "revision": 2026121204,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -47,7 +47,7 @@
       "steamUrl": "https://store.steampowered.com/app/5533940/Carrot_Planet_Demo/",
       "title": "Havuç Gezegeni",
       "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
-      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27230861 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
+      "requirements": "Windows 10/11 64 bit. Steam üzerinden ücretsiz Carrot Planet Demo (5533940), build 27311335 kurulmalıdır. TikMnG mod paketi demo dosyalarını içermez; kurulu demodan ayrı oyun kopyası hazırlanır. Canlı yayın etkileşimleri için internet gerekir.",
       "isNew": true
     },
     {

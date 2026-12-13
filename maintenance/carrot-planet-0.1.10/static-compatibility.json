@@ -1,0 +1,43 @@
+{
+  "modSha256": "65a59b04e16101fed5aa8d38d6d13db5c030561b7ecf9a6f0995176d27dc6073",
+  "testsRun": false,
+  "originalSteamReadOnly": true,
+  "settingsUnchanged": true,
+  "gameAssemblySha256": "bbeb670f305217eeb348c99f81d57c8b7dcd924eba82c14560e21eaa79834460",
+  "compilationExitCode": 0,
+  "steps": [
+    {
+      "passed": true,
+      "name": "exact-installed-native-hash-pair",
+      "exercised": true,
+      "scope": "static-file-read"
+    },
+    {
+      "passed": true,
+      "name": "twelve-hook-targets-from-current-metadata",
+      "exercised": true,
+      "scope": "static-metadata-read"
+    },
+    {
+      "passed": true,
+      "name": "raw-field-abi-and-runtime-exports",
+      "exercised": true,
+      "scope": "static-file-read"
+    },
+    {
+      "passed": true,
+      "name": "managed-mod-compilation",
+      "exercised": true,
+      "scope": "build"
+    }
+  ],
+  "runtimeTestPerformed": false,
+  "metadataSha256": "2eafce6173cb67fc3dbaaefc5df978bfc2e8f33ae4e240c771892fc42b0771dd",
+  "limitations": [
+    "No gameplay, opening, save lifecycle, LIVE or regression tests were run. Static compatibility is not runtime acceptance."
+  ],
+  "status": "passed",
+  "scope": "static-native-build-compatibility",
+  "schemaVersion": 1,
+  "steamBuildId": "27311335"
+}

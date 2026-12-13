@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121203,
-  "publishedAt": "2026-12-11T23:35:33.491Z",
+  "revision": 2026121204,
+  "publishedAt": "2026-12-12T10:49:26.827Z",
   "games": [
     {
       "id": "post-vs",
@@ -38,11 +38,11 @@
       "id": "carrot-planet",
       "title": "Havuç Gezegeni",
       "description": "Gezegendeki havuçları topla; beğeni, takip ve seçili hediyelerle hasadı yönet. Yayın hesabını TikMnG üzerinden seç, oyun içindeki B panelinden kayıtlı eylemleri kullan.",
-      "version": "0.1.9",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.9/TikMnG-Havuc-Gezegeni-Mod-0.1.9.zip",
-      "sha256": "8703c02da2a978d78b44c5e1edaefdd48d41b940821937589a413cd128c9a721",
-      "bytes": 52106243,
-      "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27230861 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
+      "version": "0.1.10",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/carrot-planet-0.1.10/TikMnG-Havuc-Gezegeni-Mod-0.1.10.zip",
+      "sha256": "fb1b2630bef7600ab2d4cf6d9d1bf2c86deaa5046d7e0ab431ab637671052bff",
+      "bytes": 52105445,
+      "requirements": "Windows 10/11 64 bit. Steam üzerinde ücretsiz Carrot Planet Demo (5533940), build 27311335 kurulmalıdır. TikMnG mod paketi temel oyun dosyalarını içermez.",
       "resources": [
         {
           "title": "Steam · Ücretsiz Carrot Planet Demo indir",
