@@ -1,0 +1,8 @@
+{
+  "target": "widget-links",
+  "passed": true,
+  "at": "2026-12-14T18:45:05.290Z",
+  "tests": [
+    "tests/widget-link-recovery.test.mjs"
+  ]
+}

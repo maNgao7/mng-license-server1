@@ -1,0 +1,838 @@
+.tournament-fight .ko-vfx,
+.tournament-fight .ko-shards {
+  display: none;
+  pointer-events: none;
+}
+
+.tournament-fight[data-ko-style] {
+  --ko-portrait-width: 36cqw;
+  --ko-loser-column: 2;
+  --ko-attack-direction: 1;
+}
+
+.tournament-fight[data-losing-side=left] {
+  --ko-loser-column: 1;
+  --ko-attack-direction: -1;
+}
+
+.tournament-fight[data-ko-style=claw] {
+  --ko-break-at: 380ms;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .ko-monster {
+  display: none;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=mouth], [data-ko-style=shatter]) .ko-vfx {
+  display: block;
+  position: absolute;
+  grid-area: 1 / var(--ko-loser-column) / 2 / span 1;
+  inset: 0 0 auto;
+  z-index: 5;
+  width: var(--ko-portrait-width);
+  margin-inline: auto;
+  aspect-ratio: 1;
+}
+
+.tournament-fight[data-ko-style] .arena-announcement[data-kind=ko] {
+  top: 80%;
+  font-size: 9cqw;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .arena-announcement[data-kind=ko] {
+  display: none;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .fighter[data-result=loser] .fighter-photo {
+  overflow: visible;
+  animation: post-vs-ko-frame 1ms var(--ko-break-at) step-start forwards;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .fighter[data-result=loser] .fighter-photo > :is(img, span) {
+  border-radius: inherit;
+  animation: post-vs-ko-hide 1ms var(--ko-break-at) step-start forwards;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .fighter[data-result=loser] .ko-shards {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  border-radius: inherit;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .ko-shard {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(135deg, var(--shade), #142030);
+  opacity: 0;
+  animation: post-vs-ko-fragment var(--ko-fragment-duration, 580ms) var(--ko-break-at) linear forwards;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .ko-shard > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .ko-shard::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 .35cqw var(--team);
+}
+
+@keyframes post-vs-ko-frame {
+  to { background: transparent; border-color: transparent; box-shadow: none; }
+}
+
+@keyframes post-vs-ko-hide {
+  to { opacity: 0; }
+}
+
+@keyframes post-vs-ko-fragment {
+  0% { opacity: 1; transform: none; animation-timing-function: cubic-bezier(.12, .64, .28, 1); }
+  28% {
+    opacity: 1;
+    transform: translate(calc(var(--ko-dx) * .62), calc(var(--ko-dy) * .74)) rotate(calc(var(--ko-spin) * .58));
+  }
+  54% { opacity: 1; }
+  100% {
+    opacity: 0;
+    transform: translate(var(--ko-dx), calc(var(--ko-dy) + 6cqw)) rotate(var(--ko-spin)) scale(.88);
+  }
+}
+
+/* The rake stays visible across the portrait until it breaks into eight pieces. */
+.tournament-fight[data-ko-style=claw] .fighter[data-result=loser] {
+  transform-origin: 50% calc(var(--ko-portrait-width) / 2);
+  animation: post-vs-ko-claw-recoil var(--ko-break-at) linear both;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard {
+  --ko-fragment-duration: 560ms;
+  --ko-dx: calc(var(--ko-throw-x) - 4cqw);
+}
+
+.tournament-fight[data-ko-style=claw] :is(.ko-shards, .ko-shard > img) {
+  scale: var(--ko-attack-direction) 1;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(1) {
+  clip-path: polygon(0 0, 70% 0, 37% 33%);
+  transform-origin: 36% 12%;
+  --ko-throw-x: -4cqw;
+  --ko-dy: -12cqw;
+  --ko-spin: -22deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(2) {
+  clip-path: polygon(0 0, 37% 33%, 0 70%);
+  transform-origin: 12% 34%;
+  --ko-throw-x: -10cqw;
+  --ko-dy: -4cqw;
+  --ko-spin: -18deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(3) {
+  clip-path: polygon(70% 0, 100% 0, 48% 52%, 37% 33%);
+  transform-origin: 62% 23%;
+  --ko-throw-x: 3cqw;
+  --ko-dy: -8cqw;
+  --ko-spin: 14deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(4) {
+  clip-path: polygon(0 70%, 37% 33%, 48% 52%, 0 100%);
+  transform-origin: 20% 65%;
+  --ko-throw-x: -13cqw;
+  --ko-dy: 3cqw;
+  --ko-spin: -19deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(5) {
+  clip-path: polygon(100% 0, 100% 30%, 66% 64%, 48% 52%);
+  transform-origin: 77% 39%;
+  --ko-throw-x: 9cqw;
+  --ko-dy: -3cqw;
+  --ko-spin: 18deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(6) {
+  clip-path: polygon(0 100%, 48% 52%, 66% 64%, 30% 100%);
+  transform-origin: 37% 79%;
+  --ko-throw-x: -5cqw;
+  --ko-dy: 8cqw;
+  --ko-spin: -12deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(7) {
+  clip-path: polygon(100% 30%, 100% 100%, 66% 64%);
+  transform-origin: 88% 65%;
+  --ko-throw-x: 13cqw;
+  --ko-dy: 4cqw;
+  --ko-spin: 22deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard:nth-child(8) {
+  clip-path: polygon(30% 100%, 66% 64%, 100% 100%);
+  transform-origin: 65% 89%;
+  --ko-throw-x: 5cqw;
+  --ko-dy: 13cqw;
+  --ko-spin: 24deg;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-shard::after {
+  background: linear-gradient(132deg, #ffe2a880, transparent 45%, #3e092570);
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx {
+  z-index: 7;
+  scale: var(--ko-attack-direction) 1;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx::before {
+  content: '';
+  position: absolute;
+  inset: -17%;
+  background: radial-gradient(ellipse, #ffbd56a6, #f0543729 48%, transparent 70%);
+  animation: post-vs-ko-claw-aura 490ms linear both;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i {
+  position: absolute;
+  top: var(--ko-cut-y);
+  left: var(--ko-cut-x);
+  width: var(--ko-cut-width);
+  height: 19%;
+  transform: translate(-50%, -50%) rotate(-40deg);
+  filter: drop-shadow(0 .22cqw .15cqw #18051c) drop-shadow(0 0 .8cqw #ff512a);
+  animation: post-vs-ko-cut-light calc(500ms - var(--ko-delay)) var(--ko-delay) linear both;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i::before,
+.tournament-fight[data-ko-style=claw] .ko-vfx > i::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform-origin: right center;
+  clip-path: polygon(0 48%, 15% 45%, 43% 29%, 71% 10%, 91% 6%, 100% 33%, 94% 62%, 79% 81%, 51% 89%, 23% 72%);
+  animation: post-vs-ko-cut-draw 58ms var(--ko-delay) cubic-bezier(.16, .75, .25, 1) both;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i::before {
+  background: #23091f;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i::after {
+  inset: 11% 1.5%;
+  background: linear-gradient(178deg, #ff5d27 16%, #ffd373 36%, #fffdec 49% 57%, #ffb044 68%, #eb342a 86%);
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i:nth-child(1) {
+  --ko-cut-x: 40%;
+  --ko-cut-y: 29%;
+  --ko-cut-width: 138%;
+  --ko-delay: 145ms;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i:nth-child(2) {
+  --ko-cut-x: 49%;
+  --ko-cut-y: 49%;
+  --ko-cut-width: 166%;
+  --ko-delay: 181ms;
+}
+
+.tournament-fight[data-ko-style=claw] .ko-vfx > i:nth-child(3) {
+  --ko-cut-x: 60%;
+  --ko-cut-y: 70%;
+  --ko-cut-width: 144%;
+  --ko-delay: 217ms;
+}
+
+@keyframes post-vs-ko-claw-aura {
+  0%, 24%, 100% { opacity: 0; }
+  36% { opacity: .85; }
+  61% { opacity: .34; }
+  79% { opacity: .68; }
+}
+
+@keyframes post-vs-ko-cut-draw {
+  from { transform: scale(.03, .45); }
+  to { transform: none; }
+}
+
+@keyframes post-vs-ko-cut-light {
+  0%, 100% { opacity: 0; }
+  8%, 53% { opacity: 1; }
+  72% { opacity: .8; }
+}
+
+@keyframes post-vs-ko-claw-recoil {
+  0%, 38%, 100% { transform: none; }
+  45%, 53% { transform: translateX(calc(var(--kick) * .9)) rotate(calc(var(--tilt) * .48)); }
+  67% { transform: translateX(calc(var(--kick) * -.28)) rotate(calc(var(--tilt) * -.18)); }
+  79% { transform: translateX(calc(var(--kick) * .28)); }
+}
+
+/* The back and teeth share a pivot at the throat. The front teeth cross the portrait at 600 ms. */
+.tournament-fight[data-ko-style=mouth] .fighter[data-result=loser] {
+  transform-origin: 50% calc(var(--ko-portrait-width) / 2);
+  animation: post-vs-ko-swallow 1s linear both;
+}
+
+.tournament-fight[data-ko-style=mouth] .fighter[data-result=winner] .fighter-photo {
+  animation: post-vs-ko-mouth-winner-frame var(--winner-reveal-at, 1100ms) step-end both;
+}
+
+.tournament-fight[data-ko-style=mouth] .ko-monster svg {
+  grid-area: 1 / var(--ko-loser-column) / 2 / span 1;
+  top: 0;
+  left: 50%;
+  width: calc(var(--ko-portrait-width) * 1.32);
+  overflow: visible;
+  transform-origin: 50% 60%;
+  animation: post-vs-ko-mouth 1s linear both;
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-back {
+  filter: drop-shadow(0 .65cqw .55cqw #03040b) drop-shadow(0 0 1.1cqw #8964eea3);
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-back > path:nth-of-type(1) {
+  fill: #291941;
+  stroke: #9169cb;
+  stroke-linejoin: round;
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-back > path:nth-of-type(2) {
+  fill: #985994;
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-back > path:nth-of-type(3) {
+  fill: #080414;
+  stroke: #d868a0;
+  stroke-width: 4;
+  transform-origin: 50% 60%;
+  animation: post-vs-ko-gape 1s linear both;
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-back > path:nth-of-type(4) {
+  fill: #963b79;
+  transform-origin: 50% 60%;
+  animation: post-vs-ko-gape 1s linear both;
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-back > g {
+  fill: #ddffc1;
+  stroke: #452858;
+  filter: drop-shadow(0 0 .56cqw #a2ff91bd);
+}
+
+.tournament-fight[data-ko-style=mouth] .upper-jaw {
+  --ko-jaw-open: -7%;
+  --ko-jaw-shut: 12%;
+  --ko-jaw-settle: 9%;
+  fill: #fff5da;
+}
+
+.tournament-fight[data-ko-style=mouth] .lower-jaw {
+  --ko-jaw-open: 10%;
+  --ko-jaw-shut: -11%;
+  --ko-jaw-settle: -8%;
+  fill: #eac1e4;
+}
+
+.tournament-fight[data-ko-style=mouth] :is(.upper-jaw, .lower-jaw) {
+  stroke: #391731;
+  stroke-linejoin: round;
+  transform-box: view-box;
+  animation: post-vs-ko-bite 1s linear both;
+}
+
+.tournament-fight[data-ko-style=mouth] .ko-vfx {
+  z-index: 1;
+}
+
+.tournament-fight[data-ko-style=mouth] .ko-vfx::before {
+  content: '';
+  position: absolute;
+  inset: -24%;
+  background: radial-gradient(ellipse at 50% 51%, #0a071e 22%, #7449bf9c 42%, #673aa73a 56%, transparent 70%);
+  animation: post-vs-ko-haunt 1s ease-out both;
+}
+
+.tournament-fight[data-ko-style=mouth] .monster-jaws {
+  filter: drop-shadow(0 .2cqw .15cqw #160a24b3);
+}
+
+@keyframes post-vs-ko-mouth {
+  0%, 9% { opacity: 0; transform: translate(-50%, 11%) scale(.53, .38); }
+  28% { opacity: 1; transform: translate(-50%, -25%) scale(.89, 1.03); }
+  43% { opacity: 1; transform: translate(-50%, -20%) scale(.98, 1.1); }
+  55% { opacity: 1; transform: translate(-50%, -20%) scale(1.01, 1.07); }
+  60% { opacity: 1; transform: translate(-50%, -20%) scale(1.05, .87); }
+  66% { opacity: 1; transform: translate(-50%, -22%) scale(.98, 1.03); }
+  77% { opacity: 1; transform: translate(-50%, -18%) scale(.91, .87); }
+  100% { opacity: 0; transform: translate(-50%, 14%) scale(.41, .25); }
+}
+
+@keyframes post-vs-ko-bite {
+  0%, 18% { transform: translateY(var(--ko-jaw-settle)); }
+  40%, 55% { transform: translateY(var(--ko-jaw-open)); }
+  60% { transform: translateY(var(--ko-jaw-shut)); }
+  71% { transform: translateY(calc(var(--ko-jaw-open) * .24)); }
+  80% { transform: translateY(var(--ko-jaw-shut)); }
+  89%, 100% { transform: translateY(var(--ko-jaw-settle)); }
+}
+
+@keyframes post-vs-ko-gape {
+  0%, 18% { transform: scaleY(.4); }
+  40%, 55% { transform: scaleY(1.27); }
+  60%, 80% { transform: scaleY(.18); }
+  71% { transform: scaleY(.63); }
+  89%, 100% { transform: scaleY(.37); }
+}
+
+@keyframes post-vs-ko-swallow {
+  0%, 23% { opacity: 1; transform: none; }
+  32% { transform: translate(calc(var(--kick) * -.55), -4%) rotate(calc(var(--tilt) * -.5)) scale(1.02, .96); }
+  45% { transform: translate(calc(var(--kick) * .42), -2%) rotate(calc(var(--tilt) * .65)) scale(.85, .82); }
+  55% { transform: rotate(var(--tilt)) scale(.62, .6); }
+  60% { opacity: 1; transform: translateY(1%) scale(.38, .22); }
+  71% { opacity: .85; transform: translateY(2%) scale(.19, .16); }
+  80%, 100% { opacity: 0; transform: translateY(3%) scale(.02); }
+}
+
+@keyframes post-vs-ko-haunt {
+  0%, 100% { opacity: 0; transform: scale(.45); }
+  32%, 66% { opacity: 1; transform: scale(1.13); }
+}
+
+@keyframes post-vs-ko-mouth-winner-frame {
+  from {
+    border-color: var(--team);
+    box-shadow: .5cqw .6cqw 0 #08091c, 0 0 1.35cqw color-mix(in srgb, var(--team) 48%, transparent);
+  }
+}
+
+/* Contacts match the 160, 340 and 540 ms audio cues. The last hit breaks the card. */
+.tournament-fight[data-ko-style=shatter] {
+  --ko-break-at: 584ms;
+}
+
+.tournament-fight[data-ko-style=shatter] #fight-clock {
+  visibility: hidden;
+}
+
+.tournament-fight[data-ko-style=shatter] .fighter[data-result=loser] {
+  transform-origin: 50% calc(var(--ko-portrait-width) / 2);
+  animation: post-vs-ko-stagger 800ms linear both;
+}
+
+.tournament-fight[data-ko-style=shatter] .fighter[data-result=winner] .fighter-photo {
+  animation: post-vs-ko-three-swings 800ms linear both;
+}
+
+@keyframes post-vs-ko-three-swings {
+  0%, 29%, 52%, 85%, 100% { transform: none; }
+  14%, 36%, 61% { transform: translateX(calc(var(--ko-attack-direction) * -1.15cqw)) scaleX(.965); }
+  20% { transform: translate(calc(var(--ko-attack-direction) * 14.2cqw), -2.3cqw) rotate(calc(var(--ko-attack-direction) * -3deg)) scale(1.14,.94); }
+  22% { transform: translate(calc(var(--ko-attack-direction) * 12.65cqw), -1.3cqw) scale(1.07,.97); }
+  42.5% { transform: translate(calc(var(--ko-attack-direction) * 14.4cqw), 2.1cqw) rotate(calc(var(--ko-attack-direction) * 4deg)) scale(1.15,.93); }
+  45% { transform: translate(calc(var(--ko-attack-direction) * 12.2cqw), 1.5cqw) scale(1.07,.97); }
+  67.5% { transform: translateX(calc(var(--ko-attack-direction) * 15.65cqw)) rotate(calc(var(--ko-attack-direction) * -2deg)) scale(1.18,.92); }
+  71% { transform: translateX(calc(var(--ko-attack-direction) * 13.7cqw)) scale(1.08,.95); }
+}
+
+.tournament-fight[data-ko-style=shatter] .fighter[data-result=loser] .fighter-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(ellipse at 48% 22%, #fffbea, #ffdeaa70 56%, transparent 85%);
+  pointer-events: none;
+  animation: post-vs-ko-contact-light 800ms linear both;
+}
+
+.tournament-fight[data-ko-style=shatter] :is(.ko-vfx, .ko-shards) {
+  scale: var(--ko-attack-direction) 1;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-shard {
+  --ko-fragment-duration: 390ms;
+  inset: auto;
+  aspect-ratio: 1;
+  background: linear-gradient(145deg, #fff8ef 6%, #f1c4ff 32%, #aa6dea 62%, #483993);
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-shard > img {
+  display: none;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-shard::after {
+  background: linear-gradient(115deg, transparent 46%, #fff5e9b3 47% 50%, #361b7959 51%);
+  box-shadow: none;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-shard:nth-child(1) {
+  top: 16%;
+  left: 46%;
+  width: 17%;
+  clip-path: polygon(36% 0, 88% 27%, 53% 100%, 21% 55%);
+  --ko-dx: 2cqw;
+  --ko-dy: -13cqw;
+  --ko-spin: 47deg;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-shard:nth-child(2) {
+  top: 36%;
+  left: 26%;
+  width: 23%;
+  clip-path: polygon(0 14%, 68% 8%, 100% 79%, 38% 64%);
+  --ko-dx: -7cqw;
+  --ko-dy: -6cqw;
+  --ko-spin: -48deg;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-shard:nth-child(3) {
+  top: 40%;
+  left: 59%;
+  width: 24%;
+  clip-path: polygon(6% 28%, 100% 6%, 65% 71%, 33% 91%);
+  --ko-dx: 6cqw;
+  --ko-dy: -4cqw;
+  --ko-spin: 34deg;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx {
+  z-index: 7;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx > i {
+  position: absolute;
+  top: var(--ko-impact-y);
+  left: var(--ko-impact-x);
+  width: var(--ko-impact-width);
+  aspect-ratio: var(--ko-impact-ratio);
+  transform: translate(-50%, -50%) rotate(var(--ko-impact-angle));
+  filter: drop-shadow(0 0 .85cqw var(--ko-impact-color));
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx > i::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: var(--ko-ring-width, .65cqw) var(--ko-ring-style, solid) var(--ko-impact-color);
+  border-radius: var(--ko-ring-radius, 50%);
+  animation: post-vs-ko-impact-ring var(--ko-impact-duration) var(--ko-delay) ease-out both;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx > i::after {
+  content: '';
+  position: absolute;
+  inset: -16% -52%;
+  background:
+    radial-gradient(ellipse, #fffdf3 2%, var(--ko-impact-color) 17%, transparent 65%) center/47% 73% no-repeat,
+    linear-gradient(10deg,transparent 43%,#ffdeb2 48% 52%,transparent 57%) 8% 16%/39% 22% no-repeat,
+    linear-gradient(0deg,transparent 43%,#fff0d8 48% 52%,transparent 57%) 94% 51%/42% 26% no-repeat,
+    linear-gradient(18deg,transparent 43%,var(--ko-impact-edge) 48% 52%,transparent 57%) 81% 83%/37% 24% no-repeat;
+  animation: post-vs-ko-impact-flash var(--ko-impact-duration) var(--ko-delay) ease-out both;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx > i:nth-child(1) {
+  --ko-impact-x: 4%;
+  --ko-impact-y: 39%;
+  --ko-impact-angle: -11deg;
+  --ko-delay: 160ms;
+  --ko-impact-duration: 145ms;
+  --ko-impact-width: 32%;
+  --ko-impact-ratio: 1.25;
+  --ko-impact-color: #ffdbab;
+  --ko-impact-edge: #e97759;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx > i:nth-child(2) {
+  --ko-impact-x: 7%;
+  --ko-impact-y: 59%;
+  --ko-impact-angle: 27deg;
+  --ko-delay: 340ms;
+  --ko-impact-duration: 176ms;
+  --ko-impact-width: 36%;
+  --ko-impact-ratio: 1.12;
+  --ko-impact-color: #ffc86b;
+  --ko-impact-edge: #ff6845;
+}
+
+.tournament-fight[data-ko-style=shatter] .ko-vfx > i:nth-child(3) {
+  --ko-impact-x: 13%;
+  --ko-impact-y: 49%;
+  --ko-impact-angle: -6deg;
+  --ko-delay: 540ms;
+  --ko-impact-duration: 232ms;
+  --ko-impact-width: 51%;
+  --ko-impact-ratio: 1.18;
+  --ko-impact-color: #fff1b7;
+  --ko-impact-edge: #fd7957;
+  --ko-ring-width: 1.35cqw;
+  --ko-ring-style: double;
+}
+
+@keyframes post-vs-ko-stagger {
+  0%, 19%, 39%, 41.5%, 64%, 66.5%, 91%, 100% { transform: none; }
+  20% { transform: scale(.96, 1.015); }
+  23% { transform: translateX(calc(var(--kick) * .85)) rotate(calc(var(--tilt) * .51)); }
+  30% { transform: rotate(calc(var(--tilt) * -.15)); }
+  42.5% { transform: translateY(.55cqw) scale(1.03, .94); }
+  46% { transform: translate(calc(var(--kick) * .45), 1.7cqw) rotate(calc(var(--tilt) * -.63)) scale(1.04, .91); }
+  54% { transform: translateY(-.3cqw) rotate(calc(var(--tilt) * .19)); }
+  67.5% { transform: translateY(.65cqw) scale(1.02, .89); }
+  71% { transform: translate(calc(var(--kick) * 1.2), 2.15cqw) rotate(calc(var(--tilt) * .72)) scale(.97, .87); }
+  79% { transform: translateX(calc(var(--kick) * .3)) rotate(calc(var(--tilt) * -.24)); }
+}
+
+@keyframes post-vs-ko-contact-light {
+  0%, 19%, 33%, 41.5%, 59%, 66.5%, 73%, 100% { opacity: 0; }
+  20%, 22% { opacity: .55; }
+  42.5%, 45% { opacity: .65; }
+  67.5%, 71% { opacity: .85; }
+}
+
+@keyframes post-vs-ko-impact-ring {
+  0% { opacity: 0; transform: scale(.55); }
+  10% { opacity: .93; }
+  45% { opacity: .64; }
+  100% { opacity: 0; transform: scale(1.33); }
+}
+
+@keyframes post-vs-ko-impact-flash {
+  0% { opacity: 0; transform: scale(.64); }
+  6%, 17% { opacity: 1; transform: scale(1); }
+  43% { opacity: .47; transform: scale(1.06); }
+  100% { opacity: 0; transform: scale(1.15); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tournament-fight[data-ko-style=shatter] .fighter[data-result=winner] .fighter-photo {
+    animation: none;
+  }
+  .tournament-fight:is([data-ko-style=claw], [data-ko-style=mouth], [data-ko-style=shatter]) :is(.ko-vfx, .ko-monster),
+  .tournament-fight:is([data-ko-style=claw], [data-ko-style=shatter]) .fighter[data-result=loser] .ko-shards {
+    display: none;
+  }
+
+  .tournament-fight[data-ko-style=shatter] .fighter[data-result=loser] .fighter-photo::after {
+    display: none;
+  }
+}
+
+/* The Western finale uses the tournament result. Both avatars keep their sides
+   until the winning character draws, then the champion card takes center stage. */
+.tournament-fight[data-ko-style=duel] :is(.fighters, .arena-announcement, .ko-screen) {
+  visibility: hidden;
+}
+
+.western-finale {
+  position: absolute;
+  z-index: 10;
+  inset: 15% 2.7% 12%;
+  overflow: hidden;
+  isolation: isolate;
+  border: .2cqw solid #f5bd79;
+  border-radius: 1.5cqw;
+  background: radial-gradient(ellipse at 50% 69%, #ffd590 0%, #bb674e 37%, #42283e 76%, #26192b 100%);
+  color: #ffebb9;
+  font-family: var(--arena-font);
+}
+
+.western-round-name {
+  position: absolute;
+  z-index: 2;
+  inset: 7% 0 auto;
+  text-align: center;
+  font-size: 2.5cqw;
+  text-shadow: .28cqw .3cqw #51232f;
+  animation: western-hide 1ms 1.4s forwards;
+}
+
+.western-horizon {
+  position: absolute;
+  inset: 40% 0 0;
+  background: linear-gradient(180deg, #82414c, #5e2e42 41%, #522940 42%, #2e2032);
+  clip-path: polygon(0 21%,6% 13%,10% 22%,18% 20%,24% 36%,45% 41%,55% 38%,72% 29%,85% 5%,92% 8%,100% 25%,100% 100%,0 100%);
+}
+
+.western-cast {
+  position: absolute;
+  inset: 19% 12% 10%;
+  animation: western-hide .21s 1.29s both;
+}
+
+.western-cowboy {
+  --vest: #378590;
+  position: absolute;
+  inset: 10% auto 0 8%;
+  width: 25%;
+  transform-origin: 50% 100%;
+}
+
+.western-right { --vest:#b05a55; inset-inline: auto 8%; }
+
+.western-head {
+  position: absolute;
+  z-index: 3;
+  top: 12%;
+  left: 21%;
+  width: 58%;
+  aspect-ratio: 1;
+  border: .28cqw solid #ffc88a;
+  border-radius: 50%;
+  background: #322337;
+}
+
+.western-head img, .western-champion-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.western-head > b, .western-champion-photo > span {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at 50% 35%, #d5b18c 0 14%, transparent 15%),
+    radial-gradient(ellipse 30% 29% at 50% 78%, #d5b18c 99%, transparent 100%);
+}
+
+.western-head > i {
+  position: absolute;
+  z-index: 1;
+  inset: -24% -22% auto;
+  height: 39%;
+  background: linear-gradient(180deg,#dd9f5d 0 47%,#713d39 48% 70%,#ffc280 71%);
+  clip-path: polygon(0 77%,21% 70%,28% 11%,41% 4%,50% 16%,63% 4%,72% 19%,78% 68%,100% 75%,93% 95%,9% 98%);
+}
+
+.western-coat, .western-boots, .western-arm { position: absolute; }
+.western-coat {
+  inset: 43% 23% 25%;
+  background: linear-gradient(102deg,#312132 0 17%,var(--vest) 18% 75%,#35223a 76%);
+  clip-path: polygon(0 12%,30% 1%,50% 19%,69% 1%,100% 15%,94% 100%,8% 100%);
+  border-bottom: .6cqw solid #272031;
+}
+
+.western-boots {
+  inset: 70% 21% 0;
+  background: linear-gradient(#372536 0 69%,#18172b 70%);
+  clip-path: polygon(10% 0,90% 0,89% 82%,100% 90%,100% 100%,57% 100%,51% 29%,46% 100%,0 100%,0 90%,10% 82%);
+}
+
+.western-arm {
+  z-index: 2;
+  top: 48%;
+  left: 66%;
+  width: 12%;
+  height: 28%;
+  border-radius: .9cqw;
+  background: linear-gradient(var(--vest) 0 74%,#e1a371 75%);
+  transform-origin: 50% 12%;
+}
+
+.western-right .western-arm { left: 20%; }
+.western-arm > i {
+  position: absolute;
+  inset: 83% -42% -22% 28%;
+  background: #211b2d;
+  border-radius: .3cqw;
+}
+
+.western-arm::after {
+  content: '';
+  position: absolute;
+  z-index: 4;
+  inset: 119% -90% -67% -80%;
+  background: #ffe5a6;
+  opacity: 0;
+  clip-path: polygon(50% 0,59% 32%,91% 14%,76% 46%,100% 60%,65% 67%,63% 100%,45% 75%,18% 95%,24% 65%,0 54%,32% 43%,19% 13%,42% 31%);
+}
+
+[data-losing-side=right] .western-left .western-arm,
+[data-losing-side=left] .western-right .western-arm {
+  animation: western-draw .92s both;
+}
+[data-losing-side=left] .western-right { --draw-angle: 92deg; }
+[data-losing-side=right] .western-left { --draw-angle: -92deg; }
+[data-losing-side=right] .western-left .western-arm::after,
+[data-losing-side=left] .western-right .western-arm::after {
+  animation: western-flash 145ms .7s both;
+}
+[data-losing-side=right] .western-right,
+[data-losing-side=left] .western-left {
+  animation: western-fall .59s .74s both;
+}
+[data-losing-side=left] .western-left { --fall-angle: -77deg; }
+[data-losing-side=right] .western-right { --fall-angle: 77deg; }
+
+.western-verdict {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: .9cqw;
+  background: radial-gradient(ellipse,#ffdf882e,#2d142b84 72%);
+  animation: western-verdict-in .38s 1.36s both;
+}
+
+.western-champion-photo {
+  position: relative;
+  width: 29cqw;
+  aspect-ratio: 1;
+  border: .6cqw solid #ffe290;
+  border-radius: 1.35cqw;
+  background: #231b30;
+  box-shadow: 0 0 0 .42cqw #664036, 0 0 5cqw #edaa65aa;
+}
+
+.western-champion-label {
+  display: flex;
+  align-items: center;
+  gap: 1.2cqw;
+  padding: .9cqw 2cqw;
+  color: #ffe191;
+  background: #291e30;
+  border: .2cqw solid #f2be78;
+  font-size: 3.18cqw;
+}
+
+.western-champion-label svg { width: 4.5cqw; height: 3.3cqw; }
+@keyframes western-hide { to { opacity: 0; } }
+@keyframes western-draw {
+  0%,49% { transform: rotate(0); }
+  72%,76% { transform: rotate(var(--draw-angle)); }
+  84% { transform: rotate(calc(var(--draw-angle) * 1.17)); }
+  100% { transform: rotate(var(--draw-angle)); }
+}
+@keyframes western-flash { 0%,100% { opacity:0; } 30% { opacity:1; } }
+@keyframes western-fall {
+  0% { transform:none; }
+  27% { transform:rotate(calc(var(--fall-angle) * -.18)) translateY(-1cqw); }
+  100% { transform:rotate(var(--fall-angle)) translateY(1cqw); }
+}
+@keyframes western-verdict-in {
+  from { opacity:0; transform:scale(.91); }
+  to { opacity:1; transform:none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .western-finale .western-cast, .western-finale .western-round-name { visibility: hidden; }
+  .western-finale .western-verdict { animation: none; }
+}
