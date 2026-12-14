@@ -124,7 +124,7 @@ async function directRecovery() {
     atomic(path.join(io, 'state.json'), { Ready: true }); await bridge.drain();
     assert.equal(bridge.state().pendingActions, 0);
     const inbox = fs.readdirSync(path.join(io, 'inbox')).map(name => JSON.parse(fs.readFileSync(path.join(io, 'inbox', name), 'utf8')));
-    assert.equal(inbox.length, 2); assert.equal(inbox.reduce((n, row) => n + row.Amount, 0), 200);
+    assert.equal(inbox.length, 2); assert.equal(inbox.reduce((n, row) => n + row.Amount, 0), 2000);
 
     second.isConnected = false;
     await timers.advance(10000);
@@ -308,8 +308,8 @@ async function desktopJoinProfile() {
 
 async function desktopHelperLevels() {
   const defaults=JSON.parse(fs.readFileSync(DEFAULT_SETTINGS));
-  assert.deepEqual(defaults.rules.filter(r=>r.action.endsWith('_tool')).map(r=>r.amount),[20,20]);
-  assert.equal(defaults.rules.find(r=>r.action==='helper_timed').level,0);
+  assert.deepEqual(defaults.rules.filter(r=>r.action.endsWith('_tool')).map(r=>r.amount),[15,15]);
+  assert.equal(defaults.rules.find(r=>r.action==='helper_timed').level,15);
   assert.deepEqual(checkedAction('helper_big_timed',30),{action:'helper_big_timed',amount:30,level:20});
   assert.deepEqual(checkedAction('helper_big_timed',30,0),{action:'helper_big_timed',amount:30,level:0});
   for(const level of [-1,501,1.5,'20',null]) {

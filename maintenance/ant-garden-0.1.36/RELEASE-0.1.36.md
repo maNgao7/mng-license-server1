@@ -10,7 +10,7 @@ Kaydedilmiş 14 eylemin dosyası değişmedi. Aynı dosya yeni kurulumun varsay�
 
 - İlgili Nx hedefleri, kayıt/tekrar/seri/eşik, büyüme, yeme, yardımcı, kafes, WIN, menü ve hediye kataloğu kontrolleri başarılı. Güncel kaynaklar önbellek kimliğine dahildir; değişmeyen kontroller önbellekten kullanıldı.
 - Gerçek Unity oturumunda 4×100K ve tekrar teslim, 1M/2M ekle-sil, 5M taşma ve bekleyenden doldurma tam sayıyla doğrulandı. Her senaryonun açık yüzey denetiminde eksik model 0.
-- Görünür yağış durumu ilk yaklaşık 0,08–0,32sn içinde değişti. Tam yerleşme: 4×100K 5,58sn, 1M 11,95sn, 2M 19,55sn. 1M silme 1,05sn, 2M silme 1,70sn. Son doğal yuvarlanmalar bu sürelerden sonra devam edebilir.
+- Sayaç/iş durumu ilk yaklaşık 0,08–0,32sn içinde değişti; bu, bütün modellerin ilk görünme süresi değildir. Hazırlama/ekleme işinin tamamlanması: 4×100K 5,58sn, 1M 11,95sn, 2M 19,55sn. 1M silme 1,05sn, 2M silme 1,70sn. Son doğal düşüş ve yuvarlanmalar bu sürelerden sonra devam edebilir.
 - Bu makinedeki örneklerde ortalama kare 11,9–16,1ms; p99 20,9–24,9ms. İlk yoğun örnekte en uzun kare 83ms görüldü. Her donanım ve koşulda sıfır takılma iddiası yoktur.
 - Yoğunluk sonrasında görünür meyve yenebildi; normal yardımcı 9756, büyük yardımcı 20842 topladı. Kafes hareketi ve ESC/B ayar yolları çalıştı.
 - @thecadyxd gerçek LIVE bağlantısı kuruldu: 9 yorum, 6 hediye, 13 beğeni, 1 takip. 29 olayda portre kaynak alanları geldi. Bu sayım her profilin HD dosyasının ve duyulan ses kalitesinin ayrı görsel/işitsel onayı değildir.

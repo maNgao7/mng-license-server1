@@ -1,0 +1,134 @@
+{
+  "publishedToGitHub": true,
+  "sourceCommit": "18a319cfe351d626eea134073904f863a896b139",
+  "revision": 2026121405,
+  "game": {
+    "version": "0.1.36",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/tag/ant-garden-0.1.36",
+    "package": {
+      "schema": 1,
+      "id": "ant-garden",
+      "version": "0.1.36",
+      "file": "Ant-Garden-Windows-x64.zip",
+      "bytes": 588260231,
+      "sha256": "cb68f7dc2e3b9b9b558b276d63ffbcde9b4dc057d033ab10e293f4c428a9a791",
+      "entries": 3854,
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ant-garden-0.1.36/Ant-Garden-Windows-x64.zip",
+      "userAuthorization": "User explicitly confirmed full game distribution permission; no license document reviewed; DRM components unchanged",
+      "published": true
+    }
+  },
+  "launcher": {
+    "version": "8.0.27",
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/tag/v8.0.27",
+    "latest": true
+  },
+  "assets": [
+    {
+      "name": "Ant-Garden-Windows-x64.zip",
+      "size": 588260231,
+      "digest": "sha256:cb68f7dc2e3b9b9b558b276d63ffbcde9b4dc057d033ab10e293f4c428a9a791",
+      "browser_download_url": "https://github.com/maNgao7/mng-license-server1/releases/download/ant-garden-0.1.36/Ant-Garden-Windows-x64.zip"
+    },
+    {
+      "name": "KARINCA-1797266623042.png",
+      "size": 3119249,
+      "digest": "sha256:d86abfd085a955e02e22dc2acdf6c41b50dc053c9728692cc339a5797700859a",
+      "browser_download_url": "https://github.com/maNgao7/mng-license-server1/releases/download/ant-garden-0.1.36/KARINCA-1797266623042.png"
+    },
+    {
+      "name": "latest.yml",
+      "size": 486,
+      "digest": "sha256:425ccb6102e69f707b372ca2800385210b2367acc2af9ff0d318988dc3d04248",
+      "browser_download_url": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.27/latest.yml"
+    },
+    {
+      "name": "TikMnG-8.0.27-Portable.exe",
+      "size": 317502938,
+      "digest": "sha256:c3cd5e0f2e4923256cc92c785d556ab92e70802cb1d6b11201463d9a199ca955",
+      "browser_download_url": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.27/TikMnG-8.0.27-Portable.exe"
+    },
+    {
+      "name": "TikMnG-Setup-8.0.27.exe",
+      "size": 317681501,
+      "digest": "sha256:25c73ee733dd8dfec857f284d72fad3dacec76f62e343075427a5bbf1d0bc1a0",
+      "browser_download_url": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.27/TikMnG-Setup-8.0.27.exe"
+    },
+    {
+      "name": "TikMnG-Setup-8.0.27.exe.blockmap",
+      "size": 329230,
+      "digest": "sha256:370d49573149447ff39b62542707d37ab437da849f7d2fa35299556fdddeaaa9",
+      "browser_download_url": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.27/TikMnG-Setup-8.0.27.exe.blockmap"
+    }
+  ],
+  "savedRules": 14,
+  "giftCatalog": 905,
+  "savedActionsSha256": "dda7449c1626b7e95747f7dd6252e90be1e470863b7580f67fc14bf8948a4075",
+  "native": {
+    "passed": true,
+    "cases": [
+      {
+        "name": "four-100K-and-replay",
+        "firstStateSeconds": 0.08372629999939818,
+        "completeSeconds": 5.576396899999963
+      },
+      {
+        "name": "one-million",
+        "firstStateSeconds": 0.08145730000069307,
+        "completeSeconds": 11.947557299999971
+      },
+      {
+        "name": "remove-one-million",
+        "firstStateSeconds": 0.24230350000107137,
+        "completeSeconds": 1.0519117999992886
+      },
+      {
+        "name": "two-million",
+        "firstStateSeconds": 0.08311890000004496,
+        "completeSeconds": 19.550015799999528
+      },
+      {
+        "name": "remove-two-million",
+        "firstStateSeconds": 0.3243605999996362,
+        "completeSeconds": 1.7023862000005465
+      },
+      {
+        "name": "capacity-overflow",
+        "firstStateSeconds": 0.08268519999910495,
+        "completeSeconds": 27.896526299999095
+      },
+      {
+        "name": "overflow-refills",
+        "firstStateSeconds": 0.24351629999910074,
+        "completeSeconds": 11.0893331999996
+      }
+    ],
+    "measurementNotes": "firstStateSeconds measures counter/work state, not first visible frame. completeSeconds measures work/surface readiness; natural falling and rolling can continue. No zero-stutter guarantee."
+  },
+  "nativeResultsPassed": true,
+  "live": {
+    "account": "thecadyxd",
+    "connected": true,
+    "events": {
+      "chat": 9,
+      "gift": 6,
+      "like": 13,
+      "follow": 1
+    }
+  },
+  "cleanEntryLaunch": {
+    "passed": true,
+    "nativeCount": 1,
+    "ready": true,
+    "cleanupError": null
+  },
+  "zipInstall": {
+    "passed": true,
+    "version": "0.1.36",
+    "rules": 14,
+    "gifts": 905,
+    "archiveSha256": "cb68f7dc2e3b9b9b558b276d63ffbcde9b4dc057d033ab10e293f4c428a9a791"
+  },
+  "renderDeploymentConfirmed": false,
+  "distributionAuthorization": "Explicit user confirmation; license document not reviewed; DRM unchanged"
+}
