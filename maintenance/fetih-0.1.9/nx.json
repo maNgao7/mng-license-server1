@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "analytics": false,
+  "neverConnectToCloud": true,
+  "cacheDirectory": ".nx/cache",
+  "useDaemonProcess": false,
+  "targetDefaults": {
+    "nx:run-commands": { "cache": true }
+  }
+}

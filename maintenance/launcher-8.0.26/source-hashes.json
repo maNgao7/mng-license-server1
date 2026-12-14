@@ -1,0 +1,10 @@
+[
+  {
+    "name": "lib/game-library.cjs",
+    "sha256": "c101d1fd23392cf2242d3d3c29e1db0f20d1f4000cb6ca9dbbe048720eacca84"
+  },
+  {
+    "name": "renderer/workspace.js",
+    "sha256": "d7bde0744f325ba1756b0a2e2fe6711f0b6caefc0e3a87dbb951b9445ced4a30"
+  }
+]

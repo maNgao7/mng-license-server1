@@ -1,5 +1,5 @@
 {
-  "revision": 2026121403,
+  "revision": 2026121404,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -105,7 +105,7 @@
       "cover": "fetih-v1",
       "isNew": false,
       "tagline": "Türkiye ve Dünya haritalarında yayınınla fethe çık.",
-      "description": "Türkiye ve Dünya haritalarında ordularını yönet. Katıl, takip ve her 100 kişisel beğeni 250 asker verir. Sağdaki paletten elle asker dağıt; karargâh ve araçları sen ekle. Hediyeler profili veya oyunu etkilemez.",
+      "description": "Türkiye ve Dünya haritalarında ordularını yönet. Katıl, takip ve her 100 kişisel beğeni 250 asker verir. Sağdaki paletten elle asker dağıt. Bağımsız boş hediye alıcısı yayın bağlantısıyla otomatik çalışır; hediye profili, orduyu veya oyun eylemini etkilemez.",
       "features": [
         "Katıl, takip ve her 100 beğeni: 250 asker",
         "Elle asker dağıtımı ve seviyeli karargâh",

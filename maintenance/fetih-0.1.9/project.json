@@ -1,0 +1,123 @@
+{
+  "name": "fetih-checks",
+  "root": ".",
+  "targets": {
+    "headquarters": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/project/mod/WarRules.gd",
+        "{projectRoot}/project/qa/rules/check-headquarters-levels.gd",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "outputs": [
+        "{projectRoot}/check-results/headquarters.log"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs headquarters"
+      }
+    },
+    "palette": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/project/mod/SoldierPalette.gd",
+        "{projectRoot}/project/mod/ArmyCard.gd",
+        "{projectRoot}/project/qa/check-soldier-palette.gd",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "outputs": [
+        "{projectRoot}/check-results/palette.log"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs palette"
+      }
+    },
+    "participation": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/project/mod/**/*",
+        "{projectRoot}/project/assets/**/*",
+        "{projectRoot}/project/Main.tscn",
+        "{projectRoot}/project/project.godot",
+        "{projectRoot}/project/qa/check-free-participation.gd",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "outputs": [
+        "{projectRoot}/check-results/participation.log"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs participation"
+      }
+    },
+    "bridge": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/payload/bridge/runtime/lib/**/*.cjs",
+        "{projectRoot}/payload/bridge/runtime/vendor/**/*.cjs",
+        "{projectRoot}/payload/bridge/runtime/runtime-manifest.json",
+        "{projectRoot}/project/qa/no-gift-bridge.test.cjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "outputs": [
+        "{projectRoot}/check-results/bridge.log"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs bridge"
+      }
+    },
+    "syntax": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/project/mod/LiveWar.gd",
+        "{projectRoot}/project/mod/WarRules.gd",
+        "{projectRoot}/project/mod/FirstRunGuide.gd",
+        "{projectRoot}/project/qa/check-free-participation.gd",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "outputs": [
+        "{projectRoot}/check-results/syntax.log"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs syntax"
+      }
+    },
+    "private-gifts": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/payload/bridge/runtime/lib/**/*.cjs",
+        "{projectRoot}/payload/bridge/runtime/vendor/**/*.cjs",
+        "{projectRoot}/project/qa/private-gift-receiver.test.cjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "outputs": [
+        "{projectRoot}/check-results/private-gifts.log"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs private-gifts"
+      }
+    }
+  }
+}

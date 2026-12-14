@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121403,
-  "publishedAt": "2026-12-14T00:54:51.942477Z",
+  "revision": 2026121404,
+  "publishedAt": "2026-12-14T13:33:45.187Z",
   "games": [
     {
       "id": "post-vs",
@@ -95,11 +95,11 @@
     {
       "id": "fetih",
       "title": "Fetih",
-      "description": "Türkiye ve Dünya haritalarında ordularını yönet. Katıl, takip ve her 100 kişisel beğeni 250 asker verir. Sağdaki paletten elle asker dağıt; karargâh ve araçları sen ekle. Hediyeler profili veya oyunu etkilemez.",
-      "version": "0.1.8",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.8/Fetih-Windows-x64.zip",
-      "sha256": "b3a0a0594bfe0f41898e38e6663b9f4b005fbd40d242fae0ac7a39b9713abd3c",
-      "bytes": 178166463,
+      "description": "Türkiye ve Dünya haritalarında ordularını yönet. Katıl, takip ve her 100 kişisel beğeni 250 asker verir. Sağdaki paletten elle asker dağıt. Bağımsız boş hediye alıcısı yayın bağlantısıyla otomatik çalışır; hediye profili, orduyu veya oyun eylemini etkilemez.",
+      "version": "0.1.9",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/fetih-0.1.9/Fetih-Windows-x64.zip",
+      "sha256": "a98a93a908606f5c98632f61c0cd736b92bd7ff2ef4e3f4dc549df0857b52a68",
+      "bytes": 178168829,
       "requirements": "Windows 10/11 64 bit. Oyun motoru pakete dahildir; Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri için internet bağlantısı gerekir.",
       "resources": [
         {
@@ -2724,10 +2724,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.25",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.25/TikMnG-Setup-8.0.25.exe",
-    "changelog": "Profil Puanlama yayın widget’ı en yüksek puanları ve oyunun HD fotoğrafını gösterir. Gönderi VS HD fotoğrafları, katılım sırası ve temiz tur geçişi güncellendi.",
-    "bytes": 312438703,
-    "sha256": "506e531fbfecaf18d589a723ced89d4fc194607dffe1d25679d7e9e4acfadc66"
+    "version": "8.0.26",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.26/TikMnG-Setup-8.0.26.exe",
+    "changelog": "Profil Puanlama güncellerken doğru oyun paketi seçilir. Daha yeni bir paket yayımlanırsa güncelleme sınırlı olarak otomatik devam eder. HD fotoğraflar ve en yüksek puan widget düzeltmeleri korunur. Fetih 0.1.9 bağımsız hediye alıcısı genel kataloğa eklendi.",
+    "bytes": 312439850,
+    "sha256": "98214e92bc4546011260bf55c54b0eb511137680c0a0b3a0149c0d533d1ed211"
   }
 }

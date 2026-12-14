@@ -1,0 +1,12 @@
+{
+  "version": "0.1.9",
+  "baseVersion": "0.1.8",
+  "sha256": "a98a93a908606f5c98632f61c0cd736b92bd7ff2ef4e3f4dc549df0857b52a68",
+  "bytes": 178168829,
+  "focusedChecks": [
+    "syntax",
+    "participation",
+    "private-gifts"
+  ],
+  "realLiveTest": false
+}

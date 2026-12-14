@@ -1,0 +1,9 @@
+version: 8.0.26
+files:
+  - url: TikMnG-Setup-8.0.26.exe
+    sha512: f7NoXwF1LxFkzvyZEgaO4U+Mo6eBxHzHgQ1JCORs/GxhyseIY1zGnzP9Vo7IuYPIxrSdPX71uj823YSZJzg4Eg==
+    size: 312439850
+path: TikMnG-Setup-8.0.26.exe
+sha512: f7NoXwF1LxFkzvyZEgaO4U+Mo6eBxHzHgQ1JCORs/GxhyseIY1zGnzP9Vo7IuYPIxrSdPX71uj823YSZJzg4Eg==
+releaseNotes: Profil Puanlama güncellemesi doğru oyun paketini seçer. Kurulum sırasında daha yeni paket yayımlanırsa güncelleme sınırlı olarak devam eder; ilerleme yoksa mevcut oyun ve ayarlar korunarak açık hata gösterilir.
+releaseDate: '2026-12-14T13:32:37.549Z'
