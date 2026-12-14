@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "electron": "31.7.7",
+  "gameVersion": "0.1.36",
+  "archiveSha256": "cb68f7dc2e3b9b9b558b276d63ffbcde9b4dc057d033ab10e293f4c428a9a791",
+  "cleanInstall": true,
+  "repairPreservedActions": true,
+  "rules": 14,
+  "gifts": 905,
+  "phases": [
+    "checking",
+    "extracting",
+    "preserving",
+    "validating",
+    "activating",
+    "complete",
+    "checking",
+    "extracting",
+    "preserving",
+    "validating",
+    "activating",
+    "complete"
+  ]
+}

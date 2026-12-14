@@ -1,0 +1,79 @@
+{
+  "name": "launcher-ant-checks",
+  "root": ".",
+  "targets": {
+    "rating-widgets": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/lib/game-widget*.cjs",
+        "{projectRoot}/lib/native-game-widget.cjs",
+        "{projectRoot}/renderer/widgets/*.js",
+        "{projectRoot}/renderer/widgets/native/puanlama*.html",
+        "{projectRoot}/tests/rating-widgets.browser.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "options": {
+        "command": "node --test tests/rating-widgets.browser.cjs"
+      }
+    },
+    "ant-package": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/lib/ant-package.cjs",
+        "{projectRoot}/lib/archive.cjs",
+        "{projectRoot}/lib/game-file-system.cjs",
+        "{projectRoot}/lib/ant-payload.cjs",
+        "{projectRoot}/lib/download.cjs",
+        "{projectRoot}/lib/game-launch-session.cjs",
+        "{projectRoot}/lib/game-library.cjs",
+        "{projectRoot}/lib/install-paths.cjs",
+        "{projectRoot}/lib/platform.cjs",
+        "{projectRoot}/tests/ant-package.test.cjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/package-lock.json",
+        {
+          "runtime": "node --version"
+        },
+        {
+          "runtime": "node -p \"require('./node_modules/nx/package.json').version\""
+        }
+      ],
+      "options": {
+        "command": "node --test tests/ant-package.test.cjs"
+      }
+    },
+    "ant-workspace": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/lib/platform.cjs",
+        "{projectRoot}/lib/content-catalog.cjs",
+        "{projectRoot}/lib/game-announcements.cjs",
+        "{projectRoot}/main.js",
+        "{projectRoot}/renderer/workspace.js",
+        "{projectRoot}/lib/published-games.json",
+        "{projectRoot}/lib/catalog-defaults.json",
+        "{projectRoot}/lib/game-resources*",
+        "{projectRoot}/renderer/assets/gift-guides/ant-garden.png",
+        "{projectRoot}/renderer/assets/game-covers/ant-garden.png",
+        "{projectRoot}/lib/ant-package.cjs",
+        "{projectRoot}/tests/ant-workspace.test.cjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/package-lock.json",
+        {
+          "runtime": "node --version"
+        },
+        {
+          "runtime": "node -p \"require('./node_modules/nx/package.json').version\""
+        }
+      ],
+      "options": {
+        "command": "node --test tests/ant-workspace.test.cjs"
+      }
+    }
+  }
+}

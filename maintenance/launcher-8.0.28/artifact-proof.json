@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "version": "8.0.28",
+  "artifacts": {
+    "TikMnG-Setup-8.0.28.exe": {
+      "bytes": 317681848,
+      "sha256": "941f45df0abe1f8cbc0817268834f7945e750441af32bc37bd0d5972c72ab1d2",
+      "sha512": "5wxTOIrN1LIZPMcU+Og6+GUdOw6KivVLHhdoJy9gFSk61LM2CuALqKxLMxuZH+R4/aXQ0VLvngh905Y+nj6ojA=="
+    },
+    "TikMnG-8.0.28-Portable.exe": {
+      "bytes": 317503270,
+      "sha256": "4555332989d3d0272ae7c1471fd99d9cc3200b7777dc935c6505b9c856829767",
+      "sha512": "GkKZ1KQcwECCJ/Idd5KctPBKyKyt7HQuM4HxH0lmBGMiEUSDj4q3R5Sa9PvefYg8efh381BHzlwiYxzMtFfwpQ=="
+    },
+    "TikMnG-Setup-8.0.28.exe.blockmap": {
+      "bytes": 329302,
+      "sha256": "025e47e0d5e36352088a90b435e6bc14c7318fc4dc91b752ee5226deb155a075",
+      "sha512": "TpnfPQdX7XC5qNRQ0gkB6mIx0U30+DxfB+5cbcDlOM5ZDzG+R57cm2JjTfeF5ZYYGtwnwqfOi1lxIz8FVuPK0A=="
+    },
+    "latest.yml": {
+      "bytes": 475,
+      "sha256": "a4d35b07fa90c123e8f7e851ef417bef5fc3da3b389c5701c016663ee4f88496",
+      "sha512": "CnSE3D5NqO+d9ezoKjDkvoOK9hff3rgKQQbWMTyds6X/ju9blLFECSbebHDYhCDHc9pTkQZvNT3Z8barrKmFaw=="
+    }
+  },
+  "game": {
+    "id": "ant-garden",
+    "title": "Karınca Bahçesi",
+    "version": "0.1.36",
+    "description": "Bahçedeki meyveleri topla; büyü, süreli yardımcılar çağır ve yayın etkileşimlerini oyun içindeki B panelinden yönet.",
+    "requirements": "Windows 10/11 64 bit. Tam oyun tek paketle kurulur; ayrı oyun veya demo kurulumu gerekmez. TikMnG Launcher 8.0.27 veya üzeri. Canlı yayın etkileşimleri için internet gerekir.",
+    "resources": [],
+    "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ant-garden-0.1.36/Ant-Garden-Windows-x64.zip",
+    "sha256": "cb68f7dc2e3b9b9b558b276d63ffbcde9b4dc057d033ab10e293f4c428a9a791",
+    "bytes": 588260231
+  }
+}
