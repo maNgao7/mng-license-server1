@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {createPortraitCache}=require('../bridge/lib/portraits.cjs');
+const root=process.argv[2];if(!root)throw new Error('Provide an isolated cache directory');
+fs.mkdirSync(root,{recursive:true});
+const order=[];
+const nativeImage={createFromBuffer(bytes){return{getSize:()=>({width:128,height:128}),isEmpty:()=>false,resize:()=>({toPNG:()=>bytes})};}};
+const cache=createPortraitCache(root,nativeImage,async url=>{order.push(url);return Buffer.from(url);});
+const key='a'.repeat(64);
+assert.equal(cache.getFor(key,[{url:'https://example.tiktokcdn.com/large',rank:4},{url:'https://example.tiktokcdn.com/small',rank:1}]),key);
+setTimeout(()=>{assert.equal(order[0],'https://example.tiktokcdn.com/small');assert.equal(order[1],'https://example.tiktokcdn.com/large');assert.equal(fs.readFileSync(path.join(root,key+'.png'),'utf8'),'https://example.tiktokcdn.com/large');console.log('PASS: small portrait first, asynchronous upgrade at the same key');},30);

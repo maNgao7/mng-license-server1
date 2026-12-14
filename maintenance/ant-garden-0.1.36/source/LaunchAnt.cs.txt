@@ -1,0 +1,7 @@
+using System;
+using System.IO;
+using System.Diagnostics;
+using System.Windows.Forms;
+class LaunchAnt {
+ [STAThread] static void Main(){try{var root=AppDomain.CurrentDomain.BaseDirectory;var dir=Path.Combine(root,"TikMnGLauncher");var exe=Path.Combine(dir,"electron.exe");if(!File.Exists(exe)||!File.Exists(Path.Combine(root,"Summer For Ant.exe")))throw new Exception("Oyun dosyaları eksik. Paketi yeniden kurun.");var info=new ProcessStartInfo(exe,"\""+dir+"\""){WorkingDirectory=dir,UseShellExecute=false,CreateNoWindow=true};info.EnvironmentVariables["ANT_GAME_ROOT"]=root;Process.Start(info);}catch(Exception e){MessageBox.Show(e.Message,"TikMnG Karınca Bahçesi",MessageBoxButtons.OK,MessageBoxIcon.Error);}}
+}

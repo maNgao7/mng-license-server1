@@ -1,0 +1,1346 @@
+{
+  "schema": 1,
+  "source": "Installed TikMnG Launcher 8.0.23 resources/app.asar (+ app.asar.unpacked); missing declared packages from matching local trees",
+  "entryPoints": [
+    "tiktok-live-connector",
+    "ws"
+  ],
+  "packages": [
+    {
+      "path": "node_modules/@bufbuild/protobuf",
+      "name": "@bufbuild/protobuf",
+      "version": "2.16.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 183,
+      "bytes": 1133585,
+      "licenseFiles": [],
+      "license": "(Apache-2.0 AND BSD-3-Clause)",
+      "sha256": "2248789ffe52e8f3fac8e1e31cb5614b4140d0b2d1deaed5deec4dbf211a7ae5",
+      "licenseNote": "No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated."
+    },
+    {
+      "path": "node_modules/@keyv/serialize",
+      "name": "@keyv/serialize",
+      "version": "1.1.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 6377,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "dcf1d8e6c56abf4a402bc2ca0797a9c986ebabaa8f16770b02b402f6127637c4"
+    },
+    {
+      "path": "node_modules/@sec-ant/readable-stream",
+      "name": "@sec-ant/readable-stream",
+      "version": "0.4.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 11,
+      "bytes": 6530,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "48d71423077564dac05c058d6fc56e410c09b72e874ba90e5ceb954f60181023"
+    },
+    {
+      "path": "node_modules/@types/http-cache-semantics",
+      "name": "@types/http-cache-semantics",
+      "version": "4.2.0",
+      "source": "Forza 0.5.5 local dependency tree",
+      "dependencies": [],
+      "files": 4,
+      "bytes": 12149,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "8d52a261dc1f2b61cb259102622b6805957efbb5e18f8dfa8c5c078fe90b2f89"
+    },
+    {
+      "path": "node_modules/agent-base",
+      "name": "agent-base",
+      "version": "6.0.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "debug",
+          "range": "4",
+          "kind": "dependency",
+          "resolved": "node_modules/debug"
+        }
+      ],
+      "files": 5,
+      "bytes": 19270,
+      "licenseFiles": [],
+      "license": "MIT",
+      "sha256": "f08ddbde9b36cf1394ea481f93fc7dc6635f167158e1473f81515db35dfb7f87",
+      "licenseNote": "No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated."
+    },
+    {
+      "path": "node_modules/asynckit",
+      "name": "asynckit",
+      "version": "0.4.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 19,
+      "bytes": 18993,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "eb14caf666dd9b697b38b328195bbd0bedde676c2a7105a4e262f68934fa4b5e"
+    },
+    {
+      "path": "node_modules/axios",
+      "name": "axios",
+      "version": "1.20.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "follow-redirects",
+          "range": "^1.16.0",
+          "kind": "dependency",
+          "resolved": "node_modules/follow-redirects"
+        },
+        {
+          "name": "form-data",
+          "range": "^4.0.6",
+          "kind": "dependency",
+          "resolved": "node_modules/form-data"
+        },
+        {
+          "name": "https-proxy-agent",
+          "range": "^5.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/https-proxy-agent"
+        },
+        {
+          "name": "proxy-from-env",
+          "range": "^2.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/proxy-from-env"
+        }
+      ],
+      "files": 84,
+      "bytes": 1185916,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "ed4da72c48b2b3c3e01d80221b13f619988720717db8302a4538c3c3fca43556"
+    },
+    {
+      "path": "node_modules/byte-counter",
+      "name": "byte-counter",
+      "version": "0.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 3075,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "616c36f676b2defa3a6593a60fc0acd291ffa38818afd18b8d1277fe8c792b4f"
+    },
+    {
+      "path": "node_modules/call-bind-apply-helpers",
+      "name": "call-bind-apply-helpers",
+      "version": "1.0.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "es-errors",
+          "range": "^1.3.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-errors"
+        },
+        {
+          "name": "function-bind",
+          "range": "^1.1.2",
+          "kind": "dependency",
+          "resolved": "node_modules/function-bind"
+        }
+      ],
+      "files": 10,
+      "bytes": 4550,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "188939b4f67a1b9c61e265153afbba99366b96d7aa4e0a05aff3532677ddf075"
+    },
+    {
+      "path": "node_modules/chunk-data",
+      "name": "chunk-data",
+      "version": "0.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 6187,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "7cdcca6d036769e6c356c8c4c1812c3a7524869b8c7f7272dbced403f5753f8d"
+    },
+    {
+      "path": "node_modules/combined-stream",
+      "name": "combined-stream",
+      "version": "1.0.8",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "delayed-stream",
+          "range": "~1.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/delayed-stream"
+        }
+      ],
+      "files": 3,
+      "bytes": 6360,
+      "licenseFiles": [
+        "License"
+      ],
+      "license": "MIT",
+      "sha256": "c75cb2b903e55704d0a113d9f84ebd552c61c88fcd98c3c63320adc5ea404fcc"
+    },
+    {
+      "path": "node_modules/debug",
+      "name": "debug",
+      "version": "4.4.3",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "ms",
+          "range": "^2.1.3",
+          "kind": "dependency",
+          "resolved": "node_modules/ms"
+        }
+      ],
+      "files": 6,
+      "bytes": 20109,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "67b2b79ecf9d8daa30b32b6a8b2ad5a728a09cc8a3186a44a399618ff849c37c"
+    },
+    {
+      "path": "node_modules/delayed-stream",
+      "name": "delayed-stream",
+      "version": "1.0.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 4,
+      "bytes": 4035,
+      "licenseFiles": [
+        "License"
+      ],
+      "license": "MIT",
+      "sha256": "0109ed4d2603b3514a3d70e9e0bdb739eb7aae0f06245143cc0b11324bcbfb19"
+    },
+    {
+      "path": "node_modules/dunder-proto",
+      "name": "dunder-proto",
+      "version": "1.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "call-bind-apply-helpers",
+          "range": "^1.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/call-bind-apply-helpers"
+        },
+        {
+          "name": "es-errors",
+          "range": "^1.3.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-errors"
+        },
+        {
+          "name": "gopd",
+          "range": "^1.2.0",
+          "kind": "dependency",
+          "resolved": "node_modules/gopd"
+        }
+      ],
+      "files": 6,
+      "bytes": 5111,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "1419c48aaa361029062dccad91817c7aeb0bad03f5c12fda383972cfb5fd25a5"
+    },
+    {
+      "path": "node_modules/es-define-property",
+      "name": "es-define-property",
+      "version": "1.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 2974,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "41159b24a49d850032dad148b7d99beb8f0064c83d201418e76946989423e026"
+    },
+    {
+      "path": "node_modules/es-errors",
+      "name": "es-errors",
+      "version": "1.3.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 10,
+      "bytes": 6099,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "a3d61cd4887bd5a69c73d26040fbade6f1a2acc3c648859aa0770ab2f5f26460"
+    },
+    {
+      "path": "node_modules/es-object-atoms",
+      "name": "es-object-atoms",
+      "version": "1.1.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "es-errors",
+          "range": "^1.3.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-errors"
+        }
+      ],
+      "files": 7,
+      "bytes": 3371,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "7fd1b1de963bed20bfa531ac875b2c9ac5fbcc6ea15d269de26ebc4de0176879"
+    },
+    {
+      "path": "node_modules/es-set-tostringtag",
+      "name": "es-set-tostringtag",
+      "version": "2.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "es-errors",
+          "range": "^1.3.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-errors"
+        },
+        {
+          "name": "get-intrinsic",
+          "range": "^1.2.6",
+          "kind": "dependency",
+          "resolved": "node_modules/get-intrinsic"
+        },
+        {
+          "name": "has-tostringtag",
+          "range": "^1.0.2",
+          "kind": "dependency",
+          "resolved": "node_modules/has-tostringtag"
+        },
+        {
+          "name": "hasown",
+          "range": "^2.0.2",
+          "kind": "dependency",
+          "resolved": "node_modules/hasown"
+        }
+      ],
+      "files": 5,
+      "bytes": 4074,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "c4724cde18dee4e8f033af116f4ff0ed5da072d91367a15005ac3602b3460f9c"
+    },
+    {
+      "path": "node_modules/follow-redirects",
+      "name": "follow-redirects",
+      "version": "1.16.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 6,
+      "bytes": 23937,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "43f65037bc8e82783e3e382528cfd484cedc25645e756579464164132f0137b4"
+    },
+    {
+      "path": "node_modules/form-data",
+      "name": "form-data",
+      "version": "4.0.6",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "asynckit",
+          "range": "^0.4.0",
+          "kind": "dependency",
+          "resolved": "node_modules/asynckit"
+        },
+        {
+          "name": "combined-stream",
+          "range": "^1.0.8",
+          "kind": "dependency",
+          "resolved": "node_modules/combined-stream"
+        },
+        {
+          "name": "es-set-tostringtag",
+          "range": "^2.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-set-tostringtag"
+        },
+        {
+          "name": "hasown",
+          "range": "^2.0.4",
+          "kind": "dependency",
+          "resolved": "node_modules/hasown"
+        },
+        {
+          "name": "mime-types",
+          "range": "^2.1.35",
+          "kind": "dependency",
+          "resolved": "node_modules/mime-types"
+        }
+      ],
+      "files": 5,
+      "bytes": 18091,
+      "licenseFiles": [
+        "License"
+      ],
+      "license": "MIT",
+      "sha256": "f21978ca3f817bad9c61c50076fca4a5631ceb229f220d439002ebe54f7ced82"
+    },
+    {
+      "path": "node_modules/function-bind",
+      "name": "function-bind",
+      "version": "1.1.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 4766,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "df37d503d85c2f1d5bc499fe0ccf096689c4d28a5da2a5cb8c3999a5606ae953"
+    },
+    {
+      "path": "node_modules/get-intrinsic",
+      "name": "get-intrinsic",
+      "version": "1.3.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "call-bind-apply-helpers",
+          "range": "^1.0.2",
+          "kind": "dependency",
+          "resolved": "node_modules/call-bind-apply-helpers"
+        },
+        {
+          "name": "es-define-property",
+          "range": "^1.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/es-define-property"
+        },
+        {
+          "name": "es-errors",
+          "range": "^1.3.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-errors"
+        },
+        {
+          "name": "es-object-atoms",
+          "range": "^1.1.1",
+          "kind": "dependency",
+          "resolved": "node_modules/es-object-atoms"
+        },
+        {
+          "name": "function-bind",
+          "range": "^1.1.2",
+          "kind": "dependency",
+          "resolved": "node_modules/function-bind"
+        },
+        {
+          "name": "get-proto",
+          "range": "^1.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/get-proto"
+        },
+        {
+          "name": "gopd",
+          "range": "^1.2.0",
+          "kind": "dependency",
+          "resolved": "node_modules/gopd"
+        },
+        {
+          "name": "has-symbols",
+          "range": "^1.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/has-symbols"
+        },
+        {
+          "name": "hasown",
+          "range": "^2.0.2",
+          "kind": "dependency",
+          "resolved": "node_modules/hasown"
+        },
+        {
+          "name": "math-intrinsics",
+          "range": "^1.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/math-intrinsics"
+        }
+      ],
+      "files": 4,
+      "bytes": 17513,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "0a54baec817b48c6aa5f0c5a4bc6171a29c8d2f44e83d7210697b677950cdae2"
+    },
+    {
+      "path": "node_modules/get-proto",
+      "name": "get-proto",
+      "version": "1.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "dunder-proto",
+          "range": "^1.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/dunder-proto"
+        },
+        {
+          "name": "es-object-atoms",
+          "range": "^1.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/es-object-atoms"
+        }
+      ],
+      "files": 7,
+      "bytes": 3880,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "d0b05a8a575b5b0d159eefd169cc946fa7ce7bd81000c70141d80f7e150a457b"
+    },
+    {
+      "path": "node_modules/gopd",
+      "name": "gopd",
+      "version": "1.2.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 2799,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "e9454671a2df24a2f30473188e3eca6abad9c9b4b2efc3ab7bb4613a20c7906f"
+    },
+    {
+      "path": "node_modules/has-symbols",
+      "name": "has-symbols",
+      "version": "1.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 6,
+      "bytes": 5514,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "a16f5188a313e735e37ff64eb82abd7736e2e58adf1e3ddeade948269284e7a5"
+    },
+    {
+      "path": "node_modules/has-tostringtag",
+      "name": "has-tostringtag",
+      "version": "1.0.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "has-symbols",
+          "range": "^1.0.3",
+          "kind": "dependency",
+          "resolved": "node_modules/has-symbols"
+        }
+      ],
+      "files": 6,
+      "bytes": 6977,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "3e820547c9a5b82ac154286eb5df74556565b328d8a639ba8e7d873f0884caee"
+    },
+    {
+      "path": "node_modules/hasown",
+      "name": "hasown",
+      "version": "2.0.4",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "function-bind",
+          "range": "^1.1.2",
+          "kind": "dependency",
+          "resolved": "node_modules/function-bind"
+        }
+      ],
+      "files": 6,
+      "bytes": 3152,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "d65f61c72b0f2481c85f82b34ccdb90282ed9b1c31b914322285d4c6b62050c1"
+    },
+    {
+      "path": "node_modules/http-cache-semantics",
+      "name": "http-cache-semantics",
+      "version": "4.3.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 37666,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "BSD-2-Clause",
+      "sha256": "bb45482f65a3faa71c7d9fcda7982de458997dfdd5ffbca57636fd968007c763"
+    },
+    {
+      "path": "node_modules/https-proxy-agent",
+      "name": "https-proxy-agent",
+      "version": "5.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "agent-base",
+          "range": "6",
+          "kind": "dependency",
+          "resolved": "node_modules/agent-base"
+        },
+        {
+          "name": "debug",
+          "range": "4",
+          "kind": "dependency",
+          "resolved": "node_modules/debug"
+        }
+      ],
+      "files": 4,
+      "bytes": 11927,
+      "licenseFiles": [],
+      "license": "MIT",
+      "sha256": "e31a8a768a080c97dc8add0299b43c0d80383c5f9ba4eb920d843c80854d44d8",
+      "licenseNote": "No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated."
+    },
+    {
+      "path": "node_modules/is-stream",
+      "name": "is-stream",
+      "version": "4.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 3152,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "06b615f9749bec1879c62637ba8d3cf6c31917de8f0fb660890d41fd26bc2872"
+    },
+    {
+      "path": "node_modules/math-intrinsics",
+      "name": "math-intrinsics",
+      "version": "1.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 18,
+      "bytes": 5394,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "4c6f70442e0ca709012a4a5e66d3b9a01ffe10253c7b5e28e8bc956542ad534e"
+    },
+    {
+      "path": "node_modules/mime-db",
+      "name": "mime-db",
+      "version": "1.52.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 200628,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "d8917ad848fde99e795af7512296e23f2f959d1e1ef54b71581206f0ede2269a"
+    },
+    {
+      "path": "node_modules/mime-types",
+      "name": "mime-types",
+      "version": "2.1.35",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "mime-db",
+          "range": "1.52.0",
+          "kind": "dependency",
+          "resolved": "node_modules/mime-db"
+        }
+      ],
+      "files": 4,
+      "bytes": 14294,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "7014e46e643c5cf0308f116246e880f616b5ff17cb4cd1ea4e142e1d22500793"
+    },
+    {
+      "path": "node_modules/ms",
+      "name": "ms",
+      "version": "2.1.3",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 4600,
+      "licenseFiles": [
+        "license.md"
+      ],
+      "license": "MIT",
+      "sha256": "7ffc9e792ff5f7c468d19bd859754d941a9b9e8dd4ef999ac5b00b691cfb74d5"
+    },
+    {
+      "path": "node_modules/proxy-from-env",
+      "name": "proxy-from-env",
+      "version": "2.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 4,
+      "bytes": 8176,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "72979bd301546a2cae76d848f3b560a301a09c70a5b5c649aad8658131d68222"
+    },
+    {
+      "path": "node_modules/quick-lru",
+      "name": "quick-lru",
+      "version": "5.1.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 3768,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "89ed6cd9d8f76a5284ce4d65167be97bad65919f97c320f0f60a00f421899357"
+    },
+    {
+      "path": "node_modules/resolve-alpn",
+      "name": "resolve-alpn",
+      "version": "1.2.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 2416,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "db51f6b5f75806a94e904ea8127bc61201ee4d5b6ea8d1d9f2b2060a19a50630"
+    },
+    {
+      "path": "node_modules/rxjs",
+      "name": "rxjs",
+      "version": "7.8.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "tslib",
+          "range": "^2.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tslib"
+        }
+      ],
+      "files": 1022,
+      "bytes": 2148205,
+      "licenseFiles": [
+        "LICENSE.txt"
+      ],
+      "license": "Apache-2.0",
+      "sha256": "33bd86b8358386d3133d1522f6bb02d314a28135dc2122d9d2fc419729859877"
+    },
+    {
+      "path": "node_modules/tagged-tag",
+      "name": "tagged-tag",
+      "version": "1.0.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 2,
+      "bytes": 1675,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "d1aca1cf4e4d174377d3300b555942aa5e10c145b75884515d2937ed7ccef410"
+    },
+    {
+      "path": "node_modules/tiktok-live-api-sdk",
+      "name": "tiktok-live-api-sdk",
+      "version": "0.4.0-beta1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "axios",
+          "range": "^1.9.0",
+          "kind": "dependency",
+          "resolved": "node_modules/axios"
+        }
+      ],
+      "files": 2,
+      "bytes": 326544,
+      "licenseFiles": [],
+      "license": "MIT",
+      "sha256": "8b7012dac9676d5b7ac016954e58253403053fc3287dcfdb7052338babe2a113",
+      "licenseNote": "No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated."
+    },
+    {
+      "path": "node_modules/tiktok-live-connector",
+      "name": "tiktok-live-connector",
+      "version": "2.4.4",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "@bufbuild/protobuf",
+          "range": "^2.2.5",
+          "kind": "dependency",
+          "resolved": "node_modules/@bufbuild/protobuf"
+        },
+        {
+          "name": "tiktok-live-api-sdk",
+          "range": "0.4.0-beta1",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-api-sdk"
+        },
+        {
+          "name": "tiktok-live-proto",
+          "range": "0.2.4",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-proto"
+        },
+        {
+          "name": "got",
+          "range": "^15.0.3",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/got"
+        },
+        {
+          "name": "typed-emitter",
+          "range": "^2.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/typed-emitter"
+        },
+        {
+          "name": "ws",
+          "range": "^8.18.2",
+          "kind": "dependency",
+          "resolved": "node_modules/ws"
+        }
+      ],
+      "files": 8,
+      "bytes": 178977,
+      "licenseFiles": [
+        "LICENSE",
+        "dist/LICENSE"
+      ],
+      "license": "AGPL-3.0-only",
+      "sha256": "2568124004f1a3741bdf95eaef1a2601617a9611ec35182ef4aacdc1085c5ca7"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/@sindresorhus/is",
+      "name": "@sindresorhus/is",
+      "version": "8.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 5,
+      "bytes": 53722,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "26ad82113fa52bae36cc97482857f1d496d073c7944cb77a079e6261ad717c7a"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/cacheable-lookup",
+      "name": "cacheable-lookup",
+      "version": "7.0.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 11773,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "409f93e8c30f5792a18c21359f627f8afe1225c98a7a4d5f95255907eb291c29"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/cacheable-request",
+      "name": "cacheable-request",
+      "version": "13.0.19",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "@types/http-cache-semantics",
+          "range": "^4.2.0",
+          "kind": "dependency",
+          "resolved": "node_modules/@types/http-cache-semantics"
+        },
+        {
+          "name": "get-stream",
+          "range": "^9.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/get-stream"
+        },
+        {
+          "name": "http-cache-semantics",
+          "range": "^4.2.0",
+          "kind": "dependency",
+          "resolved": "node_modules/http-cache-semantics"
+        },
+        {
+          "name": "keyv",
+          "range": "^5.6.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/keyv"
+        },
+        {
+          "name": "mimic-response",
+          "range": "^4.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/mimic-response"
+        },
+        {
+          "name": "normalize-url",
+          "range": "^8.1.1",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/normalize-url"
+        },
+        {
+          "name": "responselike",
+          "range": "^4.0.2",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/responselike"
+        }
+      ],
+      "files": 4,
+      "bytes": 19717,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "6f8e9622f86e0acfdb9442a49d5147a771067dd665042170ce3101aa830acabf"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/decompress-response",
+      "name": "decompress-response",
+      "version": "10.0.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "mimic-response",
+          "range": "^4.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/mimic-response"
+        }
+      ],
+      "files": 3,
+      "bytes": 4096,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "bfe8421c38720a814d514335465cf9f92698b9afb911ab7530a5db93ee12a895"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/get-stream",
+      "name": "get-stream",
+      "version": "9.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "@sec-ant/readable-stream",
+          "range": "^0.4.1",
+          "kind": "dependency",
+          "resolved": "node_modules/@sec-ant/readable-stream"
+        },
+        {
+          "name": "is-stream",
+          "range": "^4.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/is-stream"
+        }
+      ],
+      "files": 11,
+      "bytes": 13423,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "7347fe9bbb620cfeacc1fe66cb4d49d2f7b0720e894fc6fdc10d139bff07761d"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/got",
+      "name": "got",
+      "version": "15.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "@sindresorhus/is",
+          "range": "^8.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/@sindresorhus/is"
+        },
+        {
+          "name": "byte-counter",
+          "range": "^0.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/byte-counter"
+        },
+        {
+          "name": "cacheable-lookup",
+          "range": "^7.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/cacheable-lookup"
+        },
+        {
+          "name": "cacheable-request",
+          "range": "^13.0.18",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/cacheable-request"
+        },
+        {
+          "name": "chunk-data",
+          "range": "^0.1.0",
+          "kind": "dependency",
+          "resolved": "node_modules/chunk-data"
+        },
+        {
+          "name": "decompress-response",
+          "range": "^10.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/decompress-response"
+        },
+        {
+          "name": "http2-wrapper",
+          "range": "^2.2.1",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/http2-wrapper"
+        },
+        {
+          "name": "keyv",
+          "range": "^5.6.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/keyv"
+        },
+        {
+          "name": "lowercase-keys",
+          "range": "^4.0.1",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/lowercase-keys"
+        },
+        {
+          "name": "responselike",
+          "range": "^4.0.2",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/responselike"
+        },
+        {
+          "name": "type-fest",
+          "range": "^5.6.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/type-fest"
+        },
+        {
+          "name": "uint8array-extras",
+          "range": "^1.5.0",
+          "kind": "dependency",
+          "resolved": "node_modules/uint8array-extras"
+        }
+      ],
+      "files": 25,
+      "bytes": 243794,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "25a19897433ca7f80a7dcc683d2a75304f7061a54b26f795a1b9691c0627d8cb"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/http2-wrapper",
+      "name": "http2-wrapper",
+      "version": "2.2.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "quick-lru",
+          "range": "^5.1.1",
+          "kind": "dependency",
+          "resolved": "node_modules/quick-lru"
+        },
+        {
+          "name": "resolve-alpn",
+          "range": "^1.2.0",
+          "kind": "dependency",
+          "resolved": "node_modules/resolve-alpn"
+        }
+      ],
+      "files": 24,
+      "bytes": 58870,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "904f5220fc6790dde841bc2ed931a1083acc1a149c5616e87de92fa367f30845"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/keyv",
+      "name": "keyv",
+      "version": "5.6.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "@keyv/serialize",
+          "range": "^1.1.1",
+          "kind": "dependency",
+          "resolved": "node_modules/@keyv/serialize"
+        }
+      ],
+      "files": 5,
+      "bytes": 75767,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "b566a7c7227dce2cf48689f20e18f7f58ec3a92d29e674e9082cc2e866a46d52"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/lowercase-keys",
+      "name": "lowercase-keys",
+      "version": "4.0.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 2549,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "72b7737a6bcecfa913ae45f2cba886d52e026397be196defbe904343c06834d0"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/mimic-response",
+      "name": "mimic-response",
+      "version": "4.0.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 3431,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "b345c3ddd79d18ef2e21b849222e5a068c18fe27b12d5cd6df338672ac150653"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/normalize-url",
+      "name": "normalize-url",
+      "version": "8.1.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 11250,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "72e534f372b33cb54e0149f728cef377a208babbc612dc760a73c9e1996e2769"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/responselike",
+      "name": "responselike",
+      "version": "4.0.2",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "lowercase-keys",
+          "range": "^3.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tiktok-live-connector/node_modules/responselike/node_modules/lowercase-keys"
+        }
+      ],
+      "files": 3,
+      "bytes": 3027,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "676f8be08f23f9b8a91f279838513ce8f92d0b0269386592d7fbf64b2a29b87d"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/responselike/node_modules/lowercase-keys",
+      "name": "lowercase-keys",
+      "version": "3.0.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 1879,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "723a0c84688ff98bc9dc692cc2d84cf67577a2aa2cc5c2ff1207c1e64e0e74da"
+    },
+    {
+      "path": "node_modules/tiktok-live-connector/node_modules/type-fest",
+      "name": "type-fest",
+      "version": "5.10.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "tagged-tag",
+          "range": "^1.0.0",
+          "kind": "dependency",
+          "resolved": "node_modules/tagged-tag"
+        }
+      ],
+      "files": 3,
+      "bytes": 9419,
+      "licenseFiles": [
+        "license-cc0",
+        "license-mit"
+      ],
+      "license": "(MIT OR CC0-1.0)",
+      "sha256": "9ddf9bd45518317bf01dc76fe24f77f7735026db557d92272866c9edbe9a65b3"
+    },
+    {
+      "path": "node_modules/tiktok-live-proto",
+      "name": "tiktok-live-proto",
+      "version": "0.2.4",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "@bufbuild/protobuf",
+          "range": "^2.2.5",
+          "kind": "dependency",
+          "resolved": "node_modules/@bufbuild/protobuf"
+        }
+      ],
+      "files": 8,
+      "bytes": 4769527,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "AGPL-3.0-only",
+      "sha256": "47aa86c8593baaef9b492fd78165c629d8707e8f4f62bccda50d66a9f4278ad3"
+    },
+    {
+      "path": "node_modules/tslib",
+      "name": "tslib",
+      "version": "2.8.1",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 11,
+      "bytes": 66813,
+      "licenseFiles": [
+        "LICENSE.txt"
+      ],
+      "license": "0BSD",
+      "sha256": "4a8b1dac17cc299e93a78d208f2c16a1de5ad5b2229d7ef45a30a56fff89a22a"
+    },
+    {
+      "path": "node_modules/typed-emitter",
+      "name": "typed-emitter",
+      "version": "2.1.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [
+        {
+          "name": "rxjs",
+          "range": "*",
+          "kind": "optional",
+          "resolved": "node_modules/rxjs"
+        }
+      ],
+      "files": 4,
+      "bytes": 1639,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "2ee776971a1faac28d86ecf535764099a07eddee07963680c5277db22257a8ec"
+    },
+    {
+      "path": "node_modules/uint8array-extras",
+      "name": "uint8array-extras",
+      "version": "1.6.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 3,
+      "bytes": 9823,
+      "licenseFiles": [
+        "license"
+      ],
+      "license": "MIT",
+      "sha256": "4a39688c6033216881ee105b050518a0b23eab8f82303b3cd106a76165238e7e"
+    },
+    {
+      "path": "node_modules/ws",
+      "name": "ws",
+      "version": "8.22.0",
+      "source": "Installed Launcher 8.0.23",
+      "dependencies": [],
+      "files": 18,
+      "bytes": 135660,
+      "licenseFiles": [
+        "LICENSE"
+      ],
+      "license": "MIT",
+      "sha256": "ff6abada9972ed336ef75d1986d5105df3e2043587041b58ee6c80ad059ecde0"
+    }
+  ],
+  "missingOptional": [
+    {
+      "package": "ws",
+      "name": "bufferutil",
+      "kind": "peer"
+    },
+    {
+      "package": "ws",
+      "name": "utf-8-validate",
+      "kind": "peer"
+    }
+  ],
+  "files": 1651,
+  "bytes": 10978995
+}

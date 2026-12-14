@@ -1,8 +1,19 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121404,
-  "publishedAt": "2026-12-14T13:33:45.187Z",
+  "revision": 2026121405,
+  "publishedAt": "2026-12-14T17:30:41.989993Z",
   "games": [
+    {
+      "id": "ant-garden",
+      "title": "Karınca Bahçesi",
+      "version": "0.1.36",
+      "description": "Bahçedeki meyveleri topla; büyü, süreli yardımcılar çağır ve yayın etkileşimlerini oyun içindeki B panelinden yönet.",
+      "requirements": "Windows 10/11 64 bit. Tam oyun tek paketle kurulur; ayrı oyun veya demo kurulumu gerekmez. TikMnG Launcher 8.0.27 veya üzeri. Canlı yayın etkileşimleri için internet gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/ant-garden-0.1.36/Ant-Garden-Windows-x64.zip",
+      "sha256": "cb68f7dc2e3b9b9b558b276d63ffbcde9b4dc057d033ab10e293f4c428a9a791",
+      "bytes": 588260231
+    },
     {
       "id": "post-vs",
       "title": "Gönderi VS",

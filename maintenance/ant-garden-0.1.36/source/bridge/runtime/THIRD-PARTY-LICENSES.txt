@@ -1,0 +1,359 @@
+@bufbuild/protobuf@2.16.0
+node_modules/@bufbuild/protobuf
+Declared license: "(Apache-2.0 AND BSD-3-Clause)"
+License files: (standalone text absent in source package)
+No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated.
+
+@keyv/serialize@1.1.1
+node_modules/@keyv/serialize
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+@sec-ant/readable-stream@0.4.1
+node_modules/@sec-ant/readable-stream
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+@types/http-cache-semantics@4.2.0
+node_modules/@types/http-cache-semantics
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+agent-base@6.0.2
+node_modules/agent-base
+Declared license: "MIT"
+License files: (standalone text absent in source package)
+No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated.
+
+asynckit@0.4.0
+node_modules/asynckit
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+axios@1.20.0
+node_modules/axios
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+byte-counter@0.1.0
+node_modules/byte-counter
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+call-bind-apply-helpers@1.0.2
+node_modules/call-bind-apply-helpers
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+chunk-data@0.1.0
+node_modules/chunk-data
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+combined-stream@1.0.8
+node_modules/combined-stream
+Declared license: "MIT"
+License files: License
+Original available license files copied with package.
+
+debug@4.4.3
+node_modules/debug
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+delayed-stream@1.0.0
+node_modules/delayed-stream
+Declared license: "MIT"
+License files: License
+Original available license files copied with package.
+
+dunder-proto@1.0.1
+node_modules/dunder-proto
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+es-define-property@1.0.1
+node_modules/es-define-property
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+es-errors@1.3.0
+node_modules/es-errors
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+es-object-atoms@1.1.2
+node_modules/es-object-atoms
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+es-set-tostringtag@2.1.0
+node_modules/es-set-tostringtag
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+follow-redirects@1.16.1
+node_modules/follow-redirects
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+form-data@4.0.6
+node_modules/form-data
+Declared license: "MIT"
+License files: License
+Original available license files copied with package.
+
+function-bind@1.1.2
+node_modules/function-bind
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+get-intrinsic@1.3.0
+node_modules/get-intrinsic
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+get-proto@1.0.1
+node_modules/get-proto
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+gopd@1.2.0
+node_modules/gopd
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+has-symbols@1.1.0
+node_modules/has-symbols
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+has-tostringtag@1.0.2
+node_modules/has-tostringtag
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+hasown@2.0.4
+node_modules/hasown
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+http-cache-semantics@4.3.0
+node_modules/http-cache-semantics
+Declared license: "BSD-2-Clause"
+License files: LICENSE
+Original available license files copied with package.
+
+https-proxy-agent@5.0.1
+node_modules/https-proxy-agent
+Declared license: "MIT"
+License files: (standalone text absent in source package)
+No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated.
+
+is-stream@4.0.1
+node_modules/is-stream
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+math-intrinsics@1.1.0
+node_modules/math-intrinsics
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+mime-db@1.52.0
+node_modules/mime-db
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+mime-types@2.1.35
+node_modules/mime-types
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+ms@2.1.3
+node_modules/ms
+Declared license: "MIT"
+License files: license.md
+Original available license files copied with package.
+
+proxy-from-env@2.1.0
+node_modules/proxy-from-env
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+quick-lru@5.1.1
+node_modules/quick-lru
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+resolve-alpn@1.2.1
+node_modules/resolve-alpn
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+rxjs@7.8.2
+node_modules/rxjs
+Declared license: "Apache-2.0"
+License files: LICENSE.txt
+Original available license files copied with package.
+
+tagged-tag@1.0.0
+node_modules/tagged-tag
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+tiktok-live-api-sdk@0.4.0-beta1
+node_modules/tiktok-live-api-sdk
+Declared license: "MIT"
+License files: (standalone text absent in source package)
+No standalone license text in the actual installed/local package. Original package.json license metadata is preserved; no replacement copyright text generated.
+
+tiktok-live-connector@2.4.4
+node_modules/tiktok-live-connector
+Declared license: "AGPL-3.0-only"
+License files: LICENSE, dist/LICENSE
+Original available license files copied with package.
+
+@sindresorhus/is@8.1.0
+node_modules/tiktok-live-connector/node_modules/@sindresorhus/is
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+cacheable-lookup@7.0.0
+node_modules/tiktok-live-connector/node_modules/cacheable-lookup
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+cacheable-request@13.0.19
+node_modules/tiktok-live-connector/node_modules/cacheable-request
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+decompress-response@10.0.0
+node_modules/tiktok-live-connector/node_modules/decompress-response
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+get-stream@9.0.1
+node_modules/tiktok-live-connector/node_modules/get-stream
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+got@15.1.0
+node_modules/tiktok-live-connector/node_modules/got
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+http2-wrapper@2.2.1
+node_modules/tiktok-live-connector/node_modules/http2-wrapper
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+keyv@5.6.0
+node_modules/tiktok-live-connector/node_modules/keyv
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+lowercase-keys@4.0.1
+node_modules/tiktok-live-connector/node_modules/lowercase-keys
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+mimic-response@4.0.0
+node_modules/tiktok-live-connector/node_modules/mimic-response
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+normalize-url@8.1.1
+node_modules/tiktok-live-connector/node_modules/normalize-url
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+responselike@4.0.2
+node_modules/tiktok-live-connector/node_modules/responselike
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+lowercase-keys@3.0.0
+node_modules/tiktok-live-connector/node_modules/responselike/node_modules/lowercase-keys
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+type-fest@5.10.0
+node_modules/tiktok-live-connector/node_modules/type-fest
+Declared license: "(MIT OR CC0-1.0)"
+License files: license-cc0, license-mit
+Original available license files copied with package.
+
+tiktok-live-proto@0.2.4
+node_modules/tiktok-live-proto
+Declared license: "AGPL-3.0-only"
+License files: LICENSE
+Original available license files copied with package.
+
+tslib@2.8.1
+node_modules/tslib
+Declared license: "0BSD"
+License files: LICENSE.txt
+Original available license files copied with package.
+
+typed-emitter@2.1.0
+node_modules/typed-emitter
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.
+
+uint8array-extras@1.6.0
+node_modules/uint8array-extras
+Declared license: "MIT"
+License files: license
+Original available license files copied with package.
+
+ws@8.22.0
+node_modules/ws
+Declared license: "MIT"
+License files: LICENSE
+Original available license files copied with package.

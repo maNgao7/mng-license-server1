@@ -1010,10 +1010,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.26";
+const EN_GUNCEL_SURUM = "8.0.27";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.26/TikMnG-Setup-8.0.26.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.26/TikMnG-8.0.26-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.27/TikMnG-Setup-8.0.27.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.27/TikMnG-8.0.27-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1028,6 +1028,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.27: Karınca Bahçesi yeni oyun olarak eklendi. Tek tam paket, kayıtlı B eylemleri, 905 hediye görseli ve hazır hediye görseli indirme.",
     "v8.0.26: Profil Puanlama güncellerken doğru oyun paketi seçilir. Daha yeni bir paket yayımlanırsa güncelleme sınırlı olarak otomatik devam eder. HD fotoğraflar ve en yüksek puan widget düzeltmeleri korunur. Fetih 0.1.9 bağımsız hediye alıcısı genel kataloğa eklendi.",
     "v8.0.25: Profil Puanlama yayın widget’ı en yüksek puanları ve oyunun HD fotoğrafını gösterir. Gönderi VS HD fotoğrafları, katılım sırası ve temiz tur geçişi güncellendi.",
     "v8.0.24: Teke Tek profil fotoğrafları hızlandırıldı. Seçilen iki oyuncu için ayrı HD arama ve indirme kapasitesi ayrıldı. Hazır küçük fotoğraf beklemeden görünür; gerçek HD geldiğinde önizleme ve yayın widget’ı birlikte yenilenir. Geç gelen küçük görsel HD’yi düşürmez. Oynanış, hediye barları ve kayıtlı ayarlar korunur.",

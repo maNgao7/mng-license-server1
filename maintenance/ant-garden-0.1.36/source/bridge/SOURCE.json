@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "policy": "Actual Carrot files adapted only for ANT action/menu/path integration; no credentials or development dependency paths.",
+  "files": [
+    {
+      "path": "bridge/lib/actions.cjs",
+      "source": "apps/carrot-planet/bridge/lib/actions.cjs",
+      "sourceSha256": "bf7eb402957644aa6b1063e5016cd479d164d4bb55594da58a6e61a37246cf4a",
+      "sha256": "33875932293f1146f222b8cff87cd039b08b6beb6c5cbf9c81603b220788badb",
+      "adapted": true
+    },
+    {
+      "path": "bridge/lib/catalog.cjs",
+      "source": "apps/carrot-planet/bridge/lib/catalog.cjs",
+      "sourceSha256": "a211b3e65df19b1bc14db4037ef76fd353c2fb350e190a5ca4df9a39a4f7fa6b",
+      "sha256": "296f1a6fbe362529bf6a86827ea634e856e9d1336496b56176ade2cb093f863d",
+      "adapted": true
+    },
+    {
+      "path": "bridge/lib/dependencies.cjs",
+      "source": "apps/carrot-planet/bridge/lib/dependencies.cjs",
+      "sourceSha256": "654bc547e582c016ff78bdfb00f34c9588415dadec46ce10052435af6a2beaac",
+      "sha256": "2a045c7e03505778735a29810cc997af42d68630a5046d66811170eb887909ec",
+      "adapted": true
+    },
+    {
+      "path": "bridge/lib/live.cjs",
+      "source": "apps/carrot-planet/bridge/lib/live.cjs",
+      "sourceSha256": "ef93cd8d0f5a2e85f2e65ee7c5095b15f3d76dbd550be1517d218220b8bfaec4",
+      "sha256": "ac0ffb4dea84c78986c1992ace102b028e094b790e0720c255c66a2598fc97c8",
+      "adapted": true
+    },
+    {
+      "path": "bridge/lib/outgoing.cjs",
+      "source": "apps/carrot-planet/bridge/lib/outgoing.cjs",
+      "sourceSha256": "5f74fde7789b5663a969a727aac35eb646d48c3247394c64c9127196f3e94d32",
+      "sha256": "5f74fde7789b5663a969a727aac35eb646d48c3247394c64c9127196f3e94d32",
+      "adapted": false
+    },
+    {
+      "path": "bridge/lib/portraits.cjs",
+      "source": "apps/carrot-planet/bridge/lib/portraits.cjs",
+      "sourceSha256": "88ce21f769c3a783b28112fa98bb62f97f7fc283bfcf3825265ad96d29c2c0b2",
+      "sha256": "88ce21f769c3a783b28112fa98bb62f97f7fc283bfcf3825265ad96d29c2c0b2",
+      "adapted": false
+    },
+    {
+      "path": "bridge/lib/sender-profiles.cjs",
+      "source": "apps/carrot-planet/bridge/lib/sender-profiles.cjs",
+      "sourceSha256": "3623a8c5819fa8bfdd2091bee3bc21f14dacda9c88b53ac852242b70dd3873ce",
+      "sha256": "3623a8c5819fa8bfdd2091bee3bc21f14dacda9c88b53ac852242b70dd3873ce",
+      "adapted": false
+    },
+    {
+      "path": "bridge/runtime/game-live-client.cjs",
+      "source": "Installed TikMnG Launcher 8.0.23 resources/app.asar:lib/game-live-client.cjs",
+      "sourceSha256": "528a54281929803300387d62035a24b85f6b8884897e47efaf80376e442cb42d",
+      "sha256": "ed22988b417a60943a2c47b0c4c92438da10f3ff838d78550c132f1061416156",
+      "adapted": true
+    },
+    {
+      "path": "bridge/runtime/gift-normalizer.cjs",
+      "source": "apps/carrot-planet/bridge/runtime/gift-normalizer.cjs",
+      "sourceSha256": "107e48ba31b18af9ced1119a3c8b02260ee8460104d72c92830b40aca1a2c956",
+      "sha256": "107e48ba31b18af9ced1119a3c8b02260ee8460104d72c92830b40aca1a2c956",
+      "adapted": false
+    },
+    {
+      "path": "bridge/runtime/like-normalizer.cjs",
+      "source": "apps/carrot-planet/bridge/runtime/like-normalizer.cjs",
+      "sourceSha256": "79d770dc24aaf51a73123098ec2684d148a4efc3701d1fb12bfd8e77d5999015",
+      "sha256": "79d770dc24aaf51a73123098ec2684d148a4efc3701d1fb12bfd8e77d5999015",
+      "adapted": false
+    },
+    {
+      "path": "bridge/runtime/live-failure.cjs",
+      "source": "apps/carrot-planet/bridge/runtime/live-failure.cjs",
+      "sourceSha256": "de3bc0b49b0b2ff7ea4ab61e2946a12b925e5950401fc075efb647cf5780f147",
+      "sha256": "de3bc0b49b0b2ff7ea4ab61e2946a12b925e5950401fc075efb647cf5780f147",
+      "adapted": false
+    },
+    {
+      "path": "bridge/runtime/live-session.cjs",
+      "source": "apps/carrot-planet/bridge/runtime/live-session.cjs",
+      "sourceSha256": "8427a375fc32d96261110e132f918e6f11f5016c1be4e823ddcba2a7bd88a49d",
+      "sha256": "8427a375fc32d96261110e132f918e6f11f5016c1be4e823ddcba2a7bd88a49d",
+      "adapted": false
+    },
+    {
+      "path": "bridge/runtime/owner.cjs",
+      "source": "apps/carrot-planet/bridge/runtime/owner.cjs",
+      "sourceSha256": "a4ac36fa31b0fcefa9e1a59a00b365f3555d93794ee109a77daa17e8bf8d67d1",
+      "sha256": "a4ac36fa31b0fcefa9e1a59a00b365f3555d93794ee109a77daa17e8bf8d67d1",
+      "adapted": false
+    },
+    {
+      "path": "bridge/runtime/pk-profiles.cjs",
+      "source": "apps/carrot-planet/bridge/runtime/pk-profiles.cjs",
+      "sourceSha256": "3d87facb02db3c9e7be56ff95e3650d1f14282a4bae132db41d0872094f5c156",
+      "sha256": "3d87facb02db3c9e7be56ff95e3650d1f14282a4bae132db41d0872094f5c156",
+      "adapted": false
+    }
+  ],
+  "catalog": {
+    "count": 905,
+    "source": "outputs/carrot-viewers-0.1.2-final/package/support/TikMnGAssets/gifts.json",
+    "sha256": "d6e2de99f29f847f77bc49c5a3b429f26c3ae0bc2c27b00461683e0503fd9cfc"
+  }
+}
