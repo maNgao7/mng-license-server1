@@ -1,0 +1,12 @@
+{
+  "package.json": "c37fce5c4f6e49e9012453d7d5a6470cedc6f3eb681f5c56dab6d240801571f6",
+  "package-lock.json": "c64fba863ebc453450826d5da65a415ac2958465889b689f236c00feb29e78fc",
+  "lib/game-widget-host.cjs": "a13d836460235a1cb86bd6abae7d30b7c528e7b4ca305a016ff9a39a12e62893",
+  "lib/game-widget-specs.cjs": "9485ca0e2c5bc35e5b76784d2c40d8b9d3828497ec4f41ffa74a51f0154ba91a",
+  "lib/native-game-widget.cjs": "f9b094030aa73e96f55e4491e35a28778aa16ac85116044faf731275447d2d7d",
+  "renderer/widgets/native/puanlama.html": "1f2dc317e6c2876dbeece90030e82e388d6883eebbd7683a1b8329141082743b",
+  "renderer/widgets/native/puanlama-leaderboard.html": "2c20364a76037f8e7d6786e39f53279e3a4ba82015317ddfeca27a2dc856177d",
+  "project.json": "cf6bed8398f4870c12689cd8a14a99ab017485c41112f0fce6f8c168cc72eba1",
+  "nx.json": "cd0f3223991f763824dd6bbfad1ea99b12135e0f7334fbdde52ee7c6f30cb2ed",
+  "tests/rating-widgets.browser.cjs": "64eac1d10e78f9666e4c0f468a347b69d886cd3d1180636cd47143e0c1f8c592"
+}

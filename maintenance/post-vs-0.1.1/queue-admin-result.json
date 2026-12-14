@@ -1,0 +1,8 @@
+{
+  "target": "queue-admin",
+  "passed": true,
+  "at": "2026-12-14T00:27:53.431Z",
+  "tests": [
+    "tests/queue-admin-portraits.test.mjs"
+  ]
+}

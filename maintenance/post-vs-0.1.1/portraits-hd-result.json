@@ -1,0 +1,8 @@
+{
+  "target": "portraits-hd",
+  "passed": true,
+  "at": "2026-12-14T00:35:22.133Z",
+  "tests": [
+    "tests/portrait-handoff.test.mjs"
+  ]
+}

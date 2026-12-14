@@ -1,0 +1,23 @@
+{
+  "name": "launcher-rating-checks",
+  "root": ".",
+  "targets": {
+    "rating-widgets": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/lib/game-widget*.cjs",
+        "{projectRoot}/lib/native-game-widget.cjs",
+        "{projectRoot}/renderer/widgets/*.js",
+        "{projectRoot}/renderer/widgets/native/puanlama*.html",
+        "{projectRoot}/tests/rating-widgets.browser.cjs",
+        {
+          "runtime": "node --version"
+        }
+      ],
+      "options": {
+        "command": "node --test tests/rating-widgets.browser.cjs"
+      }
+    }
+  }
+}

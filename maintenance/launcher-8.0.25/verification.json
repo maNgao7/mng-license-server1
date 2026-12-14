@@ -1,0 +1,17 @@
+{
+  "syntheticOnly": true,
+  "realLiveTested": false,
+  "ratingTests": 8,
+  "launcherRatingBrowserTests": 1,
+  "catalogMigrationTests": 3,
+  "postPortraitTests": 37,
+  "postExpiryTests": 5,
+  "previousUnchangedPostChecks": {
+    "participation": 17,
+    "queueAdmin": 6,
+    "arenaBrowser": 1
+  },
+  "packagedLauncherSourceFilesVerified": 5,
+  "installerSha512Verified": true,
+  "rollback": "Restore previous catalog and GitHub v8.0.24 latest; previous game archives remain published. User settings are not overwritten."
+}

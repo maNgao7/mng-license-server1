@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profil Puanlama · En yüksek puanlar</title>
+<style>body{margin:0;background:transparent;color:#fff;font:600 22px system-ui}#rating-top{display:grid;gap:12px}.row{display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:12px;background:#151525ed}.row img{width:60px;height:60px;border-radius:50%;object-fit:cover}.name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.score{color:#ffd75e}</style></head>
+<body><div id="rating-top"></div><script src="rating-portrait-loader.js"></script><script>
+const root=document.getElementById('rating-top');
+function renderRatingTop(state){
+ const previous=new Map([...root.querySelectorAll('img')].map(image=>[image.dataset.id,image]));root.replaceChildren();
+ for(const [index,row] of (state.liste||[]).slice().sort((a,b)=>b.ortalama-a.ortalama||a.id-b.id).entries()){
+  const card=document.createElement('div');card.className='row';card.dataset.id=row.uniqueId;
+  const rank=document.createElement('span');rank.textContent=index+1;
+  const image=previous.get(row.uniqueId)||document.createElement('img');image.dataset.id=row.uniqueId;image.alt='';previous.delete(row.uniqueId);
+  const source=row.profilePictureUrl?.startsWith('/')?row.profilePictureUrl:'/api/image?rating=1&user='+encodeURIComponent(row.uniqueId)+'&url='+encodeURIComponent(row.profilePictureUrl||'');
+  setRatingPortrait(image,row.uniqueId,source,'');
+  const name=document.createElement('span');name.className='name';name.textContent=row.nickname||row.uniqueId;
+  const score=document.createElement('strong');score.className='score';score.textContent=row.ortalama.toFixed(1)+'/10';card.append(rank,image,name,score);root.append(card);
+ }
+ for(const image of previous.values())setRatingPortrait(image,'','','');
+}
+let socket;function connect(){socket=new WebSocket((location.protocol==='https:'?'wss:':'ws:')+'//'+location.host);socket.onmessage=event=>{try{const message=JSON.parse(event.data);if(message.type==='puanlamaState')renderRatingTop(message.state);}catch{}};socket.onclose=()=>setTimeout(connect,1500);}connect();
+</script></body></html>

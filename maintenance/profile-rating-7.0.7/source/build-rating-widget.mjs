@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+const at = name => new URL('./public/' + name, import.meta.url);
+const helper = fs.readFileSync(at('rating-portrait-loader.js'), 'utf8').trim();
+let html = fs.readFileSync(at('widget.html'), 'utf8');
+const start = html.indexOf('// Decode upgrades offscreen;'), end = html.indexOf('        let ws = null;', start);
+if (start < 0 || end < start) throw Error('Rating widget portrait boundary changed');
+html = html.slice(0, start) + '// Decode upgrades offscreen; rating portrait loader.\n' + helper + '\n\n' + html.slice(end);
+html = html.replaceAll('setNativePortrait(', 'setRatingPortrait(');
+html = html.replaceAll("'/api/image?user='", "'/api/image?rating=1&user='").replaceAll('"/api/image?highres=1&user="', '"/api/image?rating=1&highres=1&user="');
+for (const [,script] of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)) if (script.trim()) new vm.Script(script);
+fs.writeFileSync(at('widget.html'), html);
+console.log('Rating profile widget rebuilt; VS documents unchanged.');

@@ -1,5 +1,5 @@
 {
-  "revision": 2026121204,
+  "revision": 2026121403,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -9,7 +9,7 @@
       "cover": "post-vs",
       "isNew": true,
       "tagline": "Gönderini seç. Sohbet karar versin.",
-      "description": "İki gönderiyi seç; kazananı ücretsiz 1/2 sohbet oyları belirler. Hediye barı ayrıdır; hediye gönderen kimliği profil veya kullanıcı adına eşlenmez, hediyeler kazananı belirlemez. Profiller, hediye barı, oylar ve sıra için dört ayrı widget bulunur.",
+      "description": "Katıl yazanlar ana profil ekranındaki sıraya girer. Başlat iki kişiyi rastgele eşleştirir; ücretsiz 1/2 oyları kazananı belirler. Sonuç animasyonundan sonra profiller, oylar ve hediye barı yeni tur için temizlenir. Hediye barı gönderen veya profil kimliğini içermez.",
       "features": [
         "Hızlı HD gönderi kartları ve katılım sırası",
         "Ücretsiz 1/2 sohbet oylarıyla tur kazananı",
@@ -277,7 +277,7 @@
       "cover": "puanlama-v4",
       "isNew": false,
       "tagline": "Söz izleyicide, puanlar sahnede.",
-      "description": "İzleyicilerin TikTok profillerini sahneye çıkar. Sohbetten gelen oyları topla; puanları ve sıralamayı yayın boyunca takip et.",
+      "description": "İzleyici profilleri için hızlı HD fotoğraflar ve sohbetten 0–10 puanlama. En yüksek puanlar kalıcı listede sıralanır; yayıncı listeden profil çıkarabilir veya elle puanla ekleyebilir. Ayrı liste widget’ı otomatik güncellenir.",
       "features": [
         "Sohbetten oylama",
         "Profil sahnesi",

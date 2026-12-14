@@ -1,0 +1,8 @@
+{
+  "target": "result-expiry",
+  "passed": true,
+  "at": "2026-12-14T00:33:58.985Z",
+  "tests": [
+    "tests/result-expiry.test.mjs"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "baseline": "7.0.6",
+  "changedFiles": [
+    ".tikmng-package.json",
+    "build-rating-widget.mjs",
+    "package.json",
+    "public/index.html",
+    "public/rating-portrait-loader.js",
+    "public/script.js",
+    "public/style.css",
+    "public/widget-rating-top.html",
+    "public/widget.html",
+    "rating-portrait-engine.cjs",
+    "rating-portraits.mjs",
+    "rating-teke-tek-portraits.cjs",
+    "rating-top.mjs",
+    "server.js"
+  ]
+}

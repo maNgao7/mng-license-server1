@@ -1,0 +1,18 @@
+{
+  "name": "profile-rating-checks",
+  "root": ".",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/build-rating-widget.mjs", "{projectRoot}/public/rating-portrait-loader.js", "{projectRoot}/public/widget.html", {"runtime":"node --version"}],
+      "outputs": ["{projectRoot}/public/widget.html"],
+      "options": {"command": "node build-rating-widget.mjs"}
+    },
+    "portrait-top": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": ["{projectRoot}/server.js", "{projectRoot}/*.cjs", "{projectRoot}/rating-*.mjs", "{projectRoot}/public/script.js", "{projectRoot}/public/portrait-loader.js", "{projectRoot}/public/widget.html", "{projectRoot}/public/index.html", "{projectRoot}/public/style.css", "{projectRoot}/tests/rating-*.test.mjs", "{projectRoot}/tests/profile-photo-refresh.test.mjs", "{projectRoot}/package.json", {"runtime":"node --version"}],
+      "options": {"command": "node --test tests/rating-top.test.mjs tests/rating-portraits.test.mjs tests/rating-entry.test.mjs tests/profile-photo-refresh.test.mjs"}
+    }
+  }
+}

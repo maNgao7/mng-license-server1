@@ -1,0 +1,9 @@
+{
+  "target": "participation",
+  "passed": true,
+  "at": "2026-12-14T00:27:53.809Z",
+  "tests": [
+    "tests/join-queue.test.mjs",
+    "tests/post-arena-flow.test.mjs"
+  ]
+}

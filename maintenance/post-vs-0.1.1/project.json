@@ -1,0 +1,42 @@
+{
+  "name": "post-vs-checks",
+  "root": ".",
+  "targets": {
+    "result-expiry": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/src/*.mjs", "{projectRoot}/tests/result-expiry.test.mjs", "{projectRoot}/tools/nx-check.cjs", "{projectRoot}/package-lock.json", {"runtime":"node tools/nx-check.cjs environment"}],
+      "outputs": ["{projectRoot}/.checks/results/result-expiry.json"],
+      "options": {"command":"node tools/nx-check.cjs result-expiry"}
+    },
+    "portraits-hd": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/tools/desktop-portraits.cjs", "{projectRoot}/tools/portrait-cache/*.cjs", "{projectRoot}/tools/runtime/lib/portrait-engine.cjs", "{projectRoot}/tools/runtime/lib/avatars.cjs", "{projectRoot}/tests/portrait-handoff.test.mjs", "{projectRoot}/tools/nx-check.cjs", "{projectRoot}/package-lock.json", {"runtime":"node tools/nx-check.cjs environment"}, {"runtime":"node tools/nx-check.cjs portrait-environment"}],
+      "outputs": ["{projectRoot}/.checks/results/portraits-hd.json"],
+      "options": {"command":"node tools/nx-check.cjs portraits-hd"}
+    },
+    "dust": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/src/*.mjs", "{projectRoot}/web/tournament-*", "{projectRoot}/tests/tournament-dust.test.mjs", "{projectRoot}/tools/nx-check.cjs", {"runtime":"node tools/nx-check.cjs environment"}],
+      "outputs": ["{projectRoot}/.checks/results/dust.json"],
+      "options": {"command":"node tools/nx-check.cjs dust"}
+    },
+    "queue-admin": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/src/*.mjs", "{projectRoot}/web/*.mjs", "{projectRoot}/web/*.css", "{projectRoot}/web/*.html", "{projectRoot}/tests/queue-admin-portraits.test.mjs", "{projectRoot}/tools/nx-check.cjs", "{projectRoot}/package-lock.json", {"runtime":"node tools/nx-check.cjs environment"}],
+      "outputs": ["{projectRoot}/.checks/results/queue-admin.json"],
+      "options": {"command":"node tools/nx-check.cjs queue-admin"}
+    },
+    "participation": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/src/*.mjs", "{projectRoot}/tests/join-queue.test.mjs", "{projectRoot}/tests/post-arena-flow.test.mjs", "{projectRoot}/tools/nx-check.cjs", "{projectRoot}/package-lock.json", {"runtime":"node tools/nx-check.cjs environment"}],
+      "outputs": ["{projectRoot}/.checks/results/participation.json"],
+      "options": {"command":"node tools/nx-check.cjs participation"}
+    },
+    "arena": {
+      "executor": "nx:run-commands", "cache": true,
+      "inputs": ["{projectRoot}/src/*.mjs", "{projectRoot}/web/*.mjs", "{projectRoot}/web/*.css", "{projectRoot}/web/*.html", "{projectRoot}/tests/post-arena-browser.test.mjs", "{projectRoot}/tools/nx-check.cjs", "{projectRoot}/package-lock.json", {"runtime":"node tools/nx-check.cjs environment"}],
+      "outputs": ["{projectRoot}/.checks/results/arena.json"],
+      "options": {"command":"node tools/nx-check.cjs arena"}
+    }
+  }
+}
