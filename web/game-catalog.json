@@ -1,5 +1,5 @@
 {
-  "revision": 2026121501,
+  "revision": 2026121502,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -32,7 +32,7 @@
       "cover": "post-vs",
       "isNew": true,
       "tagline": "Gönderini seç. Sohbet karar versin.",
-      "description": "Katıl yazanlar ana profil ekranındaki sıraya girer. Başlat iki kişiyi rastgele eşleştirir; ücretsiz 1/2 oyları kazananı belirler. Sonuç animasyonundan sonra profiller, oylar ve hediye barı yeni tur için temizlenir. Hediye barı gönderen veya profil kimliğini içermez.",
+      "description": "İki profili elle seç veya katılım sırasından eşleştir. Ücretsiz 1–2 oyları profil kazananını belirler. Pençe darbesinden sonra kazanan WIN ekranında kalır. Kutup ayısı ve boz ayının hediye barı bağımsız puanlanır.",
       "features": [
         "Hızlı HD gönderi kartları ve katılım sırası",
         "Ücretsiz 1/2 sohbet oylarıyla tur kazananı",
