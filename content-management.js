@@ -96,6 +96,7 @@ const fetih018Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap
 const profilePostBaseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-profile-post-20261214.json", import.meta.url), "utf8"));
 const launcher8024Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-launcher-8.0.24.json", import.meta.url), "utf8"));
 const carrot0110Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-carrot-0.1.10.json", import.meta.url), "utf8"));
+const antGarden037Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-ant-garden-0.1.37.json", import.meta.url), "utf8"));
 const postVs013Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.3.json", import.meta.url), "utf8"));
 const postVs012Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.2.json", import.meta.url), "utf8"));
 const fetihProfile20261214Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-fetih-profile-20261214.json", import.meta.url), "utf8"));
@@ -317,7 +318,8 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
         atomicWrite(stateFile, JSON.stringify(state));
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
-    const upgraded = upgradedBootstrapState(state, catalogShape(postVs013Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+    const upgraded = upgradedBootstrapState(state, catalogShape(antGarden037Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(postVs013Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(postVs012Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(fetihProfile20261214Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profilePostBaseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })

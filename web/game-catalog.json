@@ -1,5 +1,5 @@
 {
-  "revision": 2026121407,
+  "revision": 2026121501,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -9,13 +9,13 @@
       "cover": "ant-garden",
       "isNew": true,
       "tagline": "Bahçeye gir. Meyveleri topla, birlikte büyü.",
-      "description": "Bahçedeki meyveleri topla; büyü, süreli yardımcılar çağır ve yayın etkileşimlerini oyun içindeki B panelinden yönet.",
+      "description": "Karıncan büyüdükçe daha hızlı meyve topla ve daha fazla meyve taşı. Yardımcılarını ve yayın eylemlerini B panelinden yönet.",
       "features": [
         "Bir milyon meyveyle başlangıç ve beş milyon bahçe kapasitesi",
         "Yakında toplu meyve yağışı, büyüme ve süreli yardımcılar",
         "Kayıtlı B eylemleri ve indirilebilir hazır hediye görseli"
       ],
-      "requirements": "Windows 10/11 64 bit. Tam oyun tek paketle kurulur; ayrı oyun veya demo kurulumu gerekmez. TikMnG Launcher 8.0.27 veya üzeri. Canlı yayın etkileşimleri için internet gerekir.",
+      "requirements": "Windows 10/11 64 bit. Tam oyun tek paketle kurulur; ayrı oyun veya demo kurulumu gerekmez. TikMnG Launcher 8.0.28 veya üzeri. Canlı yayın etkileşimleri için internet gerekir.",
       "giftGuide": {
         "url": "/gift-guides/ant-garden.png",
         "filename": "TikMnG-Karinca-Bahcesi-Hediye-Gorseli.png",

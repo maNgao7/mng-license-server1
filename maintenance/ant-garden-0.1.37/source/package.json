@@ -1,0 +1,8 @@
+{
+  "name": "tikmng-summer-for-ant-bridge",
+  "version": "0.1.37",
+  "private": true,
+  "description": "Böcek Bahçesi native LIVE bridge",
+  "main": "desktop.cjs",
+  "scripts": { "check": "node bridge/check.cjs" }
+}
