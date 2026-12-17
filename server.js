@@ -12,6 +12,7 @@ import { agencySlug, validCapacity, validAgencyDuration, createAgencyKey, parseA
 import { agencyEntryAccess, createAgencyEntryCode, registerAgencyPortal } from "./agency-portal.js";
 import { assertLicenseEditable, editLicense, renewLicense } from "./license-management.js";
 import { registerContentRoutes } from "./content-management.js";
+import { isWithdrawnGame } from "./withdrawn-games.js";
 import { registerOverlayRelay } from "./overlay-relay.js";
 import { createOverlayAuthorization } from "./overlay-authorization.js";
 import { createLiveSigning } from "./live-signing.js";
@@ -1010,10 +1011,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.28";
+const EN_GUNCEL_SURUM = "8.0.29";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.28/TikMnG-Setup-8.0.28.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.28/TikMnG-8.0.28-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.29/TikMnG-Setup-8.0.29.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.29/TikMnG-8.0.29-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1028,6 +1029,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.29: Yılbaşı teması; oyun ve widget kütüphanesi düzenlemeleri; profil oyunlarının HD ve hediye akışı; ortak pencere açılış düzeltmesi.",
     "v8.0.28: Karınca Bahçesi kurulumundaki Invalid package hatası giderildi. Geçerli indirme yeniden kullanılır, kayıtlı eylemler ve hediyeler korunur.",
     "v8.0.27: Karınca Bahçesi yeni oyun olarak eklendi. Tek tam paket, kayıtlı B eylemleri, 905 hediye görseli ve hazır hediye görseli indirme.",
     "v8.0.26: Profil Puanlama güncellerken doğru oyun paketi seçilir. Daha yeni bir paket yayımlanırsa güncelleme sınırlı olarak otomatik devam eder. HD fotoğraflar ve en yüksek puan widget düzeltmeleri korunur. Fetih 0.1.9 bağımsız hediye alıcısı genel kataloğa eklendi.",
@@ -1683,6 +1685,9 @@ app.get("/download/backgrounds.zip", (req, res) => {
 app.get("/download/game/:gameZip", (req, res) => {
     const dosya = req.params.gameZip;
     if (!/^[a-z0-9-]+\.zip$/i.test(dosya)) return res.status(400).json({ error: "Geçersiz paket adı." });
+    if (isWithdrawnGame(dosya.slice(0, -4).toLowerCase())) {
+        return res.status(410).json({ error: "Bu oyun kütüphaneden kaldırıldı." });
+    }
     const oyunAdi = dosya.replace(/\.zip$/i, "").toUpperCase().replace(/-/g, "_");
     const hariciLink = String(process.env[`GAME_DOWNLOAD_${oyunAdi}_URL`] || VARSAYILAN_PAKET_LINKLERI[oyunAdi] || "").trim();
     if (hariciLink) return res.redirect(hariciLink);

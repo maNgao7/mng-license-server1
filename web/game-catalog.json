@@ -1,5 +1,5 @@
 {
-  "revision": 2026121502,
+  "revision": 2026121701,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -264,21 +264,6 @@
       "requirements": "Minecraft oyun paketi launcher üzerinden indirilir."
     },
     {
-      "id": "snow-war",
-      "title": "Minecraft Kartopu Savaşı",
-      "category": "Minecraft",
-      "cover": "snow-war-v3",
-      "isNew": false,
-      "tagline": "Takımını seç. Kar savaşını başlat.",
-      "description": "İzleyici profilleri kartopu savaşçılarına dönüşür. Gelen hediyeler takımları, canı ve özel kar saldırılarını güçlendirirken kış arenasında rekabet büyür.",
-      "features": [
-        "Takımlı kartopu savaşı",
-        "İzleyici profilleri",
-        "Özel kar saldırıları"
-      ],
-      "requirements": "Minecraft oyun paketi launcher üzerinden indirilir."
-    },
-    {
       "id": "vs",
       "title": "TikTok VS Profil",
       "category": "İzleyici Oyunları",
@@ -323,21 +308,6 @@
         "71 arka plan ve Q ile sade yayın görünümü"
       ],
       "requirements": "Windows 10 / 11, 64 bit."
-    },
-    {
-      "id": "gelene-gecene",
-      "title": "Gelene Geçene",
-      "category": "Aksiyon & Strateji",
-      "cover": "gelene-gecene-v3",
-      "isNew": false,
-      "tagline": "Kurtuluş yakın. İzleyiciler karar verir.",
-      "description": "Unturned dünyasında yayın hediyeleri canavarlara dönüşür. Kurtuluş görevini tamamlamaya çalışırken izleyicilerin kalkan, bomba ve yeni düşman hamlelerine uyum sağla.",
-      "features": [
-        "Hayatta kalma görevi",
-        "Hediye ile canavarlar",
-        "Destek ve sabotaj"
-      ],
-      "requirements": "Steam ve Unturned (App ID: 304930) kurulumu gerekir."
     },
     {
       "id": "duck-hunt",

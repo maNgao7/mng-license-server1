@@ -1,0 +1,92 @@
+.winter-theme {
+    /* Face, hat, scarf, snowballs and ground shadow, painted front to back. */
+    --winter-snowman:
+        radial-gradient(circle at 42% 36%, #193842 0 2%, transparent 2.7%),
+        radial-gradient(circle at 57% 36%, #193842 0 2%, transparent 2.7%),
+        conic-gradient(from 251deg at 100% 50%, #f99b59 38deg, transparent 39deg)
+            65% 42% / 19% 10% no-repeat,
+        radial-gradient(ellipse 9% 3% at 48% 45%, transparent 59%, #7a9ca5 67% 94%, transparent),
+        radial-gradient(ellipse 28% 4.4% at 48% 21%, #24424e 91%, transparent),
+        linear-gradient(180deg, #24424e 0 69%, #4a9f9d 70% 91%, #19343e 92%)
+            47% 3% / 32% 19% no-repeat,
+        radial-gradient(circle at 49% 68%, #315761 0 2.3%, transparent 3%),
+        radial-gradient(circle at 49% 80%, #315761 0 2.3%, transparent 3%),
+        radial-gradient(ellipse 27% 6.2% at 49% 53%, #f26f84 20%, #bf405f 93%, transparent),
+        linear-gradient(165deg, #c84a65, #e86d83) 70% 68% / 12% 23% no-repeat,
+        radial-gradient(ellipse 24% 21% at 49% 36%, #f6fdff 22%, #d4edf5 88%, transparent),
+        radial-gradient(ellipse 33% 26% at 50% 71%, #f3fdff 18%, #bcdfeb 92%, transparent),
+        radial-gradient(ellipse 45% 5% at 50% 95%, #79c3d666, transparent);
+    --winter-flakes:
+        radial-gradient(circle at 17px 11px, #cdefff55 0 1px, transparent 1.8px),
+        radial-gradient(circle at 72px 48px, #cdefff38 0 1.5px, transparent 2.3px);
+}
+
+.winter-theme #workspaceRoot .workspace-header {
+    background:
+        linear-gradient(110deg, #151e24 18%, #151e2490 68%, #20374535),
+        var(--winter-flakes),
+        #151e24;
+    background-size: auto, 109px 71px, 187px 91px, auto;
+    border-bottom-color: #344b57;
+}
+
+.winter-theme #workspaceTitle::after {
+    content: "";
+    display: inline-block;
+    width: 35px;
+    height: 38px;
+    margin-inline-start: .45em;
+    vertical-align: -10px;
+    background: var(--winter-snowman);
+    pointer-events: none;
+}
+
+.winter-theme #licensePage {
+    --entry-bg: #121c24;
+    --entry-line: #3e515e;
+}
+
+.winter-theme #licensePage .license-entry-panel {
+    background:
+        radial-gradient(ellipse at top right, #28404e8c, transparent 55%),
+        var(--entry-bg);
+}
+
+.winter-theme #licensePage .license-entry-visual {
+    position: relative;
+}
+
+.winter-theme #licensePage .license-entry-visual::before,
+.winter-theme #licensePage .license-entry-visual::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+}
+
+.winter-theme #licensePage .license-entry-visual::before {
+    inset: 0;
+    background:
+        var(--winter-flakes),
+        linear-gradient(155deg, #5a9bb01a, transparent 35%, #10263270);
+    background-size: 109px 71px, 187px 91px, auto;
+}
+
+.winter-theme #licensePage .license-entry-visual::after {
+    right: clamp(16px, 4vw, 62px);
+    bottom: clamp(12px, 4vh, 40px);
+    width: clamp(74px, 13vw, 156px);
+    aspect-ratio: 10 / 11;
+    background: var(--winter-snowman);
+}
+
+@media (max-width: 760px) {
+    .winter-theme #workspaceTitle::after {
+        width: 30px;
+        height: 33px;
+        vertical-align: -8px;
+    }
+
+    .winter-theme #licensePage .license-entry-visual::after {
+        width: clamp(64px, 12vw, 90px);
+    }
+}

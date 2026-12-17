@@ -1,0 +1,44 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createProfileDuelController} from '../src/launcher-adapter.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import vm from 'node:vm';
+import {createRequire} from 'node:module';
+import {createLauncherServer} from '../src/server.mjs';
+const require=createRequire(import.meta.url),launcher='D:/TikMnG-Korku-Hotfix-20261207/source';
+test('same-size content revision refreshes selected portraits and broadcast during a round without resetting gifts or scores',()=>{
+ let now=10000,receive,revision='A';const snapshots=[];
+ const c=createProfileDuelController({channel:'host',now:()=>now,subscribe:fn=>{receive=fn;return ()=>{};},getProfile:username=>({username,nickname:username,avatarUrl:`./api/portrait?username=${username}&v=${revision}`}),onChange:s=>snapshots.push(s)});
+ try{c.choosePlayers({username:'alice'},{username:'bob'});assert(c.start(30).ok);receive('gift',{username:'alice',giftId:'5655',eventId:'one',coins:3});
+ const before=c.snapshot();revision='B';now+=1001;c.tick();const after=c.snapshot();assert.match(after.owner.avatarUrl,/v=B/);assert.match(after.opponent.avatarUrl,/v=B/);assert.match(snapshots.at(-1).owner.avatarUrl,/v=B/);assert.deepEqual(after.scores,before.scores);assert.deepEqual(after.giftConfig,before.giftConfig);
+ receive('gift',{username:'alice',giftId:'5655',eventId:'one',coins:3});assert.deepEqual(c.snapshot().scores,after.scores);
+ receive('gift',{username:'alice',giftId:'5655',eventId:'two',coins:3});assert.equal(c.snapshot().scores.left,6);
+ }finally{c.close();}
+});
+
+test('mounted picker refreshes only visible people BEFORE selection; chosen B reaches open game and broadcast',{timeout:30000},async t=>{
+ const {chromium}=require('C:/Users/User/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+ const sharp=require('D:/TikMnG-GitHub-Araclari/runtime/npm-tools/node_modules/sharp');
+ const engine=require(launcher+'/lib/portrait-engine.cjs'),{createWidgetPortraits}=require(launcher+'/lib/widget-portraits.cjs');
+ const folder=fs.mkdtempSync(path.join(os.tmpdir(),'picker-refresh-')),url=id=>`https://p16.tiktokcdn.com/tos-avt/${id}~c5.jpeg?sig=original`;
+ const a=await sharp({create:{width:1080,height:1080,channels:3,background:'red'}}).png().toBuffer(),b=await sharp({create:{width:72,height:72,channels:3,background:'blue'}}).png().toBuffer();let current='A',sourceCalls=0;
+ const fake={...engine,PortraitCache:class extends engine.PortraitCache{constructor(folder,options){super(folder,{...options,download:async source=>({bytes:source===url('A')?a:b,extension:'png'})});}},ProfileSources:class{async get(){sourceCalls++;return [{rank:4,urls:[url(current)]}];}close(){}},VsPortraits:class{cached(){return null;}async get(){return null;}close(){}}};
+ const p=createWidgetPortraits({folder,engine:fake});t.after(()=>{p.close();fs.rmSync(folder,{recursive:true,force:true});});p.observe({username:'alice',avatar:url('A')});await p.idle();
+ const main=fs.readFileSync(launcher+'/main.js','utf8'),start=main.indexOf('getProfile:(name,options)=>{'),end=main.indexOf('\n            getPortrait:',start);
+ assert(start>0&&end>start,'real Launcher forwards picker options');const getCachedProfile=vm.runInNewContext('('+main.slice(start+'getProfile:'.length,end).trim().replace(/,$/,'')+')',{widgetPortraits:p,path});
+ const profiles=Array.from({length:1500},(_,i)=>({username:i?'viewer'+i:'alice',observed:true,commented:true}));
+ const host=await createLauncherServer({channel:'host',autoSelectOwner:false,subscribeSharedEvents:()=>()=>{},getParticipants:()=>profiles,getCachedProfile,getPortrait:()=>{const photo=p.row({username:'alice'}).avatar;return photo?fs.readFileSync(p.file(path.basename(photo))):null;}});t.after(()=>host.close());
+ const browser=await chromium.launch({channel:'chrome',headless:true});t.after(()=>browser.close());const page=await browser.newPage({viewport:{width:1152,height:760}}),broadcast=await browser.newPage();
+ await page.goto(host.controlUrl);await broadcast.goto(host.widgetUrl);const widget=page.frameLocator('iframe[data-profile-editor]');
+ const forced=[];page.on('request',r=>{if(r.url().includes('/api/portraits'))forced.push(JSON.parse(r.postData()));});
+ current='B';await widget.getByRole('button',{name:'Sol oyuncu seç'}).click();
+ await page.waitForFunction(()=>document.querySelector('[data-person="alice"] img')?.naturalWidth===72);
+ assert.equal(host.getBroadcastState().owner,null,'B is shown before any selection');assert(sourceCalls<=14,'1500 audience rows do not trigger 1500 lookups');
+ assert(forced.length>0);assert(forced.every(r=>r.usernames.length<=12));const calls=sourceCalls;
+ await page.waitForTimeout(1700);assert.equal(sourceCalls,calls,'state/participant polling does not force another discovery');
+ await page.locator('[data-person="alice"]').click();await widget.locator('.duelist-left[data-username="alice"]').waitFor();await broadcast.waitForFunction(()=>document.querySelector('#left-avatar')?.naturalWidth===72);
+ assert.match(host.getBroadcastState().owner.avatarUrl,/portrait-/);assert.equal(host.getBroadcastState().phase,'idle');
+ fs.mkdirSync(new URL('../qa/',import.meta.url),{recursive:true});await broadcast.screenshot({path:new URL('../qa/picker-selected-current-B.png',import.meta.url).pathname.replace(/^\/(?:([A-Z]:))/,'$1')});
+});

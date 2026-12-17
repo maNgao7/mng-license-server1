@@ -1,0 +1,64 @@
+.winter-theme {
+    /* Face, hat, scarf, snowballs and ground shadow, painted front to back. */
+    --winter-snowman:
+        radial-gradient(circle at 42% 36%, #193842 0 2%, transparent 2.7%),
+        radial-gradient(circle at 57% 36%, #193842 0 2%, transparent 2.7%),
+        conic-gradient(from 251deg at 100% 50%, #f99b59 38deg, transparent 39deg)
+            65% 42% / 19% 10% no-repeat,
+        radial-gradient(ellipse 9% 3% at 48% 45%, transparent 59%, #7a9ca5 67% 94%, transparent),
+        radial-gradient(ellipse 28% 4.4% at 48% 21%, #24424e 91%, transparent),
+        linear-gradient(180deg, #24424e 0 69%, #4a9f9d 70% 91%, #19343e 92%)
+            47% 3% / 32% 19% no-repeat,
+        radial-gradient(circle at 49% 68%, #315761 0 2.3%, transparent 3%),
+        radial-gradient(circle at 49% 80%, #315761 0 2.3%, transparent 3%),
+        radial-gradient(ellipse 27% 6.2% at 49% 53%, #f26f84 20%, #bf405f 93%, transparent),
+        linear-gradient(165deg, #c84a65, #e86d83) 70% 68% / 12% 23% no-repeat,
+        radial-gradient(ellipse 24% 21% at 49% 36%, #f6fdff 22%, #d4edf5 88%, transparent),
+        radial-gradient(ellipse 33% 26% at 50% 71%, #f3fdff 18%, #bcdfeb 92%, transparent),
+        radial-gradient(ellipse 45% 5% at 50% 95%, #79c3d666, transparent);
+    --winter-flakes:
+        radial-gradient(circle at 17px 11px, #cdefff55 0 1px, transparent 1.8px),
+        radial-gradient(circle at 72px 48px, #cdefff38 0 1.5px, transparent 2.3px);
+}
+
+.winter-theme .hero::before {
+    background:
+        linear-gradient(100deg, #0d171ff5 8%, #0e1d26bc 62%, #1b32439c),
+        var(--winter-flakes),
+        #0c161b9c !important;
+    background-size: auto, 109px 71px, 187px 91px, auto !important;
+}
+
+.winter-theme .hero-content {
+    position: relative;
+}
+
+.winter-theme .hero-content::after {
+    content: "";
+    position: absolute;
+    top: -34px;
+    right: 0;
+    width: clamp(64px, 7vw, 100px);
+    aspect-ratio: 10 / 11;
+    background: var(--winter-snowman);
+    pointer-events: none;
+}
+
+.winter-theme .showcase-game {
+    border-color: #445e68;
+}
+
+@media (max-width: 900px) {
+    .winter-theme .hero-content::after {
+        top: -26px;
+        right: 2px;
+        width: 67px;
+    }
+}
+
+@media (max-width: 600px) {
+    .winter-theme .hero-content::after {
+        top: -16px;
+        width: 54px;
+    }
+}

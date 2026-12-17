@@ -1,0 +1,29 @@
+{
+  "artifacts": [
+    {
+      "name": "TikMnG-Setup-8.0.29.exe",
+      "bytes": 317684360,
+      "sha256": "4365a56b1e0f43527a1d6be645329c1c1c087597bbfe5d13206dd5362c39bb32"
+    },
+    {
+      "name": "TikMnG-Setup-8.0.29.exe.blockmap",
+      "bytes": 329140,
+      "sha256": "3ce00a93f303b8b6ffc64496b528f2079c0964846e21838292c68eb066a9ad07"
+    },
+    {
+      "name": "TikMnG-8.0.29-Portable.exe",
+      "bytes": 317505784,
+      "sha256": "e65a74dd89b384d16d0329aae3c41694b68bca1dae84f914122dd5f44ebc259b"
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 505,
+      "sha256": "63c8778dce5083ab214e18abd82328f461ca284c4f90e576432709bc9f4e8d19"
+    }
+  ],
+  "version": "8.0.29",
+  "buildResult": "completed",
+  "baseCommit": "0f72245517e65f56aba0f0c3c555cd895ceeb2fe",
+  "gameTestPerformed": false,
+  "runtimeTestPerformed": false
+}

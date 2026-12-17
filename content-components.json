@@ -19,22 +19,6 @@
       ]
     },
     {
-      "id": "snow-war",
-      "previousVersion": "7.0.4",
-      "version": "7.0.6",
-      "sha256": "b8cae611264a6518c1ff9d3ac358b1bdf1230c81cd6e11346387f33265882dc2",
-      "bytes": 105812215,
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snow-war-7.0.6/b8cae611264a6518c1ff9d3ac358b1bdf1230c81cd6e11346387f33265882dc2.zip",
-      "files": [
-        {
-          "path": ".tikmng-content.json",
-          "bytes": 1872495,
-          "sha256": "aa5fe53955162ec5fa640b7d914891d09ca5e66a2dba9266c94ff7f7ea74432c",
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/game-snow-war-7.0.6/aa5fe53955162ec5fa640b7d914891d09ca5e66a2dba9266c94ff7f7ea74432c.json"
-        }
-      ]
-    },
-    {
       "id": "minecraft-snake-arena",
       "previousVersion": "0.16.0",
       "version": "0.17.0",

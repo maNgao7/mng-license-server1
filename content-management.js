@@ -7,6 +7,7 @@ import { lookup } from "node:dns/promises";
 import { fileURLToPath } from 'node:url';
 import { upgradedBootstrapState } from "./content-bootstrap.js";
 import { componentCatalog, readComponentRollout } from './component-catalog.js';
+import { isWithdrawnGame } from './withdrawn-games.js';
 const componentRollout = readComponentRollout(fileURLToPath(new URL('.', import.meta.url)));
 
 export const MAX_UPLOAD_BYTES = 100 * 1024 * 1024;
@@ -97,6 +98,7 @@ const profilePostBaseline = JSON.parse(fs.readFileSync(new URL("./content-bootst
 const launcher8024Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-launcher-8.0.24.json", import.meta.url), "utf8"));
 const carrot0110Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-carrot-0.1.10.json", import.meta.url), "utf8"));
 const postVs014Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.4.json", import.meta.url), "utf8"));
+const winterBaseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-winter-20261217.json", import.meta.url), "utf8"));
 const antGarden037Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-ant-garden-0.1.37.json", import.meta.url), "utf8"));
 const postVs013Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.3.json", import.meta.url), "utf8"));
 const postVs012Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.2.json", import.meta.url), "utf8"));
@@ -319,7 +321,8 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
         atomicWrite(stateFile, JSON.stringify(state));
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
-    const upgraded = upgradedBootstrapState(state, catalogShape(postVs014Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+    const upgraded = upgradedBootstrapState(state, catalogShape(winterBaseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(postVs014Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(antGarden037Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(postVs013Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(postVs012Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
@@ -441,7 +444,7 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
     app.get("/api/content/catalog", (req, res) => {
         const selected = componentCatalog(state.published, req.get('X-TikMnG-Content'), componentRollout);
         const withdrawn = new Set(['crowd-control', 'battle-game', 'penalty-kick', 'tightrope-balance']);
-        const body = JSON.stringify({ ...selected, games: selected.games.filter(game => !withdrawn.has(game.id)) });
+        const body = JSON.stringify({ ...selected, games: selected.games.filter(game => !withdrawn.has(game.id) && !isWithdrawnGame(game.id)) });
         res.set({ "Cache-Control": "no-store", ETag: `"${crypto.createHash("sha256").update(body).digest("hex")}"` }).type("json").send(body);
     });
     app.get("/api/admin/content", adminKontrol, route((req, res) => res.json(state)));

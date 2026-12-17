@@ -1,0 +1,30 @@
+{
+  "name": "profile-contest-0-4-3",
+  "root": ".",
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/nx.json",
+        "{projectRoot}/project.json",
+        "{projectRoot}/package.json",
+        "{projectRoot}/build-release.cjs",
+        "{projectRoot}/build-widget.cjs",
+        "{projectRoot}/serve.cjs",
+        "{projectRoot}/lib/**/*",
+        "{projectRoot}/dist/*.mjs",
+        "{projectRoot}/dist/assets/lucide.js",
+        { "env": "NODE_PATH" },
+        { "env": "TIKMNG_ESBUILD" }
+      ],
+      "outputs": [
+        "{projectRoot}/host.cjs",
+        "{projectRoot}/dist/widget-bundle.js"
+      ],
+      "options": {
+        "command": "node build-release.cjs"
+      }
+    }
+  }
+}
