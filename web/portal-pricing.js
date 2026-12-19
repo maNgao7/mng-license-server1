@@ -1,4 +1,4 @@
-import { manualShopierUrl, salesPlans } from "./sales-catalog.js?v=20261117-prices-v2";
+import { manualShopierUrl, salesPlans } from "./sales-catalog.js?v=20261219-prices-v3";
 
 const heroActions = document.querySelector(".hero-cta-group");
 const contact = heroActions.querySelector('a.btn-whatsapp[href^="https://wa.me/"]');

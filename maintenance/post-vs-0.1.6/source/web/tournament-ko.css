@@ -22,6 +22,7 @@
 .tournament-fight[data-ko-style=giftbox] { --ko-break-at: 560ms; --winner-reveal-at: 1.76s; }
 .tournament-fight[data-ko-style=snowdrop] { --ko-break-at: 520ms; --winner-reveal-at: 1.46s; }
 .tournament-fight[data-ko-style=candy] { --ko-break-at: 520ms; --winner-reveal-at: 1.42s; }
+.tournament-fight[data-ko-style=heart] { --ko-break-at: 600ms; --winner-reveal-at: 1.92s; }
 .ko-giftbox { display: none; pointer-events: none; }
 .tournament-fight[data-ko-style=giftbox] .ko-giftbox {
   display: block; position: absolute; z-index: 8; grid-area: 1 / var(--ko-loser-column) / 2 / span 1;
@@ -48,9 +49,17 @@
   display: block; position: absolute; z-index: 8; grid-area: 1 / var(--ko-loser-column) / 2 / span 1;
   width: var(--ko-portrait-width); aspect-ratio: 1; inset: 0 0 auto; margin-inline: auto;
 }
+.ko-heartburst { display:none; pointer-events:none; }
+.tournament-fight[data-ko-style=heart] .ko-heartburst {
+  display:block; position:absolute; z-index:8; grid-area:1 / var(--ko-loser-column) / 2 / span 1;
+  width:calc(var(--ko-portrait-width) * 1.18); aspect-ratio:1; inset:-5% 0 auto; margin-inline:auto;
+}
 .tournament-fight:is([data-ko-style=giftbox], [data-ko-style=snowdrop], [data-ko-style=candy]) .fighter[data-result=loser] .fighter-photo {
   overflow: visible;
   animation: post-vs-ko-photo-vanish 720ms var(--ko-break-at) ease-in both;
+}
+.tournament-fight[data-ko-style=heart] .fighter[data-result=loser] .fighter-photo {
+  overflow:visible; animation:post-vs-heart-capture 1.35s var(--ko-break-at) cubic-bezier(.18,.8,.28,1) both;
 }
 .tournament-fight[data-ko-style=giftbox] .fighter[data-result=winner]>.trophy-crown { animation-delay: 1.9s; }
 .tournament-fight[data-ko-style=giftbox] .ko-screen { animation-delay: 1.96s; }
@@ -62,10 +71,31 @@
 .ko-candy-sweep::before { content: ''; position: absolute; width: 115%; height: 18%; left: -8%; top: 42%; border: 1cqw solid #fff0d0; border-radius: 50%; background: repeating-linear-gradient(135deg, #f36d87 0 8%, #fff0d0 8% 16%); box-shadow: 0 0 1cqw #ffbd84; animation: post-vs-candy-sweep 1.15s cubic-bezier(.12,.72,.2,1) both; }
 .ko-candy-sweep i, .ko-candy-sweep b { position: absolute; width: 2cqw; height: 2cqw; border-radius: 50%; background: #ffd66d; box-shadow: 0 0 1cqw #fff; animation: post-vs-candy-spark .9s ease-out both; }
 .ko-candy-sweep i { left: 24%; top: 30%; } .ko-candy-sweep b { right: 18%; top: 60%; animation-delay: .12s; }
+.ko-heartburst::before { content:''; position:absolute; inset:12%; border-radius:50%; background:radial-gradient(circle,#fff8e9 0 3%,#ffb5d0 4% 12%,transparent 13% 100%); box-shadow:0 0 2cqw #ff6eaa; opacity:0; animation:post-vs-heart-flare 1.38s ease-out both; }
+.ko-heartburst::after { content:'♥'; position:absolute; left:50%; top:41%; transform:translate(-50%,-50%); font:900 30cqw/1 system-ui; color:#ff668d; text-shadow:0 .55cqw #6d1f50,0 0 1.4cqw #ffd1d9; animation:post-vs-heart-main 1.35s cubic-bezier(.16,.8,.25,1) both; }
+.ko-heartburst i,.ko-heartburst b,.ko-heartburst span { position:absolute; width:2.1cqw; height:2.1cqw; border-radius:50%; background:#ffd477; box-shadow:0 0 1cqw #fff3bd; opacity:0; animation:post-vs-heart-spark .95s ease-out both; }
+.ko-heartburst i { left:16%; top:32%; --heart-x:-11cqw; --heart-y:-9cqw; }
+.ko-heartburst b { right:15%; top:36%; --heart-x:12cqw; --heart-y:-10cqw; animation-delay:.08s; }
+.ko-heartburst span { left:47%; bottom:12%; --heart-x:1cqw; --heart-y:13cqw; animation-delay:.16s; }
 @keyframes post-vs-snowdrop { 0% { opacity: 0; transform: translateY(-20%) scale(.22) rotate(0); } 35% { opacity: 1; } 65% { transform: translateY(5%) scale(1.1) rotate(150deg); } 100% { opacity: 0; transform: translateY(12%) scale(.65) rotate(245deg); } }
 @keyframes post-vs-snowdrop-ray { 0%, 35% { opacity: 0; transform: scaleY(.2); } 55% { opacity: 1; transform: scaleY(1); } 100% { opacity: 0; transform: scaleY(1.4); } }
 @keyframes post-vs-candy-sweep { 0% { opacity: 0; transform: translateX(calc(var(--ko-attack-direction) * -55%)) rotate(-10deg); } 28% { opacity: 1; } 70% { transform: translateX(calc(var(--ko-attack-direction) * 4%)) rotate(8deg); } 100% { opacity: 0; transform: translateX(calc(var(--ko-attack-direction) * 70%)) rotate(18deg); } }
 @keyframes post-vs-candy-spark { 0% { opacity: 0; transform: scale(.2); } 42% { opacity: 1; transform: scale(1.4); } 100% { opacity: 0; transform: translateY(-5cqw) scale(.4); } }
+@keyframes post-vs-heart-flare { 0%,32%{opacity:0;transform:scale(.15)} 52%{opacity:1;transform:scale(1.08)} 100%{opacity:0;transform:scale(1.65)} }
+@keyframes post-vs-heart-main { 0%,28%{opacity:0;transform:translate(-50%,-50%) scale(.25) rotate(-18deg)} 52%{opacity:1;transform:translate(-50%,-50%) scale(1.18) rotate(8deg)} 72%{transform:translate(-50%,-50%) scale(.94) rotate(-3deg)} 100%{opacity:0;transform:translate(-50%,-50%) scale(.66) rotate(12deg)} }
+@keyframes post-vs-heart-spark { 0%{opacity:0;transform:translate(0,0) scale(.1)} 35%{opacity:1;transform:translate(calc(var(--heart-x) * .25),calc(var(--heart-y) * .25)) scale(1.3)} 100%{opacity:0;transform:translate(var(--heart-x),var(--heart-y)) scale(.35)} }
+@keyframes post-vs-heart-capture { 0%,35%{opacity:1;transform:none} 58%{transform:scale(1.04) rotate(-4deg)} 100%{opacity:0;transform:scale(.12) rotate(16deg)} }
+
+/* Each theme keeps the same timing contract but changes the visual material. */
+.holiday-mode .tournament-fight[data-ko-style=giftbox] .ko-giftbox::before { background:linear-gradient(135deg,#f4f8ff,#b92c4e 48%,#165c55); }
+.holiday-mode .tournament-fight[data-ko-style=giftbox] .ko-giftbox::after,
+.holiday-mode .tournament-fight[data-ko-style=giftbox] .ko-giftbox-lid { background:linear-gradient(90deg,#f7e3a4,#c7354d); }
+.holiday-mode .tournament-fight[data-ko-style=snowdrop] .ko-snowdrop::before { background:radial-gradient(circle at 35% 28%,#fff 0 10%,#bbf7ff 12% 34%,#5d82df 72%); }
+.holiday-mode .tournament-fight[data-ko-style=candy] .ko-candy-sweep::before { background:repeating-linear-gradient(135deg,#d92f4f 0 8%,#fff8eb 8% 16%); }
+.love-mode .tournament-fight[data-ko-style=giftbox] .ko-giftbox::before { background:linear-gradient(135deg,#ffd7e0,#c73572 48%,#63206b); }
+.love-mode .tournament-fight[data-ko-style=snowdrop] .ko-snowdrop::before { background:radial-gradient(circle at 35% 28%,#fff 0 10%,#ffc6e5 12% 34%,#9c52bc 72%); }
+.love-mode .tournament-fight[data-ko-style=candy] .ko-candy-sweep::before { background:repeating-linear-gradient(135deg,#ff5d9a 0 8%,#fff0f7 8% 16%); }
+.love-mode .tournament-fight[data-ko-style=heart] .ko-heartburst::after { color:#ff8db4; text-shadow:0 .55cqw #71245d,0 0 1.4cqw #fff0f8; }
 @keyframes post-vs-ko-photo-vanish {
   0%, 38% { opacity: 1; transform: none; }
   62% { opacity: .9; transform: translateY(1.4cqw) scale(.94) rotate(calc(var(--ko-attack-direction) * -3deg)); }

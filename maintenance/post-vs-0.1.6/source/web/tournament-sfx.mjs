@@ -217,6 +217,13 @@ const LAYERED_PATCHES = {
     [.34, texture(.76, .002, .054, 3600, 880, .85)],
     [.52, ring(.26, 790, 382, .13)],
   ],
+  'ko-heart': [
+    [.06, ring(.24, 480, 760, .18)],
+    [.22, texture(.42, .014, .08, 620, 1540, 1.1)],
+    [.48, ring(.62, 210, 94, .24)],
+    [.52, texture(.66, .002, .11, 2250, 640, .9, 28)],
+    ...[523.25, 659.25, 783.99].map((hz, index) => [1.12 + index * .12, ring(.22, hz, hz, .22)]),
+  ],
 };
 
 let synth;
@@ -575,7 +582,7 @@ export function mountTournamentSound({ button, volume, autoplay = false } = {}) 
       && current.match && (newMatch || phaseChanged) && wanted && player.ready) {
       // The widget starts its KO animation on this transition.
       const style = tournamentKoStyle(state);
-      crownDueAt = current.time + (style === 'santa' ? 2400 : style === 'eggs' ? 1850 : style === 'giftbox' ? 1900 : style === 'duel' ? 1440 : CROWN_DELAY_MS);
+      crownDueAt = current.time + (style === 'santa' ? 2400 : style === 'eggs' ? 1850 : style === 'giftbox' ? 1900 : style === 'heart' ? 1920 : style === 'duel' ? 1440 : CROWN_DELAY_MS);
       if (!current.paused) player.play(`ko-${style}`);
     }
     if (current.paused) {

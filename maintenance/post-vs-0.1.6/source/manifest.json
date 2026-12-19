@@ -58,8 +58,8 @@
     },
     {
       "path": "src/tournament.mjs",
-      "bytes": 36367,
-      "sha256": "98a625abc338062fe3e38fc602bed47685a821e65cd0bee6424e9f4dc8586179"
+      "bytes": 36446,
+      "sha256": "0d2f0f15c3add65121b38ece22791870544091a60ff3a2836ad212f65a2966d2"
     },
     {
       "path": "tools/broadcast-relay.cjs",
@@ -393,13 +393,13 @@
     },
     {
       "path": "web/tournament-ko-style.mjs",
-      "bytes": 625,
-      "sha256": "e8a5b7c6312cccacbf745e5535d1d3eb7adda0d16bff3fbb5d712a7411c2a96c"
+      "bytes": 653,
+      "sha256": "ca00c5edbcc10129ea7dcbdc6ca2c6573c6f187a5adccff0e098696ee9c81aa7"
     },
     {
       "path": "web/tournament-ko.css",
-      "bytes": 32340,
-      "sha256": "0279c4b1e653c6343021cec6f98063fedb3ebd995c783af02f39261c5dca268a"
+      "bytes": 36214,
+      "sha256": "cb0d856e53e56856027e066dd766adbc3eeb221e7151f8e98c628d489cb44bb2"
     },
     {
       "path": "web/tournament-love-art.mjs",
@@ -428,8 +428,8 @@
     },
     {
       "path": "web/tournament-sfx.mjs",
-      "bytes": 24134,
-      "sha256": "e90b53a660cbe02595f9d7cdcab8169c3b61edb7bdfc51dd78d0dd412b9f4f1a"
+      "bytes": 24460,
+      "sha256": "9dda3457a87140509fc11cf4d4f1fd0ae4b5b9deb7c92a03261110492720ecbf"
     },
     {
       "path": "web/tournament-state-feed.mjs",
@@ -438,8 +438,8 @@
     },
     {
       "path": "web/tournament-widget.mjs",
-      "bytes": 33544,
-      "sha256": "1adf241f35bb71f14b63cb46622093d202982a894c399e1067a80ceb0222933d"
+      "bytes": 33746,
+      "sha256": "4d470b478d1c0cdb0f5b665ca80ec11c2f8f1159a4d47e1f393c44b7287dcce4"
     },
     {
       "path": "web/tournament-winners.css",
@@ -493,8 +493,8 @@
     },
     {
       "path": "web/widget.html",
-      "bytes": 15295,
-      "sha256": "2a489aa5a86c8fa251029b417afc2d8cdc7254c14145becdffaae0ea0a8dc1eb"
+      "bytes": 15386,
+      "sha256": "dde80abf528e929bc47013a175c2ab20638a4236638590ce458bc812c24c866d"
     },
     {
       "path": "web/widget.mjs",

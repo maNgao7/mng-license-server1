@@ -6,6 +6,8 @@ Gönderi VS Launcher paketi 0.1.6 olarak yayımlandı.
 - Launcher bar, oylama ve profil widget bağlantıları korunur.
 - Turnuva masaüstünde Animasyonları dene penceresi 18 farklı prova düğmesini açar.
 - Yeni Buz darbesi, Şeker kamışı ve Hediye kutusu efektleri ayrı KO stilleri olarak çalışır.
+- Bu üç efekt tema katmanına göre ayrı malzeme ve renk kullanır; Love temasında kalp finali ve ayrı ses cue'su vardır.
+- Fiyat kataloğu 19 Aralık güncellemesiyle bireysel haftalık 500 TL, bireysel aylık 1.200 TL ve ajans paketlerinde +500 TL olarak yenilendi.
 - Gönderi VS paketi Steam gerektirmez.
 
 Paket SHA-256

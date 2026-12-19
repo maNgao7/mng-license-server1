@@ -39,6 +39,7 @@ export function mountTournamentWidget(doc = document, {
   const giftBox = fight.querySelector('.ko-giftbox');
   const snowdrop = fight.querySelector('.ko-snowdrop');
   const candySweep = fight.querySelector('.ko-candy-sweep');
+  const heartburst = fight.querySelector('.ko-heartburst');
   const portraits = new Map();
   for (const badge of fight.querySelectorAll('.shield-badge')) {
     const crest = doc.createElementNS('http://www.w3.org/2000/svg', 'svg');
@@ -538,6 +539,11 @@ export function mountTournamentWidget(doc = document, {
       candySweep.dataset.active = 'true';
       return;
     }
+    if (style === 'heart') {
+      heartburst.hidden = false;
+      heartburst.dataset.active = 'true';
+      return;
+    }
     if (style === 'mouth') return;
     const photo = get(`fighter-${losingSide}`).querySelector('.fighter-photo');
     const original = photo.querySelector('img');
@@ -571,7 +577,7 @@ export function mountTournamentWidget(doc = document, {
       giftBox.hidden = true;
       delete giftBox.dataset.active;
     }
-    for (const overlay of [snowdrop, candySweep]) {
+    for (const overlay of [snowdrop, candySweep, heartburst]) {
       if (overlay) {
         overlay.hidden = true;
         delete overlay.dataset.active;

@@ -470,8 +470,11 @@ export function createTournamentController({ channel, subscribe, getProfile = ()
     if (winner) previousKoStyle = chooseTournamentKoStyle(previousKoStyle);
     const realFinal = Boolean(final && winner && loser && state.champion?.username === winner.username);
     const holidayFinal = holidayMode && realFinal && nextHolidayFinal;
+    const loveFinal = loveMode && realFinal;
     if (holidayMode && realFinal) nextHolidayFinal = !nextHolidayFinal;
-    state.lastKO = { winner, loser, at, reason, label, style: holidayFinal ? 'santa' : winner ? previousKoStyle : null, final, champion: state.champion };
+    state.lastKO = { winner, loser, at, reason, label,
+      style: holidayFinal ? 'santa' : loveFinal ? 'heart' : winner ? previousKoStyle : null,
+      final, champion: state.champion };
     state.phase = 'ko';
     state.shield = null;
     state.advanceAt = at + KNOCKOUT_PAUSE_MS;
