@@ -1,0 +1,6 @@
+{
+  "baseRelease": "post-vs-0.1.6",
+  "baseAsset": "post-vs.zip",
+  "overlay": "source",
+  "completeRuntime": "GitHub release post-vs-0.1.7/post-vs.zip"
+}
