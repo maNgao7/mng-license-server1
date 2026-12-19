@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026121901,
-  "publishedAt": "2026-12-19T08:50:54.881Z",
+  "revision": 2026121902,
+  "publishedAt": "2026-12-19T20:38:23.970929+00:00",
   "games": [
     {
       "id": "ant-garden",
@@ -17,13 +17,13 @@
     {
       "id": "post-vs",
       "title": "Gönderi VS",
-      "version": "0.1.6",
-      "description": "İki profili elle seç veya katılım sırasından eşleştir. Ücretsiz 1–2 oyları profil kazananını belirler. Yeni efekt provası ve yerel bar önizlemeleri bulunur. Pençe darbesinden sonra kazanan WIN ekranında kalır. Kutup ayısı ve boz ayının hediye barı bağımsız puanlanır.",
+      "version": "0.1.7",
+      "description": "Profil, hediye barı ve 1–2 oy bağlantıları yayına bağlanmadan hazırlanır. Widget adresleri yayın hesabı değiştiğinde korunur. Mevcut sohbet oyları ve bağımsız hediye barı düzeni devam eder.",
       "requirements": "Windows 10/11 64 bit. Steam veya başka bir oyun kurulumu gerekmez. Canlı yayın etkileşimleri ve HTTPS widget bağlantıları için internet ve TikMnG Launcher 8.0.23 veya üzeri gerekir.",
       "resources": [],
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.6/post-vs.zip",
-      "sha256": "8c8f4e325b475c72ac51751f861a6fe5c8fa9c16d44287960f9f124879c16c6b",
-      "bytes": 1584434
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.7/post-vs.zip",
+      "sha256": "466c1e3ce11d163168acf86b4234cebc5f03da647ea09950b8583c06db630fcd",
+      "bytes": 1595429
     },
     {
       "id": "korku-seansi",
@@ -227,11 +227,11 @@
     {
       "id": "vs",
       "title": "TikTok VS Profil",
-      "description": "Yayındaki katılımcıları Tümü, hediye atanlar, yazanlar, beğenenler, takip edenler ve katılanlar filtreleriyle küçük fotoğraflı listeden seç. Fotoğraf hemen görünür ve HD kaynak arka planda aynı kartta yenilenir. Hediye akışı canlı skora gecikmeden uygulanır.",
-      "version": "7.0.7",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.7/tiktok-vs-7.0.7.zip",
-      "sha256": "130aaa53880e1e3b87806332886be9d10275b339f2a79b4d975580281358aef0",
-      "bytes": 60596681,
+      "description": "Profil seçme penceresinde Tümü, hediye atanlar, yazanlar, beğenenler, takip edenler ve katılanlar filtreleriyle küçük fotoğraflı listeden sol veya sağ oyuncuyu seç. Hazır küçük fotoğraf hemen görünür, HD arka planda aynı kartta yenilenir.",
+      "version": "7.0.8",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.8/tiktok-vs-7.0.8.zip",
+      "sha256": "330867062891bb541caa274af65d85eb7d816449fe23f8ea7c1f4d4f67b0b5cd",
+      "bytes": 68316067,
       "requirements": "",
       "resources": []
     },
