@@ -227,11 +227,11 @@
     {
       "id": "vs",
       "title": "TikTok VS Profil",
-      "description": "Yayından iki profil seç. Her tarafa bir hediye belirle; hediyeler bağımsız barı doldurur. Profil ve süre ile hediye barını iki ayrı yayın bağlantısından göster.",
-      "version": "7.0.6",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.6/tiktok-vs-7.0.6.zip",
-      "sha256": "3193b62048939aab0540143ba788b836255aa9e0bff544aee857489dc860516d",
-      "bytes": 58407502,
+      "description": "Yayındaki katılımcıları Tümü, hediye atanlar, yazanlar, beğenenler, takip edenler ve katılanlar filtreleriyle küçük fotoğraflı listeden seç. Fotoğraf hemen görünür ve HD kaynak arka planda aynı kartta yenilenir. Hediye akışı canlı skora gecikmeden uygulanır.",
+      "version": "7.0.7",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.7/tiktok-vs-7.0.7.zip",
+      "sha256": "130AAA53880E1E3B87806332886BE9D10275B339F2A79B4D975580281358AEF0",
+      "bytes": 60596681,
       "requirements": "",
       "resources": []
     },
