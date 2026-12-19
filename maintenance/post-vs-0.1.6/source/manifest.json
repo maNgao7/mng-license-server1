@@ -398,8 +398,8 @@
     },
     {
       "path": "web/tournament-ko.css",
-      "bytes": 50820,
-      "sha256": "f0c34cf3fb837dfea2ed878fb03d3fe0ecb8e9e518237214be7549b09a431962"
+      "bytes": 58427,
+      "sha256": "a764f5329ce3b97a90203ff49ca10f7458a5f9d87c192427212a80137b7a43b5"
     },
     {
       "path": "web/tournament-love-art.mjs",
@@ -428,8 +428,8 @@
     },
     {
       "path": "web/tournament-sfx.mjs",
-      "bytes": 24847,
-      "sha256": "76eb886d04bc68a8a1f2978d5cff4ad77da5f07c58d2055be7d024de2c7322dc"
+      "bytes": 24902,
+      "sha256": "f8659187f9ad7d991f9368245bfc9969f7837a4a6d39dbfc3dd877e0b2fff5c2"
     },
     {
       "path": "web/tournament-state-feed.mjs",

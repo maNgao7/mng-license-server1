@@ -589,7 +589,7 @@ export function mountTournamentSound({ button, volume, autoplay = false } = {}) 
       && current.match && (newMatch || phaseChanged) && wanted && player.ready) {
       // The widget starts its KO animation on this transition.
       const style = tournamentKoStyle(state);
-      crownDueAt = current.time + (style === 'santa' ? 2400 : style === 'eggs' ? 1850 : style === 'giftbox' ? 1900 : style === 'heart' ? 1920 : style === 'duel' ? 1440 : CROWN_DELAY_MS);
+      crownDueAt = current.time + (style === 'santa' ? 2400 : style === 'eggs' ? 1850 : style === 'giftbox' ? 1040 : style === 'snowdrop' ? 960 : style === 'candy' ? 920 : style === 'heart' ? 1920 : style === 'duel' ? 1440 : CROWN_DELAY_MS);
       const cue = style === 'giftbox' && state.holidayMode ? 'ko-giftbox-holiday' : `ko-${style}`;
       if (!current.paused) player.play(cue);
     }
