@@ -1,0 +1,10 @@
+{
+  "baseRelease": "post-vs-0.1.7",
+  "sourceOverlay": [
+    "web/launcher-control.mjs",
+    "tests/widget-link-recovery.test.mjs",
+    "package.json",
+    "package-lock.json"
+  ],
+  "fullRuntime": "post-vs-0.1.8/post-vs.zip"
+}
