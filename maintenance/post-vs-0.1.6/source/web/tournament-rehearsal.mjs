@@ -135,7 +135,7 @@ export function mountTournamentRehearsal(doc, tournament) {
     match.loser = right;
     state.eliminated = [{ profile: right }];
     if (style === 'santa') { state.holidayMode = true; state.loveMode = false; }
-    state.lastKO = { reason: 'knockout', style, ...(['duel','santa'].includes(style) && { final: true, champion: left }) };
+    state.lastKO = { at: effectRun, reason: 'knockout', style, ...(['duel','santa'].includes(style) && { final: true, champion: left }) };
     state.phase = 'ko';
     render();
     after(3000, () => start({ fightImmediately: true }));

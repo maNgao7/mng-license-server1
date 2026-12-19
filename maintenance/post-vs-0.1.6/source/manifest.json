@@ -398,8 +398,8 @@
     },
     {
       "path": "web/tournament-ko.css",
-      "bytes": 36214,
-      "sha256": "cb0d856e53e56856027e066dd766adbc3eeb221e7151f8e98c628d489cb44bb2"
+      "bytes": 50820,
+      "sha256": "f0c34cf3fb837dfea2ed878fb03d3fe0ecb8e9e518237214be7549b09a431962"
     },
     {
       "path": "web/tournament-love-art.mjs",
@@ -418,8 +418,8 @@
     },
     {
       "path": "web/tournament-rehearsal.mjs",
-      "bytes": 7747,
-      "sha256": "5f29f62ed06cb7b9dfde72d6dc15b3b22357984cabe63ddf634d06c8afc4ceeb"
+      "bytes": 7762,
+      "sha256": "57c6c3288715100cc36ed6ff8ab31c93316c60ca112226980bd57c990262f0fb"
     },
     {
       "path": "web/tournament-seat-effect.mjs",
@@ -428,8 +428,8 @@
     },
     {
       "path": "web/tournament-sfx.mjs",
-      "bytes": 24460,
-      "sha256": "9dda3457a87140509fc11cf4d4f1fd0ae4b5b9deb7c92a03261110492720ecbf"
+      "bytes": 24847,
+      "sha256": "76eb886d04bc68a8a1f2978d5cff4ad77da5f07c58d2055be7d024de2c7322dc"
     },
     {
       "path": "web/tournament-state-feed.mjs",
@@ -438,8 +438,8 @@
     },
     {
       "path": "web/tournament-widget.mjs",
-      "bytes": 33746,
-      "sha256": "4d470b478d1c0cdb0f5b665ca80ec11c2f8f1159a4d47e1f393c44b7287dcce4"
+      "bytes": 33887,
+      "sha256": "3a40d1277dbe73868a6628cf2137a91513897d943d1cbebbfcd2a4192b4ae9f7"
     },
     {
       "path": "web/tournament-winners.css",
@@ -493,8 +493,8 @@
     },
     {
       "path": "web/widget.html",
-      "bytes": 15386,
-      "sha256": "dde80abf528e929bc47013a175c2ab20638a4236638590ce458bc812c24c866d"
+      "bytes": 15539,
+      "sha256": "220850dc968db46d49c51508d88551ef5ebebe576094e9e02766558eac9fc1b9"
     },
     {
       "path": "web/widget.mjs",

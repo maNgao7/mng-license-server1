@@ -624,7 +624,9 @@ export function mountTournamentWidget(doc = document, {
       const newMatch = nextMatchKey !== matchKey;
       fight.dataset.phase = phase;
       for (const side of SIDES) setPlayer(side, state);
-      if (phase === 'ko' && (previous?.phase !== 'ko' || nextMatchKey !== matchKey)) {
+      const koChanged = phase === 'ko' && (previous?.phase !== 'ko' || nextMatchKey !== matchKey
+        || state.lastKO?.at !== previous?.lastKO?.at || state.lastKO?.style !== previous?.lastKO?.style);
+      if (koChanged) {
         for (const side of SIDES) activeFx.get(get(`fighter-${side}`).querySelector('.fighter-photo'))?.cancel();
         resetKo();
         clearVoterBubbles();

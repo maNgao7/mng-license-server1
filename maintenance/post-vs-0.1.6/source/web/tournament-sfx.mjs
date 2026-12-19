@@ -205,6 +205,13 @@ const LAYERED_PATCHES = {
     [.38, ring(.25, 880, 440, .12)],
     [.58, texture(.52, .006, .15, 3200, 920, 1.2, 32)],
   ],
+  'ko-giftbox-holiday': [
+    [.08, texture(.64, .018, .052, 510, 1380, 1.1)],
+    [.28, ring(.42, 360, 220, .16)],
+    [.31, texture(.84, .002, .078, 2450, 760, .9)],
+    [.38, ring(.25, 880, 440, .12)],
+    [.58, texture(.52, .006, .15, 3200, 920, 1.2, 32)],
+  ],
   'ko-snowdrop': [
     [.06, ring(.24, 1480, 1120, .18)],
     [.18, texture(.38, .026, .088, 420, 2100, 1.3)],
@@ -297,7 +304,7 @@ function buildBuffers(zzfx) {
     for (const { offset, samples } of layers) {
       for (let i = 0; i < samples.length; i++) output[offset + i] += samples[i];
     }
-    if (cue === 'ko-santa') {
+    if (cue === 'ko-santa' || cue === 'ko-giftbox-holiday') {
       // Original synthesized, low-register "ho ho ho": three voiced rounded
       // syllables, breath at the onset, vocal-tract resonances and pitch fall.
       // It is a character sound, not a recording of a real or cloned voice.
@@ -583,7 +590,8 @@ export function mountTournamentSound({ button, volume, autoplay = false } = {}) 
       // The widget starts its KO animation on this transition.
       const style = tournamentKoStyle(state);
       crownDueAt = current.time + (style === 'santa' ? 2400 : style === 'eggs' ? 1850 : style === 'giftbox' ? 1900 : style === 'heart' ? 1920 : style === 'duel' ? 1440 : CROWN_DELAY_MS);
-      if (!current.paused) player.play(`ko-${style}`);
+      const cue = style === 'giftbox' && state.holidayMode ? 'ko-giftbox-holiday' : `ko-${style}`;
+      if (!current.paused) player.play(cue);
     }
     if (current.paused) {
       clearCrownTimer();
