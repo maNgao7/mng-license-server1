@@ -1,0 +1,53 @@
+{
+  "version": "8.0.30",
+  "basedOn": "TikMnG 8.0.29 installed app.asar",
+  "buildTool": "electron-builder 25.1.8",
+  "electron": "31.7.7",
+  "sourceFiles": [
+    {
+      "path": "maintenance/launcher-8.0.29/source/renderer/workspace.js",
+      "sha256": "b2e6384db516c2c6071a112d13cf3b939ab5e0705794e44cf1a81cb57f6318c1"
+    },
+    {
+      "path": "maintenance/launcher-8.0.29/source/renderer/winter-theme.css",
+      "sha256": "ab7d11324994847f382a94000bb0355a8185faa425c085d1f7ff8cf797cec9a0"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "TikMnG-Setup-8.0.30.exe",
+      "bytes": 317814671,
+      "sha256": "3674992423cabe5bd49832289fd0e7c31026f93cda947c94ef9e88f497a697dd"
+    },
+    {
+      "name": "TikMnG-Setup-8.0.30.exe.blockmap",
+      "bytes": 329492,
+      "sha256": "e917f2a08577553e8528edfceb86dbfce11e03d4934d0cb2d78b5acb3269558d"
+    },
+    {
+      "name": "TikMnG-8.0.30-Portable.exe",
+      "bytes": 317636119,
+      "sha256": "a213da56b0a598885aa3006dd42c028ca236dcc706d01a7b5bb3f983550500df"
+    },
+    {
+      "name": "latest.yml",
+      "bytes": 481,
+      "sha256": "67a2ae8bf73bcc958c9d2b29d2c3ed62316537786893dadb4cae212e2872dee8"
+    }
+  ],
+  "verification": {
+    "rendererSyntaxChecked": true,
+    "builtArchiveContainsTheme": {
+      "version": "8.0.30",
+      "sceneMarkup": true,
+      "snowballAction": true,
+      "snowmanMotion": true,
+      "transparentWinterBackdrop": true
+    },
+    "unpackedProductionAssets": {
+      "files": 1977,
+      "bytes": 265748410
+    },
+    "installerRuntimeTested": false
+  }
+}

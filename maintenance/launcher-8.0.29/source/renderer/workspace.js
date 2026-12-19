@@ -404,6 +404,40 @@
         window.lucide?.createIcons();
         showGameAnnouncement();
     }
+    function animateWinterSnowball(sourceRect,targetRect) {
+        if(!document.body.classList.contains('winter-theme')||window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+        const flight=document.createElement('span');
+        flight.className='winter-snowball-flight';
+        flight.setAttribute('aria-hidden','true');
+        flight.innerHTML='<svg viewBox="0 0 40 40" focusable="false"><circle cx="20" cy="20" r="15" fill="#d9f5fb" opacity=".42"/><circle cx="19" cy="18" r="12.5" fill="#f7fdff" stroke="#9acbd7" stroke-width="1.6"/><ellipse cx="15" cy="13.5" rx="4.7" ry="3.1" fill="#fff" opacity=".96"/><circle cx="24" cy="23" r="1.15" fill="#c5e7ee"/><circle cx="14" cy="23" r=".9" fill="#d6eef2"/><path d="m26 10 1.3 3.1 3.1 1.3-3.1 1.3-1.3 3.1-1.3-3.1-3.1-1.3 3.1-1.3z" fill="#fff" opacity=".86"/></svg>';
+        const startX=sourceRect.left+sourceRect.width*.52;
+        const startY=sourceRect.top+sourceRect.height*.48;
+        const deltaX=targetRect.left+targetRect.width*.5-startX;
+        const deltaY=targetRect.top+targetRect.height*.5-startY;
+        flight.style.left=startX+'px';
+        flight.style.top=startY+'px';
+        document.body.appendChild(flight);
+        if(typeof flight.animate!=='function'){flight.remove();return;}
+        const animation=flight.animate([
+            {transform:'translate3d(-50%,-50%,0) scale(.64) rotate(0deg)',opacity:.6},
+            {offset:.12,transform:'translate3d(-50%,-50%,0) scale(1) rotate(110deg)',opacity:1},
+            {offset:.82,transform:'translate3d('+deltaX*.82+'px,'+deltaY*.82+'px,0) translate3d(-50%,-50%,0) scale(1.08) rotate(590deg)',opacity:1},
+            {transform:'translate3d('+deltaX+'px,'+deltaY+'px,0) translate3d(-50%,-50%,0) scale(.24) rotate(720deg)',opacity:0}
+        ],{duration:620,easing:'cubic-bezier(.2,.72,.18,1)'});
+        animation.addEventListener('finish',()=>{
+            flight.remove();
+            const impact=document.createElement('span');
+            impact.className='winter-snowball-impact';
+            impact.setAttribute('aria-hidden','true');
+            impact.innerHTML='<svg viewBox="0 0 48 48" focusable="false"><path d="m24 3 3.2 12.4L39 8l-7.4 11.8L45 23l-13.4 2.6L39 38l-11.8-7.4L24 45l-2.6-14.4L9 38l7.4-12.4L3 23l13.4-3.2L9 8l12.4 7.4z" fill="#f4fdff" stroke="#addce7" stroke-width="1.4" stroke-linejoin="round"/><circle cx="24" cy="23" r="6.5" fill="#fff"/><circle cx="11" cy="14" r="2" fill="#fff"/><circle cx="36" cy="11" r="1.6" fill="#d5f6ff"/><circle cx="38" cy="34" r="2" fill="#fff"/></svg>';
+            impact.style.left=(targetRect.left+targetRect.width*.5)+'px';
+            impact.style.top=(targetRect.top+targetRect.height*.5)+'px';
+            document.body.appendChild(impact);
+            impact.addEventListener('animationend',()=>impact.remove(),{once:true});
+            window.setTimeout(()=>impact.remove(),420);
+        },{once:true});
+        animation.addEventListener('cancel',()=>flight.remove(),{once:true});
+    }
     function renderGames(body) {
         const games=state.data.games.filter(g=>(state.filter==='all'||(state.filter==='installed'?g.installed:!g.installed))&&(state.category==='all'||gameCategory(g)===state.category)&&[g.ad,description(g)].join(' ').toLocaleLowerCase('tr').includes(state.search));
         body.innerHTML=`<div class="workspace-tools"><div class="library-summary"><h2>Oyun Kütüphanesi</h2><span>${state.data.games.length} oyun · ${state.data.games.filter(g=>g.installed).length} kurulu</span></div><label class="workspace-search">${icon('search')}<input id="librarySearch" type="search" value="${esc(state.search)}" placeholder="Oyun ara" aria-label="Oyun ara"></label><select id="libraryFilter" aria-label="Kurulum durumu"><option value="all">Bütün oyunlar</option><option value="installed">Kurulu oyunlar</option><option value="available">İndirilebilir oyunlar</option></select></div><div class="library-tabs" role="tablist" aria-label="Oyun türü">${[['all','Tümü'],['tikmng','TikMnG'],['web','Web']].map(([id,title])=>`<button role="tab" aria-selected="${state.category===id}" data-category="${id}">${title}<small>${state.data.games.filter(g=>id==='all'||gameCategory(g)===id).length}</small></button>`).join('')}</div><div id="libraryGroups"></div>`;
@@ -498,6 +532,7 @@
         ];
         body.querySelector('.game-detail').insertAdjacentHTML('afterend',`<section class="detail-band game-setup" aria-labelledby="gameSetupTitle"><h2 id="gameSetupTitle">${icon('list-checks')} Yayına Hazırlık ve Kontroller</h2><ol role="list">${setup.map(([title,text],i)=>`<li><span class="setup-step-number" aria-hidden="true">${i+1}</span><div><strong>${esc(title)}</strong><p>${esc(text)}</p></div></li>`).join('')}</ol></section>`);
         renderMedia($('gameMedia'),true);
+        body.insertAdjacentHTML('beforeend','<div class="winter-detail-scene" aria-hidden="true"><svg class="winter-landscape" viewBox="0 0 1200 280" preserveAspectRatio="none" focusable="false"><path d="M0 205Q110 154 220 201T448 194T690 204T930 185T1200 201V280H0Z" fill="#356b78" opacity=".27"/><g fill="#174c59" opacity=".55"><path d="m16 260 31-84 31 84H58v18H39v-18zM100 263l26-70 26 70h-12v15h-17v-15zM188 262l35-96 35 96h-14v17h-20v-17zM296 265l26-72 26 72h-12v15h-16v-15zM392 263l37-101 37 101h-15v18h-22v-18zM535 262l29-79 29 79h-13v17h-18v-17zM650 263l36-98 36 98h-15v18h-21v-18zM808 260l29-80 29 80h-13v18h-18v-18zM934 263l38-104 38 104h-15v18h-23v-18zM1082 263l31-85 31 85h-13v17h-19v-17z"/></g><g fill="#dffaff" opacity=".55"><path d="m47 183 0-6 31 83H66zM222 168l0-6 36 100h-15zM429 165l0-7 37 105h-15zM685 169l0-7 37 101h-15zM972 164l0-7 38 106h-16z"/></g><g transform="translate(1018 57)"><path d="m53 0-22 38h13L19 72h19L7 108h92L70 72h19L62 38h13z" fill="#155348"/><path d="M48 98h12v25H48z" fill="#795742"/><path d="M30 40q23 18 45 0M20 75q31 22 61 0" fill="none" stroke="#f1d487" stroke-width="2.5" opacity=".88"/><circle cx="43" cy="43" r="3.4" fill="#f4aa81"/><circle cx="62" cy="48" r="3.4" fill="#f6e6a2"/><circle cx="35" cy="77" r="3.4" fill="#e88a9e"/><circle cx="59" cy="81" r="3.4" fill="#a6dff1"/><path d="m54-6 2.4 5 5.4.8-3.9 3.8.9 5.4-4.8-2.6-4.8 2.6.9-5.4-3.9-3.8 5.4-.8z" fill="#ffe5a0"/></g><path d="M0 242q125-27 245-2t243 0 260-2 252 4 200-5v43H0z" fill="#e4faff" opacity=".31"/></svg><span class="winter-snowman-walker"><svg class="winter-snowman-walk" viewBox="0 0 112 92" focusable="false"><ellipse cx="55" cy="86" rx="24" ry="4" fill="#bce8ef" opacity=".32"/><g class="winter-snowman-leg winter-snowman-leg-left"><path d="M48 76 43 85 37 87" fill="none" stroke="#486873" stroke-linecap="round" stroke-width="3"/><path d="M36 87h7" fill="none" stroke="#d9f5f8" stroke-linecap="round" stroke-width="3"/></g><g class="winter-snowman-leg winter-snowman-leg-right"><path d="M62 76 67 85 73 87" fill="none" stroke="#486873" stroke-linecap="round" stroke-width="3"/><path d="M70 87h7" fill="none" stroke="#d9f5f8" stroke-linecap="round" stroke-width="3"/></g><g class="winter-snowman-figure"><g class="winter-snowman-arms"><path d="M41 52 28 46 22 39M69 52 82 45 88 38" fill="none" stroke="#8b6957" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6"/><path d="m25 42-5-1m8 3-2-6m57 5 5-2m-8 0 1-6" fill="none" stroke="#8b6957" stroke-linecap="round" stroke-width="1.8"/></g><circle cx="55" cy="66" r="18" fill="#f4fdff" stroke="#c7e7ed" stroke-width="1.5"/><circle cx="55" cy="45" r="12.5" fill="#f7feff" stroke="#c7e7ed" stroke-width="1.4"/><circle cx="55" cy="27" r="9.5" fill="#f7feff" stroke="#c7e7ed" stroke-width="1.3"/><path d="m63 27 12 3-12 3z" fill="#f4a65c"/><circle cx="52" cy="25" r="1.15" fill="#203d48"/><circle cx="58" cy="25" r="1.15" fill="#203d48"/><path d="M52 31q3 2 6 0" fill="none" stroke="#63818a" stroke-linecap="round" stroke-width="1"/><path d="M45 17q1-10 10-10 9 0 11 11l-21-1z" fill="#294754"/><path d="M43 17q12-4 25 1l-1 3q-12-3-24 0z" fill="#5ec0b0"/><path d="M44 42q11 4 22 0l1 6q-12 4-24 0z" fill="#e86d83"/><path d="M63 45 70 49 68 61 62 58z" fill="#c84a65"/><circle cx="55" cy="53" r="1.4" fill="#547783"/><circle cx="55" cy="60" r="1.4" fill="#547783"/></g></svg></span></div>');
     }
     function updateGameWidgets(){
         const panel=$('gameWidgets'),info=state.data?.games.find(game=>game.id===state.game)?.gameWidgets;
@@ -907,7 +942,7 @@
         if(el.dataset.action==='speech-gift'){openGiftPicker('speech');return;}
         if(el.hasAttribute('data-media-page')){state.mediaPage=Math.max(0,Number(el.dataset.mediaPage)||0);renderMediaLists();return;}
         if(el.hasAttribute('data-back')){state.game=null;render();scrollWorkspaceTop();return;}
-        if(el.dataset.open){state.game=el.dataset.open;state.mediaSearch='';state.mediaCategory='';state.mediaKind='';state.mediaPage=0;render();scrollWorkspaceTop();return;}
+        if(el.dataset.open){const sourceRect=el.getBoundingClientRect();state.game=el.dataset.open;state.mediaSearch='';state.mediaCategory='';state.mediaKind='';state.mediaPage=0;render();scrollWorkspaceTop();const target=$('workspaceBody')?.querySelector('.game-detail-cover');if(target)animateWinterSnowball(sourceRect,target.getBoundingClientRect());return;}
         if(el.dataset.play){await window.oynaButonu(el.dataset.play);return;}
         if(el.dataset.install){await installGame(el.dataset.install);return;}
         if(el.dataset.cancel){await call('cancel',{id:el.dataset.cancel});return;}

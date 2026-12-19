@@ -90,3 +90,289 @@
         width: clamp(64px, 12vw, 90px);
     }
 }
+
+.winter-theme #workspaceRoot[data-game-detail] .workspace-content {
+    position: relative;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse 64% 48% at 16% 2%, #173c3c42, transparent 78%),
+        radial-gradient(ellipse 58% 52% at 87% 14%, #243c5b45, transparent 78%),
+        linear-gradient(155deg, #0c182578, #111d294d 56%, #0b172270);
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .workspace-content::before,
+.winter-theme #workspaceRoot[data-game-detail] .workspace-content::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .workspace-content::before {
+    inset-block: 0;
+    background:
+        radial-gradient(ellipse 48% 35% at 18% 8%, #63e1bd34, transparent 75%),
+        radial-gradient(ellipse 46% 38% at 82% 14%, #86a9ed30, transparent 76%),
+        var(--winter-flakes);
+    background-size: auto, auto, 109px 71px, 151px 103px;
+    background-repeat: no-repeat, no-repeat, repeat, repeat;
+    opacity: .82;
+    animation: winter-aurora-drift 28s ease-in-out infinite alternate;
+    will-change: transform;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .workspace-content::after {
+    inset-block-end: 0;
+    height: clamp(76px, 13vh, 142px);
+    background:
+        radial-gradient(ellipse 48% 58% at 4% 100%, #d9f5f51c 0 42%, transparent 75%),
+        radial-gradient(ellipse 55% 68% at 96% 100%, #b8e7f01c 0 40%, transparent 74%),
+        linear-gradient(180deg, transparent, #a6d9e40c);
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .workspace-header,
+.winter-theme #workspaceRoot[data-game-detail] #workspaceBody {
+    position: relative;
+    z-index: 1;
+    background: transparent;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .workspace-header {
+    background: linear-gradient(105deg, #13212b44, #13212b12 72%, transparent);
+    border-bottom-color: #a7dce526;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] #workspaceBody {
+    isolation: isolate;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] #workspaceBody > .back-command,
+.winter-theme #workspaceRoot[data-game-detail] #workspaceBody > .game-detail,
+.winter-theme #workspaceRoot[data-game-detail] #workspaceBody > .detail-band {
+    position: relative;
+    z-index: 1;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .game-detail {
+    background: linear-gradient(125deg, #14232e55, #16273122 62%, #10232b38);
+    border-color: #b5eaf02b;
+    box-shadow: 0 22px 58px #06121b38;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .detail-band {
+    background: linear-gradient(130deg, #15263056, #11232b26);
+    border-color: #b5eaf024;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .game-detail-cover {
+    border-color: #c3eef03d;
+    box-shadow: 0 18px 44px #07151f55;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-detail-scene {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 0;
+    height: clamp(230px, 34vh, 360px);
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-detail-scene::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background:
+        radial-gradient(ellipse 26% 52% at 76% 30%, #a8efff24 0 20%, transparent 78%),
+        radial-gradient(ellipse 35% 44% at 22% 20%, #85ffd51f 0 18%, transparent 82%),
+        radial-gradient(ellipse 17% 42% at 49% 46%, #ffffff12 0 12%, transparent 76%),
+        linear-gradient(180deg, #142f4133, transparent 74%);
+    pointer-events: none;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-landscape {
+    position: absolute;
+    inset: auto 0 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 78%;
+    opacity: .82;
+    filter: drop-shadow(0 -8px 22px #bcecf31a);
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-detail-scene::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    z-index: 1;
+    height: 37%;
+    background:
+        radial-gradient(ellipse 38% 62% at 8% 100%, #effdff76 0 34%, transparent 76%),
+        radial-gradient(ellipse 46% 76% at 91% 100%, #e6faff70 0 31%, transparent 75%),
+        linear-gradient(180deg, transparent, #d7f6ff42 72%, #ecfbff5e);
+    pointer-events: none;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-walker {
+    position: absolute;
+    inset-block-end: 6px;
+    inset-inline-start: clamp(18px, 7vw, 72px);
+    z-index: 2;
+    display: block;
+    width: clamp(76px, 8vw, 112px);
+    height: auto;
+    aspect-ratio: 112 / 92;
+    transform-origin: 50% 100%;
+    animation: winter-snowman-wander 22s linear infinite;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-walk {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-figure {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: winter-snowman-bob .72s ease-in-out infinite alternate;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-leg {
+    transform-box: view-box;
+    animation-duration: .72s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-leg-left {
+    transform-origin: 48px 77px;
+    animation-name: winter-snowman-step-left;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-leg-right {
+    transform-origin: 62px 77px;
+    animation-name: winter-snowman-step-right;
+}
+
+.winter-theme #workspaceRoot[data-game-detail] .winter-snowman-arms {
+    transform-box: view-box;
+    transform-origin: 55px 52px;
+    animation: winter-snowman-swing .72s ease-in-out infinite alternate;
+}
+
+.winter-theme .winter-snowball-flight {
+    position: fixed;
+    z-index: 9999;
+    display: block;
+    width: 38px;
+    height: 38px;
+    pointer-events: none;
+    contain: layout paint style;
+    filter: drop-shadow(0 2px 8px #83d8e4a8);
+    will-change: transform, opacity;
+}
+
+.winter-theme .winter-snowball-flight::before {
+    content: "";
+    position: absolute;
+    inset: 38% 58% 38% -52%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, transparent, #e7fbffb8);
+    filter: blur(2px);
+}
+
+.winter-theme .winter-snowball-flight svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.winter-theme .winter-snowball-impact {
+    position: fixed;
+    z-index: 9999;
+    width: 46px;
+    height: 46px;
+    pointer-events: none;
+    filter: drop-shadow(0 0 12px #a9efff9c);
+    animation: winter-snowball-impact .34s cubic-bezier(.15,.78,.24,1) both;
+}
+
+.winter-theme .winter-snowball-impact svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+@keyframes winter-aurora-drift {
+    from { transform: translate3d(-.6%, 0, 0); }
+    to { transform: translate3d(.8%, .7%, 0); }
+}
+
+@keyframes winter-snowman-wander {
+    0%, 2% { transform: translate3d(0, 0, 0) scaleX(1); }
+    48% { transform: translate3d(min(78vw, 1180px), 0, 0) scaleX(1); }
+    50%, 52% { transform: translate3d(min(78vw, 1180px), 0, 0) scaleX(-1); }
+    98% { transform: translate3d(0, 0, 0) scaleX(-1); }
+    100% { transform: translate3d(0, 0, 0) scaleX(1); }
+}
+
+@keyframes winter-snowman-bob {
+    from { transform: translateY(0); }
+    to { transform: translateY(-1.5px); }
+}
+
+@keyframes winter-snowman-step-left {
+    from { transform: rotate(-9deg); }
+    to { transform: rotate(9deg); }
+}
+
+@keyframes winter-snowman-step-right {
+    from { transform: rotate(9deg); }
+    to { transform: rotate(-9deg); }
+}
+
+@keyframes winter-snowman-swing {
+    from { transform: rotate(-3deg); }
+    to { transform: rotate(3deg); }
+}
+
+@keyframes winter-snowball-impact {
+    0% { opacity: 0; transform: translate(-50%, -50%) scale(.25) rotate(-30deg); }
+    45% { opacity: 1; transform: translate(-50%, -50%) scale(1.08) rotate(6deg); }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(1.38) rotate(18deg); }
+}
+
+@media (max-width: 760px) {
+    .winter-theme #workspaceRoot[data-game-detail] .winter-detail-scene {
+        height: clamp(200px, 31vh, 280px);
+    }
+
+    .winter-theme #workspaceRoot[data-game-detail] .winter-snowman-walker {
+        width: 78px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .winter-theme #workspaceRoot[data-game-detail] .workspace-content::before,
+    .winter-theme #workspaceRoot[data-game-detail] .winter-snowman-walker,
+    .winter-theme #workspaceRoot[data-game-detail] .winter-snowman-figure,
+    .winter-theme #workspaceRoot[data-game-detail] .winter-snowman-leg,
+    .winter-theme #workspaceRoot[data-game-detail] .winter-snowman-arms {
+        animation: none;
+        will-change: auto;
+    }
+
+    .winter-theme .winter-snowball-flight {
+        display: none;
+    }
+
+    .winter-theme .winter-snowball-impact {
+        animation: none;
+    }
+}
