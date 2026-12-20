@@ -1,0 +1,24 @@
+{
+  "success": true,
+  "productionHTTPS": true,
+  "liveConnectionOpened": false,
+  "checks": [
+    {
+      "view": "profiles",
+      "status": 200,
+      "https": true
+    },
+    {
+      "view": "bar",
+      "status": 200,
+      "https": true
+    },
+    {
+      "view": "votes",
+      "status": 200,
+      "https": true
+    }
+  ],
+  "realBrowserBarRendered": true,
+  "verifiedAt": "2026-12-20T09:53:29.774Z"
+}
