@@ -2716,10 +2716,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.31",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.31/TikMnG-Setup-8.0.31.exe",
-    "changelog": "GönderiVS HTTPS widget bağlantılarındaki sürekli hazırlanıyor hatası düzeltildi. Eksik kayıt deposu aktarımı onarıldı; yayına bağlanmadan gerçek HTTPS adresleri hazırlanır. GönderiVS0.1.9 ile birlikte kullanılır.",
-    "bytes": 372411564,
-    "sha256": "4843834f12009dd39e3536afe9645677f8284a0113676d0dfd4714d62ca680d8"
+    "version": "8.0.32",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.32/TikMnG-Setup-8.0.32.exe",
+    "changelog": "Profil Turnuvası yeni oyun olarak eklendi. Yatay kapak, ayrı oyun kayıtları ve mevcut Turnuva akışı korunur. HTTPS yayın pencereleri yeni oyunda çalışır.",
+    "bytes": 612466300,
+    "sha256": "64f64f513e736364b69468d99e047991a5095d4eb859d3b4098308993644ebc8"
   }
 }
