@@ -98,3 +98,6 @@ maintenance/launcher-8.0.16/** -text -whitespace
 maintenance/launcher-8.0.17/** -text -whitespace
 
 maintenance/launcher-8.0.18/** -text -whitespace
+
+# Preserve byte-verified release sources, including generated and upstream files.
+maintenance/post-vs-0.1.10/source/** -text -whitespace

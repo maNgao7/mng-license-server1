@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122002,
-  "publishedAt": "2026-12-20T09:56:28.580842+00:00",
+  "revision": 2026122101,
+  "publishedAt": "2026-12-21T19:32:17.512530+00:00",
   "games": [
     {
       "id": "ant-garden",
@@ -17,13 +17,13 @@
     {
       "id": "post-vs",
       "title": "Gönderi VS",
-      "version": "0.1.9",
-      "description": "Profil, hediye barı ve 1–2 oy barı gerçek HTTPS bağlantılarıyla yayına eklenir. TikTok yayınına bağlanmadan hazırlanır; Launcher8.0.31 HTTPS hazırlığı onarımını içerir. Yerel bağlantı verilmez.",
-      "requirements": "Windows10/11 64bit. TikMnG Launcher8.0.31 veya üzeri. Gerçek HTTPS widget bağlantıları için internet gerekir; bağlantıları hazırlamak için TikTok LIVE yayını gerekmez.",
+      "version": "0.1.10",
+      "description": "Hediye ve 1–2 oyları ortak puan barında birleşir. Süre sonunda yüksek puan kazanır. KATIL sırası, elle P1/P2 seçimi, hızlı HD fotoğraflar ve pençe animasyonu.",
+      "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.31 veya üzeri. HTTPS widget bağlantıları ve canlı yayın etkileşimleri için internet gerekir.",
       "resources": [],
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.9/post-vs.zip",
-      "sha256": "49b4b64bc149b2de5a268c8f437108a7bf6c2b5e975d85288edf671dbcd1399a",
-      "bytes": 1595406
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.10/post-vs.zip",
+      "sha256": "778e31a0dedecc9ccc234a9510a6185295224e75d4001f318265fbbfbe8a4253",
+      "bytes": 1618926
     },
     {
       "id": "korku-seansi",

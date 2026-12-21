@@ -1,0 +1,24 @@
+{
+  "name": "tikmng-post-vs-preview",
+  "version": "0.1.10",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "electron tools/desktop.cjs",
+    "test": "node --test tests/chat-votes.test.mjs tests/score-sfx.test.mjs tests/desktop-live.test.mjs tests/post-vs-integration.test.mjs tests/post-browser.test.mjs tests/scoring-order.test.mjs tests/scoring-replay.test.mjs tests/paused-scoring.test.mjs tests/profile-photo-refresh.test.mjs tests/portrait-handoff.test.mjs tests/vote-test-buttons.test.mjs tests/broadcast-relay.test.mjs tests/overlay-bridge.test.mjs tests/standalone.test.mjs tests/tournament-engine.test.mjs tests/tournament-control.test.mjs tests/tournament-sfx.test.mjs tests/tournament-gift-rain.test.mjs tests/tournament-standings.test.mjs tests/desktop-products-browser.test.mjs tests/gift-bar-toggle.test.mjs tests/join-queue.test.mjs tests/post-flow-polish.test.mjs tests/post-arena-flow.test.mjs tests/post-arena-browser.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "fast-check": "4.10.2"
+  },
+  "main": "tools/desktop.cjs",
+  "dependencies": {
+    "electron-store": "8.2.0",
+    "esbuild": "0.25.11",
+    "tiktok-live-api-sdk": "0.4.0-beta1",
+    "tiktok-live-connector": "2.4.4",
+    "ws": "8.22.0"
+  }
+}

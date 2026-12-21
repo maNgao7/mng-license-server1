@@ -1,0 +1,108 @@
+/* Shared profile-stage decoration for the editor and broadcast.
+   Card surfaces, portraits, controls and the post-finish layer stay untouched. */
+.post-arena-effects {
+  position:absolute;
+  inset:0;
+  z-index:6;
+  overflow:hidden;
+  pointer-events:none;
+  user-select:none;
+}
+.post-arena-effects[hidden],
+.post-arena-intro[hidden],
+.post-arena-flash[hidden] { display:none; }
+
+.post-arena-intro {
+  position:absolute;
+  inset:0;
+  display:grid;
+  place-items:center;
+  text-align:center;
+}
+.post-arena-intro strong {
+  grid-area:1 / 1;
+  max-width:94%;
+  opacity:0;
+  font:950 clamp(34px,10vw,112px)/1 Arial,sans-serif;
+  letter-spacing:-.055em;
+  color:#fff;
+  -webkit-text-stroke:1px #263344;
+  paint-order:stroke fill;
+  text-shadow:0 3px 0 #243143,0 6px 16px #111b2a66;
+  transform-origin:center;
+  will-change:opacity,scale,rotate;
+}
+.post-arena-intro .post-arena-versus {
+  padding:.1em .26em;
+  border-radius:.28em;
+  background:#182333ed;
+  box-shadow:-5px 0 0 #78baf0,5px 0 0 #efa1bf,0 8px 22px #101c2e33;
+  font-size:clamp(32px,8vw,86px);
+  font-style:italic;
+  letter-spacing:-.08em;
+}
+.post-arena-battle {
+  padding:.14em .18em;
+  filter:drop-shadow(-2px 0 0 #78baf0) drop-shadow(2px 0 0 #efa1bf);
+}
+
+.post-arena-flash {
+  position:absolute;
+  width:var(--post-contact-size,112px);
+  aspect-ratio:1;
+  box-sizing:border-box;
+  opacity:0;
+  color:#9cdfff;
+  transform:translate(-50%,-50%);
+  will-change:opacity,scale,translate;
+}
+.post-arena-flash[data-side="right"] { color:#f5b8d0; }
+.post-arena-flash::before {
+  content:"";
+  position:absolute;
+  inset:24%;
+  border:2px solid currentColor;
+  border-radius:50%;
+  background:radial-gradient(circle,#fff9,transparent 68%);
+  box-shadow:0 0 12px currentColor;
+}
+/* Three fixed claw cuts, rather than a particle emitter. Dark edges keep the
+   white cores legible over both light photos and dark portrait fallbacks. */
+.post-arena-flash::after {
+  content:"";
+  position:absolute;
+  inset:4% 8%;
+  background:linear-gradient(112deg,
+    transparent 0% 24%,#783a25 24% 26%,#ffc783 26% 28%,#fff9df 28% 31%,#351f20 31% 33%,
+    transparent 33% 44%,#783a25 44% 46%,#ffc783 46% 48%,#fff9df 48% 51%,#351f20 51% 53%,
+    transparent 53% 64%,#783a25 64% 66%,#ffc783 66% 68%,#fff9df 68% 71%,#351f20 71% 73%,transparent 73%);
+  clip-path:polygon(0 18%,100% 0,100% 82%,0 100%);
+}
+.post-arena-flash[data-side="right"]::after {
+  transform:scaleX(-1);
+}
+.duel-stage > .duelist[data-post-arena-attack] {
+  z-index:4;
+  will-change:translate,rotate;
+}
+.duel-stage > .duelist[data-post-arena-hit] { will-change:translate,rotate; }
+
+/* post-finish owns the cards as soon as it starts, regardless of render order. */
+.duel-stage:is([data-post-finish],[data-post-hero]) > .post-arena-effects { display:none; }
+.duel-stage:is([data-post-finish],[data-post-hero]) > .duelist[data-post-arena-attack] { z-index:auto; }
+
+@media (max-width:700px) {
+  .post-arena-intro strong { font-size:clamp(30px,10vw,68px); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .post-arena-intro strong { will-change:opacity; }
+  .post-arena-flash {
+    width:34px;
+    border:1px solid currentColor;
+    border-radius:50%;
+    background:transparent;
+    will-change:opacity;
+  }
+  .post-arena-flash::before,
+  .post-arena-flash::after { display:none; }
+}
