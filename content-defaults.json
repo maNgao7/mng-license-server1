@@ -1,8 +1,19 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122101,
-  "publishedAt": "2026-12-21T19:32:17.512530+00:00",
+  "revision": 2026122201,
+  "publishedAt": "2026-12-21T23:40:43.677Z",
   "games": [
+    {
+      "id": "profile-tournament",
+      "title": "Profil Turnuvası",
+      "version": "0.1.0",
+      "description": "KATIL yazarak turnuvaya gir. Kazananlar üst tura ve finale ilerler. Hediye barı, son şans kalkanı, dört tema ve ayrı yayın widget bağlantıları.",
+      "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.32 veya üzeri. Canlı yayın etkileşimleri, profil fotoğrafları ve HTTPS widget bağlantıları için internet gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-tournament-0.1.0/profile-tournament.zip",
+      "sha256": "afc96898d2f8334dba09563840dbb2c6c4e19d3a784c576719cec251c693105a",
+      "bytes": 1611314
+    },
     {
       "id": "ant-garden",
       "title": "Karınca Bahçesi",

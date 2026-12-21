@@ -1,7 +1,22 @@
 {
-  "revision": 2026121701,
+  "revision": 2026122201,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
+    {
+      "id": "profile-tournament",
+      "title": "Profil Turnuvası",
+      "category": "İzleyici Oyunları",
+      "cover": "profile-tournament",
+      "isNew": true,
+      "tagline": "Profilini seç. Turları geç, şampiyon ol.",
+      "description": "KATIL yazarak turnuvaya gir. Kazananlar üst tura ve finale ilerler. Hediye barı, son şans kalkanı, dört tema ve ayrı yayın widget bağlantıları.",
+      "features": [
+        "KATIL sırası ve büyük elle profil seçimi",
+        "Can barı, 7 saniyelik son şans kalkanı ve finale ilerleme",
+        "Normal, yılbaşı, love ve aşk temaları; ayrı yayın bağlantıları"
+      ],
+      "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.32 veya üzeri. Canlı yayın etkileşimleri, profil fotoğrafları ve HTTPS widget bağlantıları için internet gerekir."
+    },
     {
       "id": "ant-garden",
       "title": "Karınca Bahçesi",

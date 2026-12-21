@@ -1,0 +1,169 @@
+{
+  "name": "profile-tournament",
+  "root": ".",
+  "targets": {
+    "tournament-chat-picker": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/*.mjs",
+        "{projectRoot}/web/*.mjs",
+        "{projectRoot}/web/*.html",
+        "{projectRoot}/web/*.css",
+        "{projectRoot}/tests/tournament-chat-picker*.test.mjs",
+        "{projectRoot}/tests/tournament-match-rules.test.mjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node tools/nx-check.cjs environment"
+        },
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/tournament-chat-picker.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs tournament-chat-picker"
+      }
+    },
+    "tournament-hd-refresh": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/*.mjs",
+        "{projectRoot}/web/tournament*.mjs",
+        "{projectRoot}/web/broadcast-document.html",
+        "{projectRoot}/web/widget.html",
+        "{projectRoot}/tools/desktop-portraits.cjs",
+        "{projectRoot}/tools/portrait-cache/*.cjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        "{projectRoot}/tests/tournament-hd-refresh.test.mjs",
+        "{projectRoot}/tests/tournament-hd-widget-browser.test.mjs",
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/tournament-hd-refresh.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs tournament-hd-refresh"
+      }
+    },
+    "tournament-bar-route-brand": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/*.mjs",
+        "{projectRoot}/web/tournament-*.mjs",
+        "{projectRoot}/web/tournament*.css",
+        "{projectRoot}/web/widget.html",
+        "{projectRoot}/web/broadcast-document.html",
+        "{projectRoot}/tests/tournament-bar-route-brand.test.mjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node tools/nx-check.cjs environment"
+        },
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/tournament-bar-route-brand.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs tournament-bar-route-brand"
+      }
+    },
+    "tournament-match-rules": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/*.mjs",
+        "{projectRoot}/web/tournament-ko-style.mjs",
+        "{projectRoot}/tests/tournament-match-rules.test.mjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node tools/nx-check.cjs environment"
+        },
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/tournament-match-rules.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs tournament-match-rules"
+      }
+    },
+    "tournament-finals": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/*.mjs",
+        "{projectRoot}/web/tournament-*.mjs",
+        "{projectRoot}/web/*.html",
+        "{projectRoot}/web/*.css",
+        "{projectRoot}/tests/tournament-finale-regression.test.mjs",
+        "{projectRoot}/tests/tournament-sfx.test.mjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        {
+          "runtime": "node tools/nx-check.cjs environment"
+        },
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/tournament-finals.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs tournament-finals"
+      }
+    },
+    "tournament-live-recovery": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/*.mjs",
+        "{projectRoot}/web/tournament-*.mjs",
+        "{projectRoot}/tools/desktop-live.cjs",
+        "{projectRoot}/tests/tournament-engine.test.mjs",
+        "{projectRoot}/tests/tournament-state-recovery.test.mjs",
+        "{projectRoot}/tests/tournament-control.test.mjs",
+        "{projectRoot}/web/*.html",
+        "{projectRoot}/web/*.css",
+        "{projectRoot}/tools/nx-check.cjs",
+        "{projectRoot}/package-lock.json",
+        {
+          "runtime": "node tools/nx-check.cjs environment"
+        },
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/tournament-live-recovery.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs tournament-live-recovery"
+      }
+    },
+    "portraits-hd": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/tools/desktop-portraits.cjs",
+        "{projectRoot}/tools/portrait-cache/*.cjs",
+        "{projectRoot}/tools/runtime/lib/portrait-engine.cjs",
+        "{projectRoot}/tools/runtime/lib/avatars.cjs",
+        "{projectRoot}/tests/portrait-handoff.test.mjs",
+        "{projectRoot}/tools/nx-check.cjs",
+        "{projectRoot}/package-lock.json",
+        {
+          "runtime": "node tools/nx-check.cjs environment"
+        },
+        {
+          "runtime": "node tools/nx-check.cjs portrait-environment"
+        },
+        "{projectRoot}/tests/desktop-profile-hydration.test.mjs"
+      ],
+      "outputs": [
+        "{projectRoot}/.checks/results/portraits-hd.json"
+      ],
+      "options": {
+        "command": "node tools/nx-check.cjs portraits-hd"
+      }
+    }
+  }
+}

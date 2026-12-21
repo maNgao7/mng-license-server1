@@ -101,3 +101,4 @@ maintenance/launcher-8.0.18/** -text -whitespace
 
 # Preserve byte-verified release sources, including generated and upstream files.
 maintenance/post-vs-0.1.10/source/** -text -whitespace
+maintenance/profile-tournament-0.1.0/source/** -text -whitespace

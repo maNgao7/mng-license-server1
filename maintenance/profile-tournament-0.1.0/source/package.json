@@ -1,0 +1,9 @@
+{
+  "name": "tikmng-profile-tournament",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "package": "node release-tools/package.mjs"
+  }
+}

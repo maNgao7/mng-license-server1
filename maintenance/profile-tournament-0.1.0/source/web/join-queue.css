@@ -1,0 +1,100 @@
+#join-queue-stage {
+  box-sizing: border-box;
+  width: min(100%, 960px);
+  padding: 12px;
+  color: #fff8ef;
+  font-family: "ArenaPixel", "Segoe UI", Arial, sans-serif;
+  background: transparent;
+}
+
+#join-queue-stage *,
+#join-queue-stage *::before,
+#join-queue-stage *::after {
+  box-sizing: border-box;
+}
+
+#join-queue-stage[hidden],
+#join-queue-stage [hidden] {
+  display: none !important;
+}
+
+#join-queue-stage header {
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border: 1px solid #ec9ab1;
+  border-radius: 16px;
+  background: rgb(25 20 31 / 88%);
+}
+
+#join-queue-stage h1 {
+  margin: 0;
+  font-size: clamp(13px, 2.2vw, 22px);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+}
+
+#join-queue-stage .join-queue-list {
+  display: grid;
+  grid-template-columns: repeat(var(--queue-columns,8), minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#join-queue-stage .join-queue-entry {
+  position: relative;
+  min-width: 0;
+  padding-bottom: 10px;
+}
+
+#join-queue-stage .join-queue-face {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 2px solid #ec9ab1;
+  border-radius: 20%;
+  background: #302739;
+}
+
+#join-queue-stage .join-queue-face:empty::before {
+  display: block;
+  width: 40%;
+  height: 40%;
+  margin: 16% auto 0;
+  border-radius: 50%;
+  background: #82728e;
+  box-shadow: 0 34px 0 14px #82728e;
+  content: "";
+}
+
+#join-queue-stage .join-queue-face img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#join-queue-stage .join-queue-rank {
+  position: absolute;
+  z-index: 1;
+  right: 50%;
+  bottom: 0;
+  min-width: 30px;
+  padding: 3px 7px;
+  transform: translateX(50%);
+  border: 1px solid #ec9ab1;
+  border-radius: 8px;
+  color: #fff8ef;
+  background: #302033;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.join-queue-count,.join-queue-page{font:11px/1.6 "Segoe UI",Arial,sans-serif;text-align:center;margin:6px 0 0;color:#c6d6e7}
+#join-queue-stage .join-queue-page{padding-top:7px;letter-spacing:1px}
