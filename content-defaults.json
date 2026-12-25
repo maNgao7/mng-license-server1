@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122501,
-  "publishedAt": "2026-12-25T16:01:13.807Z",
+  "revision": 2026122502,
+  "publishedAt": "2026-12-25T16:23:59.258Z",
   "games": [
     {
       "id": "profile-arena",
       "title": "Profil Arenası",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "İki profili elle seç. Sohbetin 1/2 oyları ve seçilen hediyeler tek barda birleşir; süre sonunda öndeki kazanır. Kazanan yerinde kalır, yeni rakibini sen seçersin.",
       "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.33 veya bağımsız Windows paketi. Canlı yayın ve HTTPS widget bağlantıları için internet ve geçerli TikMnG hesabı gerekir.",
       "resources": [
         {
           "title": "Windows oyununu ZIP olarak indir",
-          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.0/Profil-Arenasi-0.1.0-Windows.zip"
+          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.1/Profil-Arenasi-0.1.1-Windows.zip"
         }
       ],
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.0/Profil-Arenasi-0.1.0-Windows.zip",
-      "sha256": "b385d30066a3b6363b1b63e0cfa16221b270b710f573a70b15e6714ed4106c49",
-      "bytes": 191445091
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.1/Profil-Arenasi-0.1.1-Windows.zip",
+      "sha256": "eb105a25de7cda24776b8ff59d2ccbc3a2d6c9cd0ee8048b6480d244a9a709e8",
+      "bytes": 191448944
     },
     {
       "id": "profile-tournament",

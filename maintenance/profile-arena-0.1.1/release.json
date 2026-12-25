@@ -1,0 +1,17 @@
+{
+  "id": "profile-arena",
+  "version": "0.1.1",
+  "bytes": 191448944,
+  "sha256": "eb105a25de7cda24776b8ff59d2ccbc3a2d6c9cd0ee8048b6480d244a9a709e8",
+  "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.1/Profil-Arenasi-0.1.1-Windows.zip",
+  "baseVersion": "0.1.0",
+  "launcherVersion": "8.0.33",
+  "testsRun": false,
+  "testPolicy": "User explicitly requested no tests for this urgent update.",
+  "changes": [
+    "Larger square picker portraits and readable nickname/@username lines",
+    "Consistent selected-card and large preview identity",
+    "Small rising voter-avatar +1 bubble only for accepted chat votes"
+  ],
+  "createdAt": "2026-12-25T16:23:59.266Z"
+}
