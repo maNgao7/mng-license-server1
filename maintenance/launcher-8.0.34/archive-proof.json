@@ -1,0 +1,36 @@
+{
+  "version": "8.0.34",
+  "baseline": "8.0.33",
+  "preparedAt": "2026-12-25T17:07:05.622Z",
+  "prepared": "D:\\TikMnG-Launcher-8.0.34-dist\\prepackaged",
+  "changed": [
+    {
+      "path": "main.js",
+      "bytes": 185064,
+      "sha256": "72705e65381de3b49d6a28ecd5aaddf393e43f8e0e46a5fa4aeedae4718a4927",
+      "unpacked": false
+    },
+    {
+      "path": "lib/post-vs-launch.cjs",
+      "bytes": 12006,
+      "sha256": "6174a1da03abe4a293285ce553c592a4d1ce7dc9604655445c77396f943e5294",
+      "unpacked": true
+    },
+    {
+      "path": "lib/profile-duel-launch.cjs",
+      "bytes": 2157,
+      "sha256": "2d07ef991b342dd5f644fd443252ae9f26c23a34405f4d1e40e56e9b8afd61af",
+      "unpacked": true
+    },
+    {
+      "path": "package.json",
+      "bytes": 3884,
+      "sha256": "2294b1acbb22499dd6a06e3d6557d6ebdca9b9cc24cb9d531eebad8e8effa7f7",
+      "unpacked": false
+    }
+  ],
+  "catalogReady": true,
+  "pending": [],
+  "installerBuilt": false,
+  "published": false
+}

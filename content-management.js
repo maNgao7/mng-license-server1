@@ -17,6 +17,7 @@ const defaults = JSON.parse(fs.readFileSync(new URL("./content-defaults.json", i
 const profileWidgetsBaseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-profile-widgets-20261219.json", import.meta.url), "utf8"));
 const postVs018Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-post-vs-0.1.8.json", import.meta.url), "utf8"));
 const postVsHTTPSBaseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-postvs-https-20261220.json", import.meta.url), "utf8"));
+const fastHd20261225Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-fast-hd-20261225.json", import.meta.url), "utf8"));
 const profileTournament011Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-profile-tournament-0.1.1.json", import.meta.url), "utf8"));
 const profileArena011Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-profile-arena-0.1.1.json", import.meta.url), "utf8"));
 const profileArena010Baseline = JSON.parse(fs.readFileSync(new URL("./content-bootstrap-pre-profile-arena-0.1.0.json", import.meta.url), "utf8"));
@@ -329,7 +330,8 @@ export function registerContentRoutes(app, { dataDir, adminKontrol }) {
         atomicWrite(stateFile, JSON.stringify(state));
     }
     const currentDefaults = catalogShape(defaults, assetsDir).catalog;
-    const upgraded = upgradedBootstrapState(state, catalogShape(profileTournament011Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+    const upgraded = upgradedBootstrapState(state, catalogShape(fastHd20261225Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
+        || upgradedBootstrapState(state, catalogShape(profileTournament011Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileArena011Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileArena010Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })
         || upgradedBootstrapState(state, catalogShape(profileTournament010Baseline, assetsDir).catalog, currentDefaults, { allowReleasedBaseline: true })

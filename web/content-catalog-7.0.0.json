@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122503,
-  "publishedAt": "2026-12-25T16:45:36.762Z",
+  "revision": 2026122504,
+  "publishedAt": "2026-12-25T17:10:49.799Z",
   "games": [
     {
       "id": "profile-arena",
@@ -44,13 +44,13 @@
     {
       "id": "post-vs",
       "title": "Gönderi VS",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "description": "Hediye ve 1–2 oyları ortak puan barında birleşir. Süre sonunda yüksek puan kazanır. KATIL sırası, elle P1/P2 seçimi, hızlı HD fotoğraflar ve pençe animasyonu.",
       "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.31 veya üzeri. HTTPS widget bağlantıları ve canlı yayın etkileşimleri için internet gerekir.",
       "resources": [],
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.10/post-vs.zip",
-      "sha256": "778e31a0dedecc9ccc234a9510a6185295224e75d4001f318265fbbfbe8a4253",
-      "bytes": 1618926
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/post-vs-0.1.11/post-vs.zip",
+      "sha256": "2391934f6bea594ae91ce1154e7eec3fb98c02c2ad447e49de0e45ee4165914f",
+      "bytes": 1658229
     },
     {
       "id": "korku-seansi",
@@ -181,10 +181,10 @@
       "id": "profile-duel",
       "title": "Teke Tek Profil",
       "description": "Gül soldaki, TikTok hediyesi sağdaki profile puan kazandırır. Süre sonunda kazanan kalır, yeni rakip gelir.",
-      "version": "0.5.19",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.19/profile-duel.zip",
-      "sha256": "24262990319a9fcf17754be9184ad94b0e32de078f5152ebc893b01f72c43cc7",
-      "bytes": 211340,
+      "version": "0.5.20",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-duel-0.5.20/profile-duel.zip",
+      "sha256": "f3e37cad0cc70727a44dd437190c55e747a1bf5ffeb08af6820716bf83d33bf7",
+      "bytes": 216698,
       "requirements": "Windows 10/11. Oyun, ortak TikTok yayın bağlantısını kullanır. HTTPS widget adresi oyun ve yayın bağlantısı açıkken çalışır.",
       "resources": []
     },
@@ -214,10 +214,10 @@
       "id": "profile-contest",
       "title": "Profil Yarışması",
       "description": "İki, üç veya dört profil seç. Her slot için bir hediye belirle; hediyeler profilden bağımsız çubuklarda adet olarak sayılır. Profil ve süre, hediye çubukları ve kalıcı Top için ayrı widget bağlantıları bulunur.",
-      "version": "0.4.4",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.4/profile-contest-0.4.4.zip",
-      "sha256": "a1a0113d4367ec82b41e1a9da1fc7114aa769784eb23659d05b894af4236d17a",
-      "bytes": 47220755,
+      "version": "0.4.5",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-contest-0.4.5/profile-contest-0.4.5.zip",
+      "sha256": "b55975a1f9a62ad24c8a4c9b83814615f3eef4030f4c65d7a3cf92d5414e14f7",
+      "bytes": 47264886,
       "requirements": "Windows 10/11 64 bit. Java, Minecraft veya başka bir launcher kurulumu gerekmez.",
       "resources": []
     },
@@ -255,10 +255,10 @@
       "id": "vs",
       "title": "TikTok VS Profil",
       "description": "Profil seçme penceresinde Tümü, hediye atanlar, yazanlar, beğenenler, takip edenler ve katılanlar filtreleriyle küçük fotoğraflı listeden sol veya sağ oyuncuyu seç. Hazır küçük fotoğraf hemen görünür, HD arka planda aynı kartta yenilenir.",
-      "version": "7.0.8",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.8/tiktok-vs-7.0.8.zip",
-      "sha256": "330867062891bb541caa274af65d85eb7d816449fe23f8ea7c1f4d4f67b0b5cd",
-      "bytes": 68316067,
+      "version": "7.0.9",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/tiktok-vs-7.0.9/tiktok-vs-7.0.9.zip",
+      "sha256": "b865af507994925f167b0b706a7574ecc824f68ae37ff9bc6ce1f1262b49c5ee",
+      "bytes": 60755422,
       "requirements": "",
       "resources": []
     },
@@ -266,10 +266,10 @@
       "id": "puanlama",
       "title": "Profil Puanlama",
       "description": "İzleyici profilleri için hızlı HD fotoğraflar ve sohbetten 0–10 puanlama. En yüksek puanlar kalıcı listede sıralanır; yayıncı listeden profil çıkarabilir veya elle puanla ekleyebilir. Ayrı liste widget’ı otomatik güncellenir.",
-      "version": "7.0.7",
-      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-rating-7.0.7/profile-rating-7.0.7.zip",
-      "sha256": "e97c4bc2ce9f99baf31aac5c9cb8d366381bee6bd81db64fc9b5b6b7714da9e9",
-      "bytes": 58495381,
+      "version": "7.0.8",
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-rating-7.0.8/profile-rating-7.0.8.zip",
+      "sha256": "d89e78d62eb8b76c6e554618563760f102d482119850f95fc9230316e6bbdc23",
+      "bytes": 59234487,
       "requirements": "",
       "resources": []
     },
