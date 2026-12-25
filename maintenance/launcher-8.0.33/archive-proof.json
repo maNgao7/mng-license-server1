@@ -1,0 +1,54 @@
+{
+  "version": "8.0.33",
+  "baseline": "8.0.32",
+  "preparedAt": "2026-12-25T16:02:16.135Z",
+  "prepared": "D:\\TikMnG-Launcher-8.0.33-dist\\prepackaged",
+  "changed": [
+    {
+      "path": "main.js",
+      "bytes": 188253,
+      "sha256": "c831b122b19387a2de819a849f60a0e0c445bb47d23b2205dacbf582ac68572e",
+      "unpacked": false
+    },
+    {
+      "path": "lib/post-vs-launch.cjs",
+      "bytes": 12180,
+      "sha256": "d3da2c0835b8ff043333d192f4537db9c359d98f0acb43dfdcc3d21d53f4765e",
+      "unpacked": true
+    },
+    {
+      "path": "lib/install-paths.cjs",
+      "bytes": 7975,
+      "sha256": "88bdab8778e0ab4968bef7202def04ee221609acf626232ef0eeda0c2b1836b1",
+      "unpacked": true
+    },
+    {
+      "path": "lib/published-games.json",
+      "bytes": 10996,
+      "sha256": "626d950684c9db4b62eb28dc96a3b8d790b5efdb17f15211bad594a60e23f1b0",
+      "unpacked": true
+    },
+    {
+      "path": "renderer/workspace.js",
+      "bytes": 164887,
+      "sha256": "6ce3c27a81d0accb520915cc0c64ac6b68fc4d00c76aa53522e44bf3a2b96925",
+      "unpacked": false
+    },
+    {
+      "path": "package.json",
+      "bytes": 3884,
+      "sha256": "e8b347f4c79396c18fafd1d91c317f4c76fc70d1f09feaf082ed02dcfb8278d1",
+      "unpacked": false
+    },
+    {
+      "path": "renderer/assets/game-covers/profile-arena.webp",
+      "bytes": 252754,
+      "sha256": "529b47d86b0f2ed180747f5c54902070136036ed330343dfb75db04a6e0991f2",
+      "unpacked": true
+    }
+  ],
+  "catalogReady": true,
+  "pending": [],
+  "installerBuilt": false,
+  "published": false
+}

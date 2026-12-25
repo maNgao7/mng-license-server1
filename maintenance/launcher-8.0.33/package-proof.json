@@ -1,0 +1,27 @@
+{
+  "version": "8.0.33",
+  "game": "profile-arena",
+  "createdAt": "2026-12-25T16:04:26.414Z",
+  "assets": [
+    {
+      "file": "TikMnG-Setup-8.0.33.exe",
+      "bytes": 375590682,
+      "sha256": "7d0f56ee14a8b8251c1e6cd5438c13544db2a022027243e8ec785883006b8bb5"
+    },
+    {
+      "file": "TikMnG-8.0.33-Portable.exe",
+      "bytes": 375412106,
+      "sha256": "73f9af1a4b25cd54a0cefea0d011cac7846a39490db74c5eb3a6d106929522a3"
+    },
+    {
+      "file": "TikMnG-Setup-8.0.33.exe.blockmap",
+      "bytes": 381724,
+      "sha256": "e82279e2ab1f2babf142d70ba0d9211bb6add93325311b7670a6b7773c287fc0"
+    },
+    {
+      "file": "latest.yml",
+      "bytes": 344,
+      "sha256": "99324cbf813c3bb4f6307232b0df024fa44f22588e0bac035aefbfd27d6fd7e3"
+    }
+  ]
+}

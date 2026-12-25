@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import {registerContentRoutes} from '../content-management.js';
+const read=file=>JSON.parse(fs.readFileSync(new URL('../'+file,import.meta.url),'utf8'));
+const before=read('content-bootstrap-pre-profile-arena-0.1.0.json');
+const current=read('content-defaults.json');
+test('Profil Arenası release adds one independent game and preserves every existing game and media item',()=>{
+  assert.deepEqual(current.games.filter(g=>g.id!=='profile-arena'),before.games);
+  assert.deepEqual(current.media,before.media);
+  assert.equal(current.games.filter(g=>g.id==='profile-arena').length,1);
+  const game=current.games.find(g=>g.id==='profile-arena');
+  assert.equal(game.version,'0.1.0');assert.ok(game.bytes>100_000_000);assert.match(game.sha256,/^[a-f0-9]{64}$/);
+  assert.match(game.url,/\/profile-arena-0\.1\.0\/Profil-Arenasi-0\.1\.0-Windows\.zip$/);
+  const published=read('web/content-catalog-7.0.0.json');assert.deepEqual(published.games,current.games);
+  const site=read('web/game-catalog.json');assert.ok(site.games.some(g=>g.id===game.id&&g.cover==='profile-arena'));
+});
+test('an untouched current installation receives the new game without changing existing records',async t=>{
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'arena-publication-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  fs.writeFileSync(path.join(dir,'content-state.json'),JSON.stringify({draft:before,published:before}));
+  const handlers=new Map();
+  registerContentRoutes({get:(route,...chain)=>handlers.set(route,chain.at(-1)),post(){},put(){},use(){}},{dataDir:dir,adminKontrol(){}});
+  let body;const response={set(){return this;},type(){return this;},send(v){body=JSON.parse(v);return this;},json(v){body=v;return this;}};
+  await handlers.get('/api/content/catalog')({get(){}},response);
+  assert.ok(body.games.some(g=>g.id==='profile-arena'));
+  assert.deepEqual(body.games.filter(g=>g.id!=='profile-arena'),before.games);
+});

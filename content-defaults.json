@@ -1,8 +1,24 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122201,
-  "publishedAt": "2026-12-21T23:40:43.677Z",
+  "revision": 2026122501,
+  "publishedAt": "2026-12-25T16:01:13.807Z",
   "games": [
+    {
+      "id": "profile-arena",
+      "title": "Profil Arenası",
+      "version": "0.1.0",
+      "description": "İki profili elle seç. Sohbetin 1/2 oyları ve seçilen hediyeler tek barda birleşir; süre sonunda öndeki kazanır. Kazanan yerinde kalır, yeni rakibini sen seçersin.",
+      "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.33 veya bağımsız Windows paketi. Canlı yayın ve HTTPS widget bağlantıları için internet ve geçerli TikMnG hesabı gerekir.",
+      "resources": [
+        {
+          "title": "Windows oyununu ZIP olarak indir",
+          "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.0/Profil-Arenasi-0.1.0-Windows.zip"
+        }
+      ],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-arena-0.1.0/Profil-Arenasi-0.1.0-Windows.zip",
+      "sha256": "b385d30066a3b6363b1b63e0cfa16221b270b710f573a70b15e6714ed4106c49",
+      "bytes": 191445091
+    },
     {
       "id": "profile-tournament",
       "title": "Profil Turnuvası",
@@ -2716,10 +2732,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.32",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.32/TikMnG-Setup-8.0.32.exe",
-    "changelog": "Profil Turnuvası yeni oyun olarak eklendi. Yatay kapak, ayrı oyun kayıtları ve mevcut Turnuva akışı korunur. HTTPS yayın pencereleri yeni oyunda çalışır.",
-    "bytes": 612466300,
-    "sha256": "64f64f513e736364b69468d99e047991a5095d4eb859d3b4098308993644ebc8"
+    "version": "8.0.33",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.33/TikMnG-Setup-8.0.33.exe",
+    "changelog": "Profil Arenası ayrı oyun olarak eklendi. Sohbet oyları ve hediyeler tek barda; elle HD profil seçimi, seri rozeti, kısa WIN ve ayrı HTTPS yayın bağlantıları.",
+    "bytes": 375590682,
+    "sha256": "7d0f56ee14a8b8251c1e6cd5438c13544db2a022027243e8ec785883006b8bb5"
   }
 }

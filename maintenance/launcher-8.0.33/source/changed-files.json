@@ -1,0 +1,14 @@
+{
+  "baseline": "8.0.32",
+  "version": "8.0.33",
+  "changed": [
+    "main.js",
+    "lib/post-vs-launch.cjs",
+    "lib/install-paths.cjs",
+    "lib/published-games.json",
+    "renderer/workspace.js",
+    "package.json",
+    "renderer/assets/game-covers/profile-arena.webp"
+  ],
+  "catalogPending": []
+}

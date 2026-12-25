@@ -1,0 +1,8 @@
+{
+  "source": "Installed Teke Tek 0.5.17 / Launcher 8.0.17",
+  "sourceDirectory": "D:/TikMnG-Startup-Hotfix-20261208/launcher/source/lib",
+  "originalWidgetPortraitsSha256": "cc82908d1267db26989395adc371507cb773f7de61a1bd4133e5028b74454395",
+  "portraitIdentitySha256": "ef6033de7655bc0813f0cc0456262c45f64d0f6641a2ef259f23c6bfd4bd741e",
+  "originalDesktopSourcesSha256": "241bf364241c798a7d3ce2b5e67b2eff52ff0ac47e71dd22ce8f0f494c2dc5e7",
+  "adaptation": "Preserve Teke Tek cache, identity, image validation, persistence and generation checks. Add awaited original-photo application for the bounded visible-profile queue. Read public source data at DOM readiness instead of waiting for unrelated page resources. A first LIVE observation of the same photo retains the pending original. No image resizing or generated detail. Installed Teke Tek is unchanged."
+}

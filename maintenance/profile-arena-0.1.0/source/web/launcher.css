@@ -1,0 +1,26 @@
+.queue-entry-form {
+  display: grid;
+  gap: 6px;
+  max-width: 470px;
+  margin-top: 14px;
+}
+
+.queue-entry-form label {
+  color: #bdc8d4;
+  font-size: 12px;
+}
+
+.queue-entry-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.queue-entry-controls input {
+  flex: 1 1 170px;
+  min-width: 0;
+}
+
+.widget-source .queue-entry-form p {
+  margin: 0;
+}

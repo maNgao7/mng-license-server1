@@ -1,7 +1,22 @@
 {
-  "revision": 2026122201,
+  "revision": 2026122501,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
+    {
+      "id": "profile-arena",
+      "title": "Profil Arenası",
+      "category": "İzleyici Oyunları",
+      "cover": "profile-arena",
+      "isNew": true,
+      "tagline": "Profilleri seç. Sohbet karar versin, seri büyüsün.",
+      "description": "İki profili elle seç. Sohbetin 1/2 oyları ve seçilen hediyeler tek barda birleşir; süre sonunda öndeki kazanır. Kazanan yerinde kalır, yeni rakibini sen seçersin.",
+      "features": [
+        "Sohbet oyları ve hediyeler tek, akışkan barda",
+        "Elle profil seçimi, hızlı HD fotoğraflar ve kısa WIN kutlaması",
+        "Kazanan yerinde kalır; seri rozeti ve ayrı yayın bağlantıları"
+      ],
+      "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.33 veya bağımsız Windows paketi. Canlı yayın ve HTTPS widget bağlantıları için internet ve geçerli TikMnG hesabı gerekir."
+    },
     {
       "id": "profile-tournament",
       "title": "Profil Turnuvası",

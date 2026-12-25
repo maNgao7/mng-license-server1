@@ -1,0 +1,81 @@
+{
+  "name": "profile-arena",
+  "root": ".",
+  "targets": {
+    "arena-engine": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/**/*",
+        "{projectRoot}/web/**/*",
+        "{projectRoot}/tools/**/*",
+        "{projectRoot}/tests/arena-engine.test.mjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/project.json"
+      ],
+      "options": {
+        "command": "\"C:/Program Files/nodejs/node.exe\" --test tests/arena-engine.test.mjs"
+      }
+    },
+    "arena-hd": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/**/*",
+        "{projectRoot}/web/**/*",
+        "{projectRoot}/tools/**/*",
+        "{projectRoot}/tests/arena-hd.test.mjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/project.json"
+      ],
+      "options": {
+        "command": "\"C:/Program Files/nodejs/node.exe\" --test tests/arena-hd.test.mjs"
+      }
+    },
+    "arena-browser": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/**/*",
+        "{projectRoot}/web/**/*",
+        "{projectRoot}/tools/**/*",
+        "{projectRoot}/tests/arena-browser.test.mjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/project.json"
+      ],
+      "options": {
+        "command": "\"C:/Program Files/nodejs/node.exe\" --test tests/arena-browser.test.mjs"
+      }
+    },
+    "arena-manual-selection": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/**/*",
+        "{projectRoot}/web/**/*",
+        "{projectRoot}/tools/**/*",
+        "{projectRoot}/tests/arena-manual-selection.test.mjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/project.json"
+      ],
+      "options": {
+        "command": "\"C:/Program Files/nodejs/node.exe\" --test tests/arena-manual-selection.test.mjs"
+      }
+    },
+    "arena-preview": {
+      "executor": "nx:run-commands",
+      "cache": true,
+      "inputs": [
+        "{projectRoot}/src/**/*",
+        "{projectRoot}/web/**/*",
+        "{projectRoot}/tools/**/*",
+        "{projectRoot}/tests/arena-preview.test.mjs",
+        "{projectRoot}/package.json",
+        "{projectRoot}/project.json"
+      ],
+      "options": {
+        "command": "\"C:/Program Files/nodejs/node.exe\" --test tests/arena-preview.test.mjs"
+      }
+    }
+  }
+}

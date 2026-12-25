@@ -1,0 +1,183 @@
+/* Aşk: independent fourth theme. Load after tournament.css and other themes.
+   All rules are opt-in. Original layout, avatars, game values and Love survive.
+   Locally authored SVG glass art is supplied by tournament-ask-art.mjs. */
+.ask-mode {
+  --ask-rose:#ff8fbc;
+  --ask-pearl:#fff2f7;
+  --ask-mauve:#d5bbf4;
+  --ask-cherry:#47132f;
+  --ask-ink:#251020;
+  --cyan:#ffd6ed;
+  --pink:#ff92c1;
+  --gold:#fff0e5;
+  --muted:#e1b9cf;
+  --arena-ink:var(--ask-ink);
+}
+.ask-mode:is(.tournament-stage,.tournament-gifts-stage),
+.ask-mode :is(.tournament-lobby,.tournament-fight,.tournament-champion) {
+  position:relative;
+  isolation:isolate;
+}
+.ask-mode :is(.tournament-lobby,.tournament-fight,.tournament-champion) {
+  overflow:hidden;
+  border:1px solid #e6abc8;
+  background:
+    radial-gradient(ellipse at 0% 16%,#ab3c6c65,transparent 48%),
+    radial-gradient(ellipse at 100% 78%,#7e5ba34a,transparent 46%),
+    linear-gradient(150deg,#481a36,#251321 57%,#471b3b);
+  box-shadow:inset 0 1px #fff0f55c,inset 0 0 0 .34cqw #f8b6d30d,0 .65cqw 2cqw #19091575;
+}
+.ask-mode .ask-atmosphere,
+.ask-mode .ask-hit {
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  overflow:hidden;
+  border-radius:inherit;
+  contain:layout paint style;
+}
+.ask-mode .ask-atmosphere {
+  container-type:size;
+  /* Both fields remain at the rails. Faces/text occupy the layer above. */
+  background:
+    radial-gradient(ellipse at -6% 75%,#fd96c426,transparent 36%),
+    radial-gradient(ellipse at 106% 24%,#ead0ff24,transparent 36%);
+}
+.ask-mode .ask-atmosphere::before,
+.ask-mode .ask-atmosphere::after {
+  content:"";
+  position:absolute;
+  width:24%;height:135%;top:-18%;
+  border:1px solid #ffd9ec25;
+  border-radius:50%;
+  transform:rotate(17deg);
+  background:linear-gradient(110deg,transparent 35%,#ffdbf207 49%,transparent 62%);
+}
+.ask-mode .ask-atmosphere::before {left:-19%}
+.ask-mode .ask-atmosphere::after {right:-19%;transform:rotate(-17deg)}
+.ask-mode .ask-bubble {
+  position:absolute;
+  top:100%;left:var(--ask-x);
+  width:var(--ask-size);aspect-ratio:1;
+  background:var(--ask-rose-art) center/contain no-repeat;
+  opacity:0;
+  animation:ask-glass-rise var(--ask-speed) var(--ask-delay) linear infinite;
+}
+.ask-mode .ask-bubble[data-pearl=true] {background-image:var(--ask-pearl-art)}
+.ask-mode .ask-bubble[data-depth="0"] {--ask-opacity:.32}
+.ask-mode .ask-bubble[data-depth="1"] {--ask-opacity:.56}
+.ask-mode .ask-bubble[data-depth="2"] {--ask-opacity:.72}
+@keyframes ask-glass-rise {
+  0% {opacity:0;transform:translate3d(-50%,3cqw,0) rotate(0deg)}
+  9%,80% {opacity:var(--ask-opacity)}
+  48% {transform:translate3d(calc(-50% + var(--ask-drift)),calc(-50cqh - 5cqw),0) rotate(var(--ask-turn))}
+  100% {opacity:0;transform:translate3d(-50%,calc(-100cqh - 16cqw),0) rotate(0deg)}
+}
+.ask-mode .lobby-title-group h2 {
+  color:var(--ask-pearl);
+  text-shadow:0 .28cqw #a94170,0 .54cqw .75cqw #190d22;
+}
+.ask-mode :is(.fight-title,.tournament-champion h2) {color:#ffe5f1;text-shadow:0 .22cqw #742845}
+.ask-mode .fight-title>strong {color:#e3d4ff}
+.ask-mode :is(.lobby-roster-label,.lobby-invitation,.arena-join-closed) {color:#efd3e2}
+.ask-mode .tournament-lobby .arena-join b {
+  background:linear-gradient(145deg,#ffeaf4,#f7accf 68%,#db86b4);
+  color:#531b3b;border:1px solid #fff5f8;
+  border-radius:.65cqw;box-shadow:inset 0 1px #fff,0 .28cqw #a9517d;text-shadow:none;
+}
+.ask-mode .lobby-slot {
+  border-color:#e2b0c873;
+  background:linear-gradient(150deg,#52283fbf,#2f1830dc);
+  box-shadow:inset 0 1px #fbddeb25;
+}
+.ask-mode .lobby-slot[data-next] {border-color:#ffcee3;background:#7f34516b;box-shadow:inset 0 0 1.2cqw #ffc1dc20}
+.ask-mode .lobby-slot.has-entrant {border-color:#f3bfd7;background:#39192c;box-shadow:0 .22cqw .6cqw #1c0e23}
+.ask-mode .lobby-number {color:#dfb1ce}
+.ask-mode .lobby-seat-index {background:#351628e8;color:#ffecf4}
+.ask-mode :is(.fighter-photo,.champion-photo) {
+  /* Frame only: no pseudo-element or gradient is painted across the photograph. */
+  border-color:#ffd5e8;
+  background-color:#44263b;
+  border-radius:1.6cqw;
+  box-shadow:0 0 0 .28cqw #a45983,0 0 0 .42cqw #e6c4ed,0 .65cqw 1.2cqw #180c21a6;
+}
+.ask-mode .fight-vs {color:#fff2f9;text-shadow:.27cqw .3cqw #c45282,-.17cqw -.12cqw #b6a2e3}
+.ask-mode .t-left {--team:#f5cce7;--shade:#63305b}
+.ask-mode .t-right {--team:#ff9ac3;--shade:#792347}
+.ask-mode .fighter-stats {color:#f7d4e4}
+.ask-mode .fighter-hp {border-color:var(--team);background:#33152b}
+.ask-mode .hp-fill {background:linear-gradient(#fff0f8 0 14%,#e5beda 14% 38%,#bd7fae 39% 78%,#8b507d 79%)}
+.ask-mode .t-right .hp-fill {background:linear-gradient(#ffe8f2 0 14%,#ffb4d3 14% 38%,#e1679c 39% 78%,#a9366b 79%)}
+.ask-mode .fighter-hp[data-health=low] .hp-fill {background:linear-gradient(#ffe1e9,#fa7c9c 43%,#af2e61)}
+.ask-mode .fighter-hp .hp-trail {background:#fff4e9}
+.ask-mode .fighter-hp>b {color:#fff2f8;background:#371529}
+.ask-mode .fighter-hp[data-guard] {border-color:#efedff}
+.ask-mode .fighter-choice>strong {background:#481c38;border-color:#e6beda;color:#ffe5f2}
+.ask-mode :is(#fight-clock,#rehearsal-fight-clock) {background:#39162e;border-color:#eec8e7;color:#fff1f9;text-shadow:0 .21cqw #a24470}
+.ask-mode :is(#fight-clock,#rehearsal-fight-clock)[data-urgent],
+.ask-mode :is(#fight-clock,#rehearsal-fight-clock)[data-closing] {background:#642442;color:#ffd8e8;border-color:#ff9cbe}
+.ask-mode.tournament-gifts-stage .tournament-gifts-board {
+  background:linear-gradient(135deg,#4a203b,#2c162c 60%,#52243e);
+  border-color:#e4a7c8;
+}
+.ask-mode.winners-panel {background:linear-gradient(150deg,#481b37,#281525);border-color:#e3b1cb;--winners-gold:#ffe2ef;--winners-muted:#dfc3d7}
+.ask-mode .winners-row {background:#73364c35;border-color:#e8bedc55}
+.ask-mode .winners-face {border-color:#ffc5df}
+
+/* A brief heartbeat under the portrait plane. The central pearl is in the VS
+   gap, while fragments travel toward gutters. Existing portraits stay opaque. */
+.ask-mode .ask-hit {
+  --ask-hit-x:46.5%;
+  --ask-hit-y:62%;
+  animation:ask-hit-life var(--ask-hit-duration) linear both;
+  background:radial-gradient(ellipse at var(--ask-hit-x) var(--ask-hit-y),#ffd0e66b,transparent 43%);
+}
+.ask-mode .ask-hit[data-side=right] {--ask-hit-x:53.5%}
+.ask-mode :is(.ask-hit-pulse,.ask-hit-ring,.ask-hit-fragment) {
+  position:absolute;left:var(--ask-hit-x);top:var(--ask-hit-y);
+  aspect-ratio:1;pointer-events:none;
+  background:var(--ask-pulse-art) center/contain no-repeat;
+}
+.ask-mode .ask-hit-pulse {
+  width:10.4cqw;
+  animation:ask-pearl-impact 690ms cubic-bezier(.17,.75,.27,1) both;
+}
+.ask-mode .ask-hit-ring {
+  width:15cqw;background-image:var(--ask-pearl-art);
+  animation:ask-heart-wave 800ms ease-out both;
+}
+.ask-mode .ask-hit-fragment {
+  width:var(--ask-fragment-size);
+  animation:ask-heart-shards 760ms var(--ask-fragment-delay) cubic-bezier(.13,.61,.24,1) both;
+}
+.ask-mode .ask-hit-fragment[data-pearl=true] {background-image:var(--ask-pearl-art)}
+@keyframes ask-hit-life {0%,75%{opacity:1}100%{opacity:0}}
+@keyframes ask-pearl-impact {
+  0%{opacity:0;transform:translate(-50%,-50%) scale(.3) rotate(-14deg)}
+  20%{opacity:1;transform:translate(-50%,-50%) scale(var(--ask-hit-weight)) rotate(7deg)}
+  40%{transform:translate(-50%,-50%) scale(.86) rotate(-4deg)}
+  58%{opacity:1;transform:translate(-50%,-50%) scale(1.04) rotate(2deg)}
+  100%{opacity:0;transform:translate(-50%,-60%) scale(.78)}
+}
+@keyframes ask-heart-wave {
+  0%{opacity:0;transform:translate(-50%,-50%) scale(.3)}
+  15%{opacity:.9}
+  100%{opacity:0;transform:translate(-50%,-50%) scale(2.3)}
+}
+@keyframes ask-heart-shards {
+  0%{opacity:0;transform:translate(-50%,-50%) scale(.25)}
+  12%{opacity:1}
+  65%{opacity:.9}
+  100%{opacity:0;transform:translate(calc(-50% + var(--ask-dx)),calc(-50% + var(--ask-dy))) rotate(var(--ask-fragment-turn)) scale(.65)}
+}
+.ask-mode[data-paused] :is(.ask-bubble,.ask-hit,.ask-hit *),
+.ask-mode [data-paused] :is(.ask-bubble,.ask-hit,.ask-hit *) {animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce) {
+  .ask-mode .ask-bubble {animation:none!important;top:calc(8% + var(--ask-x) * .72);transform:translateX(-50%);opacity:.24}
+  .ask-mode .ask-bubble:nth-child(n+7) {display:none}
+  .ask-mode :is(.ask-hit,.ask-hit *) {animation:none!important}
+  .ask-mode .ask-hit {opacity:1;background:none}
+  .ask-mode .ask-hit-pulse {transform:translate(-50%,-50%) scale(.85);opacity:.8}
+  .ask-mode :is(.ask-hit-ring,.ask-hit-fragment) {display:none}
+}
