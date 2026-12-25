@@ -1,5 +1,5 @@
 {
-  "revision": 2026122501,
+  "revision": 2026122503,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -24,10 +24,10 @@
       "cover": "profile-tournament",
       "isNew": true,
       "tagline": "Profilini seç. Turları geç, şampiyon ol.",
-      "description": "KATIL yazarak turnuvaya gir. Kazananlar üst tura ve finale ilerler. Hediye barı, son şans kalkanı, dört tema ve ayrı yayın widget bağlantıları.",
+      "description": "KATIL yazarak turnuvaya gir. Sohbet oyları ve seçilen hediyeler tek puan barına eklenir. Süre sonunda öndeki üst tura çıkar. Dört tema ve ayrı yayın widget bağlantıları.",
       "features": [
         "KATIL sırası ve büyük elle profil seçimi",
-        "Can barı, 7 saniyelik son şans kalkanı ve finale ilerleme",
+        "Tek puan barı, süreye göre maç ve finale ilerleme",
         "Normal, yılbaşı, love ve aşk temaları; ayrı yayın bağlantıları"
       ],
       "requirements": "Windows 10/11 64 bit. TikMnG Launcher 8.0.32 veya üzeri. Canlı yayın etkileşimleri, profil fotoğrafları ve HTTPS widget bağlantıları için internet gerekir."

@@ -1,0 +1,22 @@
+{
+  "id": "profile-tournament",
+  "version": "0.1.1",
+  "bytes": 1594044,
+  "sha256": "73a4d5288924240b1bf0a76a7bc1dc91f13ab27993abd6caffd41be5c5936a27",
+  "url": "https://github.com/maNgao7/mng-license-server1/releases/download/profile-tournament-0.1.1/profile-tournament.zip",
+  "baseVersion": "0.1.0",
+  "compatibleLauncher": "8.0.33",
+  "revision": 2026122503,
+  "publishedAt": "2026-12-25T16:45:36.762Z",
+  "checks": {
+    "tournamentMatchRules": "6 passed",
+    "liveTikTok": "not run",
+    "tournamentHDRefresh": "7 passed including Chrome preview and published widget"
+  },
+  "changes": [
+    "One score track combines chat votes and assigned gifts",
+    "Timed wins and zero initial points with final and hit effects retained",
+    "Timer and Tik MNG branding below the score track",
+    "Readable account handles and prioritized original portrait retrieval in the picker"
+  ]
+}

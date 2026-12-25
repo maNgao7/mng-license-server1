@@ -1,0 +1,291 @@
+/* The seasonal layer is entirely opt-in. Existing fight sizing and DOM stay put. */
+.holiday-mode {
+  --holiday-hat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 150 97'%3E%3Cdefs%3E%3ClinearGradient id='a' x2='0' y2='1'%3E%3Cstop stop-color='%23ff5262'/%3E%3Cstop offset='.6' stop-color='%23d52438'/%3E%3Cstop offset='1' stop-color='%237e1230'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x2='0' y2='1'%3E%3Cstop stop-color='white'/%3E%3Cstop offset='1' stop-color='%23c6e0e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M16 71Q25 15 58 8Q104-3 124 43L136 72 122 79Q88 47 69 46Q49 52 43 73Z' fill='url(%23a)' stroke='%2367192c' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M33 58Q39 31 63 23' fill='none' stroke='%23ff9a93' stroke-width='4' opacity='.65' stroke-linecap='round'/%3E%3Cpath d='M17 61Q55 49 101 62Q109 65 108 76L105 89Q63 80 17 90Q8 90 7 79L9 70Q10 64 17 61Z' fill='url(%23b)' stroke='%239cb9c3' stroke-width='2.5'/%3E%3Ccircle cx='131' cy='76' r='15' fill='url(%23b)' stroke='%239cb9c3' stroke-width='2.5'/%3E%3C/svg%3E");
+  --winter-gold: linear-gradient(135deg,#fff3c3 0%,#c58a42 19%,#ffe2a0 36%,#82522a 63%,#f5d583 79%,#ac763f 100%);
+  --winter-red: linear-gradient(155deg,#f5b0a1,#a92c43 24%,#651b32 63%,#d95250 100%);
+  --winter-green: linear-gradient(155deg,#aee6b8,#26876a 24%,#103f37 63%,#64ac83 100%);
+  --winter-ice: linear-gradient(180deg,#f5fcff,#d7eef3 48%,#8ab6c8 100%);
+  --winter-ink:#092231;
+  --peppermint-frame: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240'%3E%3Cdefs%3E%3Cpattern id='stripe' width='21' height='21' patternUnits='userSpaceOnUse' patternTransform='rotate(-39)'%3E%3Crect width='21' height='21' fill='%23fff8e9'/%3E%3Cpath d='M0 0H8.7V21H0Z' fill='%23c6254a'/%3E%3Cpath d='M8.7 0H11.8V21H8.7Z' fill='%23f46c70'/%3E%3Cpath d='M14 0H15.1V21H14Z' fill='%23f4dfca'/%3E%3C/pattern%3E%3ClinearGradient id='shade' x1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23fff9e8' stop-opacity='.86'/%3E%3Cstop offset='.23' stop-color='white' stop-opacity='.12'/%3E%3Cstop offset='.6' stop-color='%236f193e' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%234c143b' stop-opacity='.49'/%3E%3C/linearGradient%3E%3CradialGradient id='mint'%3E%3Cstop stop-color='%23fffef4'/%3E%3Cstop offset='.7' stop-color='%23fff1da'/%3E%3Cstop offset='1' stop-color='%23deaaac'/%3E%3C/radialGradient%3E%3Cg id='candy'%3E%3Ccircle r='9.2' fill='%23632738' stroke='%233b2232' stroke-width='1'/%3E%3Ccircle r='8.1' fill='url(%23mint)' stroke='%23fff0db' stroke-width='.9'/%3E%3Cg fill='%23d62d4f'%3E%3Cpath d='M0 0Q4-2 8-2A8 8 0 0 1 5.7 5.7Q3 1 0 0Z'/%3E%3Cpath d='M0 0Q4-2 8-2A8 8 0 0 1 5.7 5.7Q3 1 0 0Z' transform='rotate(90)'/%3E%3Cpath d='M0 0Q4-2 8-2A8 8 0 0 1 5.7 5.7Q3 1 0 0Z' transform='rotate(180)'/%3E%3Cpath d='M0 0Q4-2 8-2A8 8 0 0 1 5.7 5.7Q3 1 0 0Z' transform='rotate(270)'/%3E%3C/g%3E%3Cpath d='M-5.5-3.4Q-5.8-6.1-1.4-6.9' stroke='white' stroke-width='1.5' stroke-linecap='round' opacity='.85' fill='none'/%3E%3C/g%3E%3C/defs%3E%3Crect x='7' y='7' width='226' height='226' rx='17' fill='none' stroke='%232b1e34' stroke-width='12'/%3E%3Crect x='7' y='7' width='226' height='226' rx='17' fill='none' stroke='url(%23stripe)' stroke-width='10.8'/%3E%3Crect x='7' y='7' width='226' height='226' rx='17' fill='none' stroke='url(%23shade)' stroke-width='10.6'/%3E%3Crect x='12.5' y='12.5' width='215' height='215' rx='13.9' fill='none' stroke='%23f9e1c3' stroke-width='1.3'/%3E%3Cpath d='M24 3H216Q237 3 237 24V216' fill='none' stroke='white' stroke-width='1.35' opacity='.72' stroke-linecap='round'/%3E%3Cuse href='%23candy' transform='translate(12 12)'/%3E%3Cuse href='%23candy' transform='translate(228 12) rotate(40)'/%3E%3Cuse href='%23candy' transform='translate(12 228) rotate(22)'/%3E%3Cuse href='%23candy' transform='translate(228 228) rotate(66)'/%3E%3C/svg%3E");
+}
+.tournament-stage.holiday-mode { position:relative; isolation:isolate; }
+.tournament-stage.holiday-mode :is(.tournament-lobby,.tournament-fight,.tournament-champion) {
+  position:relative;isolation:isolate;overflow:hidden;
+  border:1px solid #d6b36b;
+  background:#081f2e;
+  box-shadow:inset 0 0 0 1px #fff1ba38,0 .65cqw 2.5cqw #0413219e;
+}
+.holiday-landscape,.holiday-snow {
+  position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;border-radius:inherit;
+}
+.holiday-landscape > svg {display:block;width:100%;height:100%;position:absolute;inset:0}
+.holiday-landscape::after {
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,#041a2b14 0%,transparent 35%,#0621320a 75%,#0c293b18);
+}
+.holiday-mode .tournament-lobby {
+  padding:2.6cqw 12.5cqw 5.8cqw;
+  min-height:35cqw;
+}
+.holiday-mode .tournament-lobby-line{
+  position:relative;display:grid;grid-template-columns:1fr auto 1fr;gap:1cqw;margin:0 0 2.2cqw;
+}
+.holiday-mode .lobby-emblem {
+  width:5.8cqw;height:5.8cqw;opacity:.82;filter:drop-shadow(0 .25cqw .3cqw #091d22);
+}
+.holiday-mode .lobby-title-group{
+  position:relative;display:grid;justify-items:center;gap:.85cqw;
+  background:linear-gradient(90deg,transparent,#0b2335b5 16%,#0b2335dc 50%,#0b2335b5 84%,transparent);
+  padding:1cqw 2.5cqw 1.5cqw;
+}
+.holiday-mode .lobby-title-group::before{
+  content:"KIŞ FESTİVALİ";display:block;color:#e7c57f;font:700 max(7px,1.12cqw)/1.1 system-ui,sans-serif;
+  letter-spacing:.3em;text-shadow:0 1px #192637;
+}
+.holiday-mode .lobby-title-group h2 {
+  margin:0;color:#fff3d1;font-size:4.25cqw;line-height:1.2;letter-spacing:-.045em;
+  text-shadow:0 .25cqw #aa6537,0 .5cqw #573d2d,0 .6cqw .8cqw #061828;
+}
+.holiday-mode .tournament-lobby .arena-join {
+  font-size:1.8cqw;color:#f1e8d8;gap:1.25cqw;
+}
+.holiday-mode .tournament-lobby .arena-join b {
+  background:linear-gradient(180deg,#c34c56,#841f3c);
+  border:1px solid #fce3a2;border-radius:.6cqw;box-shadow:inset 0 1px #ffd8cb60,0 .3cqw #411c2e;
+  color:#fff8db;font-size:1.25em;padding:.8cqw 1.45cqw .68cqw;
+  text-shadow:0 .12cqw #612233;
+}
+.holiday-mode .lobby-invitation {color:#d5e5ef;font:600 max(9px,1.6cqw)/1.15 system-ui,sans-serif;margin:0}
+.holiday-mode .lobby-roster-label{
+  position:relative;padding:.8cqw 1.1cqw .65cqw;min-height:3.5cqw;
+  background:linear-gradient(90deg,#0a2d3aeb,#163b3ee0);
+  border:1px solid #ccae63a6;border-radius:.6cqw .6cqw 0 0;
+  color:#f6e9c9;box-shadow:0 .3cqw .8cqw #040e1a63;margin-bottom:.85cqw;
+  font-size:1.15cqw;-webkit-text-stroke:0;
+}
+.holiday-mode #tournament-lobby-status{color:#f7db9c;font-size:1.6cqw;text-shadow:0 .15cqw #112330}
+.holiday-mode .tournament-slots {position:relative;z-index:1;gap:1cqw;}
+.holiday-mode .lobby-slot {
+  border:1px solid #aacde45c;border-radius:.8cqw;background:linear-gradient(155deg,#153a4dd9,#072232ed);
+  box-shadow:inset 0 .15cqw #eefaff24,0 .3cqw .5cqw #07131c6b;
+}
+.holiday-mode .lobby-slot:not(.has-entrant)::before {
+  content:"❄";position:absolute;z-index:0;font:400 3.9cqw/1 system-ui,sans-serif;color:#deefff14;
+}
+.holiday-mode .lobby-slot[data-next]:not(.has-entrant) {
+  border:1px solid #f1d28a;box-shadow:inset 0 0 1.2cqw #e5b96430,0 0 .75cqw #efd18d42;background:#2d4447df;
+}
+.holiday-mode .lobby-number{position:relative;z-index:1;color:#a6c3d3;font-size:1.9cqw}
+.holiday-mode .lobby-seat-index{
+  background:linear-gradient(180deg,#472338,#172434);color:#ffe6a3;bottom:.4cqw;left:.4cqw;
+  padding:.38cqw .52cqw;border:1px solid #d6b36b;border-radius:.35cqw;font-size:clamp(5px,.85cqw,10px)
+}
+.holiday-mode .lobby-face {
+  inset:1px;border-radius:.4cqw;
+}
+.holiday-mode .tournament-fight:not(.tournament-gifts-board){
+  padding-bottom:4.1cqw;
+}
+.holiday-mode .tournament-fight:not(.tournament-gifts-board) .fight-title{margin-bottom:2.05cqw}
+.holiday-mode .fight-title { color:#fff0c4;text-shadow:0 .2cqw #725239; }
+.holiday-mode .fight-title>strong{color:#e4f2ed}
+.holiday-mode .fight-vs { color:#fff0b8;text-shadow:.3cqw .4cqw #7d3e26,.6cqw .7cqw #082432; }
+.holiday-mode .fighter-photo,.holiday-mode .champion-photo {
+  border:none;
+  border-radius:2.1cqw;
+  background:#132b3c;
+  box-shadow:0 .6cqw 1.3cqw #041d2994,0 0 2cqw #ef859332;
+}
+.holiday-mode .fighter-photo>img,.holiday-mode .champion-photo>img{
+  inset:5.9%;width:88.2%;height:88.2%;border-radius:1.35cqw;
+}
+.holiday-mode .fighter-photo::before,.holiday-mode .champion-photo::before{
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+  background:var(--peppermint-frame) center/100% 100% no-repeat;
+}
+.holiday-mode .lobby-slot.has-entrant {
+  border:0;background:#183241;
+  box-shadow:0 .34cqw .51cqw #0016258e;
+}
+.holiday-mode .lobby-slot.has-entrant::before{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:var(--peppermint-frame) center/100% 100% no-repeat;
+}
+.holiday-mode .lobby-slot.has-entrant .lobby-face {inset:6.2%;border-radius:.48cqw}
+.holiday-mode .lobby-slot.has-entrant .lobby-seat-index {z-index:3}
+.holiday-mode .fighter::before,.holiday-mode .lobby-slot.has-entrant::after,
+.holiday-mode .champion-photo::after {
+  content:"";position:absolute;pointer-events:none;z-index:10;
+  background:var(--holiday-hat) center/contain no-repeat;
+  filter:drop-shadow(0 .25cqw .25cqw #071421a6);
+}
+.holiday-mode{
+  --holiday-hat: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 110'%3E%3Cdefs%3E%3ClinearGradient id='velvet' x1='.1' y1='0' x2='.92' y2='1'%3E%3Cstop stop-color='%23ff8c7d'/%3E%3Cstop offset='.22' stop-color='%23f34d59'/%3E%3Cstop offset='.56' stop-color='%23c42642'/%3E%3Cstop offset='1' stop-color='%236d1637'/%3E%3C/linearGradient%3E%3CradialGradient id='fur' cx='.38' cy='.22' r='.94'%3E%3Cstop stop-color='%23fffffa'/%3E%3Cstop offset='.56' stop-color='%23f0f5f2'/%3E%3Cstop offset='1' stop-color='%23a5bccb'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d='M19 84Q9 52 30 27Q50 5 81 8Q118 9 131 42L147 66 126 81Q109 57 83 55Q60 63 48 87Z' fill='url(%23velvet)' stroke='%235a1b33' stroke-width='3.8' stroke-linejoin='round'/%3E%3Cpath d='M26 58Q30 34 54 23Q69 16 81 18' fill='none' stroke='%23fff0ca' stroke-opacity='.54' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M83 21Q106 30 111 47Q113 55 130 65' fill='none' stroke='%238c203d' stroke-width='3.1' stroke-linecap='round'/%3E%3Cpath d='M82 42Q64 48 51 61' fill='none' stroke='%23e96c73' stroke-opacity='.76' stroke-width='2.7' stroke-linecap='round'/%3E%3Cpath d='M16 69Q22 64 31 63Q40 58 49 61Q58 56 69 61Q78 58 89 62Q99 60 109 66Q119 65 122 76Q128 86 119 95Q108 103 98 96Q87 99 79 95Q69 100 60 96Q51 100 43 96Q32 100 26 97Q14 98 9 89Q3 79 16 69Z' fill='url(%23fur)' stroke='%236f8496' stroke-width='2.4'/%3E%3Cpath d='M17 77Q37 66 55 70Q91 62 111 76' fill='none' stroke='white' stroke-opacity='.92' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M132 63Q141 58 150 63Q160 61 164 71Q171 78 165 88Q161 101 151 100Q142 106 135 99Q123 99 121 88Q117 78 124 72Z' fill='url(%23fur)' stroke='%237f96a6' stroke-width='2.7'/%3E%3Cpath d='M130 76Q134 67 146 67' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3Cg stroke='%23c0d5de' stroke-width='1.25' stroke-linecap='round' opacity='.8'%3E%3Cpath d='M21 88l6 2m21-5 5 2m19 1 6 1m16-5 6 2m39 8 5 1m7-15 4 2'/%3E%3C/g%3E%3C/svg%3E");
+}
+.holiday-mode .fighter::before {width:11.4cqw;height:7.35cqw;top:-3.35cqw;left:-.75cqw;transform:rotate(-12deg)}
+.holiday-mode .fighter.t-right::before {left:auto;right:-.75cqw;transform:scaleX(-1) rotate(-12deg)}
+.holiday-mode .fighter::after{
+  content:"";position:absolute;z-index:5;pointer-events:none;
+  width:7.2cqw;height:1.1cqw;top:-.15cqw;right:-.15cqw;
+  background:var(--winter-ice);border-radius:70% 60% 40% 60%;box-shadow:0 .15cqw .3cqw #183a53;
+}
+.holiday-mode .fighter.t-right::after{right:auto;left:-.15cqw}
+.holiday-mode .lobby-slot.has-entrant::after {width:44%;height:34%;top:-4%;left:-1%;transform:rotate(-9deg)}
+.holiday-mode .champion-photo::after {width:26%;height:20%;top:0;left:1%;transform:rotate(-9deg)}
+.holiday-snow {opacity:.96}
+.holiday-snow i {
+  position:absolute;top:-8%;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;
+  background:#f4fbff;opacity:var(--flake-opacity);
+  box-shadow:0 0 .4cqw #d7f2ff8c;
+  animation:holiday-snowfall var(--duration) var(--delay) linear infinite;
+}
+.holiday-snow .holiday-snowflake{
+  background:transparent;box-shadow:none;
+  width:calc(var(--size) * 2.5);height:calc(var(--size) * 2.5);
+}
+.holiday-snow .holiday-snowflake::before{
+  content:"❄";position:absolute;font:400 calc(var(--size) * 2.8)/1 system-ui,sans-serif;color:#f7fcff;
+}
+@keyframes holiday-snowfall {
+  from {transform:translate3d(-.8cqw,0,0)}
+  50% {transform:translate3d(var(--drift),38cqw,0)}
+  to {transform:translate3d(-.6cqw,76cqw,0)}
+}
+.holiday-mode[data-paused] .holiday-snow i {animation-play-state:paused}
+.holiday-mode .holiday-finale {color:#fff3d9}
+.holiday-finale {
+  position:absolute;inset:0;z-index:15;isolation:isolate;overflow:hidden;pointer-events:none;border-radius:inherit;
+}
+.holiday-final-sky {
+  position:absolute;inset:0;opacity:0;
+  background:radial-gradient(ellipse at 50% 72%,#529c8866,transparent 60%),linear-gradient(180deg,#102c3aee,#172435f5 62%,#395c65ed);
+  animation:holiday-sky 2.85s ease both;
+}
+.holiday-final-sky::after {
+  content:"";position:absolute;left:-7%;right:-7%;height:18%;bottom:-6%;border-radius:50% 52% 0 0;background:#cae4e6;
+  box-shadow:0 -.4cqw 2cqw #e0ffff50;
+}
+.holiday-final-sky i {position:absolute;border-radius:50%;width:.45cqw;height:.45cqw;background:#ffe4a5;box-shadow:0 0 1cqw #fff8cb}
+.holiday-final-sky i:nth-child(1){top:16%;left:13%}.holiday-final-sky i:nth-child(2){top:24%;right:18%}.holiday-final-sky i:nth-child(3){top:31%;left:42%}
+.holiday-final-title {
+  position:absolute;inset:7% 0 auto;text-align:center;z-index:5;display:grid;gap:.7cqw;
+  text-shadow:0 .3cqw #5d292c,0 .6cqw 1cqw #031213;
+  animation:holiday-title 2.85s ease both;
+}
+.holiday-final-title small {font-size:1.6cqw;letter-spacing:.14em;color:#ffdda1}
+.holiday-final-title strong {font-size:3.25cqw;font-weight:400;line-height:1.35;color:#fff5d1}
+.holiday-final-title span {font:800 2.05cqw/1.1 system-ui,sans-serif;letter-spacing:.17em;color:#aaf3dc}
+.holiday-sleigh {
+  position:absolute;z-index:3;top:25%;left:0;width:92%;height:auto;aspect-ratio:640/280;
+  will-change:transform;animation:holiday-sleigh-right 2.85s cubic-bezier(.32,.21,.25,1) both;
+}
+.holiday-finale[data-loser=left] .holiday-sleigh {animation-name:holiday-sleigh-left}
+.holiday-finale[data-loser=left] .holiday-sleigh-flip {transform:scaleX(-1)}
+.holiday-sleigh-art {display:block;width:100%;height:100%;filter:drop-shadow(0 .7cqw .5cqw #071520a1)}
+.holiday-deer-legs {transform-box:fill-box;transform-origin:50% 5%;animation:holiday-hooves .36s ease-in-out infinite alternate}
+.holiday-deer:nth-of-type(2) .holiday-deer-legs {animation-delay:-.18s}
+.holiday-sleigh-winner {
+  position:absolute;top:35%;left:17%;width:17%;aspect-ratio:1;border-radius:14%;border:.52cqw solid #fee29d;
+  display:grid;place-items:center;overflow:visible;background:#17394b;box-shadow:0 .4cqw .7cqw #563544,0 0 1.5cqw #ffe8a16e;
+  animation:holiday-winner-bounce 2.85s ease both;transform-origin:50% 100%;
+}
+.holiday-finale[data-loser=left] .holiday-sleigh-winner{left:auto;right:17%}
+.holiday-sleigh-winner img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:10%}
+.holiday-sleigh-winner span {font-size:4cqw;color:#ffe2a2}
+.holiday-sleigh-winner::after {content:"";position:absolute;width:78%;height:50%;top:-35%;left:-12%;background:var(--holiday-hat) center/contain no-repeat;transform:rotate(-11deg)}
+.holiday-paper{position:absolute;inset:0;z-index:6;pointer-events:none;overflow:hidden}
+.holiday-paper i {position:absolute;left:var(--x);top:18%;width:.75cqw;height:1.55cqw;border-radius:.12cqw;background:var(--paper-color);opacity:0;animation:holiday-paper 1.24s var(--delay) ease-out both}
+.holiday-impact {position:absolute;top:51%;left:75%;font:900 8cqw/1 system-ui;color:#ffdf83;z-index:7;opacity:0;animation:holiday-impact .32s .57s ease both;text-shadow:0 0 2cqw #fff}
+.holiday-finale[data-loser=left] .holiday-impact {left:16%}
+.tournament-fight[data-ko-style=santa] .fighter[data-result=winner] {animation:holiday-original-winner .6s .56s both}
+.tournament-fight[data-ko-style=santa] .fighter[data-result=loser] {animation:holiday-loser-right .68s .38s cubic-bezier(.2,.5,.4,1) both}
+.tournament-fight[data-ko-style=santa][data-losing-side=left] .fighter[data-result=loser] {animation-name:holiday-loser-left}
+.tournament-fight[data-ko-style=santa] :is(.ko-screen,.trophy-crown,.arena-announcement) {visibility:hidden}
+.tournament-fight[data-ko-style=santa] .fighter[data-result=winner]::before {visibility:hidden}
+.holiday-mode .tournament-fight[data-ko-style=santa] .holiday-paper i,
+.holiday-mode .tournament-fight[data-ko-style=santa] .holiday-sleigh {animation-play-state:running}
+.tournament-stage[data-paused] .holiday-finale *,
+.tournament-stage[data-paused] .tournament-fight[data-ko-style=santa] .fighter {animation-play-state:paused!important}
+@keyframes holiday-sky{0%,20%{opacity:0}38%,100%{opacity:1}}
+@keyframes holiday-title{0%,36%{opacity:0;transform:translateY(-2cqw) scale(.9)}49%,100%{opacity:1;transform:none}}
+@keyframes holiday-sleigh-right{0%{transform:translate3d(-116%,-5%,0)}24%{transform:translate3d(16%,2%,0)}43%{transform:translate3d(8%,0,0)}69%{transform:translate3d(4%,-2%,0)}100%{transform:translate3d(4%,0,0)}}
+@keyframes holiday-sleigh-left{0%{transform:translate3d(116%,-5%,0)}24%{transform:translate3d(-7%,2%,0)}43%{transform:translate3d(3%,0,0)}69%{transform:translate3d(4%,-2%,0)}100%{transform:translate3d(4%,0,0)}}
+@keyframes holiday-hooves{from{transform:rotate(-10deg)}to{transform:rotate(14deg)}}
+@keyframes holiday-winner-bounce{0%,31%{opacity:0;transform:translateY(2cqw) scale(.65)}42%{opacity:1;transform:translateY(-1.2cqw) scale(1.04)}52%,74%,100%{opacity:1;transform:translateY(0) rotate(-5deg)}63%,87%{transform:translateY(-2cqw) rotate(7deg)}}
+@keyframes holiday-paper{0%{transform:translateY(-4cqw) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateY(37cqw) rotate(var(--angle));opacity:0}}
+@keyframes holiday-impact{0%,100%{opacity:0;scale:.45}30%{opacity:1;scale:1.5}}
+@keyframes holiday-original-winner{to{opacity:0}}
+@keyframes holiday-loser-right{0%{opacity:1;transform:none}24%{transform:translateX(4%) rotate(11deg)}100%{opacity:0;transform:translate(128%,25%) rotate(58deg) scale(.46)}}
+@keyframes holiday-loser-left{0%{opacity:1;transform:none}24%{transform:translateX(-4%) rotate(-11deg)}100%{opacity:0;transform:translate(-128%,25%) rotate(-58deg) scale(.46)}}
+.tournament-gifts-stage.holiday-mode .tournament-gifts-board {
+  --holiday-meter-gold:#e4bd78;
+  background:
+    radial-gradient(ellipse at 22% 110%,#318b704d,transparent 60%),
+    radial-gradient(ellipse at 85% 5%,#a63a4b4d,transparent 63%),
+    linear-gradient(165deg,#183744,#0d2333 66%,#122d37);
+  border:1px solid #d6b36b;
+  box-shadow:inset 0 0 0 1px #fbe9b02e;
+}
+.tournament-gifts-stage.holiday-mode .tournament-gifts-board::before {
+  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 4% 17%,#fff1b4 0 .23cqw,transparent .4cqw),
+    radial-gradient(circle at 19% 6%,#fff1b4 0 .2cqw,transparent .42cqw),
+    radial-gradient(circle at 39% 9%,#bbf7e6 0 .18cqw,transparent .37cqw),
+    radial-gradient(circle at 61% 12%,#fff1b4 0 .22cqw,transparent .45cqw),
+    radial-gradient(circle at 80% 5%,#ffb69d 0 .2cqw,transparent .43cqw),
+    radial-gradient(circle at 95% 17%,#fff1b4 0 .23cqw,transparent .4cqw);
+}
+.tournament-gifts-stage.holiday-mode .t-left{--team:#a0ebbd;--shade:#225445}
+.tournament-gifts-stage.holiday-mode .t-right{--team:#ffb4a9;--shade:#712638}
+.tournament-gifts-stage.holiday-mode .fighter-stats{color:#f4e2ae}
+.tournament-gifts-stage.holiday-mode .fighter-stats>span b{color:#fff9e6}
+.tournament-gifts-stage.holiday-mode .fighter-vote-prompt{color:#fff9e6;text-shadow:0 .22cqw #0b2631,0 0 .6cqw var(--team)}
+.tournament-gifts-stage.holiday-mode .joined-score-track{
+  --score-divider:var(--holiday-meter-gold);
+  clip-path:none;border:2px solid transparent;border-radius:.7cqw;
+  background:linear-gradient(#102d3b,#0c1c2b) padding-box,var(--winter-gold) border-box;
+  box-shadow:inset 0 0 .7cqw #001b2f,0 .3cqw .65cqw #030e19;
+}
+.tournament-gifts-stage.holiday-mode .joined-score-fill{inset:.27cqw;border-radius:.29cqw}
+.tournament-gifts-stage.holiday-mode .score-fill.t-left{
+  background:linear-gradient(180deg,#effbd1 0 8%,#9fdfba 8% 20%,#49b58e 20% 45%,#23866c 46% 78%,#125044 92% 100%);
+}
+.tournament-gifts-stage.holiday-mode .score-fill.t-right{
+  background:linear-gradient(180deg,#fff0db 0 8%,#ffb3ad 8% 20%,#ed7778 20% 45%,#b83650 46% 78%,#72263d 92% 100%);
+}
+.tournament-gifts-stage.holiday-mode .score-trail{background:linear-gradient(#fff5cc,#eea761)}
+.tournament-gifts-stage.holiday-mode .joined-score-track::after{
+  inset:.28cqw;border-radius:.35cqw;
+  background:linear-gradient(#fff4 .5px,transparent .65cqw),repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),#102e3559 calc(10% - 2px) 10%);
+}
+.tournament-gifts-stage.holiday-mode .fighter-choice>strong{
+  clip-path:none;border-radius:.6cqw;
+  border:1px solid #d6b36b;background:var(--winter-green);color:#fff2c8;text-shadow:0 .2cqw #153c39;
+  box-shadow:inset 0 1px #fff1bd38;
+}
+.tournament-gifts-stage.holiday-mode .t-right .fighter-choice>strong{background:var(--winter-red);text-shadow:0 .2cqw #541f2e}
+.tournament-gifts-stage.holiday-mode :is(#fight-clock,#rehearsal-fight-clock){
+  border:2px solid transparent;clip-path:none;border-radius:1cqw;
+  background:linear-gradient(#203746,#0a2131) padding-box,var(--winter-gold) border-box;
+  box-shadow:inset 0 1px #f8efc04d,0 .2cqw .5cqw #03101b;color:#fff0c8;text-shadow:0 .25cqw #7c4f32;
+}
+.tournament-gifts-stage.holiday-mode :is(#fight-clock,#rehearsal-fight-clock)[data-urgent]{
+  background:linear-gradient(#712e3b,#351c2e) padding-box,var(--winter-gold) border-box;color:#fff1cf;
+}
+@media (prefers-reduced-motion:reduce){
+  .holiday-snow i{animation:none;top:var(--x)}
+  .holiday-finale *{animation:none!important}
+  .holiday-final-sky,.holiday-final-title,.holiday-sleigh-winner{opacity:1}
+  .holiday-sleigh{transform:translateX(4%)}
+  .holiday-impact,.holiday-paper{display:none}
+}
+.winners-panel.holiday-mode{
+  --winners-cyan:#a8f3c9;--winners-coral:#ffaaa6;--winners-gold:#ffe4ac;--winners-muted:#c3dfeb;
+  background:radial-gradient(ellipse at 7% 4%,#285347a0,transparent 70%),linear-gradient(145deg,#102d3d,#142536);
+  border-color:#d6b36b;
+}
+.winners-panel.holiday-mode .winners-row{background:#1b414d9c;border-color:#d6b36b64}
+.winners-panel.holiday-mode .winners-face{border-color:#f4c97e}
+.winners-panel.holiday-mode>header{border-color:#e5c9786c}
+.winners-panel.holiday-mode .winners-title h1::before{content:"❄ ";color:#e9f9ff}
