@@ -1,0 +1,6 @@
+{
+  "changed": [
+    "package.json",
+    "lib/bolge-package.cjs"
+  ]
+}

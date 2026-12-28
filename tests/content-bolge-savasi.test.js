@@ -34,7 +34,7 @@ function fixture(t, initial) {
 }
 
 test('Bölge Savaşı is available after first installation and the prior catalog migration',async t=>{
- for(const initial of [undefined,stateFor(before)]){
+ for(const initial of [undefined,stateFor(before),stateFor(read("content-bootstrap-pre-launcher-8036.json"))]){
   const data=fixture(t,initial);
   const catalog=await data.get();
   assert.equal(catalog.revision,current.revision);
@@ -43,7 +43,7 @@ test('Bölge Savaşı is available after first installation and the prior catalo
   assert.equal(found[0].version,'0.0.48');
   assert.match(found[0].sha256,/^[a-f0-9]{64}$/);
   assert.ok(found[0].bytes>1000000);
-  assert.equal(catalog.launcher.version,'8.0.35');
+  assert.equal(catalog.launcher.version,'8.0.36');
   data.start();
   assert.deepEqual(await data.get(),catalog);
  }

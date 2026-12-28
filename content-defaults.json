@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122801,
-  "publishedAt": "2026-12-28T15:01:38.697Z",
+  "revision": 2026122802,
+  "publishedAt": "2026-12-28T15:33:43.019Z",
   "games": [
     {
       "id": "bolge-savasi",
       "title": "Bölge Savaşı",
       "version": "0.0.48",
       "description": "Yeşil ve kırmızı kaleler karşı karşıya. Yayındaki 1 ve 2 mesajlarıyla takviye topla, cepheyi ilerlet ve rakip kaleyi kuşat.",
-      "requirements": "Windows 10/11 64 bit ve TikMnG Launcher 8.0.35 veya üzeri. Deneme savaşı çevrimdışı oynanabilir. Canlı yayın için internet gerekir.",
+      "requirements": "Windows 10/11 64 bit ve TikMnG Launcher 8.0.36 veya üzeri. Deneme savaşı çevrimdışı oynanabilir. Canlı yayın için internet gerekir.",
       "resources": [],
       "url": "https://github.com/maNgao7/mng-license-server1/releases/download/bolge-savasi-0.0.48/Bolge-Savasi-Windows-x64.zip",
       "sha256": "4b0425c5a5bfced3ba67de4c7ee95471dce02fef6fa1b42e81d3d4dc437e742f",
@@ -2743,10 +2743,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.35",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.35/TikMnG-Setup-8.0.35.exe",
-    "changelog": "Bölge Savaşı kütüphaneye eklendi. İki kale, altı hazır hediye, canlı yayın takviyeleri ve çevrimdışı deneme aynı pakette. B menüsünde başlangıç askerlerini ayarlayabilir ve her hediyeyi deneyebilirsin. Kayıtlı eşleştirmeler korunur.",
-    "bytes": 375833694,
-    "sha256": "5c3331eae93fbb25b9d4232cf5f920f47b6397a6c28ba1854ea8b5477bbd6bf9"
+    "version": "8.0.36",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.36/TikMnG-Setup-8.0.36.exe",
+    "changelog": "Bölge Savaşı açılırken ses gelip pencerenin görünmemesi düzeltildi. Oyna düğmesi oyun penceresini öne getirir. Oyunu yeniden indirmen gerekmez.",
+    "bytes": 375835250,
+    "sha256": "f71a8c95505f3056d66182c655199bd3bc84660e86bfb11393eb5486dd1a2d0a"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "revision": 2026122801,
+  "revision": 2026122802,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -15,7 +15,7 @@
         "Her kaleye üç hazır hediye ve ayarlanabilir takviyeler",
         "Piyade, tank, helikopter ve jet kontrolüyle canlı savaş veya çevrimdışı deneme"
       ],
-      "requirements": "Windows 10/11 64 bit ve TikMnG Launcher 8.0.35 veya üzeri. Deneme savaşı çevrimdışı oynanabilir. Canlı yayın için internet gerekir."
+      "requirements": "Windows 10/11 64 bit ve TikMnG Launcher 8.0.36 veya üzeri. Deneme savaşı çevrimdışı oynanabilir. Canlı yayın için internet gerekir."
     },
     {
       "id": "profile-arena",
