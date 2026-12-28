@@ -1011,10 +1011,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.29";
+const EN_GUNCEL_SURUM = "8.0.35";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.29/TikMnG-Setup-8.0.29.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.29/TikMnG-8.0.29-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.35/TikMnG-Setup-8.0.35.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.35/TikMnG-8.0.35-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1029,6 +1029,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.35: Bölge Savaşı eklendi. İki kale, altı hazır hediye, ayarlanabilir başlangıç orduları ve çevrimdışı deneme.",
     "v8.0.29: Yılbaşı teması; oyun ve widget kütüphanesi düzenlemeleri; profil oyunlarının HD ve hediye akışı; ortak pencere açılış düzeltmesi.",
     "v8.0.28: Karınca Bahçesi kurulumundaki Invalid package hatası giderildi. Geçerli indirme yeniden kullanılır, kayıtlı eylemler ve hediyeler korunur.",
     "v8.0.27: Karınca Bahçesi yeni oyun olarak eklendi. Tek tam paket, kayıtlı B eylemleri, 905 hediye görseli ve hazır hediye görseli indirme.",

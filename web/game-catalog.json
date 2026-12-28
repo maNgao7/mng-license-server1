@@ -1,7 +1,22 @@
 {
-  "revision": 2026122503,
+  "revision": 2026122801,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
+    {
+      "id": "bolge-savasi",
+      "title": "Bölge Savaşı",
+      "category": "TikMnG Oyunları",
+      "cover": "bolge-savasi",
+      "isNew": true,
+      "tagline": "İki kale. Tek cephe. Takımını zafere taşı.",
+      "description": "Yeşil ve kırmızı kaleler karşı karşıya. Yayındaki 1 ve 2 mesajlarıyla takviye topla, cepheyi ilerlet ve rakip kaleyi kuşat.",
+      "features": [
+        "Her takım için 1.000 asker ve 1.000.000 kale HP ile başlangıç",
+        "Her kaleye üç hazır hediye ve ayarlanabilir takviyeler",
+        "Piyade, tank, helikopter ve jet kontrolüyle canlı savaş veya çevrimdışı deneme"
+      ],
+      "requirements": "Windows 10/11 64 bit ve TikMnG Launcher 8.0.35 veya üzeri. Deneme savaşı çevrimdışı oynanabilir. Canlı yayın için internet gerekir."
+    },
     {
       "id": "profile-arena",
       "title": "Profil Arenası",

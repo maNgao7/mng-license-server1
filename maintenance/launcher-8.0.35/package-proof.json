@@ -1,0 +1,22 @@
+{
+  "TikMnG-Setup-8.0.35.exe": {
+    "bytes": 375833694,
+    "sha256": "5c3331eae93fbb25b9d4232cf5f920f47b6397a6c28ba1854ea8b5477bbd6bf9"
+  },
+  "TikMnG-8.0.35-Portable.exe": {
+    "bytes": 375655110,
+    "sha256": "5ddb07c2016c85c1a4be32f0b7af0b00bedcfc183928af87411653c76a6404f6"
+  },
+  "TikMnG-Setup-8.0.35.exe.blockmap": {
+    "bytes": 382166,
+    "sha256": "8e0a12308a36b7d4ef6a9e0f59727c837cc0519a0bacbb0cde1ffa32ecede8ab"
+  },
+  "latest.yml": {
+    "bytes": 615,
+    "sha256": "7f340943f12c55d34811826440649e86d28a46b172f836e23580148ae0f31ee3"
+  },
+  "Bolge-Savasi-Windows-x64.zip": {
+    "bytes": 123753331,
+    "sha256": "4b0425c5a5bfced3ba67de4c7ee95471dce02fef6fa1b42e81d3d4dc437e742f"
+  }
+}

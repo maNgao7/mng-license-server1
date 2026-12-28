@@ -1,0 +1,15 @@
+{
+  "changed": [
+    "package.json",
+    "main.js",
+    "lib/bolge-owner.cjs",
+    "lib/bolge-package.cjs",
+    "lib/platform.cjs",
+    "lib/install-paths.cjs",
+    "lib/game-resources.json",
+    "lib/published-games.json",
+    "lib/catalog-defaults.json",
+    "renderer/workspace.js",
+    "renderer/assets/game-covers/bolge-savasi.webp"
+  ]
+}

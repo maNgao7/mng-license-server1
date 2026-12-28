@@ -1,8 +1,19 @@
 {
   "schemaVersion": 1,
-  "revision": 2026122504,
-  "publishedAt": "2026-12-25T17:10:49.799Z",
+  "revision": 2026122801,
+  "publishedAt": "2026-12-28T15:01:38.697Z",
   "games": [
+    {
+      "id": "bolge-savasi",
+      "title": "Bölge Savaşı",
+      "version": "0.0.48",
+      "description": "Yeşil ve kırmızı kaleler karşı karşıya. Yayındaki 1 ve 2 mesajlarıyla takviye topla, cepheyi ilerlet ve rakip kaleyi kuşat.",
+      "requirements": "Windows 10/11 64 bit ve TikMnG Launcher 8.0.35 veya üzeri. Deneme savaşı çevrimdışı oynanabilir. Canlı yayın için internet gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/bolge-savasi-0.0.48/Bolge-Savasi-Windows-x64.zip",
+      "sha256": "4b0425c5a5bfced3ba67de4c7ee95471dce02fef6fa1b42e81d3d4dc437e742f",
+      "bytes": 123753331
+    },
     {
       "id": "profile-arena",
       "title": "Profil Arenası",
@@ -2732,10 +2743,10 @@
     }
   ],
   "launcher": {
-    "version": "8.0.33",
-    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.33/TikMnG-Setup-8.0.33.exe",
-    "changelog": "Profil Arenası ayrı oyun olarak eklendi. Sohbet oyları ve hediyeler tek barda; elle HD profil seçimi, seri rozeti, kısa WIN ve ayrı HTTPS yayın bağlantıları.",
-    "bytes": 375590682,
-    "sha256": "7d0f56ee14a8b8251c1e6cd5438c13544db2a022027243e8ec785883006b8bb5"
+    "version": "8.0.35",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.35/TikMnG-Setup-8.0.35.exe",
+    "changelog": "Bölge Savaşı kütüphaneye eklendi. İki kale, altı hazır hediye, canlı yayın takviyeleri ve çevrimdışı deneme aynı pakette. B menüsünde başlangıç askerlerini ayarlayabilir ve her hediyeyi deneyebilirsin. Kayıtlı eşleştirmeler korunur.",
+    "bytes": 375833694,
+    "sha256": "5c3331eae93fbb25b9d4232cf5f920f47b6397a6c28ba1854ea8b5477bbd6bf9"
   }
 }
