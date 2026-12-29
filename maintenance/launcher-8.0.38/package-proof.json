@@ -1,0 +1,61 @@
+{
+  "revision": 2026122902,
+  "launcher": {
+    "version": "8.0.38",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.38/TikMnG-Setup-8.0.38.exe",
+    "changelog": "Bacak Temizleme oyun kütüphanesinden kaldırıldı. Sivilce Savaşı ve Paspas Ustası erişime açık. Kayıtlı ayarların korunur.",
+    "bytes": 375969027,
+    "sha256": "a42207a55a5e8808829af8f94ea20570c8b404bf8309077ff724759fedfb4286"
+  },
+  "withdrawn": [
+    "bacak-temizleme"
+  ],
+  "archive": {
+    "version": "8.0.38",
+    "baseline": "8.0.37",
+    "changed": [
+      {
+        "path": "package.json",
+        "bytes": 3801,
+        "sha256": "2b9ad22e8353bf91825fc2dcb5a2a61a14ac4165b650c47c32b4a36396d3cd03",
+        "unpacked": false
+      },
+      {
+        "path": "lib/withdrawn-games.cjs",
+        "bytes": 126,
+        "sha256": "9a65b6fcfca24f2f7a72f04e69d862d85e06ffea4d785d705659dd5391e27c69",
+        "unpacked": true
+      },
+      {
+        "path": "lib/cleaning-games.cjs",
+        "bytes": 8600,
+        "sha256": "828e71542cd54fa28712a548b4885a8a9744004f98e88eed866a01654fb1e87b",
+        "unpacked": false
+      },
+      {
+        "path": "lib/catalog-defaults.json",
+        "bytes": 140308,
+        "sha256": "6864422c2cb9af7706285ba0044d605c96c85b2d4a676c2e4737b9e1ccf76d7a",
+        "unpacked": true
+      },
+      {
+        "path": "lib/game-resources.json",
+        "bytes": 13903,
+        "sha256": "3032a3c7a434d6e09c750bcbfa6e5ebedc1e1049c87d2fd23e7aa0b0c37ae6ea",
+        "unpacked": true
+      },
+      {
+        "path": "lib/published-games.json",
+        "bytes": 13880,
+        "sha256": "26848749953238a50f1899b69b6733d0749a4a51164bcf92fe8f980b368c208c",
+        "unpacked": true
+      },
+      {
+        "path": "renderer/workspace.js",
+        "bytes": 169935,
+        "sha256": "165f50934d608e8be190bbdcb5ea592509901e0c9d88178784881b1d91637b1c",
+        "unpacked": false
+      }
+    ]
+  }
+}

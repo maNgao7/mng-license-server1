@@ -1,5 +1,5 @@
 {
-  "revision": 2026122901,
+  "revision": 2026122902,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
     {
@@ -16,21 +16,6 @@
         "B menüsünde hediye eşleştirme ve çevrimdışı deneme"
       ],
       "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri. Canlı yayın için internet gerekir."
-    },
-    {
-      "id": "bacak-temizleme",
-      "title": "Bacak Temizleme",
-      "category": "TikMnG Oyunları",
-      "cover": "bacak-temizleme",
-      "isNew": true,
-      "tagline": "Aletini seç, izleyicilerle temizliği tamamla.",
-      "description": "Temizliğe başla, hediyelerle değişen koşullara ayak uydur. Hangi hediyenin hangi etkiyi yaratacağını sen belirle.",
-      "features": [
-        "Farklı bakım aletleri",
-        "Düzenlenebilir hediye ve eylem eşleşmeleri",
-        "Oyun içinden yayın ve deneme kontrolleri"
-      ],
-      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri ve Microsoft Edge WebView2 Runtime. İlk açılışta lisans doğrulaması için internet gerekir. Canlı yayın için internet gerekir."
     },
     {
       "id": "paspas-ustasi",

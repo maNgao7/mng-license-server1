@@ -6,6 +6,7 @@ import os from 'node:os';
 import {registerContentRoutes} from '../content-management.js';
 const read = name => JSON.parse(fs.readFileSync(new URL('../' + name, import.meta.url), 'utf8'));
 const before = read('content-bootstrap-pre-launcher-8037.json');
+const previous = read('content-bootstrap-pre-launcher-8038.json');
 const current = read('content-defaults.json');
 const stateFor = value => ({draft: structuredClone(value), published: structuredClone(value)});
 
@@ -33,13 +34,16 @@ function fixture(t, initial) {
   }};
 }
 
-test('Three games are unique, installable, and retained across a launcher upgrade',async t=>{
- for (const state of [undefined,stateFor(before)]) {
+test('Remove Bacak Temizleme on both a fresh install and a catalog upgrade',async t=>{
+ for (const state of [undefined,stateFor(before),stateFor(previous)]) {
    const data=fixture(t,state);
    const catalog=await data.get();
-   assert.equal(catalog.launcher.version,'8.0.37');
+   assert.equal(catalog.launcher.version,'8.0.38');
    assert.equal(catalog.revision,current.revision);
-   for(const id of ['sivilce-savasi','bacak-temizleme','paspas-ustasi']){
+   for(const list of [catalog, current, read('web/game-catalog.json')]) {
+     assert(!list.games.some(g=>g.id==='bacak-temizleme'));
+   }
+   for(const id of ['sivilce-savasi','paspas-ustasi']){
      const rows=catalog.games.filter(g=>g.id===id);
      assert.equal(rows.length,1);
      assert.match(rows[0].sha256,/^[a-f0-9]{64}$/);
@@ -49,7 +53,8 @@ test('Three games are unique, installable, and retained across a launcher upgrad
    }
    data.start();assert.deepEqual(await data.get(),catalog);
  }
- assert.deepEqual(current.games.slice(3),before.games);
+ assert.deepEqual(current.games.slice(2),before.games);
+ assert.deepEqual(current.games,previous.games.filter(g=>g.id!=='bacak-temizleme'));
  assert.deepEqual(current.media,before.media);
  assert.deepEqual(current,read('web/content-catalog-7.0.0.json'));
 });
@@ -59,4 +64,14 @@ test('Preserve unsaved administrator edits across the upgrade',async t=>{
  const data=fixture(t,saved);
  assert.equal((await data.get()).revision,before.revision);
  assert.equal(JSON.parse(fs.readFileSync(data.file)).draft.games[0].description,'Taslak metin');
+});
+
+test('Filter withdrawn games even when a custom draft prevents automatic migration', async t=>{
+ const saved=stateFor(previous);
+ saved.draft.games[0].description='Saklanan taslak';
+ const data=fixture(t,saved);
+ const view=await data.get();
+ assert(!view.games.some(g=>g.id==='bacak-temizleme'));
+ assert.equal(view.revision,previous.revision);
+ assert.equal(JSON.parse(fs.readFileSync(data.file)).draft.games[0].description,'Saklanan taslak');
 });
