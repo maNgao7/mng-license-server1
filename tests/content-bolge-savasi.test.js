@@ -43,11 +43,11 @@ test('Bölge Savaşı is available after first installation and the prior catalo
   assert.equal(found[0].version,'0.0.48');
   assert.match(found[0].sha256,/^[a-f0-9]{64}$/);
   assert.ok(found[0].bytes>1000000);
-  assert.equal(catalog.launcher.version,'8.0.36');
+  assert.equal(catalog.launcher.version,current.launcher.version);
   data.start();
   assert.deepEqual(await data.get(),catalog);
  }
- assert.deepEqual(current.games.slice(1),before.games);
+ assert.deepEqual(current.games.filter(g=>before.games.some(x=>x.id===g.id)),before.games);
  assert.deepEqual(current.media,before.media);
 });
 test('Preserve a modified administrator draft',async t=>{

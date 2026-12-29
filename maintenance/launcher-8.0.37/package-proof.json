@@ -1,0 +1,123 @@
+{
+  "revision": 2026122901,
+  "launcher": {
+    "version": "8.0.37",
+    "downloadUrl": "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.37/TikMnG-Setup-8.0.37.exe",
+    "changelog": "Sivilce Savaşı, Bacak Temizleme ve Paspas Ustası artık TikMnG oyun kütüphanesinde. Oynatmadan önce indirilen dosyalar ve açılan oyun penceresi kontrol edilir.",
+    "bytes": 375969255,
+    "sha256": "38ebc3eacf6180087f92eb0faa7f93b062d741131b68cffdeb167d088794a665"
+  },
+  "games": [
+    {
+      "id": "sivilce-savasi",
+      "title": "Sivilce Savaşı",
+      "version": "0.2.6",
+      "description": "On farklı aletle gözenekleri temizle. İzleyiciler yeni sivilceler ekleyebilir, aletini yükseltebilir veya sana yardımcı olabilir.",
+      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri. Canlı yayın için internet gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/sivilce-savasi-0.2.6/Sivilce-Savasi-Windows-x64.zip",
+      "sha256": "8164e041d7304bf5179d4ee57bc465afcbc4036da36a81b495e1537970d4954f",
+      "bytes": 195313629
+    },
+    {
+      "id": "bacak-temizleme",
+      "title": "Bacak Temizleme",
+      "version": "0.1.2",
+      "description": "Temizliğe başla, hediyelerle değişen koşullara ayak uydur. Hangi hediyenin hangi etkiyi yaratacağını sen belirle.",
+      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri ve Microsoft Edge WebView2 Runtime. İlk açılışta lisans doğrulaması için internet gerekir. Canlı yayın için internet gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/bacak-temizleme-0.1.2/Bacak-Temizleme-Windows-x64.zip",
+      "sha256": "4f8975d06a7de4cd162fee4fc5d672509a813d86173dc01fe5bef03cda3b71d9",
+      "bytes": 28715810
+    },
+    {
+      "id": "paspas-ustasi",
+      "title": "Paspas Ustası",
+      "version": "0.1.29",
+      "description": "Odayı temizlerken izleyicilerin yardımıyla paspasını güçlendir. Yeni kirler ve sürpriz engeller temizlik planını değiştirebilir.",
+      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri. Canlı yayın için internet gerekir.",
+      "resources": [],
+      "url": "https://github.com/maNgao7/mng-license-server1/releases/download/paspas-ustasi-0.1.29/Paspas-Ustasi-Windows-x64.zip",
+      "sha256": "b90d3ac6c079579215398a1ed49a0f5454c8fedf19fa1294fadb5a65afbe7d3b",
+      "bytes": 1162672896
+    }
+  ],
+  "archive": {
+    "version": "8.0.37",
+    "baseline": "8.0.36",
+    "changed": [
+      {
+        "path": "package.json",
+        "bytes": 3833,
+        "sha256": "f75b63971c5a270c141165286fa3c22324a56ea9915cb23ef2023ec8d6d79134",
+        "unpacked": false
+      },
+      {
+        "path": "main.js",
+        "bytes": 189760,
+        "sha256": "b46d14a0a8e15159f47b267c70b2cc926eda812bf4b58eec2c60392eb478e5a0",
+        "unpacked": false
+      },
+      {
+        "path": "lib/cleaning-games.cjs",
+        "bytes": 8720,
+        "sha256": "325e17dadba69794290c9eaa65a055016e5ddfdc4392d2db2889a833b063def4",
+        "unpacked": false
+      },
+      {
+        "path": "lib/platform.cjs",
+        "bytes": 42227,
+        "sha256": "391e604dd6ea865b67246d348a9078e1c147088eb38c410419df6bc4a145b076",
+        "unpacked": true
+      },
+      {
+        "path": "lib/install-paths.cjs",
+        "bytes": 8224,
+        "sha256": "ee4db8bdbab80d33fcadc86ba99de2f70667b66f2d66899307de6090662b96a0",
+        "unpacked": true
+      },
+      {
+        "path": "lib/game-resources.json",
+        "bytes": 14149,
+        "sha256": "2ab295f4434e1c3043b52044b359ae99f1013a565a7233e57d451dd5b2e0bd03",
+        "unpacked": true
+      },
+      {
+        "path": "lib/published-games.json",
+        "bytes": 14948,
+        "sha256": "97c75c6250f356a5f435ce61300634418c9c8d69b5687c3f56531a1861740009",
+        "unpacked": true
+      },
+      {
+        "path": "lib/catalog-defaults.json",
+        "bytes": 141141,
+        "sha256": "973c21e9fe7eb6275e8f820a44a01f8e18df1ea210da8e60145de146e1bb6b75",
+        "unpacked": true
+      },
+      {
+        "path": "renderer/workspace.js",
+        "bytes": 171076,
+        "sha256": "cd728293b39a32a51dbc56fd60738244f06c62892066c0a355ab124eb268b4a6",
+        "unpacked": false
+      },
+      {
+        "path": "renderer/assets/game-covers/sivilce-savasi.webp",
+        "bytes": 42932,
+        "sha256": "5ff543fb9e48edcea5e067a1e19a179a7969d63bca9e5209fddb084a294a12c0",
+        "unpacked": true
+      },
+      {
+        "path": "renderer/assets/game-covers/bacak-temizleme.webp",
+        "bytes": 39626,
+        "sha256": "ee3f1224a4424b8cbbd2d727e334e50ab66f0085f66f5b044a7e36e70f710202",
+        "unpacked": true
+      },
+      {
+        "path": "renderer/assets/game-covers/paspas-ustasi.webp",
+        "bytes": 45884,
+        "sha256": "af9381f0772227d936d7f939634e84b9b40c90c61fc63f343505fc08c6cb51dc",
+        "unpacked": true
+      }
+    ]
+  }
+}

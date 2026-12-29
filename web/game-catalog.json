@@ -1,7 +1,52 @@
 {
-  "revision": 2026122802,
+  "revision": 2026122901,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
+    {
+      "id": "sivilce-savasi",
+      "title": "Sivilce Savaşı",
+      "category": "TikMnG Oyunları",
+      "cover": "sivilce-savasi",
+      "isNew": true,
+      "tagline": "Süre dolmadan cildi temizle.",
+      "description": "On farklı aletle gözenekleri temizle. İzleyiciler yeni sivilceler ekleyebilir, aletini yükseltebilir veya sana yardımcı olabilir.",
+      "features": [
+        "On alet ve farklı temizleme yöntemleri",
+        "Şans şeridi, kil maskesi ve dev sivilce",
+        "B menüsünde hediye eşleştirme ve çevrimdışı deneme"
+      ],
+      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri. Canlı yayın için internet gerekir."
+    },
+    {
+      "id": "bacak-temizleme",
+      "title": "Bacak Temizleme",
+      "category": "TikMnG Oyunları",
+      "cover": "bacak-temizleme",
+      "isNew": true,
+      "tagline": "Aletini seç, izleyicilerle temizliği tamamla.",
+      "description": "Temizliğe başla, hediyelerle değişen koşullara ayak uydur. Hangi hediyenin hangi etkiyi yaratacağını sen belirle.",
+      "features": [
+        "Farklı bakım aletleri",
+        "Düzenlenebilir hediye ve eylem eşleşmeleri",
+        "Oyun içinden yayın ve deneme kontrolleri"
+      ],
+      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri ve Microsoft Edge WebView2 Runtime. İlk açılışta lisans doğrulaması için internet gerekir. Canlı yayın için internet gerekir."
+    },
+    {
+      "id": "paspas-ustasi",
+      "title": "Paspas Ustası",
+      "category": "TikMnG Oyunları",
+      "cover": "paspas-ustasi",
+      "isNew": true,
+      "tagline": "Paspası kap, son lekeyi de sil.",
+      "description": "Odayı temizlerken izleyicilerin yardımıyla paspasını güçlendir. Yeni kirler ve sürpriz engeller temizlik planını değiştirebilir.",
+      "features": [
+        "Farklı haritalar ve kir türleri",
+        "Yükseltilebilir paspas ve temizlik yardımcıları",
+        "Yayına bağlanmadan eylemleri deneme"
+      ],
+      "requirements": "Windows 10/11 64 bit, TikMnG Launcher 8.0.37 veya üzeri. Canlı yayın için internet gerekir."
+    },
     {
       "id": "bolge-savasi",
       "title": "Bölge Savaşı",

@@ -1011,10 +1011,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.36";
+const EN_GUNCEL_SURUM = "8.0.37";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.36/TikMnG-Setup-8.0.36.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.36/TikMnG-8.0.36-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.37/TikMnG-Setup-8.0.37.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.37/TikMnG-8.0.37-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1029,6 +1029,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.37: Sivilce Savaşı, Bacak Temizleme ve Paspas Ustası oyun kütüphanesine eklendi.",
     "v8.0.36: Bölge Savaşı penceresinin ses gelirken gizli kalması düzeltildi.",
     "v8.0.35: Bölge Savaşı eklendi. İki kale, altı hazır hediye, ayarlanabilir başlangıç orduları ve çevrimdışı deneme.",
     "v8.0.29: Yılbaşı teması; oyun ve widget kütüphanesi düzenlemeleri; profil oyunlarının HD ve hediye akışı; ortak pencere açılış düzeltmesi.",

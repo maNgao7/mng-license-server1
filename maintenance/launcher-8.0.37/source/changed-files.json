@@ -1,0 +1,16 @@
+{
+  "changed": [
+    "package.json",
+    "main.js",
+    "lib/cleaning-games.cjs",
+    "lib/platform.cjs",
+    "lib/install-paths.cjs",
+    "lib/game-resources.json",
+    "lib/published-games.json",
+    "lib/catalog-defaults.json",
+    "renderer/workspace.js",
+    "renderer/assets/game-covers/sivilce-savasi.webp",
+    "renderer/assets/game-covers/bacak-temizleme.webp",
+    "renderer/assets/game-covers/paspas-ustasi.webp"
+  ]
+}
