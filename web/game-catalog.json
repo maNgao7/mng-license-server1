@@ -1,7 +1,23 @@
 {
-  "revision": 2026122902,
+  "revision": 2026123101,
   "heading": "Sıradaki yayının oyununu bul.",
   "games": [
+    {
+      "id": "oto-ihale",
+      "title": "Oto İhale",
+      "category": "TikMnG Oyunları",
+      "cover": "oto-ihale",
+      "isNew": true,
+      "tagline": "Son çekiç vuruşunda araç kimin olacak?",
+      "description": "53 otomobil ve 15 motosiklet arasından sıradaki aracı seç. İzleyiciler hediye, beğeni ve takiple kendi tekliflerini artırır. Süre dolduğunda en yüksek teklif aracı kazanır. Tüm tutarlar sanaldır, gerçek satış yapılmaz.",
+      "features": [
+        "Galeride dolaş, araçları incele ve ihale sırasını belirle.",
+        "Kaputları aç, farları yak ve araçların motor seslerini dinle.",
+        "Dokuz hazır hediye, her 250 beğeni ve takip için ayarlanabilir teklif tutarları.",
+        "Kazananı ve satış tutarını iki katlı vitrinde gör."
+      ],
+      "requirements": "Windows 10/11 64 bit, Vulkan destekli ekran kartı ve TikMnG Launcher 8.0.39 veya üzeri. Canlı yayın için internet gerekir."
+    },
     {
       "id": "sivilce-savasi",
       "title": "Sivilce Savaşı",

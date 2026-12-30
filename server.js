@@ -1011,10 +1011,10 @@ function logEkle(lisansKod, cihazKimlik, islem, ip) {
 // =====================================================================
 // SÜRÜM BİLGİLERİ & İNDİRME LİNKLERİ
 // =====================================================================
-const EN_GUNCEL_SURUM = "8.0.38";
+const EN_GUNCEL_SURUM = "8.0.39";
 const EN_DUSUK_SURUM = "1.0.0";
-const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.38/TikMnG-Setup-8.0.38.exe";
-const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.38/TikMnG-8.0.38-Portable.exe";
+const SETUP_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.39/TikMnG-Setup-8.0.39.exe";
+const PORTABLE_INDIRME_LINKI = "https://github.com/maNgao7/mng-license-server1/releases/download/v8.0.39/TikMnG-8.0.39-Portable.exe";
 const SETUP_WEB_LINKI = 'https://tikmng.com/download/setup';
 const resolveLatestInstaller = createLatestInstallerResolver({ fallbackUrl: SETUP_INDIRME_LINKI });
 const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
@@ -1029,6 +1029,7 @@ const VARSAYILAN_PAKET_LINKLERI = Object.freeze({
 
 // Her güncellemede eklenen/değişen özellikler listesi
 const SURUM_NOTLARI = [
+    "v8.0.39: Oto İhale yeni oyun olarak eklendi. 53 otomobil ve 15 motosikleti sanal açık artırmaya çıkar, teklifleri B menüsünden ayarla.",
     "v8.0.38: Bacak Temizleme kütüphaneden kaldırıldı. Diğer oyunlar ve kayıtlar korundu.",
     "v8.0.37: Sivilce Savaşı, Bacak Temizleme ve Paspas Ustası oyun kütüphanesine eklendi.",
     "v8.0.36: Bölge Savaşı penceresinin ses gelirken gizli kalması düzeltildi.",

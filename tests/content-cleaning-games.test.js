@@ -8,6 +8,7 @@ const read = name => JSON.parse(fs.readFileSync(new URL('../' + name, import.met
 const before = read('content-bootstrap-pre-launcher-8037.json');
 const previous = read('content-bootstrap-pre-launcher-8038.json');
 const current = read('content-defaults.json');
+const prior = read('content-bootstrap-pre-launcher-8039.json');
 const stateFor = value => ({draft: structuredClone(value), published: structuredClone(value)});
 
 function fixture(t, initial) {
@@ -35,15 +36,15 @@ function fixture(t, initial) {
 }
 
 test('Remove Bacak Temizleme on both a fresh install and a catalog upgrade',async t=>{
- for (const state of [undefined,stateFor(before),stateFor(previous)]) {
+ for (const state of [undefined,stateFor(before),stateFor(previous),stateFor(prior)]) {
    const data=fixture(t,state);
    const catalog=await data.get();
-   assert.equal(catalog.launcher.version,'8.0.38');
+   assert.equal(catalog.launcher.version,current.launcher.version);
    assert.equal(catalog.revision,current.revision);
    for(const list of [catalog, current, read('web/game-catalog.json')]) {
      assert(!list.games.some(g=>g.id==='bacak-temizleme'));
    }
-   for(const id of ['sivilce-savasi','paspas-ustasi']){
+   for(const id of ['oto-ihale','sivilce-savasi','paspas-ustasi']){
      const rows=catalog.games.filter(g=>g.id===id);
      assert.equal(rows.length,1);
      assert.match(rows[0].sha256,/^[a-f0-9]{64}$/);
@@ -53,8 +54,8 @@ test('Remove Bacak Temizleme on both a fresh install and a catalog upgrade',asyn
    }
    data.start();assert.deepEqual(await data.get(),catalog);
  }
- assert.deepEqual(current.games.slice(2),before.games);
- assert.deepEqual(current.games,previous.games.filter(g=>g.id!=='bacak-temizleme'));
+ assert.deepEqual(current.games.slice(3),before.games);
+ assert.deepEqual(current.games.slice(1),previous.games.filter(g=>g.id!=='bacak-temizleme'));
  assert.deepEqual(current.media,before.media);
  assert.deepEqual(current,read('web/content-catalog-7.0.0.json'));
 });
@@ -74,4 +75,21 @@ test('Filter withdrawn games even when a custom draft prevents automatic migrati
  assert(!view.games.some(g=>g.id==='bacak-temizleme'));
  assert.equal(view.revision,previous.revision);
  assert.equal(JSON.parse(fs.readFileSync(data.file)).draft.games[0].description,'Saklanan taslak');
+});
+
+test('Oto İhale is the only new game since 8.0.38 and has a matching cover and download', async t=>{
+ const data=fixture(t,stateFor(prior));
+ const catalog=await data.get();
+ assert.equal(catalog.launcher.version,'8.0.39');
+ assert.deepEqual(catalog.games.slice(1),prior.games);
+ assert.equal(catalog.games[0].id,'oto-ihale');
+ assert.equal(catalog.games[0].version,'0.1.3');
+ assert.equal(catalog.games[0].url,'https://github.com/maNgao7/mng-license-server1/releases/download/oto-ihale-0.1.3/Oto-Ihale-Windows-x64.zip');
+ const page=read('web/game-catalog.json');
+ assert.equal(page.games[0].isNew,true);
+ assert.equal(page.games[0].cover,catalog.games[0].id);
+ assert.equal(page.revision,catalog.revision);
+ assert.deepEqual(current.media,prior.media);
+ assert.equal(page.games.filter(g=>g.id==='oto-ihale').length,1);
+ for(const size of [500,1000]) assert(fs.statSync(new URL('../web/game-covers/oto-ihale-'+size+'.webp',import.meta.url)).size>10000);
 });

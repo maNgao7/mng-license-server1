@@ -1,0 +1,11 @@
+{
+  "changed": [
+    "package.json",
+    "lib/cleaning-games.cjs",
+    "lib/catalog-defaults.json",
+    "lib/game-resources.json",
+    "lib/published-games.json",
+    "renderer/workspace.js",
+    "renderer/assets/game-covers/oto-ihale.webp"
+  ]
+}
